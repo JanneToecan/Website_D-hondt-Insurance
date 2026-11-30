@@ -284,7 +284,7 @@ run the other way round, so the bar follows the blocks.
 | ~~`about/dhondt-insurance-building.webp`~~ (removed 2026-10-19) | `about/dhondt-insurance-building.png` | `Over ons/D'hondt_Insurance_Building.png` |
 | `about/louic-matthijs.webp` | `about/louic-matthijs.jpg` | `Over ons/impakt 20250527-131.jpg` |
 | `about/kurt-dhondt.webp` | `about/kurt-dhondt.jpg` | `Over ons/impakt 20250527-132.jpg` |
-| `about/team-portrait-lounge.webp` | `about/team-portrait-lounge.jpg` | `Over ons/impakt 20250527-140.jpg` |
+| `about/team-portrait-lounge.webp` | `about/team-portrait-lounge.jpg` | `Over ons/impakt 20250527-140.jpg` (replaced 2026-11-30 by Janne's retouched version without Louic Matthijs, 2576px wide) |
 | `about/matthias-de-croock.webp` | `about/matthias-de-croock.jpg` | `Over ons/impakt 20250527-146.jpg` |
 | `about/leen-gezelle.webp` | `about/leen-gezelle.jpg` | `Over ons/impakt 20250527-151.jpg` |
 | `about/client-meeting-table.webp` | `about/client-meeting-table.jpg` | `Over ons/impakt 20250527-93.jpg` |
