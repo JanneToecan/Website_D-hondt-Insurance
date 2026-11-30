@@ -24,7 +24,7 @@ export function AboutLeadership() {
   return (
     <section>
       <Photo
-        src="/images/about/team-portrait-lounge.webp"
+        src="/images/about/leadership-group.webp"
         alt={t("groupImage")}
         mask="none"
         sizes="100vw"
