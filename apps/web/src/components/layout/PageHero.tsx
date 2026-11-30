@@ -1,5 +1,6 @@
 import { Photo } from "@/components/ui/Photo";
-import { SectionHeading } from "@/components/ui/SectionHeading";
+import { BookMark } from "@/components/ui/BookMark";
+import { HEADING_SIZE, SectionHeading } from "@/components/ui/SectionHeading";
 import { BODY_TEXT } from "@/components/ui/typography";
 
 /**
@@ -29,6 +30,13 @@ export function PageHero({
   /** Book-icon subheading over the intro. Omit for a plain title + intro. */
   eyebrow,
   intro,
+  /**
+   * Paragraphs that continue the intro below the hero, for an intro too long
+   * for the card (Over ons, Janne 2026-11-30): the card keeps its drawn size
+   * and holds only the opening paragraph; the rest runs on under the photo,
+   * side by side on wide screens, starting at the card's text edge.
+   */
+  continuation,
   /** Crop nudge on the photo, e.g. `object-[50%_35%]`. */
   imgClassName = "object-[50%_35%]",
   /**
@@ -60,11 +68,12 @@ export function PageHero({
   title: string;
   eyebrow?: string;
   intro: string;
+  continuation?: string[];
   imgClassName?: string;
   offsetForCard?: boolean;
   heightClassName?: string;
 }) {
-  return (
+  const hero = (
     <section className="relative isolate overflow-hidden bg-white">
       <Photo
         src={src}
@@ -110,5 +119,25 @@ export function PageHero({
         </div>
       </div>
     </section>
+  );
+
+  if (!continuation?.length) return hero;
+
+  return (
+    <>
+      {hero}
+      {/* Same grid as SectionHeading, with an invisible book icon, so the
+          paragraphs start exactly at the card's text edge. */}
+      <div className="grid grid-cols-[auto_1fr] gap-x-2.5 bg-white pt-2 pr-6 pl-6 sm:pr-10 sm:pl-10 lg:pl-20">
+        <BookMark className={`invisible ${HEADING_SIZE}`} />
+        <div className="grid max-w-5xl gap-4 md:grid-cols-2 md:gap-12">
+          {continuation.map((paragraph) => (
+            <p key={paragraph} className={`${BODY_TEXT} text-brand-ink`}>
+              {paragraph}
+            </p>
+          ))}
+        </div>
+      </div>
+    </>
   );
 }
