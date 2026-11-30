@@ -16,18 +16,15 @@ const HERO_VIDEO: Partial<Record<Audience, string>> = {
   personal: "/videos/home/family-car-soccer.mp4",
 };
 
-// Near-square media box (per the wireframe: ~1:1 at desktop) with a large
-// top-right arch. Shared by the video and <Photo> paths; the max-height keeps it
-// from getting excessively tall on ultrawide screens.
+// Square media box, as high as it is wide at every screen size (Janne,
+// 2026-11-30: the videos were too low), with a large top-right arch. Shared by
+// the video and <Photo> paths.
 //
 // The arch is an ELLIPTICAL radius: 29% of the box's width by 37% of its height,
-// traced off the designer's reference, so it scales down with the box on small
-// screens. The horizontal radius is capped at what it measures on the 1512px
-// design board (~17rem): past that width the box's height is pinned by the
-// max-height while its width keeps growing, and an uncapped 29% stretched the
-// corner sideways on a wide monitor (Janne, 2026-09-30: same corner always).
-const HERO_MEDIA_BOX =
-  "aspect-[4/3] w-full rounded-tr-[min(29%,17rem)_37%] lg:aspect-square lg:max-h-[820px]";
+// traced off the designer's reference, so it scales with the box. It used to
+// be capped at ~17rem horizontally because a max-height let the box grow wider
+// than tall on wide screens; the box is always square now, so the cap is gone.
+const HERO_MEDIA_BOX = "aspect-square w-full rounded-tr-[29%_37%]";
 const HERO_MEDIA_CLASS = `relative overflow-hidden ${HERO_MEDIA_BOX}`;
 
 export function Hero({ audience }: { audience: Audience }) {
@@ -72,12 +69,11 @@ export function Hero({ audience }: { audience: Audience }) {
 
             From xl the block starts just under the end of the video's arch
             (Janne, 2026-10-16) instead of being centred: the arch is 37% of the
-            box's height, and the box is the 1.6fr column (61.54vw) squared,
-            capped at 820px.
+            box's height, and the box is the 1.6fr column (61.54vw) squared.
 
             Home V2 (2026-10-26) made the title much larger and pulled it up
             beside the curve: it now starts a quarter of the way down the box. */}
-        <div className="flex flex-col justify-center px-6 py-12 lg:px-12 lg:py-16 xl:justify-start xl:px-20 xl:pb-16 xl:pt-[calc(min(61.54vw,820px)*0.26)]">
+        <div className="flex flex-col justify-center px-6 py-12 lg:px-12 lg:py-16 xl:justify-start xl:px-20 xl:pb-16 xl:pt-[calc(61.54vw*0.26)]">
           <div className={`w-full ${PROSE_COLUMN} lg:mx-auto`}>
             {/* Home V2: "We protect" in semibold over an italic "your future",
                 75px on the 1512px board and scaling with the layout from
