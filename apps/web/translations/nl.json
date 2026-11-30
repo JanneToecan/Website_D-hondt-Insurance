@@ -1127,7 +1127,7 @@
     "waste": "Milieu & Recyclage",
     "media": "Media & Entertainment",
     "it": "IT & Technologie",
-    "construction": "Bouw",
+    "construction": "Bouw & aannemers",
     "financial": "Financiële instellingen",
     "nonprofit": "Non-profit",
     "realEstate": "Vastgoed",
@@ -1138,7 +1138,15 @@
     "energy": "Energie",
     "marine": "Marine",
     "retail": "Retail",
-    "selfEmployed": "Zelfstandigen"
+    "selfEmployed": "Zelfstandigen",
+    "transportLogistics": "Transport & logistiek",
+    "productionFood": "Productie & voeding",
+    "tradeRetailHospitality": "Handel, retail & horeca",
+    "professionsIt": "Vrije beroepen & IT",
+    "passengerTransport": "Personenvervoer & autobussen",
+    "maritime": "Maritiem",
+    "sportEvents": "Sport & events",
+    "executivesHoldings": "Bedrijfsleiders & holdings"
   },
   "SectorDetail": {
     "contactCta": "Contacteer ons",
@@ -4520,6 +4528,207 @@
       "marketing": {
         "label": "Marketing",
         "description": "Gebruikt om advertenties relevanter te maken."
+      }
+    }
+  },
+  "SectorProfile": {
+    "challengesHeading": "De uitdagingen in uw sector",
+    "insurancesHeading": "Passende verzekeringen",
+    "moreAbout": "Meer over {title}",
+    "contactCta": "Contacteer ons",
+    "contact": {
+      "heading": "Uw vaste contactpersoon",
+      "pending": "Voor elke sector heeft u bij ons een vaste contactpersoon die uw dossier kent. Bel ons of stuur een bericht, dan brengen we u meteen in contact met de juiste persoon.",
+      "call": "Bel {phone}",
+      "write": "Stuur een bericht"
+    },
+    "transportLogistics": {
+      "intro": {
+        "heading": "Verzekeringen voor transport- en logistieke bedrijven",
+        "body": "Transport is onze specialisatie sinds 1993. We kennen de risico's van de weg, het magazijn en de lading, en we spreken de taal van planners, chauffeurs en verladers.",
+        "body2": "U krijgt één aanspreekpunt voor uw vloot, uw CMR-aansprakelijkheid en uw gebouwen, en iemand die meteen in actie komt als er schade is."
+      },
+      "challenges": {
+        "cargoClaims": {
+          "title": "Claims op de lading",
+          "body": "Diefstal, schade of vertraging van goederen leidt snel tot een claim van uw klant, ook in het buitenland."
+        },
+        "fleetCosts": {
+          "title": "Een vloot die kost",
+          "body": "Schade aan trucks en trailers en een stijgende schadelast drukken op uw marge."
+        },
+        "standstill": {
+          "title": "Stilstand",
+          "body": "Een ongeval of een brand in het magazijn legt uw planning stil, terwijl de vaste kosten doorlopen."
+        }
+      }
+    },
+    "construction": {
+      "intro": {
+        "heading": "Verzekeringen voor bouwbedrijven en aannemers",
+        "body": "Op een werf kan veel mislopen: schade aan het werk zelf, aan de buren of aan uw materieel. En ook na de oplevering blijft u jarenlang aansprakelijk.",
+        "body2": "We stellen een pakket samen dat uw werven, uw ploegen en uw machines dekt, van de eerste steen tot tien jaar na de oplevering."
+      },
+      "challenges": {
+        "siteDamage": {
+          "title": "Schade op de werf",
+          "body": "Een verzakking, een brand of een storm treft het werk in uitvoering en de gebouwen van de buren."
+        },
+        "tenYear": {
+          "title": "Tienjarige aansprakelijkheid",
+          "body": "Na de oplevering blijft u tien jaar aansprakelijk voor ernstige gebreken aan de stabiliteit."
+        },
+        "crews": {
+          "title": "Veiligheid van uw ploegen",
+          "body": "Werken op hoogte en met zware machines maakt arbeidsongevallen een reëel risico."
+        }
+      }
+    },
+    "productionFood": {
+      "intro": {
+        "heading": "Verzekeringen voor productie- en voedingsbedrijven",
+        "body": "Een productiebedrijf draait op machines, voorraad en een strakke planning. Valt één schakel weg, dan voelt u dat meteen in uw omzet.",
+        "body2": "We beschermen uw gebouwen en machines, uw aansprakelijkheid na levering en uw omzet als de productie stilvalt, ook bij een terugroepactie."
+      },
+      "challenges": {
+        "breakdown": {
+          "title": "Machinebreuk en stilstand",
+          "body": "Een defecte productielijn kost elke dag geld, ook als de schade zelf hersteld wordt."
+        },
+        "productLiability": {
+          "title": "Aansprakelijkheid na levering",
+          "body": "Een fout in een product kan leiden tot schade bij uw klant of tot een terugroepactie."
+        },
+        "fire": {
+          "title": "Brand en voorraad",
+          "body": "Een brand treft niet alleen uw gebouw, maar ook uw grondstoffen en afgewerkte producten."
+        }
+      }
+    },
+    "tradeRetailHospitality": {
+      "intro": {
+        "heading": "Verzekeringen voor handel, winkels en horeca",
+        "body": "Wie klanten ontvangt, draagt een bijzondere verantwoordelijkheid. Een gevallen bezoeker, een brand in de keuken of een inbraak in de winkel kan uw zaak dagen stilleggen.",
+        "body2": "We zorgen voor de wettelijk verplichte dekkingen, beschermen uw inrichting en voorraad en vangen uw omzetverlies op als u tijdelijk moet sluiten."
+      },
+      "challenges": {
+        "visitors": {
+          "title": "Bezoekers en klanten",
+          "body": "Wie een publiek toegankelijke ruimte uitbaat, is aansprakelijk voor schade aan bezoekers, ook bij brand of ontploffing."
+        },
+        "theft": {
+          "title": "Diefstal en inbraak",
+          "body": "Voorraad, kassa en inrichting zijn een gegeerd doelwit."
+        },
+        "closure": {
+          "title": "Tijdelijke sluiting",
+          "body": "Na een brand of waterschade lopen huur en lonen door, terwijl de inkomsten wegvallen."
+        }
+      }
+    },
+    "professionsIt": {
+      "intro": {
+        "heading": "Verzekeringen voor vrije beroepen en IT-bedrijven",
+        "body": "Uw kapitaal is uw kennis. Een fout in een advies, een ontwerp of een stuk code kan uw klant veel geld kosten, en die rekening komt bij u terecht.",
+        "body2": "We dekken uw beroepsaansprakelijkheid, uw data en systemen en uw materiaal, zodat u zich kunt toeleggen op uw klanten."
+      },
+      "challenges": {
+        "professionalError": {
+          "title": "Een beroepsfout",
+          "body": "Een vergissing in een advies of een opdracht leidt tot financiële schade bij uw klant."
+        },
+        "cyber": {
+          "title": "Cyberaanvallen",
+          "body": "Ransomware of een datalek legt uw werk stil en raakt ook de gegevens van uw klanten."
+        },
+        "contracts": {
+          "title": "Strengere contracten",
+          "body": "Opdrachtgevers vragen steeds vaker een attest van uw verzekering en hogere verzekerde bedragen."
+        }
+      }
+    },
+    "passengerTransport": {
+      "intro": {
+        "heading": "Verzekeringen voor personenvervoer en autocarbedrijven",
+        "body": "Wie mensen vervoert, draagt een grote verantwoordelijkheid. De wet legt strenge verzekeringen op, en één ongeval kan meteen veel slachtoffers maken.",
+        "body2": "We verzekeren uw bussen en autocars, uw passagiers en uw chauffeurs, en we helpen u uw schadelast onder controle te houden."
+      },
+      "challenges": {
+        "passengers": {
+          "title": "Verantwoordelijk voor passagiers",
+          "body": "Bij een ongeval bent u aansprakelijk voor de schade aan al uw inzittenden."
+        },
+        "vehicleDamage": {
+          "title": "Schade aan uw voertuigen",
+          "body": "Een beschadigde autocar staat stil en kost u ritten en klanten."
+        },
+        "claimHistory": {
+          "title": "Een stijgende schadelast",
+          "body": "Kleine ongevallen tellen op en drijven bij de vervaldag uw premie omhoog."
+        }
+      }
+    },
+    "maritime": {
+      "intro": {
+        "heading": "Verzekeringen voor de maritieme sector",
+        "body": "Op het water gelden andere regels. Binnenvaart, cargo, havenactiviteiten en pleziervaart vragen elk om gespecialiseerde dekkingen.",
+        "body2": "We kennen de maritieme polissen en de verzekeraars die ze aanbieden, en stemmen de dekking af op uw schip, uw lading of uw activiteit."
+      },
+      "challenges": {
+        "hull": {
+          "title": "Schade aan het schip",
+          "body": "Een aanvaring, een stranding of een averij treft uw schip en uw inkomsten."
+        },
+        "cargo": {
+          "title": "Lading onderweg",
+          "body": "Bij schade aan de lading is de rederij vaak nauwelijks aansprakelijk."
+        },
+        "portLiability": {
+          "title": "Aansprakelijkheid in de haven",
+          "body": "Herstellers, leveranciers en terminals dragen elk hun eigen risico's."
+        }
+      }
+    },
+    "sportEvents": {
+      "intro": {
+        "heading": "Verzekeringen voor sport en evenementen",
+        "body": "Een evenement of een sportclub brengt veel mensen samen, en daarmee veel risico. Slecht weer, een ongeval of een annulering kan uw budget in één keer onderuit halen.",
+        "body2": "We verzekeren uw evenement, uw materiaal en uw aansprakelijkheid als organisator, en beschermen het inkomen van sporters."
+      },
+      "challenges": {
+        "cancellation": {
+          "title": "Annulering",
+          "body": "Een stormwaarschuwing of een artiest die afzegt, dwingt u om af te gelasten."
+        },
+        "visitorAccidents": {
+          "title": "Ongevallen bij bezoekers",
+          "body": "Als organisator bent u aansprakelijk voor de veiligheid van publiek en vrijwilligers."
+        },
+        "athleteIncome": {
+          "title": "Inkomen van sporters",
+          "body": "Een blessure kan een sportcarrière en het inkomen dat ervan afhangt stilleggen."
+        }
+      }
+    },
+    "executivesHoldings": {
+      "intro": {
+        "heading": "Verzekeringen voor bedrijfsleiders en holdings",
+        "body": "Als bestuurder of zaakvoerder bent u persoonlijk aansprakelijk voor beslissingen in uw onderneming. Een claim kan uw privévermogen raken.",
+        "body2": "We beschermen u als bedrijfsleider, de bedrijven in uw groep en de gebouwen en voertuigen die in uw holding zitten."
+      },
+      "challenges": {
+        "directorsLiability": {
+          "title": "Persoonlijke aansprakelijkheid",
+          "body": "Aandeelhouders, schuldeisers of een curator kunnen u aanspreken voor een fout in uw beleid."
+        },
+        "disputes": {
+          "title": "Geschillen",
+          "body": "Een conflict met een partner, een klant of de overheid kost tijd en advocatenkosten."
+        },
+        "groupOverview": {
+          "title": "Overzicht in een groep",
+          "body": "Meerdere vennootschappen betekenen vaak versnipperde polissen en dubbele dekkingen."
+        }
       }
     }
   }

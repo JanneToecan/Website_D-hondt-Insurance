@@ -9,6 +9,11 @@ import { SectorStubBlocks } from "@/components/sectors/SectorStubBlocks";
 import { SectorProducts } from "@/components/sectors/SectorProducts";
 import { InsuranceGrid } from "@/components/home/InsuranceGrid";
 import { getSectorProducts } from "@/config/productDetails";
+import {
+  SectorChallenges,
+  SectorContact,
+  SectorInsurances,
+} from "@/components/sectors/SectorProfileSections";
 
 type Params = { locale: string; audience: string; slug: string };
 
@@ -22,7 +27,7 @@ type Params = { locale: string; audience: string; slug: string };
  * non-business ones — those simply prerender as 404s.
  */
 export function generateStaticParams() {
-  return SECTORS.filter((s) => s.detail || s.stub).map((s) => ({
+  return SECTORS.filter((s) => s.profile || s.detail || s.stub).map((s) => ({
     slug: s.slug,
   }));
 }
@@ -34,7 +39,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale, audience, slug } = await params;
   const sector = getSectorBySlug(slug);
-  if (audience !== "business" || !(sector?.detail || sector?.stub)) return {};
+  if (audience !== "business" || !(sector?.profile || sector?.detail || sector?.stub)) return {};
   const t = await getTranslations({ locale, namespace: "Sectors" });
   return { title: `${t(sector.key)} — D'hondt Insurance` };
 }
@@ -48,10 +53,29 @@ export default async function SectorPage({
   setRequestLocale(locale);
 
   const sector = getSectorBySlug(slug);
-  if (audience !== "business" || !(sector?.detail || sector?.stub)) notFound();
+  if (audience !== "business" || !(sector?.profile || sector?.detail || sector?.stub)) notFound();
 
   const tSectors = await getTranslations("Sectors");
   const title = tSectors(sector.key);
+
+  // The sector pages proposed on 2026-11-28 (see `SectorProfile`).
+  if (sector.profile) {
+    const tProfile = await getTranslations("SectorProfile");
+    return (
+      <>
+        <SectorHero src={sector.profile.heroImage} title={title} />
+        <SectorIntro
+          heading={tProfile(`${sector.key}.intro.heading`)}
+          body={tProfile(`${sector.key}.intro.body`)}
+          body2={tProfile(`${sector.key}.intro.body2`)}
+          contactLabel={tProfile("contactCta")}
+        />
+        <SectorChallenges sectorKey={sector.key} challenges={sector.profile.challenges} />
+        <SectorInsurances insurances={sector.profile.insurances} />
+        <SectorContact contact={sector.profile.contact} />
+      </>
+    );
+  }
 
   // "Base" page: no wireframe/photos yet, so render the shared stub skeleton.
   if (!sector.detail) {

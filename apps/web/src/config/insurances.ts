@@ -251,14 +251,17 @@ export const BUSINESS_INSURANCES: BusinessInsurance[] = [
           imageSide: "right",
           toggles: ["completeSolution", "whatCovered"],
         },
-        // Added 2026-11-28 (client's text document). No photos yet.
+        // Added 2026-11-28 (client's text document); photos picked from the
+        // existing library until Janne chooses her own.
         {
           key: "cargoInsurance",
+          image: "/images/sectors/logistics/courier-van-fragile-parcels.webp",
           imageSide: "left",
           toggles: ["whatCovered", "goodToKnow"],
         },
         {
           key: "transportPackages",
+          image: "/images/sectors/logistics/worker-clipboard-delivery-van.webp",
           imageSide: "right",
           toggles: [],
         },
@@ -334,9 +337,10 @@ export const BUSINESS_INSURANCES: BusinessInsurance[] = [
           imageSide: "right",
           toggles: ["assistanceProtection", "whatCovered"],
         },
-        // Added 2026-11-28 (client's text document). No photo yet.
+        // Added 2026-11-28 (client's text document); photo from the library.
         {
           key: "fraud",
+          image: "/images/sectors/financial/secure-login-padlock-laptop.webp",
           imageSide: "left",
           toggles: ["whatCovered", "goodToKnow"],
         },
@@ -407,8 +411,8 @@ export const BUSINESS_INSURANCES: BusinessInsurance[] = [
     },
   },
   // Added 2026-11-28 (client's text document): legal aid for businesses.
-  // Not drawn in Figma yet, and there is no photo of its own; the hero
-  // image is unused by the business hero, the tab shows a placeholder.
+  // Not drawn in Figma yet; the tab's photo comes from the library and the
+  // hero image is unused by the business hero.
   {
     key: "businessLegalAid",
     slug: "legal-aid",
@@ -417,6 +421,7 @@ export const BUSINESS_INSURANCES: BusinessInsurance[] = [
       blocks: [
         {
           key: "legalAssistance",
+          image: `${INSURANCES}/businesswoman-signing-at-desk.webp`,
           imageSide: "right",
           toggles: ["whatCovered", "goodToKnow"],
         },

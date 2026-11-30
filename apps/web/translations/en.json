@@ -1127,7 +1127,7 @@
     "waste": "Environment & Recycling",
     "media": "Media & Entertainment",
     "it": "IT & Technology",
-    "construction": "Construction",
+    "construction": "Construction & contractors",
     "financial": "Financial institutions",
     "nonprofit": "Non-profit",
     "realEstate": "Real estate",
@@ -1138,7 +1138,15 @@
     "energy": "Energy",
     "marine": "Marine",
     "retail": "Retail",
-    "selfEmployed": "Self-employed"
+    "selfEmployed": "Self-employed",
+    "transportLogistics": "Transport & logistics",
+    "productionFood": "Manufacturing & food",
+    "tradeRetailHospitality": "Trade, retail & hospitality",
+    "professionsIt": "Professions & IT",
+    "passengerTransport": "Passenger transport & coaches",
+    "maritime": "Maritime",
+    "sportEvents": "Sport & events",
+    "executivesHoldings": "Business leaders & holdings"
   },
   "SectorDetail": {
     "contactCta": "Get in touch",
@@ -3018,6 +3026,207 @@
     "disclaimer": {
       "title": "Disclaimer",
       "lead": "The terms under which you use this website."
+    }
+  },
+  "SectorProfile": {
+    "challengesHeading": "The challenges in your sector",
+    "insurancesHeading": "Insurance that fits",
+    "moreAbout": "More about {title}",
+    "contactCta": "Contact us",
+    "contact": {
+      "heading": "Your dedicated contact",
+      "pending": "Every sector has a dedicated contact at our office who knows your file. Call us or send a message and we will put you straight in touch with the right person.",
+      "call": "Call {phone}",
+      "write": "Send a message"
+    },
+    "transportLogistics": {
+      "intro": {
+        "heading": "Insurance for transport and logistics companies",
+        "body": "Transport has been our speciality since 1993. We know the risks of the road, the warehouse and the cargo, and we speak the language of planners, drivers and shippers.",
+        "body2": "You get one point of contact for your fleet, your CMR liability and your buildings, and someone who acts straight away when there is a claim."
+      },
+      "challenges": {
+        "cargoClaims": {
+          "title": "Claims on the cargo",
+          "body": "Theft, damage or delay of goods quickly leads to a claim from your customer, abroad too."
+        },
+        "fleetCosts": {
+          "title": "A costly fleet",
+          "body": "Damage to trucks and trailers and a rising claims history eat into your margin."
+        },
+        "standstill": {
+          "title": "Standstill",
+          "body": "An accident or a warehouse fire halts your planning while fixed costs keep running."
+        }
+      }
+    },
+    "construction": {
+      "intro": {
+        "heading": "Insurance for construction companies and contractors",
+        "body": "A lot can go wrong on site: damage to the work itself, to the neighbours or to your equipment. And after handover you remain liable for years.",
+        "body2": "We put together a package that covers your sites, your crews and your machines, from the first stone to ten years after handover."
+      },
+      "challenges": {
+        "siteDamage": {
+          "title": "Damage on site",
+          "body": "Subsidence, a fire or a storm hits the work in progress and the neighbours' buildings."
+        },
+        "tenYear": {
+          "title": "Ten-year liability",
+          "body": "After handover you remain liable for ten years for serious defects affecting stability."
+        },
+        "crews": {
+          "title": "Safety of your crews",
+          "body": "Working at height and with heavy machinery makes workplace accidents a real risk."
+        }
+      }
+    },
+    "productionFood": {
+      "intro": {
+        "heading": "Insurance for manufacturing and food companies",
+        "body": "A manufacturer runs on machines, stock and a tight schedule. If one link fails, you feel it straight away in your turnover.",
+        "body2": "We protect your buildings and machines, your liability after delivery and your turnover when production stops, including a product recall."
+      },
+      "challenges": {
+        "breakdown": {
+          "title": "Machine breakdown and standstill",
+          "body": "A broken production line costs money every day, even when the damage itself is repaired."
+        },
+        "productLiability": {
+          "title": "Liability after delivery",
+          "body": "A defect in a product can cause damage at your customer or lead to a recall."
+        },
+        "fire": {
+          "title": "Fire and stock",
+          "body": "A fire hits not only your building but also your raw materials and finished products."
+        }
+      }
+    },
+    "tradeRetailHospitality": {
+      "intro": {
+        "heading": "Insurance for trade, shops and hospitality",
+        "body": "Receiving customers brings a special responsibility. A visitor who falls, a kitchen fire or a break-in at the shop can close your business for days.",
+        "body2": "We arrange the covers required by law, protect your fittings and stock, and make up your lost turnover if you have to close for a while."
+      },
+      "challenges": {
+        "visitors": {
+          "title": "Visitors and customers",
+          "body": "If you run premises open to the public, you are liable for damage to visitors, also in a fire or explosion."
+        },
+        "theft": {
+          "title": "Theft and burglary",
+          "body": "Stock, till and fittings are a popular target."
+        },
+        "closure": {
+          "title": "Temporary closure",
+          "body": "After a fire or water damage, rent and wages keep running while income stops."
+        }
+      }
+    },
+    "professionsIt": {
+      "intro": {
+        "heading": "Insurance for the professions and IT companies",
+        "body": "Your capital is your expertise. A mistake in advice, a design or a piece of code can cost your customer a lot of money, and that bill ends up with you.",
+        "body2": "We cover your professional liability, your data and systems and your equipment, so you can focus on your clients."
+      },
+      "challenges": {
+        "professionalError": {
+          "title": "A professional error",
+          "body": "A mistake in advice or an assignment causes financial loss for your client."
+        },
+        "cyber": {
+          "title": "Cyber attacks",
+          "body": "Ransomware or a data breach stops your work and also affects your clients' data."
+        },
+        "contracts": {
+          "title": "Stricter contracts",
+          "body": "Clients increasingly ask for an insurance certificate and higher insured amounts."
+        }
+      }
+    },
+    "passengerTransport": {
+      "intro": {
+        "heading": "Insurance for passenger transport and coach companies",
+        "body": "Carrying people brings a great responsibility. The law requires strict insurance, and a single accident can injure many people at once.",
+        "body2": "We insure your buses and coaches, your passengers and your drivers, and help you keep your claims under control."
+      },
+      "challenges": {
+        "passengers": {
+          "title": "Responsible for passengers",
+          "body": "In an accident you are liable for the injury to everyone on board."
+        },
+        "vehicleDamage": {
+          "title": "Damage to your vehicles",
+          "body": "A damaged coach stands idle and costs you trips and customers."
+        },
+        "claimHistory": {
+          "title": "Rising claims",
+          "body": "Small accidents add up and push your premium up at renewal."
+        }
+      }
+    },
+    "maritime": {
+      "intro": {
+        "heading": "Insurance for the maritime sector",
+        "body": "Different rules apply on the water. Inland shipping, cargo, port activities and pleasure craft each need specialised cover.",
+        "body2": "We know the maritime policies and the insurers who offer them, and tailor the cover to your vessel, your cargo or your activity."
+      },
+      "challenges": {
+        "hull": {
+          "title": "Damage to the vessel",
+          "body": "A collision, a grounding or an average hits your vessel and your income."
+        },
+        "cargo": {
+          "title": "Cargo in transit",
+          "body": "When cargo is damaged, the shipping line is often hardly liable."
+        },
+        "portLiability": {
+          "title": "Liability in the port",
+          "body": "Repairers, suppliers and terminals each carry their own risks."
+        }
+      }
+    },
+    "sportEvents": {
+      "intro": {
+        "heading": "Insurance for sport and events",
+        "body": "An event or a sports club brings many people together, and with them a lot of risk. Bad weather, an accident or a cancellation can wreck your budget in one go.",
+        "body2": "We insure your event, your equipment and your liability as an organiser, and protect the income of athletes."
+      },
+      "challenges": {
+        "cancellation": {
+          "title": "Cancellation",
+          "body": "A storm warning or an artist who pulls out forces you to call it off."
+        },
+        "visitorAccidents": {
+          "title": "Accidents to visitors",
+          "body": "As the organiser you are liable for the safety of the public and volunteers."
+        },
+        "athleteIncome": {
+          "title": "Income of athletes",
+          "body": "An injury can halt a sporting career and the income that depends on it."
+        }
+      }
+    },
+    "executivesHoldings": {
+      "intro": {
+        "heading": "Insurance for business leaders and holdings",
+        "body": "As a director or manager you are personally liable for decisions in your company. A claim can reach your private assets.",
+        "body2": "We protect you as a business leader, the companies in your group and the buildings and vehicles held by your holding."
+      },
+      "challenges": {
+        "directorsLiability": {
+          "title": "Personal liability",
+          "body": "Shareholders, creditors or a receiver can hold you liable for a management error."
+        },
+        "disputes": {
+          "title": "Disputes",
+          "body": "A conflict with a partner, a customer or the authorities costs time and legal fees."
+        },
+        "groupOverview": {
+          "title": "Overview across a group",
+          "body": "Several companies often mean scattered policies and overlapping cover."
+        }
+      }
     }
   }
 }
