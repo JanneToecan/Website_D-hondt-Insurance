@@ -95,7 +95,7 @@ export function PageHero({
                   {title}
                 </h1>
               }
-              description={<p className={`mt-4 ${BODY_TEXT} text-brand-ink`}>{intro}</p>}
+              description={<p className={`mt-4 whitespace-pre-line ${BODY_TEXT} text-brand-ink`}>{intro}</p>}
             >
               {eyebrow}
             </SectionHeading>
@@ -104,7 +104,7 @@ export function PageHero({
               <h1 className="text-4xl font-semibold uppercase leading-none tracking-tight text-brand-navy lg:text-[45px]">
                 {title}
               </h1>
-              <p className={`mt-4 ${BODY_TEXT} text-brand-ink`}>{intro}</p>
+              <p className={`mt-4 whitespace-pre-line ${BODY_TEXT} text-brand-ink`}>{intro}</p>
             </>
           )}
         </div>

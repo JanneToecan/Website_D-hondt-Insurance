@@ -12,21 +12,22 @@
     "claim": "Déclaration de sinistre",
     "approach": "Notre approche",
     "openMenu": "Ouvrir le menu",
-    "closeMenu": "Fermer le menu"
+    "closeMenu": "Fermer le menu",
+    "personalInsurances": "Assurances personnelles"
   },
   "Home": {
     "tagline": "We protect <em>your future</em>",
     "introLead": "Chez D'hondt Insurance, tout tourne autour de la sécurité et de la sérénité, sur mesure pour votre vie et votre entreprise.",
     "intro": "Ce qui nous distingue, c'est la combinaison d'une expertise approfondie, d'une efficacité numérique et d'une approche personnelle. Que vous soyez entrepreneur, indépendant ou particulier : nous rendons les assurances complexes claires et concrètement applicables.",
     "intro2": "Grâce à des années d'expérience et à une solide connaissance des secteurs, nous combinons le conseil avec une digitalisation intelligente. Nos clients y gagnent en rapidité, en clarté et en vue d'ensemble.",
-    "intro3": "Chez D'hondt Insurance, vous optez pour des conseils réfléchis et une couverture correcte — sans surprises, avec une sécurité maximale.",
+    "intro3": "Chez D'hondt Insurance, vous choisissez un conseil réfléchi et une couverture adaptée - sans surprises, avec un maximum de sécurité.",
     "heroImage": {
       "business": "Équipe D'hondt Insurance",
       "personal": "Famille en déplacement"
     },
     "why": {
       "eyebrow": "Pourquoi D'hondt Insurance",
-      "body": "Nous sommes l'assureur de chaque PME. Transporteur, entreprise de construction ou menuisier ? Nous parlons votre langue — au sens propre comme au figuré. Chez nous, pas d'intermédiaires ni de montages compliqués, mais toujours des conseils clairs et transparents.",
+      "body": "En tant que courtier indépendant, nous travaillons pour vous, pas pour un assureur. Transporteur, entreprise de construction ou menuisier ? Nous connaissons votre secteur et parlons votre langue. Vous avez un interlocuteur fixe qui connaît votre dossier, des conseils clairs sans petits caractères et quelqu'un à vos côtés en cas de sinistre.",
       "cta": "Notre approche",
       "image": "Notre bureau à Bruges",
       "personalBody": "Nous sommes l'assureur de chaque PME. Transporteur, entreprise de construction ou menuisier ? Nous parlons votre langue — au sens propre comme au figuré. Chez nous, pas d'intermédiaires ni de montages compliqués, mais toujours des conseils clairs et transparents."
@@ -34,15 +35,15 @@
     "pillars": {
       "entrepreneurs": {
         "title": "Entrepreneurs",
-        "body": "Le partenaire d'assurance par excellence de chaque PME, petite ou grande."
+        "body": "De l'indépendant au groupe : des assurances sur mesure pour chaque PME, petite ou grande."
       },
       "international": {
         "title": "Au-delà des frontières",
-        "body": "Nous proposons des solutions à l'étranger."
+        "body": "Grâce à nos propres bureaux à l'étranger, votre établissement là-bas bénéficie du même service qu'en Belgique."
       },
       "transport": {
-        "title": "Transport & digitalisation",
-        "body": "Spécialiste des assurances transport et de la digitalisation."
+        "title": "Transport & construction",
+        "body": "Notre spécialité depuis 1993 : flotte, CMR, chantiers et matériel."
       }
     },
     "personal": {
@@ -54,7 +55,7 @@
     "promo": {
       "claim": {
         "title": "Un sinistre ?",
-        "subtitle": "Déclarez-le rapidement et facilement en ligne",
+        "subtitle": "Nous nous en chargeons",
         "cta": "Déclarer un sinistre"
       },
       "contact": {
@@ -68,15 +69,17 @@
       "more": "Plus d'infos",
       "advice": {
         "title": "Conseils sur mesure",
-        "body": "Vous ne savez pas quelle assurance vous convient ? Nos spécialistes se feront un plaisir de vous aider.",
-        "cta": "Contactez-nous",
+        "body": "Vous hésitez sur l'assurance dont vous avez besoin ? Dites-nous ce que vous faites. Ensemble, nous examinons ce qui est vraiment nécessaire.",
+        "cta": "Demander un entretien",
         "personalBody": "Vous ne savez pas quelle assurance vous convient ? Nos spécialistes se feront un plaisir de vous aider.",
         "personalCta": "Contactez-nous"
-      }
+      },
+      "eyebrowAll": "Toutes nos assurances pour entrepreneurs",
+      "eyebrowPersonal": "Nos assurances personnelles"
     },
     "jobs": {
-      "title": "Emplois – venez travailler chez D'hondt Insurance !",
-      "body": "Chez D'hondt Insurance, nous construisons chaque jour la sécurité pour nos clients – et pour notre équipe. Nous sommes une organisation chaleureuse et familiale où l'humain est au centre.\n\nÊtes-vous prêt pour une carrière stimulante dans le monde de l'assurance, dans un environnement où confiance, humanité et expertise vont de pair ? Alors nous aimerions faire votre connaissance.\n\nDécouvrez nos offres d'emploi et faites partie de l'histoire D'hondt.",
+      "title": "Jobs - venez travailler chez D'hondt Insurance !",
+      "body": "Chez D'hondt Insurance, nous construisons chaque jour la sécurité de nos clients - et celle de notre équipe. Nous sommes une organisation chaleureuse et familiale où les personnes sont au centre. Vous êtes prêt(e) pour une carrière stimulante dans le monde de l'assurance, dans un environnement où confiance, humanité et expertise vont de pair ? Alors nous voulons faire votre connaissance. Découvrez nos offres d'emploi et rejoignez l'histoire de D'hondt.",
       "cta": "Voir toutes les offres",
       "imageLeft": "Des collègues au travail",
       "imageRight": "Notre équipe"
@@ -97,47 +100,47 @@
   "Insurances": {
     "liability": {
       "label": "Responsabilité",
-      "teaser": "De la RC exploitation à la responsabilité professionnelle : une protection lorsque votre responsabilité est engagée."
+      "teaser": "Une erreur est vite arrivée. Nous veillons à ce que la facture ne soit pas pour vous."
     },
     "goods": {
       "label": "Patrimoine",
-      "teaser": "Assurez vos bâtiments, machines et stocks contre l'incendie, le vol et plus encore."
+      "teaser": "Vos bâtiments, machines et stocks protégés, ainsi que votre chiffre d'affaires si votre activité s'arrête."
     },
     "construction": {
       "label": "Risques de construction",
-      "teaser": "Couvrez les chantiers, le matériel et la responsabilité tout au long du processus de construction."
+      "teaser": "Votre chantier assuré de la première pierre jusqu'à dix ans après la réception."
     },
     "vehicles": {
       "label": "Véhicules",
-      "teaser": "De la camionnette à la flotte complète : assuré sur mesure sur la route."
+      "teaser": "Un véhicule ou toute une flotte : assurés sur mesure, de la camionnette à l'autocar."
     },
     "transport": {
       "label": "Transport",
-      "teaser": "Protégez les marchandises en transit et vos activités de transport dans le monde entier."
+      "teaser": "CMR, remorques et responsabilité logistique : la spécialité de notre bureau."
     },
     "marine": {
       "label": "Marine",
-      "teaser": "Des couvertures spécialisées pour la navigation intérieure, le fret et les risques maritimes."
+      "teaser": "Navigation intérieure, cargo et plaisance : sur l'eau, d'autres règles s'appliquent."
     },
     "workAccidents": {
       "label": "Accidents du travail",
-      "teaser": "Protection légalement obligatoire pour vos collaborateurs, au travail et en dehors."
+      "teaser": "Obligatoire pour votre personnel, au travail et sur le chemin du travail."
     },
     "digitalRisks": {
       "label": "Risques numériques",
-      "teaser": "Couverture cyber contre les fuites de données, le piratage et les dommages numériques."
+      "teaser": "Assistance et protection financière en cas de cyberattaque ou de fuite de données."
     },
     "events": {
       "label": "Événements",
-      "teaser": "Assurez votre événement contre l'annulation, la responsabilité et les dommages."
+      "teaser": "Votre événement assuré contre l'annulation, les accidents et les dommages."
     },
     "bicycle": {
       "label": "Vélo",
-      "teaser": "Des vélos d'entreprise au leasing de vélos : assuré contre les dommages et le vol."
+      "teaser": "Vélos de société et leasing vélo assurés contre le vol et les dommages."
     },
     "sport": {
       "label": "Sport",
-      "teaser": "Des couvertures pour les clubs, les sportifs et les événements sportifs."
+      "teaser": "Protection du revenu des sportifs et couvertures pour les clubs et les événements."
     },
     "fire": {
       "label": "Incendie",
@@ -154,60 +157,97 @@
     "sportEvent": {
       "label": "Sport & événement",
       "teaser": "Assuré lors de la pratique du sport et lors d'événements."
+    },
+    "art": {
+      "label": "Art",
+      "teaser": "Protégez vos œuvres d'art et votre collection contre le vol, l'incendie et les dégâts."
+    },
+    "pleasureBoats": {
+      "label": "Bateaux de plaisance",
+      "teaser": "Votre bateau assuré sur l'eau, en hivernage et pendant le transport."
+    },
+    "legalAid": {
+      "label": "Protection juridique",
+      "teaser": "Soyez fort en cas de litige, sans que les frais vous arrêtent."
+    },
+    "hospitalisation": {
+      "label": "Hospitalisation",
+      "teaser": "Vos frais d'hospitalisation pris en charge, pour que vous puissiez vous concentrer sur votre rétablissement."
+    },
+    "pensionDeath": {
+      "label": "Pension & décès",
+      "teaser": "Construisez votre pension et protégez ceux que vous laissez derrière vous."
+    },
+    "businessLegalAid": {
+      "label": "Protection juridique",
+      "teaser": "Un litige ? Vous n'êtes pas seul."
     }
   },
   "InsurancesPage": {
     "title": "Assurances",
-    "subtitle": "En route bien assuré et en toute sécurité",
-    "intro": "Notre offre va des assurances responsabilité aux couvertures omnium, et des assurances autocar aux assurances œuvres d'art. Grâce à ce large éventail de solutions, nous composons toujours un package d'assurance parfaitement adapté à vos besoins.",
+    "subtitle": "Tout ce dont votre entreprise a besoin",
+    "intro": "De la responsabilité et de l'incendie à la flotte, au transport et au cyber : nous composons un ensemble d'assurances adapté à ce que vous faites. En tant que courtier indépendant, nous comparons différents assureurs et expliquons clairement ce qui est couvert et ce qui ne l'est pas.",
     "imageLeft": "Client et conseiller dans un environnement de production",
     "imageRight": "Visite de chantier avec équipement de sécurité",
     "transport": {
       "title": "Transport Insurance Package",
-      "body": "En route bien assuré et en toute sécurité avec le package d'assurance le plus complet et le plus sûr pour un transporteur. Découvrez le Transport Insurance Package de D'hondt Insurance.",
+      "body": "Le Transport Insurance Package regroupe en un seul pack clair les assurances dont un transporteur a besoin, avec un interlocuteur unique chez D'hondt Insurance. Découvrez le Transport Insurance Package.",
       "cta": "Plus d'infos",
       "image": "Camion sur l'autoroute"
+    },
+    "personal": {
+      "title": "Assurances personnelles",
+      "subtitle": "Bien assuré, à la maison et en route",
+      "intro": "De votre habitation et votre voiture à votre famille, vos loisirs et plus tard votre pension : nous cherchons pour chaque risque la couverture qui vous convient. Des conseils clairs, sans petits caractères.",
+      "imageLeft": "Une famille fait du vélo ensemble à la montagne",
+      "imageRight": "Des mains autour d'une maquette de maison"
     }
   },
   "Approach": {
     "title": "Notre approche",
-    "subtitle": "Avançons ensemble",
-    "intro": "Vos préoccupations sont les nôtres. Une analyse de risques correcte est la base d'un package d'assurance fiable. Nous venons volontiers chez vous pour évaluer la situation de votre entreprise et élaborer ensemble une proposition sur mesure. C'est ainsi que nous faisons vraiment la différence dans la pratique.",
+    "subtitle": "D'abord écouter, ensuite assurer",
+    "intro": "Vos soucis sont nos soucis. Une analyse correcte des risques est la base d'un ensemble d'assurances fiable. C'est pourquoi nous venons volontiers chez vous, au bureau ou sur le terrain, pour voir comment votre entreprise fonctionne réellement. Ce n'est qu'ensuite que nous établissons une proposition sur mesure.",
     "heroImage": "Conseiller en discussion avec un client",
     "methodEyebrow": "Notre façon de travailler",
     "methodIntro": "En tant qu'acteur international, nous misons pleinement sur une approche personnelle. Nous élaborons toujours des polices sur mesure afin que votre entreprise, de transport ou de construction, soit assurée comme il se doit. Des établissements dans plusieurs pays ou une petite PME ambitieuse ? Nous vous assurons, nous donnons toujours le meilleur de nous-mêmes.",
     "methodImage": "Notre bureau à Bruges",
     "steps": {
       "one": {
-        "title": "Entretien exploratoire",
-        "body": "Lors d'un premier entretien, nous apprenons à mieux vous connaître, vous et votre entreprise. Quelle est votre activité principale ? Où se cachent d'éventuels risques ? Que souhaitez-vous absolument voir couvert ? Les réponses à ces questions nous donnent une image plus complète, base de la proposition d'assurance."
+        "title": "Nous apprenons à vous connaître",
+        "body": "Lors d'un premier entretien, au bureau ou chez vous, nous vous demandons ce que vous faites, ce qui peut mal tourner et ce que vous voulez absolument voir assuré. Ces réponses sont la base de notre proposition."
       },
       "two": {
-        "title": "Polices actives",
-        "body": "Si vous avez déjà plusieurs assurances en cours, nous vérifions si elles couvrent bien tous les risques évoqués. Nous mettons en évidence les éventuelles lacunes et cherchons la meilleure manière de les combler."
+        "title": "Nous examinons vos polices",
+        "body": "Vous avez déjà des assurances ? Nous vérifions si elles couvrent vraiment vos risques, où vous payez deux fois et où il y a des lacunes."
       },
       "three": {
-        "title": "La solution idéale",
-        "body": "Sur la base de toutes les informations recueillies, nous proposons un package d'assurance sur mesure. Nous combinons différentes polices afin que tout ce qui compte pour vous soit bien assuré. Vous avez ainsi la certitude d'une couverture complète, parfaitement adaptée à votre entreprise."
+        "title": "Vous recevez une proposition sur mesure",
+        "body": "Nous demandons des offres à différents assureurs et les comparons clairement, avec la prime, la couverture et la franchise. Vous décidez, nous vous expliquons la différence. Ensuite, nous restons votre interlocuteur."
+      },
+      "four": {
+        "title": "Nous restons votre interlocuteur",
+        "body": "Notre travail ne fait que commencer après la signature. Nous gérons les modifications et les attestations, vous assistons en cas de sinistre et vérifions chaque année ensemble si tout est encore correct."
       }
     }
   },
   "About": {
     "title": "À propos de nous",
     "eyebrow": "Qui nous sommes",
-    "intro": "Nous sommes l'assureur de chaque PME. Transporteur, entreprise de construction ou sportif professionnel ? Nous parlons votre langue – au sens propre comme au sens figuré. Ici, pas d'intermédiaires ni de montages compliqués, juste des conseils clairs et transparents.",
+    "intro": "Depuis 1993, D'hondt Insurance accompagne depuis Bruges les entreprises de transport et de construction. Aujourd'hui, nous sommes là pour les entrepreneurs et leur famille, en Belgique et au-delà.\n\nNotre façon de travailler n'a jamais changé : d'abord écouter, ensuite assurer. Nous voulons savoir comment votre entreprise fonctionne, ce qui peut mal tourner et ce qui compte vraiment pour vous. Ce n'est qu'ensuite que nous cherchons la bonne solution.\n\nEn tant que courtier indépendant, nous sommes de votre côté. Nous comparons différents assureurs, négocions la prime et les conditions, et défendons vos intérêts en cas de sinistre. La paperasse, c'est nous qui nous en chargeons.",
     "story": {
       "title": "Une histoire internationale",
-      "body": "Il y a plus de 20 ans, nous avons suivi l'un de nos clients en Pologne. Cette présence internationale n'a fait que se renforcer au cours des 5 dernières années. Nous tenons à garantir à votre entreprise le même service à l'étranger qu'en Belgique. Nous travaillons toujours directement avec les assureurs étrangers. Nos collaborateurs, notre service ! Pas de tracas avec des réseaux ou le recours à des courtiers locaux.\n\nDans nos pays les plus stratégiques (Pologne, Allemagne), nous disposons de nos propres bureaux. En Espagne et en France, nous sommes en train d'installer nos propres bureaux. Cette internationalisation poussée fait qu'au sein de D'hondt Insurance, nous parlons plus de 13 langues différentes."
+      "body": "Notre histoire internationale a commencé lorsque nous avons suivi un client en Pologne. Depuis, nous accompagnons nos clients au-delà des frontières. Nous avons nos propres bureaux à l'étranger et travaillons directement avec des assureurs étrangers, sans courtiers locaux intermédiaires. Votre établissement à l'étranger bénéficie ainsi du même service et du même interlocuteur qu'en Belgique. Ensemble, notre équipe parle plus de 13 langues.",
+      "image": "Des collègues au travail dans notre bureau de Bruges"
     },
     "figures": {
       "title": "Quelques chiffres",
       "employees": "Collaborateurs dans notre entreprise",
-      "languages": "Langues différentes"
+      "languages": "Langues différentes",
+      "offices": "Bureaux"
     },
     "leadership": {
       "title": "Rencontrez notre direction",
-      "intro": "Chez D'hondt Insurance, une équipe de direction expérimentée et engagée est prête à vous guider dans vos choix d'assurance avec compétence et confiance.",
+      "intro": "Derrière chaque police se trouve un collègue qui vous connaît par votre nom. Notre direction pilote une équipe d'account managers, de gestionnaires de dossiers et de gestionnaires sinistres qui sont chaque jour à votre service.",
       "groupImage": "L'équipe de direction de D'hondt Insurance",
       "roles": {
         "directorChair": "Administrateur / Président du conseil d'administration",
@@ -216,8 +256,8 @@
       }
     },
     "digital": {
-      "title": "La digitalisation comme atout",
-      "body": "Nous allons bien au-delà du courtier classique. Grâce à notre spécialisation approfondie dans le transport, nous avons remarqué un certain nombre de points sensibles récurrents dans le secteur.\n\nÀ partir de ces besoins et de notre expertise, nous avons développé divers outils en ligne qui facilitent la gestion de flotte dans différents pays. Pensez à Mobility, Mobiss et à notre partenaire Toecan. Pour d'autres secteurs également, nous investissons dans la digitalisation, par exemple avec l'outil mybroker.be où nos clients peuvent consulter leurs polices de façon numérique.",
+      "title": "Moins de paperasse, plus de clarté",
+      "body": "Forts de notre expérience dans le transport, nous avons développé nos propres outils numériques. Avec Mobility, vous gérez votre flotte en ligne ; avec Mobiss, vous avez toujours votre attestation d'assurance sur vous et déclarez un accident immédiatement ; avec Building, vous suivez vos bâtiments. Dans l'Espace client, vous voyez toutes vos polices et tous vos dossiers sinistres au même endroit. Avec notre partenaire Toecan, nous misons aussi sur la sécurité routière et la prévention des sinistres.",
       "cta": "Découvrir nos outils numériques",
       "image": "Un collègue au travail lors d'un entretien avec un client"
     },
@@ -246,6 +286,9 @@
       "building": "Cet outil de D'hondt Insurance vous accompagne dans la gestion de vos bâtiments et de vos biens. Vous obtenez une vue d'ensemble claire de vos locaux assurés, pouvez suivre les sinistres et consulter tous les documents pertinents en un seul endroit central.",
       "toecan": "Toecan se concentre principalement sur le développement de systèmes et de procédures qui, grâce à une formation continue, contribuent à améliorer la sécurité routière et à réduire le nombre d'accidents.",
       "klantenzone": "Via MyBroker, vous pouvez consulter votre dossier d'assurance à tout moment. Consultez toutes vos polices, sinistres et contrats en un seul endroit. La plateforme est bien sécurisée et vous permet également de communiquer directement avec votre courtier."
+    },
+    "personal": {
+      "intro": "En tant que particulier aussi, vous avez tout à portée de main en numérique chez D'hondt Insurance. Avec Mobiss, vous avez toujours votre attestation d'assurance sur vous et déclarez un sinistre immédiatement. Dans l'Espace client, vous consultez vos polices et dossiers quand cela vous convient."
     }
   },
   "Sectors": {
@@ -253,7 +296,7 @@
     "waste": "Environnement & Recyclage",
     "media": "Médias & Divertissement",
     "it": "IT & Technologie",
-    "construction": "Construction",
+    "construction": "Construction & entrepreneurs",
     "financial": "Institutions financières",
     "nonprofit": "Non-profit",
     "realEstate": "Immobilier",
@@ -264,7 +307,15 @@
     "energy": "Énergie",
     "marine": "Marine",
     "retail": "Commerce de détail",
-    "selfEmployed": "Indépendants"
+    "selfEmployed": "Indépendants",
+    "transportLogistics": "Transport & logistique",
+    "productionFood": "Production & alimentation",
+    "tradeRetailHospitality": "Commerce, retail & horeca",
+    "professionsIt": "Professions libérales & IT",
+    "passengerTransport": "Transport de personnes & autocars",
+    "maritime": "Maritime",
+    "sportEvents": "Sport & événements",
+    "executivesHoldings": "Dirigeants d'entreprise & holdings"
   },
   "SectorDetail": {
     "contactCta": "Prenez contact",
@@ -277,61 +328,61 @@
       "blocks": {
         "event": {
           "title": "Assurance événement",
-          "body": "Vous voulez tout miser sur une organisation irréprochable de votre événement ? Alors l'assurance événement ne peut pas manquer. Cette police vous protège lorsque l'événement doit être reporté ou annulé en raison de circonstances imprévues.",
+          "body": "L'assurance événement regroupe les risques de votre événement dans une seule police : dommages au matériel propre ou loué comme le son, l'éclairage et les tentes, accidents des participants et des bénévoles, et, si vous le souhaitez, l'annulation.",
           "toggles": {
             "financialConsequences": {
-              "label": "Conséquences financières couvertes",
-              "body": "Votre événement doit-il être reporté ou annulé en raison de circonstances imprévues ? La police absorbe les conséquences financières qui en découlent."
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "Le vol et les dommages au matériel, même loué, et les frais médicaux des participants et bénévoles après un accident, selon les garanties choisies."
             },
             "whatCovered": {
-              "label": "Qu'est-ce qui est couvert ?",
-              "body": "Le report ou l'annulation de votre événement en raison de circonstances imprévues, telles que le mauvais temps ou un cas de force majeure."
+              "label": "Bon à savoir",
+              "body": "Le matériel loué doit souvent être assuré par vous-même. Vérifiez le contrat de location ou posez-nous la question."
             }
           }
         },
         "cancellation": {
           "title": "Assurance annulation d'événement",
-          "body": "Annuler un événement… En tant qu'organisateur, vous espérez ne jamais devoir le faire, mais il vaut mieux vous en protéger. L'assurance annulation d'événement intervient pour les conséquences financières d'une annulation. Pensez aux frais d'organisation non récupérables, aux bénéfices budgétés, et plus encore.",
+          "body": "Annuler un événement : en tant qu'organisateur, vous espérez ne jamais devoir le faire, mais mieux vaut vous en protéger. Une assurance annulation intervient dans les conséquences financières de l'annulation.",
           "toggles": {
             "cancelWithoutWorries": {
-              "label": "Annuler sans soucis financiers",
-              "body": "Si vous devez tout de même annuler un événement, les frais déjà engagés sont absorbés, de sorte que vous ne restez pas de votre poche."
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "Les frais d'organisation non récupérables et le bénéfice budgété lorsque votre événement ne peut pas avoir lieu, par exemple à cause du mauvais temps, de la maladie d'une tête d'affiche ou d'une décision des autorités, selon les garanties choisies."
             },
             "whatCovered": {
-              "label": "Qu'est-ce qui est couvert ?",
-              "body": "Les frais d'organisation non récupérables et les bénéfices budgétés qui sont perdus lorsque votre événement est annulé."
+              "label": "Bon à savoir",
+              "body": "Souscrivez-la le plus tôt possible : peu avant l'événement, les assureurs refusent souvent encore le risque météo."
             }
           }
         },
         "organiserLiability": {
           "title": "Responsabilité de l'organisateur",
-          "body": "Cette assurance responsabilité est spécialement conçue pour ceux qui organisent des événements publics. Cela peut aller d'un tournoi d'une journée organisé au sein de votre entreprise à des associations ou organisations qui souhaitent s'assurer pour toute une année de travail. La responsabilité de l'organisateur intervient pour tous les dommages subis pendant un événement par les membres, les bénévoles, les participants, et plus encore.",
+          "body": "Cette assurance responsabilité s'adresse à ceux qui organisent des événements, d'un tournoi d'un jour au sein de votre entreprise aux associations qui veulent s'assurer pour toute une année d'activité.",
           "toggles": {
             "helpingHands": {
-              "label": "Protège aussi les petites mains",
-              "body": "Non seulement votre organisation, mais aussi les membres, les bénévoles et les participants sont protégés pour les dommages survenant pendant l'événement."
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "Les dommages corporels et matériels causés aux participants, visiteurs et tiers par votre organisation, vos membres ou vos bénévoles pendant l'événement."
             },
             "whatCovered": {
-              "label": "Qu'est-ce qui est couvert ?",
-              "body": "Les dommages à des tiers subis pendant votre événement, causés par des membres, des bénévoles ou des participants."
+              "label": "Bon à savoir",
+              "body": "Si vous travaillez avec des bénévoles, vous devez dans de nombreux cas assurer leur responsabilité civile (loi sur le volontariat). Même pour un seul événement, nous prévoyons une police temporaire."
             }
           }
         },
         "electronics": {
           "title": "Électronique tous risques",
-          "body": "La couverture électronique tous risques est indispensable pour les entreprises où les machines, les ordinateurs et autres installations électriques jouent un rôle majeur. Tant au sein de l'entreprise qu'en déplacement : cette assurance intervient pour les dommages matériels imprévisibles et les (tentatives de) vol.",
+          "body": "Pour les entreprises où les ordinateurs, serveurs, systèmes de caisse ou appareils de mesure jouent un rôle important. Cette assurance intervient en cas de dommages matériels imprévus et de vol, au bureau et en déplacement.",
           "toggles": {
             "electronicsSecured": {
-              "label": "Électronique sécurisée",
-              "body": "Vos caméras, ordinateurs et autres appareils électroniques restent assurés, tant sur place qu'en déplacement."
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "Les dommages matériels imprévus à votre électronique, comme une chute, des dégâts des eaux ou une surtension, et le vol (ou la tentative de vol), sur place et en déplacement."
             },
             "whatCovered": {
-              "label": "Qu'est-ce qui est couvert ?",
-              "body": "Les dommages matériels imprévisibles à votre électronique et les (tentatives de) vol, où que le dommage survienne."
+              "label": "Bon à savoir",
+              "body": "Les assureurs demandent souvent un minimum de sécurité pour les appareils portables, par exemple pas d'ordinateur portable laissé sans surveillance dans la voiture."
             },
             "additionalCover": {
-              "label": "Couverture complémentaire",
-              "body": "Outre la couverture de base, des garanties supplémentaires peuvent être prévues pour des appareils ou des situations spécifiques."
+              "label": "Extensions possibles",
+              "body": "Outre les appareils eux-mêmes, les frais de restauration des données et des logiciels et la location d'appareils de remplacement peuvent aussi être assurés."
             }
           }
         }
@@ -465,15 +516,15 @@
         },
         "fire": {
           "title": "Assurance incendie",
-          "body": "Une couverture incendie de qualité est un élément essentiel du package d'assurance de toute entreprise. La police couvre les dommages matériels causés aux bâtiments par, entre autres, le feu, la tempête, l'eau et la foudre, afin que vous puissiez rapidement commencer à reconstruire.",
+          "body": "L'assurance incendie est la base de tout ensemble d'assurances d'entreprise, pour les propriétaires et les locataires de bureaux, entrepôts, ateliers et magasins. Elle couvre bien plus que l'incendie, pour que vous puissiez reconstruire rapidement après un sinistre.",
           "toggles": {
             "materialDamage": {
-              "label": "Indemnisation des dommages matériels",
-              "body": "Les dommages matériels à votre bâtiment et à son contenu sont indemnisés, afin que vous puissiez rapidement commencer à reconstruire."
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "Les dommages au bâtiment et au contenu (matériel, marchandises et stock) dus à l'incendie, l'explosion, la foudre, la tempête, la grêle, les dégâts des eaux, le bris de vitrage, les dommages électriques et les catastrophes naturelles. Le vol peut être ajouté en extension."
             },
             "whatCovered": {
-              "label": "Qu'est-ce qui est couvert ?",
-              "body": "Les dommages aux bâtiments dus, entre autres, au feu, à la tempête, à l'eau et à la foudre, ainsi que le contenu présent."
+              "label": "Bon à savoir",
+              "body": "Si le montant assuré est trop bas, vous êtes indemnisé proportionnellement moins en cas de sinistre. Nous vérifions si vos montants sont encore corrects, aussi après une transformation ou un investissement."
             }
           }
         }
@@ -492,11 +543,11 @@
           "toggles": {
             "possibleCover": {
               "label": "Couverture possible",
-              "body": "Des dommages matériels et de la responsabilité à l'assistance juridique et aux couvertures optionnelles telles que la perte de temps ou une voiture à bord — la police est adaptée à votre bateau."
+              "body": "Des dommages matériels et de la responsabilité à la protection juridique et aux couvertures optionnelles comme le chômage du bateau ou une voiture à bord - la police est adaptée à votre bateau."
             },
             "whatCovered": {
               "label": "Qu'est-ce qui est couvert ?",
-              "body": "Les dommages à votre bateau de travail causés par exemple par une erreur d'appréciation, un dommage au moteur, un fouling de l'hélice ou des dégâts à la timonerie."
+              "body": "Les dommages à votre bateau professionnel dus par exemple à une erreur d'appréciation, une avarie moteur, un choc d'hélice ou des dégâts à la timonerie, et votre responsabilité envers les tiers, comme d'autres bateaux, les quais et les écluses."
             }
           }
         },
@@ -510,7 +561,7 @@
             },
             "specificExtensions": {
               "label": "Extensions spécifiques",
-              "body": "Pour des cargaisons ou des itinéraires particuliers, des garanties supplémentaires peuvent être ajoutées à votre police cargaison."
+              "body": "Pour des cargaisons ou des trajets particuliers, des garanties supplémentaires peuvent être ajoutées. Qui doit assurer les marchandises, l'acheteur ou le vendeur, dépend de l'Incoterm de votre contrat : nous le vérifions ensemble."
             },
             "whatCovered": {
               "label": "Qu'est-ce qui est couvert ?",
@@ -524,7 +575,7 @@
           "toggles": {
             "possibleCover": {
               "label": "Couverture possible",
-              "body": "Des réparateurs navals et fournisseurs de pièces de navire aux navires offshore, ports et terminaux — ensemble, nous examinons quelle couverture il vous faut."
+              "body": "Des réparateurs navals et fournisseurs de pièces de bateaux aux navires offshore, ports et terminaux - nous examinons ensemble les couvertures dont vous avez besoin."
             },
             "whatCovered": {
               "label": "Qu'est-ce qui est couvert ?",
@@ -543,47 +594,47 @@
       "blocks": {
         "businessDamage": {
           "title": "Interruption d'activité",
-          "body": "Après un incendie ou un autre sinistre grave, vous pouvez compter sur votre police incendie pour les dommages matériels. Mais qu'en est-il des pertes financières, telles que le bénéfice perdu ? La couverture interruption d'activité absorbe les pertes pendant la période où votre activité est à l'arrêt ou entravée par le sinistre. En d'autres termes, c'est un solide point d'ancrage dans les moments difficiles.",
+          "body": "Après un incendie ou un autre sinistre grave, votre assurance incendie indemnise les dommages matériels. Mais entre-temps, votre entreprise est à l'arrêt ou tourne au ralenti, et vos frais continuent de courir. Une assurance pertes d'exploitation couvre cette perte jusqu'à la reprise de vos activités.",
           "toggles": {
             "economicRecovery": {
-              "label": "Soutien pendant la reprise économique",
-              "body": "La police fait le pont sur la période où votre activité est à l'arrêt et aide votre entreprise à se remettre financièrement sur pied, jusqu'au rétablissement de l'activité normale."
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "Votre marge brute perdue et les frais fixes qui continuent de courir, comme les salaires, le loyer et les remboursements, tant que votre entreprise est à l'arrêt ou tourne au ralenti après un sinistre couvert. Indemnisation sur la base de la marge brute, des frais fixes ou d'un montant convenu à l'avance."
             },
             "compensationFormulas": {
-              "label": "Formules d'indemnisation possibles ?",
-              "body": "Selon votre situation, vous choisissez une indemnisation basée sur le bénéfice brut, les frais fixes ou un montant convenu à l'avance."
+              "label": "Bon à savoir",
+              "body": "Choisissez une période d'indemnisation adaptée au temps dont vous avez réellement besoin pour retrouver votre pleine capacité. Une reconstruction prend souvent plus de temps que prévu."
             }
           }
         },
         "machineBreakdown": {
           "title": "Bris de machines",
-          "body": "L'erreur humaine est souvent à l'origine des pannes de machines. Pas moins de 40 % des moteurs à combustion défectueux et même 80 % des presses d'imprimerie brisées sont imputables à l'erreur humaine. De petites négligences peuvent avoir de lourdes conséquences financières pour votre entreprise ; la couverture bris de machines n'est donc certainement pas un luxe superflu !",
+          "body": "Une erreur de manipulation, un court-circuit ou un défaut mécanique : une machine tombe en panne plus vite que vous ne le pensez, et l'arrêt coûte de l'argent. Pour les entreprises de production, les entreprises de construction avec engins de chantier et les exploitations agricoles.",
           "toggles": {
             "protectMachinePark": {
-              "label": "Protéger vos machines",
-              "body": "Vos machines restent protégées contre une panne soudaine, ce qui vous évite des arrêts coûteux et vous permet de tenir vos délais de production."
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "La réparation ou le remplacement après un dommage soudain aux machines et installations dû à une erreur de manipulation, un court-circuit, une chute ou un défaut mécanique."
             },
             "whatCovered": {
-              "label": "Qu'est-ce qui est couvert ?",
-              "body": "La réparation ou le remplacement après une panne causée par exemple par des erreurs de manipulation, un court-circuit ou un défaut mécanique."
+              "label": "Bon à savoir",
+              "body": "L'usure, le manque d'entretien et les pièces consommables ne sont pas couverts."
             },
             "policyExtensions": {
               "label": "Extensions possibles de votre police",
-              "body": "Étendez la couverture en option à, par exemple, les pertes indirectes, le matériel loué ou des machines supplémentaires."
+              "body": "En option, vous étendez la couverture aux pertes indirectes (votre perte de chiffre d'affaires pendant l'arrêt), au matériel loué ou aux engins de chantier mobiles."
             }
           }
         },
         "recall": {
           "title": "Rappel de produits",
-          "body": "Devez-vous retirer un produit du marché parce qu'il présente un risque pour l'utilisateur ? Un rappel s'accompagne souvent de coûts élevés, de la récupération et du remplacement des produits aux atteintes à la réputation. L'assurance rappel absorbe ces coûts, afin qu'un rappel ne mette pas votre entreprise en difficulté.",
+          "body": "Vous devez retirer un produit du marché parce qu'il présente un risque pour l'utilisateur ? Un rappel de produits coûte vite cher, du retrait et du remplacement des produits à la communication et à votre perte de chiffre d'affaires. Pour les entreprises alimentaires, les producteurs et les distributeurs.",
           "toggles": {
             "possibleCover": {
-              "label": "Couverture possible",
-              "body": "Du coût du rappel et du remplacement des produits à la communication autour du rappel : la police rappel peut être composée de façon large."
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "Les frais de rappel, de destruction et de remplacement d'un produit défectueux, la communication autour du rappel et, selon la police, votre perte de chiffre d'affaires."
             },
             "whatCovered": {
-              "label": "Qu'est-ce qui est couvert ?",
-              "body": "Les coûts du rappel, du remplacement ou de la destruction d'un produit défectueux qui présente un risque pour l'utilisateur."
+              "label": "Bon à savoir",
+              "body": "Une RC après livraison classique ne paie pas ces frais propres. Elle ne couvre que les dommages aux tiers."
             }
           }
         }
@@ -598,15 +649,15 @@
       "blocks": {
         "cmr": {
           "title": "CMR",
-          "body": "Transportez-vous des marchandises en Belgique et/ou à l'étranger en tant qu'entreprise de transport ? Alors la couverture CMR est indispensable. Cette police intervient en cas de dommages, de perte ou de vol survenant pendant la période où vous êtes responsable des marchandises.",
+          "body": "Tout transporteur routier pour compte de tiers a besoin d'une assurance CMR. Elle couvre votre responsabilité de transporteur pour la perte, les dommages ou le retard des marchandises, en national et en international.",
           "toggles": {
             "anyTransport": {
-              "label": "Adaptée à chaque type de transport",
-              "body": "National ou international, petits ou grands volumes : la police CMR est adaptée au type de transport que vous effectuez."
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "Votre responsabilité pour les dommages, la perte ou le vol des marchandises transportées et pour la livraison tardive, pendant la période où vous en êtes responsable en tant que transporteur."
             },
             "whatCovered": {
-              "label": "Qu'est-ce qui est couvert ?",
-              "body": "Les dommages, la perte ou le vol des marchandises transportées pendant la période où vous en êtes responsable en tant que transporteur."
+              "label": "Bon à savoir",
+              "body": "L'indemnisation est légalement limitée à 8,33 DTS par kilogramme. Si la cargaison vaut plus, le propriétaire a besoin d'une assurance marchandises séparée. Le vol lors d'un stationnement non surveillé peut être exclu : lisez les conditions."
             },
             "extraCover": {
               "label": "Couverture supplémentaire dans notre police CMR",
@@ -616,29 +667,29 @@
         },
         "tca": {
           "title": "TCA : responsabilité remorque / conteneur",
-          "body": "La couverture responsabilité remorque et conteneur, en abrégé TCA, est intéressante lorsque vous louez ou empruntez régulièrement des conteneurs, remorques, semi-remorques et similaires. Cette assurance intervient pour les dommages ou la perte de ce matériel loué.",
+          "body": "Vous travaillez avec des remorques, des semi-remorques ou des conteneurs de clients, de loueurs ou de compagnies maritimes ? Vous êtes alors responsable des dommages à ce matériel tant qu'il est sous votre garde.",
           "toggles": {
             "rentedContainers": {
-              "label": "Conteneurs loués",
-              "body": "La police TCA intervient pour les conteneurs, remorques et semi-remorques que vous louez ou empruntez et dont vous êtes responsable."
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "Les dommages ou la perte de remorques, semi-remorques et conteneurs loués, prêtés ou échangés pendant la période où ils sont sous votre gestion."
             },
             "whatCovered": {
-              "label": "Qu'est-ce qui est couvert ?",
-              "body": "Les dommages ou la perte du matériel loué ou emprunté pendant la période où il est sous votre garde."
+              "label": "Bon à savoir",
+              "body": "Sans TCA, vous payez souvent vous-même les dommages au matériel loué. Votre police CMR ne couvre que la cargaison, pas le matériel."
             }
           }
         },
         "lpp": {
           "title": "LPP : police de protection logistique",
-          "body": "En tant que transporteur, vous n'êtes pas friand des tracas administratifs liés à plusieurs polices de responsabilité distinctes ? Avec la LPP, vous disposez d'une solution d'assurance claire et complète. De la responsabilité contractuelle à la responsabilité professionnelle, tout est couvert !",
+          "body": "Vous faites plus que rouler, comme du stockage, du cross-docking ou de l'expédition ? Avec la police de protection logistique, vous regroupez toutes vos responsabilités de prestataire logistique dans une seule police.",
           "toggles": {
             "completeSolution": {
-              "label": "Une solution d'assurance complète",
-              "body": "Une police claire regroupe votre responsabilité contractuelle et professionnelle, de sorte que vous n'avez pas à jongler avec des assurances distinctes."
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "Votre responsabilité pour le transport, l'expédition, le stockage, la manutention des marchandises et les services logistiques complémentaires, contractuelle et envers les tiers."
             },
             "whatCovered": {
-              "label": "Qu'est-ce qui est couvert ?",
-              "body": "Les responsabilités qu'un transporteur court dans le cadre de ses activités, des erreurs contractuelles aux dommages à des tiers."
+              "label": "Bon à savoir",
+              "body": "Une seule police évite les lacunes entre des assurances séparées et simplifie votre administration. Nous l'adaptons à vos conditions générales et à celles de vos clients."
             }
           }
         },
@@ -699,29 +750,29 @@
       "blocks": {
         "abr": {
           "title": "Tous risques chantier (ABR)",
-          "body": "Vous prévoyez de construire un tout nouveau complexe pour votre entreprise ? Alors une police ABR est une idée judicieuse. Contrairement à une police incendie ordinaire, cette assurance couvre tous les risques au sein d'un projet de construction — pensez aux dommages sur le chantier ou aux matériaux.",
+          "body": "Vous construisez ou transformez ? Une assurance TRC couvre les risques du chantier pour toutes les parties ensemble : maître d'ouvrage, entrepreneurs et sous-traitants. Elle va bien plus loin qu'une assurance incendie classique.",
           "toggles": {
             "peaceOfMind": {
-              "label": "Construire l'esprit tranquille",
-              "body": "De la première pelletée de terre à la réception, vous pouvez être serein : la police ABR absorbe les dommages inattendus pendant toute la durée de votre projet de construction."
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "Les dommages matériels à l'ouvrage en cours et aux matériaux de chantier dus à l'incendie, la tempête, l'effondrement, le vol ou le vandalisme, et la responsabilité envers les tiers et les voisins pendant les travaux."
             },
             "whatCovered": {
-              "label": "Qu'est-ce qui est couvert ?",
-              "body": "Entre autres, les dommages matériels au bâtiment en construction, les dommages aux matériaux de construction sur le chantier, et la responsabilité de chaque partie impliquée pendant les travaux."
+              "label": "Bon à savoir",
+              "body": "Les troubles de voisinage, c'est-à-dire les dommages aux voisins même sans faute, peuvent être coassurés. Demandez-le avant le début des travaux. Pour les entrepreneurs, il existe aussi une police annuelle pour tous leurs chantiers."
             }
           }
         },
         "tenYearLiability": {
           "title": "Responsabilité décennale",
-          "body": "Architecte, entrepreneur ou autre prestataire de services dans le secteur de la construction ? Pour vous, il s'agit d'une assurance obligatoire qui n'apporte que des avantages. Votre entreprise est protégée contre des coûts élevés en cas de dommages structurels graves ou d'un autre vice de construction.",
+          "body": "Architecte, entrepreneur ou autre prestataire de la construction ? Vous êtes responsable des vices graves jusqu'à dix ans après la réception. Pour la construction de logements, cette assurance est obligatoire.",
           "toggles": {
             "seriousDefects": {
-              "label": "Une police pour les vices graves",
-              "body": "La responsabilité décennale couvre les vices graves qui compromettent la stabilité ou la solidité du bâtiment, jusqu'à dix ans après la réception."
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "Les vices graves qui mettent en danger la stabilité ou la solidité du bâtiment, jusqu'à dix ans après la réception des travaux."
             },
             "coveredProjects": {
-              "label": "Quels projets sont couverts ?",
-              "body": "L'obligation légale d'assurance s'applique à la construction résidentielle où l'intervention d'un architecte est obligatoire ; d'autres projets peuvent également être inclus."
+              "label": "Bon à savoir",
+              "body": "Obligatoire pour la construction de logements pour laquelle un architecte est requis (loi Peeters-Borsus, depuis le 1er juillet 2018). Vous remettez l'attestation au maître d'ouvrage avant le début des travaux. D'autres projets peuvent aussi être assurés."
             }
           }
         },
@@ -855,33 +906,33 @@
         },
         "operatingLiability": {
           "title": "Responsabilité d'exploitation et après livraison",
-          "body": "La responsabilité d'exploitation est parfois considérée comme l'assurance « familiale » du monde de l'entreprise. Cette police couvre tous les dommages causés à des tiers, à l'intérieur comme à l'extérieur de l'entreprise.",
+          "body": "La RC exploitation est l'assurance de base de toute entreprise qui a des clients, des visiteurs ou des travaux chez des tiers. Elle indemnise les dommages que vous, votre personnel ou votre matériel causez à autrui. La RC après livraison couvre les dommages qui n'apparaissent qu'après la livraison de votre produit ou la réception de votre travail.",
           "toggles": {
             "thirdPartyDamage": {
-              "label": "Assurer les dommages aux tiers",
-              "body": "Les dommages corporels ou matériels que vous ou votre personnel causez à des tiers pendant l'exploitation de votre entreprise sont indemnisés."
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "Les dommages corporels et matériels aux tiers pendant vos activités, sur votre propre terrain ou chez le client, et les dommages qui surviennent après la livraison de votre produit ou la réception de votre travail, par exemple une fuite après une installation."
             },
             "whatCovered": {
-              "label": "Qu'est-ce qui est couvert ?",
-              "body": "Les dommages aux tiers, tant à l'intérieur qu'à l'extérieur de l'entreprise, causés pendant ou après la livraison de vos produits ou services."
+              "label": "Bon à savoir",
+              "body": "Les dommages à l'ouvrage lui-même et aux biens que vous avez en garde ne sont pas couverts en standard. La réparation ou le remplacement de votre propre produit n'est pas couvert non plus. Pour l'exportation vers les États-Unis ou le Canada, des conditions particulières s'appliquent."
             },
             "extensions": {
               "label": "Extensions possibles",
-              "body": "Étendez la couverture en option, par exemple aux biens confiés ou aux dommages qui n'apparaissent qu'après la livraison."
+              "body": "En option, vous étendez la couverture aux biens confiés, aux troubles de voisinage ou à des montants assurés plus élevés, selon ce qu'exigent vos clients et donneurs d'ordre."
             }
           }
         },
         "objectiveLiability": {
           "title": "Responsabilité objective",
-          "body": "Quiconque exploite un lieu accessible au public est légalement tenu de souscrire une assurance responsabilité objective. Cette police protège les visiteurs de magasins, grands magasins, centres commerciaux… lorsqu'ils sont victimes, pendant leur présence, de dommages causés par un incendie ou une explosion.",
+          "body": "Quiconque exploite un lieu accessible au public, comme un magasin, un établissement horeca, une salle ou une école, est légalement obligé de souscrire cette assurance. Elle protège vos visiteurs en cas d'incendie ou d'explosion, même si vous n'avez commis aucune faute.",
           "toggles": {
             "fireExplosionCover": {
-              "label": "Garantie incendie et explosion",
-              "body": "Les visiteurs blessés ou lésés par un incendie ou une explosion dans votre établissement sont indemnisés, que vous ayez commis une faute ou non."
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "Les dommages corporels et matériels des visiteurs dus à un incendie ou une explosion dans votre établissement, que vous ayez commis une faute ou non."
             },
             "whatCovered": {
-              "label": "Qu'est-ce qui est couvert ?",
-              "body": "Les dommages corporels et matériels subis par les visiteurs de votre espace accessible au public, causés par un incendie ou une explosion."
+              "label": "Bon à savoir",
+              "body": "Obligatoire pour les établissements mentionnés dans la loi du 30 juillet 1979. Les montants assurés minimaux sont fixés par la loi."
             }
           }
         },
@@ -997,15 +1048,15 @@
       "blocks": {
         "environmentalLiability": {
           "title": "Assurance responsabilité environnementale",
-          "body": "Même lorsque votre entreprise ne produit pas elle-même de substances polluantes, vous pouvez causer, sans le savoir, des dommages environnementaux — pensez à un site d'entreprise contaminé. Une assurance standard n'intervient généralement pas pour ces sinistres. Cette couverture environnementale spéciale, si.",
+          "body": "Même si votre entreprise ne produit pas elle-même de substances polluantes, vous pouvez causer des dommages environnementaux, par exemple par une citerne à carburant qui fuit ou un terrain d'entreprise pollué. Pour les entreprises qui stockent du carburant ou des produits chimiques, la production, le transport et le traitement des déchets.",
           "toggles": {
             "againstClaims": {
-              "label": "Contre les réclamations pour dommages environnementaux",
-              "body": "La police intervient lorsque vous êtes tenu responsable de dommages environnementaux, même lorsque vous les avez causés sans le savoir."
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "L'assainissement d'un terrain pollué, les dommages au sol et à l'eau, et les réclamations de tiers qui en découlent, même si la pollution apparaît progressivement."
             },
             "whatCovered": {
-              "label": "Qu'est-ce qui est couvert ?",
-              "body": "Entre autres, l'assainissement d'un site contaminé, les dommages au sol ou à l'eau, et les réclamations de tiers qui en découlent."
+              "label": "Bon à savoir",
+              "body": "Une RC exploitation classique ne couvre que la pollution soudaine et accidentelle. La pollution progressive et l'assainissement de votre propre terrain ne sont pas couverts."
             }
           }
         },
@@ -1084,15 +1135,15 @@
         },
         "directorsLiability": {
           "title": "Responsabilité des dirigeants",
-          "body": "En tant que dirigeant ou décideur, vous voulez que votre entreprise fonctionne correctement et efficacement. Pourtant, une erreur peut vite arriver, avec une éventuelle responsabilité personnelle à la clé. L'assurance responsabilité des dirigeants vous protège et contribue à préserver votre patrimoine privé.",
+          "body": "En tant qu'administrateur ou gérant, vous êtes personnellement responsable des fautes de gestion. Les réclamations peuvent venir des actionnaires, des créanciers, d'un curateur ou des pouvoirs publics. Cette assurance protège les administrateurs de toute société ou ASBL, même petite et familiale.",
           "toggles": {
             "personalAssets": {
-              "label": "Patrimoine personnel protégé",
-              "body": "En cas d'erreur de gestion, votre patrimoine privé est protégé, de sorte qu'une responsabilité personnelle ne vous mette pas en difficulté."
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "La responsabilité personnelle des administrateurs, gérants et dirigeants de fait pour les fautes commises dans le cadre de leur mandat, y compris les frais de leur défense."
             },
             "whatCovered": {
-              "label": "Qu'est-ce qui est couvert ?",
-              "body": "La responsabilité personnelle des dirigeants et des décideurs pour les erreurs commises dans l'exercice de leur mandat."
+              "label": "Bon à savoir",
+              "body": "La loi limite le montant de la responsabilité des administrateurs, mais pas pour toutes les fautes, et les frais de défense grimpent vite. Sans police, votre patrimoine privé est en jeu."
             }
           }
         },
@@ -1190,15 +1241,15 @@
       "blocks": {
         "professionalLiability": {
           "title": "Responsabilité professionnelle",
-          "body": "Cette police est spécialement conçue pour les professions libérales et intellectuelles. Elle intervient lorsque des médecins, avocats, agences de voyages et similaires causent involontairement des dommages par une erreur professionnelle ou contractuelle. Elle est en outre obligatoire dans de nombreux cas.",
+          "body": "Pour les professions libérales et intellectuelles : consultants, entreprises IT, architectes, comptables, ingénieurs, agences de voyages, ... La police intervient lorsqu'un client subit un dommage à la suite d'une faute, d'un oubli ou d'un mauvais conseil dans votre prestation.",
           "toggles": {
             "professionsCover": {
-              "label": "Couverture pour les professions libérales",
-              "body": "Développée spécialement pour les professions libérales et intellectuelles telles que les médecins, avocats ou agences de voyages."
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "Les dommages que vous causez à un client ou à un tiers par une faute professionnelle ou contractuelle, y compris les dommages purement financiers, et les frais de votre défense."
             },
             "whatCovered": {
-              "label": "Qu'est-ce qui est couvert ?",
-              "body": "Les dommages involontaires que vous causez par une erreur professionnelle ou une erreur contractuelle dans l'exercice de votre profession."
+              "label": "Bon à savoir",
+              "body": "Pour un certain nombre de professions, cette assurance est obligatoire par la loi ou la déontologie. Les donneurs d'ordre demandent aussi de plus en plus souvent une attestation."
             }
           }
         },
@@ -1225,12 +1276,12 @@
           "body": "Dans notre société numérique, les cyberattaques contre les entreprises deviennent malheureusement de plus en plus courantes, y compris dans les petites structures. Les conséquences ne doivent pas être sous-estimées : la production s'arrête, une rançon est exigée, la fiabilité en prend un coup… La cyber-assurance offre un soutien sur plusieurs fronts et aide votre entreprise à se remettre sur pied.",
           "toggles": {
             "assistanceProtection": {
-              "label": "Assistance et protection financière",
-              "body": "En cas d'incident cyber, une équipe est prête à vous soutenir techniquement et les conséquences financières, telles que l'interruption d'activité ou la rançon, sont absorbées."
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "L'assistance d'experts IT, juridiques et en communication lors d'un incident, la restauration de vos données et systèmes, votre perte de chiffre d'affaires pendant l'arrêt et votre responsabilité envers les clients après une fuite de données."
             },
             "whatCovered": {
-              "label": "Qu'est-ce qui est couvert ?",
-              "body": "Les conséquences d'une cyberattaque ou d'une fuite de données, de la restauration de vos systèmes et la responsabilité à l'interruption d'activité due à l'arrêt."
+              "label": "Bon à savoir",
+              "body": "Les assureurs exigent une sécurité minimale, comme des sauvegardes et l'authentification à deux facteurs. La fraude via de fausses factures ou des numéros de compte modifiés est souvent une extension que vous devez demander séparément."
             }
           }
         },
@@ -1239,16 +1290,16 @@
           "body": "Dès que vous employez un seul membre du personnel, l'assurance accidents du travail est légalement obligatoire en Belgique. L'assurance intervient sur plusieurs plans lorsqu'un accident se produit. Elle peut être étendue avec de nombreuses couvertures complémentaires, afin que son contenu soit adapté à 100 % à vos activités et à vos collaborateurs.",
           "toggles": {
             "peaceOfMind": {
-              "label": "Votre sécurité en cas d'accident du travail",
-              "body": "La perte de salaire, les frais médicaux et l'incapacité de travail permanente de vos collaborateurs sont pris en charge par la police."
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "Les accidents pendant le travail et sur le chemin du travail : frais médicaux, 90 % du salaire pendant l'incapacité de travail temporaire (jusqu'à un plafond légal), une indemnité en cas d'invalidité permanente et en cas de décès."
             },
             "whatCovered": {
-              "label": "Qu'est-ce qui est couvert ?",
-              "body": "Les accidents sur le lieu de travail et sur le chemin du travail, avec remboursement des frais médicaux et de la perte de salaire."
+              "label": "Bon à savoir",
+              "body": "La prime est calculée sur la masse salariale ; le décompte final après l'année détermine ce que vous payez réellement. Vous déclarez un accident dans les 8 jours, nous vous y aidons. Les gérants indépendants ne relèvent pas de l'assurance légale."
             },
             "extensions": {
               "label": "Extensible avec des options",
-              "body": "La couverture peut être étendue, par exemple à la vie privée, à des plafonds salariaux plus élevés ou aux accidents lors de déplacements à l'étranger."
+              "body": "La couverture peut être étendue à la vie privée (24 heures sur 24), au-delà du plafond salarial légal ou à une assurance accidents pour le gérant."
             }
           }
         }
@@ -1403,8 +1454,8 @@
   },
   "Claim": {
     "title": "Déclaration de sinistre",
-    "eyebrow": "Un suivi rapide et rigoureux",
-    "intro": "Vous souhaitez déclarer un sinistre ? Chez D'hondt Insurance, nous assurons un suivi rapide et rigoureux de votre déclaration de sinistre. Remplissez le formulaire ci-dessous et nous reviendrons vers vous dans les plus brefs délais avec des conseils adaptés concernant votre sinistre.",
+    "eyebrow": "Un sinistre ? Nous nous en chargeons.",
+    "intro": "Déclarez votre sinistre ci-dessous. Nous examinons immédiatement ce qui est couvert, vous indiquons ce que vous devez faire et suivons votre dossier auprès de l'assureur jusqu'à son règlement. Urgent ? Appelez-nous au +32 50 46 10 46.",
     "heroImage": "Conseiller et client à un bureau",
     "phoneLabel": "Téléphone",
     "mailLabel": "E-mail",
@@ -1422,7 +1473,13 @@
       "attachments": "Ajouter des pièces jointes (facultatif)",
       "privacy": "J'accepte la <link>politique de confidentialité</link> de D'hondt Insurance.",
       "recaptcha": "Ce site est protégé par reCAPTCHA ; la politique de confidentialité et les conditions d'utilisation de Google s'appliquent.",
-      "submit": "Envoyer la déclaration"
+      "submit": "Envoyer la déclaration",
+      "mainActivity": "Activité principale",
+      "attachmentsNote": "Max. 5 fichiers, max. 10 Mo au total (PDF, photo, Word, Excel).",
+      "attachmentsTooMany": "Vous pouvez ajouter au maximum {max} fichiers.",
+      "attachmentsTooLarge": "Les pièces jointes sont trop volumineuses (max. 10 Mo au total).",
+      "attachmentsWrongType": "Choisissez un fichier PDF, une photo, un fichier Word ou Excel.",
+      "attachmentsRemove": "Supprimer"
     },
     "status": {
       "submitting": "Envoi en cours...",
@@ -1459,16 +1516,19 @@
     "menu": "Menu",
     "toolsHeading": "Nos outils",
     "hours": "Heures d'ouverture",
-    "weekdays": "Lun – Ven",
-    "weekend": "Sam – Dim",
+    "weekdays": "Lun - Ven",
+    "weekend": "Sam - Dim",
     "closed": "fermé",
-    "support": "Assistance 24/7",
-    "newsletter": "Inscrivez-vous à notre newsletter"
+    "support": "Assistance 24/7 : voir le numéro sur votre police",
+    "newsletter": "Inscrivez-vous à notre newsletter",
+    "mailUs": "Écrivez-nous",
+    "callUs": "Appelez-nous",
+    "complaints": "Plaintes"
   },
   "Contact": {
     "title": "Contact",
     "eyebrow": "Besoin de conseils personnalisés ?",
-    "intro": "Notre équipe est toujours à l'écoute de vos besoins et de vos ambitions. Contactez-nous dès aujourd'hui, nous sommes ravis de vous aider !",
+    "intro": "Dites-nous brièvement ce que vous faites et ce que vous souhaitez assurer. Nous vous contactons rapidement et planifions un entretien sans engagement, au bureau ou chez vous.",
     "heroImage": "Collaborateur avec un casque au téléphone",
     "phoneLabel": "Téléphone",
     "mailLabel": "E-mail",
@@ -1487,7 +1547,12 @@
       "attachments": "Ajouter des pièces jointes (facultatif)",
       "privacy": "J'accepte la <link>politique de confidentialité</link> de D'hondt Insurance.",
       "recaptcha": "Ce site est protégé par reCAPTCHA ; la politique de confidentialité et les conditions d'utilisation de Google s'appliquent.",
-      "submit": "Envoyer le message"
+      "submit": "Envoyer le message",
+      "attachmentsNote": "Max. 5 fichiers, max. 10 Mo au total (PDF, photo, Word, Excel).",
+      "attachmentsTooMany": "Vous pouvez ajouter au maximum {max} fichiers.",
+      "attachmentsTooLarge": "Les pièces jointes sont trop volumineuses (max. 10 Mo au total).",
+      "attachmentsWrongType": "Choisissez un fichier PDF, une photo, un fichier Word ou Excel.",
+      "attachmentsRemove": "Supprimer"
     },
     "status": {
       "submitting": "Envoi en cours...",
@@ -1500,10 +1565,13 @@
     },
     "offices": {
       "eyebrow": "Nos bureaux",
-      "intro": "Chez D'hondt Insurance, une équipe de direction expérimentée et impliquée est prête à vous accompagner avec expertise et confiance dans vos choix d'assurance.",
+      "intro": "Passez dans l'un de nos bureaux, ou laissez-nous venir chez vous. Votre interlocuteur fixe est aussi joignable directement.",
       "brugge": "Bruges",
       "moeskroen": "Mouscron",
-      "warsaw": "Varsovie (Pologne)"
+      "warsaw": "Varsovie (Pologne)",
+      "mapLabel": "Carte de la Belgique et de la Pologne avec nos bureaux à Bruges, Mouscron et Varsovie",
+      "visitWebsite": "Visiter le site web",
+      "viewOnMap": "Voir sur la carte"
     }
   },
   "Jobs": {
@@ -1550,7 +1618,7 @@
       "claims-handler": {
         "title": "Gestionnaire de sinistres",
         "location": "Bruges",
-        "contract": "Temps plein — contrat à durée indéterminée",
+        "contract": "Temps plein - durée indéterminée",
         "intro": "En tant que gestionnaire de sinistres, vous êtes chargé de la gestion professionnelle des dossiers de sinistres des clients qui vous sont attribués.",
         "tasks": [
           "Vous êtes le point de contact privilégié des clients professionnels qui vous sont attribués.",
@@ -1574,7 +1642,7 @@
       "administrative-assistant": {
         "title": "Assistant administratif",
         "location": "Sint-Andries (Bruges)",
-        "contract": "Temps plein — contrat à durée indéterminée",
+        "contract": "Temps plein - durée indéterminée",
         "intro": "D'hondt Insurance recherche un assistant administratif pour son bureau de Bruges — un courtier en assurances indépendant spécialisé dans les assurances transport et construction.",
         "tasks": [
           "Vous êtes le point de contact privilégié des clients professionnels qui vous sont attribués.",
@@ -1596,7 +1664,7 @@
       "internal-sales": {
         "title": "Commercial sédentaire",
         "location": "Bruges",
-        "contract": "Temps plein — contrat à durée indéterminée",
+        "contract": "Temps plein - durée indéterminée",
         "intro": "D'hondt Insurance recherche un commercial sédentaire pour son bureau de Bruges afin de gérer un portefeuille de clients B2B et d'assurer un accompagnement complet en matière d'assurance.",
         "tasks": [
           "Après une formation interne, un portefeuille de clients (B2B) vous est attribué.",
@@ -1623,7 +1691,7 @@
       "sme-portfolio-manager": {
         "title": "Gestionnaire de portefeuille PME",
         "location": "Bruges",
-        "contract": "Temps plein — contrat à durée indéterminée",
+        "contract": "Temps plein - durée indéterminée",
         "intro": "En tant que gestionnaire de portefeuille PME, vous êtes chargé de la gestion professionnelle des dossiers d'assurance des clients qui vous sont attribués.",
         "tasks": [
           "Vous êtes le point de contact privilégié des clients qui vous sont attribués.",
@@ -1788,7 +1856,303 @@
       "news-updates": "Actualités et mises à jour",
       "tips-advice": "Conseils et astuces"
     },
-    "articles": {}
+    "articles": {
+      "sellers-interest-cargo-insurance": {
+        "title": "Intérêt vendeur : êtes-vous bien protégé financièrement lors du transport de marchandises ?",
+        "excerpt": "L'intérêt vendeur est une notion du droit des transports et du droit des assurances. Il s'agit d'une couverture complémentaire à une assurance transport de marchandises qui protège le risque financier du vendeur lorsque des marchandises sont endommagées ou perdues pendant le transport.",
+        "body": [
+          "## De quoi s'agit-il ?",
+          "L'intérêt vendeur est une notion du droit des transports et du droit des assurances. Il s'agit d'une couverture complémentaire à une assurance transport de marchandises qui protège le risque financier du vendeur lorsque des marchandises sont endommagées ou perdues pendant le transport.",
+          "## Pourquoi est-ce nécessaire ?",
+          "Dans le commerce international (souvent réglé via les Incoterms), le risque du transport passe parfois très tôt à l'acheteur, par exemple dès que les marchandises quittent l'usine du vendeur. L'acheteur est alors responsable de l'assurance du transport.",
+          "Un problème peut toutefois se poser pour le vendeur si :",
+          "• Les marchandises sont endommagées ou perdues en cours de route.",
+          "• L'acheteur n'a pas encore payé (entièrement) la facture.",
+          "• L'acheteur refuse ensuite de payer ou n'accepte pas les documents parce que la marchandise est abîmée, ou parce que l'acheteur fait faillite.",
+          "Comme le risque reposait officiellement déjà sur l'acheteur, le vendeur ne peut en principe pas faire appel à une assurance transport standard. Le vendeur a toutefois encore un intérêt économique : si l'acheteur ne paie pas, le vendeur veut récupérer les marchandises (endommagées) ou pouvoir réclamer le dommage quelque part.",
+          "## Que fait la couverture Intérêt vendeur ?",
+          "Avec une clause Intérêt vendeur, souvent reprise dans les Conditions générales (CG) d'une police d'abonnement, une assurance peut intervenir en cas de non-paiement lorsque l'assurance transport de la partie défaillante n'offre pas de couverture ou que cette partie refuse de coopérer. Cette garantie est généralement souscrite par l'intéressé : celui qui est le mieux placé pour le faire.",
+          "La garantie offre ainsi un filet de sécurité financier lorsqu'un dommage ou une perte de transport couvert empêche de récupérer la partie encore impayée du prix de vente.",
+          "## Nuance importante",
+          "L'intérêt vendeur (Seller's Interest / Contingency) s'applique aux transports pour lesquels le risque de perte ou d'endommagement est déjà passé contractuellement à une autre partie.",
+          "Cette garantie n'entre en outre en ligne de compte que pour les polices annuelles fonctionnant avec avance et décompte, et non pour les polices à déclaration.",
+          "Vous avez des questions sur l'intérêt vendeur ou voulez savoir si cette garantie s'applique dans votre assurance transport ? N'hésitez pas à contacter votre courtier pour un conseil personnalisé."
+        ]
+      },
+      "vehicle-inspection-rules-flanders": {
+        "title": "Le contrôle technique en Flandre s'assouplit : qu'est-ce que cela signifie pour vous ?",
+        "excerpt": "Le Gouvernement flamand a modifié la réglementation relative au contrôle technique des véhicules. Le contrôle reste en place et reste important pour la sécurité routière, mais les règles deviennent sur plusieurs points plus simples et moins strictes qu'aujourd'hui.",
+        "body": [
+          "## De quoi s'agit-il ?",
+          "Le Gouvernement flamand a modifié la réglementation relative au contrôle technique des véhicules. Le contrôle reste en place et reste important pour la sécurité routière, mais les règles deviennent sur plusieurs points plus simples et moins strictes qu'aujourd'hui.",
+          "Concrètement, de nombreux véhicules devront désormais passer moins souvent au contrôle, vous ne devrez plus présenter d'attestation d'assurance lors du contrôle et, en cas de défaut grave, vous aurez plus de temps pour faire réparer votre voiture. Le contrôle d'occasion obligatoire lors de la vente d'une voiture disparaît aussi dans de nombreux cas.",
+          "Cette adaptation s'inscrit dans le principe du « pas de gold-plating » : jusqu'à présent, la Flandre imposait à plusieurs endroits des règles plus strictes que ce qu'exige l'Europe. Avec cette réforme, la réglementation flamande s'aligne davantage sur la directive européenne, ce qui doit réduire la pression sur les centres de contrôle et améliorer le service au citoyen.",
+          "## Quand entre-t-elle en vigueur ?",
+          "Le Gouvernement flamand a approuvé définitivement les nouvelles règles le 10 juillet 2026. La réforme entre en vigueur en deux phases :",
+          "• À partir du 1er septembre 2026, la plupart des modifications entrent en vigueur : les nouvelles fréquences de contrôle, la suppression de l'attestation d'assurance lors du contrôle et le délai de réparation plus long en cas de défaut grave.",
+          "• À partir du 1er janvier 2027, le contrôle d'occasion obligatoire lors de la vente d'un véhicule en Flandre disparaît (à l'exception des véhicules importés, voir plus loin).",
+          "Pour les camionnettes, la nouvelle règle est en outre introduite progressivement, selon l'âge du véhicule : à partir du 1er septembre 2026 pour les véhicules jusqu'à 4 ans, à partir du 1er septembre 2027 pour les véhicules jusqu'à 8 ans, et à partir du 1er septembre 2028 pour les véhicules de plus de 8 ans.",
+          "## Qu'est-ce qui change exactement ?",
+          "Il y a une différence nette entre ce qui change à partir du 1er septembre 2026 et ce qui s'y ajoute à partir du 1er janvier 2027 :",
+          "• À partir du 1er septembre 2026 : les voitures doivent désormais passer au contrôle tous les 2 ans, quel que soit leur âge. L'exception pour les voitures plus anciennes (chaque année) disparaît. Les camionnettes, remorques, véhicules agricoles et forestiers et véhicules de cirque ou de foire passent aussi d'un contrôle annuel à un contrôle tous les 2 ans. Les voitures d'auto-école, taxis, ambulances, bus et autocars doivent désormais passer chaque année, au lieu de tous les 3 ou 6 mois. Faire contrôler un crochet d'attelage séparément ou présenter une attestation d'assurance n'est plus nécessaire. En cas de défaut grave, vous avez 2 mois pour réparer au lieu de 15 jours, et pour une petite erreur administrative, vous recevez désormais simplement un certificat de contrôle normal.",
+          "• À partir du 1er janvier 2027 : lors de la vente d'une voiture ou d'une moto en Flandre, le contrôle d'occasion obligatoire disparaît. Pour les véhicules importés de l'étranger, ce contrôle reste obligatoire, afin de protéger l'acheteur et le véhicule. Faire contrôler le véhicule avant la vente, par exemple pour rassurer un acheteur, reste possible, mais sur une base volontaire.",
+          "## Pour qui est-ce important ?",
+          "Pratiquement tous les propriétaires de voiture en Flandre sont concernés : le nouveau contrôle tous les 2 ans pour toutes les voitures touche le plus grand groupe de véhicules sur la route. Ceux qui conduisent une camionnette, une remorque, un taxi, une voiture d'auto-école ou un bus remarquent aussi la différence, tout comme ceux qui achètent ou vendent une voiture d'occasion à partir de 2027.",
+          "Vous avez des questions sur ce que ces changements signifient concrètement pour votre situation ? N'hésitez pas à contacter votre courtier pour un conseil personnalisé."
+        ]
+      },
+      "right-to-be-forgotten-insurance": {
+        "title": "Le droit à l'oubli en Belgique (maladie & assurances)",
+        "excerpt": "Le droit à l'oubli vise à aider les personnes qui ont eu une maladie grave, comme un cancer ou une affection chronique, à accéder plus facilement à certaines assurances.",
+        "body": [
+          "## De quoi s'agit-il ?",
+          "Le droit à l'oubli vise à aider les personnes qui ont eu une maladie grave, comme un cancer ou une affection chronique, à accéder plus facilement à certaines assurances. Il s'agit d'un dispositif légal qui interdit aux assureurs d'utiliser durablement des problèmes de santé passés comme motif pour refuser quelqu'un ou facturer une prime plus élevée.",
+          "Le dispositif légal prévoit que les assureurs, sous certaines conditions, ne peuvent plus tenir compte d'une maladie passée lors de l'évaluation d'une demande d'assurance. Cela ne concerne pas seulement le cancer, mais aussi d'autres maladies chroniques, comme le VIH, l'hépatite, la mucoviscidose, etc.",
+          "Les personnes qui bénéficient de ce droit ne paient pas seulement moins pour leur assurance, elles ne peuvent plus non plus être refusées.",
+          "## Quand a-t-il été introduit ?",
+          "Le droit à l'oubli existe depuis 2019 pour la souscription d'assurances solde restant dû : les personnes atteintes d'une affection chronique ou les anciens patients atteints d'un cancer avaient beaucoup de mal à souscrire une telle assurance ou devaient payer une prime élevée, mais depuis 2019, l'assureur ne peut plus tenir compte, lors de l'évaluation du risque, des affections médicales dont le traitement s'est terminé avec succès.",
+          "Depuis 2022, le droit à l'oubli s'applique aussi à la souscription d'une assurance revenu garanti.",
+          "## Comment fonctionne le dispositif aujourd'hui ?",
+          "Il existe une différence importante entre le cancer et les maladies chroniques :",
+          "• Cancer : l'obligation de déclaration disparaît lorsqu'une personne est guérie depuis au moins cinq ans sans rechute pendant cette période. Pour certains cancers, des délais encore plus courts s'appliquent.",
+          "• Maladies chroniques : ici, l'obligation de déclaration subsiste. L'assureur ne peut toutefois pas déterminer librement l'impact de l'affection, mais doit respecter une grille de référence légale qui fixe les surprimes et conditions maximales.",
+          "Depuis le 1er juin 2026, les anciens patients atteints d'un cancer qui remplissent les conditions légales ne doivent en outre plus mentionner leur ancien cancer lors d'une demande d'assurance.",
+          "## Qu'est-ce qui a changé à partir du 1er juin 2026 ?",
+          "La loi du 20 janvier 2025 a encore élargi le droit à l'oubli. Cette loi modifie la loi du 4 avril 2014 relative aux assurances et est entrée en vigueur le 1er juin 2026.",
+          "L'extension offre trois avantages importants :",
+          "## 1. Plus d'obligation de déclaration pour certains anciens patients atteints d'un cancer",
+          "Celui qui n'a pas eu de rechute cinq ans après la fin du traitement ne doit plus mentionner son cancer lors d'une demande d'assurance. C'est la garantie la plus forte que l'assureur ne tienne plus compte de cette affection passée. En outre, certains cancers et maladies chroniques peuvent être oubliés plus rapidement en vertu d'un arrêté royal. Ainsi, un délai d'un an s'applique à certains cancers du sein et de la peau, et un délai de trois ans à certains cancers de la thyroïde.",
+          "## 2. Extension à l'assurance annulation voyage",
+          "Depuis le 1er juin 2026, le droit à l'oubli s'applique aussi aux assurances annulation voyage. Les assureurs ne peuvent plus invoquer une maladie passée pour refuser une intervention lorsque l'assuré peut démontrer que son état de santé était stable au moment de la réservation du voyage.",
+          "## 3. Obligation d'information pour les assureurs",
+          "Les assureurs sont désormais tenus d'informer les candidats à l'assurance du droit à l'oubli. Les litiges peuvent être soumis au Bureau de suivi, composé d'un nombre égal de représentants du secteur de l'assurance, des organisations de patients et des consommateurs. L'intervention du bureau est gratuite.",
+          "Vous avez des questions sur le droit à l'oubli ou sur son impact sur vos assurances ? Les courtiers de D'hondt Insurance vous aident volontiers avec un conseil personnalisé et vous accompagnent dans la recherche d'une solution d'assurance parfaitement adaptée à votre situation. Cette nouvelle réglementation offre en effet une protection et des opportunités supplémentaires aux personnes ayant un passé médical."
+        ]
+      },
+      "holiday-home-abroad": {
+        "title": "Assurez votre bien à l'étranger sans soucis",
+        "excerpt": "Une résidence secondaire en Espagne, une maison de vacances en France, un bien locatif au Portugal ou un bien d'investissement via votre société : de plus en plus de Belges possèdent un bien immobilier au-delà des frontières.",
+        "body": [
+          "Une résidence secondaire en Espagne, une maison de vacances en France, un bien locatif au Portugal ou un bien d'investissement via votre société : de plus en plus de Belges possèdent un bien immobilier au-delà des frontières. Si ces biens offrent des opportunités intéressantes, ils comportent aussi des risques et des obligations spécifiques.",
+          "De nombreux propriétaires partent du principe que leurs solutions d'assurance belges les protègent automatiquement à l'étranger. Dans la pratique, c'est rarement aussi simple. Assurer un bien à l'étranger demande une autre approche, qui tient compte de la législation locale, des risques spécifiques et de la manière dont le bien est utilisé.",
+          "## Pourquoi un bien à l'étranger s'assure-t-il différemment ?",
+          "Chaque pays a son propre marché de l'assurance, sa propre réglementation et ses propres règles de responsabilité.",
+          "Les risques diffèrent aussi considérablement d'une région à l'autre. Pensez aux incendies de forêt dans le sud de l'Europe, aux tremblements de terre dans certaines régions, à des exigences de sécurité plus strictes ou à des règles différentes en matière de responsabilité envers les tiers.",
+          "Celui qui possède un bien à l'étranger a donc intérêt à faire analyser en profondeur sa structure d'assurance. Une police standard n'offre pas toujours la protection nécessaire.",
+          "## Quels risques sont souvent sous-estimés ?",
+          "Une maison à l'étranger reste souvent inoccupée pendant de longues périodes. Le risque de vol, de vandalisme ou de dommages constatés tardivement augmente ainsi.",
+          "En cas de location, d'autres points d'attention s'y ajoutent, comme la responsabilité envers les locataires, les dommages causés par des tiers ou les périodes d'inoccupation. Le règlement d'un sinistre se déroule aussi souvent autrement qu'en Belgique. Les procédures locales, les différences de langue et une réglementation différente peuvent rendre une réclamation plus complexe que prévu.",
+          "## Que peut comprendre une assurance pour un bien à l'étranger ?",
+          "Les garanties possibles comprennent notamment :",
+          "• Dommages dus à l'incendie et à l'explosion",
+          "• Dommages dus à la tempête et aux catastrophes naturelles",
+          "• Dégâts des eaux",
+          "• Vol et vandalisme",
+          "• Responsabilité civile en tant que propriétaire",
+          "• Protection juridique",
+          "• Perte de loyers",
+          "• Garanties complémentaires pour l'inoccupation ou la location",
+          "Comme le contenu de la couverture peut fortement varier selon les pays et les assureurs, il est important de comparer soigneusement les conditions.",
+          "N'oubliez pas non plus votre véhicule à l'étranger.",
+          "De nombreux propriétaires d'un bien à l'étranger disposent aussi d'une voiture sur place. Pour celle-ci aussi, d'autres règles d'assurance et obligations administratives qu'en Belgique s'appliquent souvent.",
+          "Assurer correctement à la fois votre bien et votre véhicule demande donc souvent une approche sur mesure, adaptée à votre situation et au pays où se situent les risques.",
+          "Des questions ? Nous vous aidons volontiers.",
+          "D'hondt Insurance accompagne les particuliers, les entrepreneurs et les investisseurs pour assurer correctement leurs biens et véhicules à l'étranger. Grâce à notre expertise et à notre réseau de partenaires, nous vous aidons à trouver une solution adaptée à votre situation et qui protège au mieux votre investissement.",
+          "Vous avez une résidence secondaire, une maison de vacances, un bien locatif ou un véhicule à l'étranger ? Contactez D'hondt Insurance pour un conseil sur mesure."
+        ]
+      },
+      "self-employed-on-the-road": {
+        "title": "Assurance transport de biens propres : votre matériel est-il bien protégé en route ?",
+        "excerpt": "Pour de nombreux indépendants et entrepreneurs, la camionnette est bien plus qu'un moyen de transport. C'est souvent un atelier roulant rempli d'outils, de machines, de matériaux ou de marchandises.",
+        "body": [
+          "Pour de nombreux indépendants et entrepreneurs, la camionnette est bien plus qu'un moyen de transport. C'est souvent un atelier roulant rempli d'outils, de machines, de matériaux ou de marchandises.",
+          "Mais que se passe-t-il si ces biens sont endommagés, volés ou perdus en route ? Beaucoup d'entrepreneurs pensent que leur assurance auto intervient. En pratique, ce n'est généralement pas le cas. C'est pourquoi il existe une assurance spécifique : le transport de biens propres.",
+          "Dans cet article, nous expliquons simplement ce qu'est exactement cette assurance, ce qu'elle couvre et pourquoi elle peut être importante pour votre entreprise.",
+          "## Qu'est-ce qu'une assurance transport de biens propres ?",
+          "Une assurance transport de biens propres protège la valeur des biens ou du matériel que vous transportez vous-même à des fins professionnelles. Il ne s'agit donc pas du véhicule lui-même, mais de son contenu.",
+          "Pensez par exemple à :",
+          "• des outils",
+          "• des machines",
+          "• du matériel de travail professionnel",
+          "• des marchandises",
+          "Dès que ces biens quittent votre site fixe et sont en route, ils sont exposés à des risques supplémentaires. Cette assurance vous protège contre les dommages financiers lorsqu'il se passe quelque chose pendant ce transport.",
+          "## Quels risques sont couverts ?",
+          "Selon la formule choisie, cette assurance peut intervenir en cas de dommage ou de perte dus à des événements imprévus pendant le transport. La garantie peut notamment s'appliquer en cas de :",
+          "• dommages dus à un accident de la route",
+          "• incendie",
+          "• vol",
+          "• vandalisme",
+          "• dommages pendant le chargement et le déchargement",
+          "La couverture commence généralement au moment où les biens sont chargés et se poursuit pendant le trajet. Dans de nombreux cas, la protection reste aussi valable lors de courts arrêts, comme pour faire le plein ou rendre visite à un client.",
+          "## Qu'est-ce qui n'est pas assuré ?",
+          "Comme pour toute assurance, il existe aussi des exclusions.",
+          "Les dommages dus à l'usure normale ou au vieillissement ne sont par exemple généralement pas couverts. Les dommages dus à un mauvais emballage ou à un vice propre du matériel sont aussi souvent exclus.",
+          "En outre, les dommages intentionnels et la négligence grave ne sont en principe pas assurés. Il est donc important d'adapter correctement votre police à vos activités.",
+          "## Quelle est la différence avec une assurance auto ?",
+          "Une assurance auto classique couvre les dommages aux tiers et, selon la formule, les dommages au véhicule lui-même. Le contenu de votre véhicule n'est généralement pas assuré.",
+          "Cela signifie que les dommages ou la perte de vos outils, marchandises ou matériel de travail restent souvent à votre charge.",
+          "Une assurance transport de biens propres comble cette lacune et protège spécifiquement les biens que vous transportez.",
+          "## Comment l'indemnité est-elle déterminée ?",
+          "Cette assurance fonctionne avec un montant assuré par véhicule ou par transport. Ce montant doit correspondre à la valeur réelle de vos biens. Si cette valeur est sous-estimée, vous courez un risque de sous-assurance.",
+          "En cas de sinistre, l'indemnité est calculée sur la base de la valeur des biens au moment de l'incident, éventuellement avec amortissement.",
+          "## Pour qui cette assurance est-elle intéressante ?",
+          "Cette assurance est surtout intéressante pour les indépendants et les entreprises qui transportent régulièrement du matériel ou des biens professionnels. Pensez aux entrepreneurs, installateurs, techniciens, commerçants et autres professionnels pour qui leur matériel est essentiel pour pouvoir travailler. Un dommage ou une perte en route peut alors avoir un impact direct sur la continuité de leurs activités.",
+          "## Le moment de revoir votre assurance ?",
+          "Vous transportez régulièrement du matériel, des outils ou des biens pour vos activités professionnelles ? Il est alors judicieux de vérifier si vous êtes correctement assuré.",
+          "## Vous hésitez ou voulez savoir quelle solution convient le mieux à votre situation ?",
+          "N'hésitez pas à contacter D'hondt Insurance. Nous examinons volontiers votre situation avec vous et vous donnons des conseils clairs, adaptés à vos activités et à vos risques."
+        ]
+      },
+      "insurance-tax-increase-july-2026": {
+        "title": "Changement important : la taxe sur les assurances augmente à partir du 1er juillet 2026",
+        "excerpt": "À partir du 1er juillet 2026, quelque chose change dans la taxation de certaines assurances en Belgique. Dans cet article, nous vous expliquons pas à pas ce qui change et ce que cela signifie concrètement pour vous.",
+        "body": [
+          "À partir du 1er juillet 2026, quelque chose change dans la taxation de certaines assurances en Belgique. Cela semble peut-être compliqué, mais c'est en fait assez simple. Dans cet article, nous vous expliquons pas à pas ce qui change et ce que cela signifie concrètement pour vous.",
+          "## Qu'est-ce que la taxe sur les assurances ?",
+          "Lorsque vous souscrivez une assurance (par exemple pour votre voiture, votre habitation ou votre assurance familiale), vous payez une prime. Cette prime se compose de deux parties :",
+          "• un montant pour l'assurance elle-même",
+          "• et une taxe pour l'État → c'est ce qu'on appelle la taxe sur les assurances",
+          "Comparable à la TVA que vous payez sur un achat en magasin.",
+          "## Qu'est-ce qui change à partir du 1er juillet 2026 ?",
+          "Le gouvernement fédéral a décidé d'augmenter la taxe sur les assurances non-vie.",
+          "Concrètement :",
+          "• La taxe passe de 9,25 % à 9,60 %",
+          "• Ce changement entre en vigueur le 1er juillet 2026",
+          "Il s'agit d'une décision du gouvernement. Les assureurs n'ont aucune influence sur celle-ci.",
+          "## Quelles assurances sont concernées ?",
+          "L'augmentation s'applique à la plupart des assurances dommages classiques, comme :",
+          "• les assurances auto",
+          "• les assurances incendie (habitation)",
+          "• les assurances familiales",
+          "• et les autres assurances non-vie",
+          "Important : toutes les assurances ne sont pas concernées (comme certaines assurances vie), mais la plupart des assurances du quotidien le sont.",
+          "## Qu'est-ce que cela signifie concrètement pour vous ?",
+          "Pour la plupart des gens, l'impact reste limité.",
+          "Vous pouvez vous attendre à ce qui suit :",
+          "• votre prime augmente légèrement",
+          "• cela se fait à partir de la prochaine échéance après le 1er juillet 2026",
+          "• l'augmentation est uniquement due à la taxe, pas à l'assurance elle-même",
+          "Bon à savoir :",
+          "• vos garanties et couvertures restent exactement les mêmes",
+          "• votre contrat ne change pas",
+          "Il ne s'agit donc pas d'un changement de contenu, seulement d'une adaptation fiscale.",
+          "## De combien la taxe sur les assurances augmente-t-elle ?",
+          "Comme la différence de taxe est relativement faible (0,35 %), l'impact reste généralement limité à quelques euros par an, selon votre prime.",
+          "Un bon moment pour revoir vos assurances.",
+          "Même si l'augmentation en soi est faible, c'est le moment idéal pour faire le point sur vos assurances.",
+          "Posez-vous par exemple la question :",
+          "• Mes assurances correspondent-elles encore à ma situation actuelle ?",
+          "• Est-ce que je ne paie pas trop ?",
+          "• Ai-je peut-être des couvertures en double ou manquantes ?",
+          "Des questions ? Nous vous aidons volontiers.",
+          "## Vous hésitez ou voulez simplement vérifier que tout est encore en ordre ?",
+          "N'hésitez pas à nous contacter. Nous examinons volontiers votre situation avec vous et vous donnons des conseils clairs - sans engagement."
+        ]
+      },
+      "retention-is-the-new-recruitment": {
+        "title": "Fidéliser est le nouveau recruter",
+        "excerpt": "Sur un marché du travail tendu, ce ne sont plus seulement les recrutements qui font la différence, mais aussi la fidélisation des talents.",
+        "body": [
+          "Sur un marché du travail tendu, ce ne sont plus seulement les recrutements qui font la différence, mais aussi la fidélisation des talents. Les chiffres de SD Worx montrent que l'ancienneté moyenne en Belgique continue de baisser : les travailleurs restent en moyenne moins de huit ans chez le même employeur. La rétention est ainsi devenue un défi crucial pour toute organisation.",
+          "## 1. La rémunération globale comme levier stratégique",
+          "Alors qu'autrefois le salaire brut primait, les travailleurs regardent aujourd'hui l'ensemble du package salarial. Des éléments comme une voiture de société, un leasing vélo, des jours de congé supplémentaires ou un plan cafétéria gagnent en importance. Ce dernier surtout offre plus d'autonomie aux travailleurs : ils choisissent eux-mêmes les avantages qui ont le plus de valeur pour eux. Cela renforce non seulement la satisfaction, mais aussi le sentiment de reconnaissance.",
+          "## 2. Sécurité et soins : une force de fidélisation discrète",
+          "La sécurité crée la confiance. Les assurances groupe, les assurances hospitalisation et la protection du revenu sont des avantages extralégaux dont l'impact sur la rétention est souvent sous-estimé. Ils offrent aux collaborateurs une tranquillité financière en cas de maladie, d'accident ou de pension. Il n'est pas rare que ces garanties soient décisives lorsqu'un travailleur hésite entre rester ou partir.",
+          "## 3. Une flexibilité adaptée à la personne et à l'entreprise",
+          "Une politique de rétention moderne est du sur-mesure. Ce dont un jeune starter a besoin diffère de ce que cherche un travailleur avec une famille ou quelqu'un en fin de carrière. En intégrant de la flexibilité dans le package salarial - via des plans d'assurance modulaires ou des budgets à choix - on crée de la place pour les préférences personnelles, dans un cadre collectif.",
+          "La fidélisation du personnel demande aujourd'hui une approche stratégique. Pas seulement du côté des RH, mais aussi avec l'apport d'experts en rémunération, bien-être et assurances. Investir dans un engagement durable, c'est investir dans l'avenir de son organisation.",
+          "Article Sterck Magazine, octobre 2025."
+        ]
+      },
+      "vapz-contribution-changes-2026": {
+        "title": "La cotisation PLCI change à partir de 2026 : qu'est-ce que cela signifie pour vous ?",
+        "excerpt": "À partir de 2026, d'importants changements entrent en vigueur pour la Pension libre complémentaire pour indépendants (PLCI). Ces adaptations sont une bonne nouvelle pour de nombreux entrepreneurs : elles offrent plus de possibilités de constituer une pension de manière fiscalement avantageuse.",
+        "body": [
+          "À partir de 2026, d'importants changements entrent en vigueur pour la Pension libre complémentaire pour indépendants (PLCI). Ces adaptations sont une bonne nouvelle pour de nombreux entrepreneurs : elles offrent plus de possibilités de constituer une pension de manière fiscalement avantageuse.",
+          "## Qu'est-ce qui change exactement ?",
+          "• Cotisations plus élevées possibles : la prime maximale que vous pouvez verser dans une PLCI classique passe de 8,17 % à 8,50 % de votre revenu de référence. La PLCI sociale est aussi augmentée. Cela signifie : plus d'avantage fiscal et une pension complémentaire plus élevée.",
+          "• Aussi pour l'activité complémentaire : alors que la PLCI est aujourd'hui surtout accessible aux indépendants à titre principal, elle sera étendue à partir de 2026 aux indépendants à titre complémentaire. Une étape importante vers l'égalité de traitement.",
+          "• Meilleure protection des indépendantes : après un accouchement, les entrepreneuses seront exonérées de cotisations sociales non pas pendant un, mais pendant deux trimestres.",
+          "## Un système plus simple et plus clair",
+          "Le gouvernement prévoit une harmonisation des différents régimes de pension, comme la PLCI, la CPTI et l'EIP. Moins de complexité, plus de transparence.",
+          "## Pourquoi c'est important pour vous",
+          "Ces changements peuvent représenter un avantage direct : une déduction fiscale plus élevée, une meilleure protection sociale et une pension plus importante. Mais ce que cela signifie exactement dépend fortement de votre situation personnelle.",
+          "C'est pourquoi il est important de vérifier dès maintenant comment vous préparer au mieux et quels choix sont les plus avantageux.",
+          "## Votre prochaine étape",
+          "Vous voulez savoir combien vous pourrez cotiser en plus à partir de 2026 ? Ou vous êtes indépendant à titre complémentaire et voulez enfin profiter vous aussi de la PLCI ?",
+          "Contactez votre courtier D'hondt Insurance. Nous examinons avec vous ce que ces réformes signifient concrètement et comment en tirer un maximum d'avantages."
+        ]
+      },
+      "machinery-breakdown-insurance": {
+        "title": "Assurance bris de machines : essentielle pour protéger votre entreprise",
+        "excerpt": "Pour de nombreuses entreprises qui dépendent d'installations techniques et de machines, un bris de machine soudain peut entraîner des pertes financières considérables. Avec une assurance bris de machines, vous êtes assuré contre les frais imprévus de machines et de matériel d'entreprise défectueux.",
+        "body": [
+          "Pour de nombreuses entreprises qui dépendent d'installations techniques et de machines, un bris de machine soudain peut entraîner des pertes financières considérables. Chez D'hondt Insurance, nous comprenons à quel point il est important de protéger votre entreprise. Avec une assurance bris de machines, vous êtes assuré contre les frais imprévus de machines et de matériel d'entreprise défectueux.",
+          "## Qu'est-ce qu'une assurance bris de machines ?",
+          "Une assurance bris de machines est une assurance spécialisée qui protège votre matériel d'entreprise - machines fixes comme mobiles - contre les dommages soudains et imprévisibles. Cette assurance vaut uniquement pour un usage professionnel, pas pour un usage privé.",
+          "En assurant vos machines, vous limitez les conséquences financières d'un problème technique et gardez mieux la maîtrise de la continuité de votre activité.",
+          "## Que couvre une assurance bris de machines ?",
+          "Notre assurance bris de machines fonctionne selon le principe « tous risques sauf », ce qui signifie que pratiquement tous les risques sont couverts, sauf s'ils sont explicitement exclus. Votre entreprise bénéficie ainsi d'une protection large et fiable.",
+          "Les principales couvertures sont notamment :",
+          "• Le bris de vitres de machines ou d'écrans.",
+          "• Le vol ou la tentative de vol de machines.",
+          "• Les dommages d'incendie à votre matériel.",
+          "• Les dommages aux pièces qui doivent être remplacées régulièrement, à condition qu'il y ait aussi d'autres dommages.",
+          "• Les frais de démontage, de déplacement ou de remontage des machines pour l'entretien ou la réparation.",
+          "• Le déplacement de matériel mobile par voie terrestre, y compris le chargement et le déchargement.",
+          "• Le remboursement des frais de déblaiement, de mise en décharge et de transport.",
+          "• La couverture du matériel de remplacement fourni temporairement par des tiers.",
+          "En cas de dommage réparable, l'indemnisation se fait sur la base de la facture de réparation sans amortissement, ce qui vous garantit une protection complète.",
+          "## Où êtes-vous assuré ?",
+          "La couverture standard de notre assurance bris de machines vaut en Belgique et dans les pays limitrophes. Si votre entreprise opère à l'international, il est possible de demander une couverture étendue pour d'autres régions.",
+          "Vous voulez savoir comment une assurance bris de machines peut protéger votre entreprise contre des frais imprévus ? Contactez dès aujourd'hui votre conseiller chez D'hondt Insurance pour un avis d'expert et une solution sur mesure.",
+          "## Pourquoi choisir D'hondt Insurance ?",
+          "Chez D'hondt Insurance, nous combinons expertise et service personnalisé. Nous vous aidons à choisir la bonne assurance, adaptée aux besoins de votre entreprise. Une assurance bris de machines évite que des défauts imprévus n'affectent votre rentabilité et vous apporte la tranquillité d'esprit."
+        ]
+      },
+      "why-invest-in-employee-benefits": {
+        "title": "Pourquoi votre entreprise doit investir dans les avantages extralégaux",
+        "excerpt": "Améliorer le bien-être, la satisfaction au travail et l'engagement des travailleurs est aujourd'hui l'une des principales priorités des équipes RH. Dans le contexte de l'employer branding et du développement des talents, plusieurs stratégies sont possibles, dont la mise en place et l'exécution d'un programme d'avantages extralégaux réfléchi.",
+        "body": [
+          "Améliorer le bien-être, la satisfaction au travail et l'engagement des travailleurs est aujourd'hui l'une des principales priorités des équipes RH. Dans le contexte de l'employer branding et du développement des talents, plusieurs stratégies sont possibles, dont la mise en place et l'exécution d'un programme d'avantages extralégaux réfléchi.",
+          "## Que sont les avantages extralégaux ?",
+          "Les avantages extralégaux (employee benefits) sont des rémunérations et avantages supplémentaires que les travailleurs reçoivent en plus de leur salaire. Leur but est d'améliorer le bien-être et la satisfaction des collaborateurs. Ces avantages peuvent être légalement obligatoires - comme le congé de maternité et de paternité - ou des extras comme des plans de pension, des assurances soins de santé, des congés payés, des possibilités de formation et des trainings.",
+          "## Pourquoi les avantages extralégaux sont-ils importants ?",
+          "Les avantages extralégaux jouent un rôle crucial dans l'augmentation de la satisfaction et du bien-être des travailleurs. Ils contribuent à une productivité plus élevée et sont un outil puissant pour attirer et fidéliser les talents. Ils renforcent en outre l'avantage concurrentiel d'une organisation et réduisent les coûts liés à la rotation du personnel et aux nouveaux recrutements.",
+          "Ces avantages montrent que votre organisation se soucie du bien-être et de l'avenir de ses collaborateurs, et contribuent ainsi à améliorer l'expérience globale des travailleurs.",
+          "## Quels types d'avantages existe-t-il ?",
+          "Le contenu précis des avantages extralégaux varie selon les pays, en fonction de la législation en vigueur. Si vous êtes actif à l'international, il est important de vérifier par pays quelles règles s'appliquent. Voici une liste non limitative de quelques possibilités :",
+          "• Assurance hospitalisation",
+          "• Plan de soins ambulatoires",
+          "• Soins dentaires",
+          "• Assurance professionnelle : extensions de la couverture en cas d'accidents du travail ou de blessures au travail (ou dans la sphère privée).",
+          "• Constitution d'une pension : pension complémentaire via l'employeur, éventuellement complétée par des extras comme une couverture décès, une exonération de primes, un complément d'indemnité en cas d'incapacité temporaire…",
+          "• Plan cafétéria : vous y proposez toutes sortes de possibilités dans un seul package et le travailleur choisit lui-même l'avantage extralégal auquel le budget est affecté.",
+          "Il existe en outre de nombreuses possibilités totalement indépendantes du secteur de l'assurance, comme par exemple les chèques-repas, le leasing vélo…",
+          "## L'impact des avantages extralégaux sur les organisations",
+          "Les avantages extralégaux n'offrent pas seulement des avantages aux travailleurs, mais aussi à l'organisation dans son ensemble. Ils contribuent à une image d'entreprise positive et à un climat de travail plus attractif. Il y a aussi des avantages financiers :",
+          "• Réduction de la base imposable : certains avantages, comme les assurances médicales ou dentaires, sont fiscalement avantageux, ce qui se traduit par une base imposable plus faible.",
+          "• Exonération/réduction des cotisations sociales : certains avantages - comme les chèques-repas ou l'épargne-pension - sont exonérés d'impôt sur le revenu jusqu'à un maximum légal.",
+          "• Plus d'efficacité avec le même budget : les travailleurs bénéficient d'un avantage net plus élevé sans que cela n'entraîne des coûts salariaux plus élevés pour l'employeur.",
+          "## Comment mettre en place un programme d'avantages efficace ?",
+          "Maintenant que vous savez pourquoi les avantages extralégaux ont de la valeur, il est temps de mettre en place votre propre programme. Un plan bien élaboré commence par une stratégie claire :",
+          "• Déterminez le budget : soyez transparent sur le montant total disponible et sur ce qui peut être dépensé par travailleur. Vous définissez ainsi les options réalisables.",
+          "• Étudiez les besoins de votre personnel : sur le lieu de travail moderne, plusieurs générations travaillent souvent ensemble, chacune avec ses préférences. Les travailleurs plus âgés préfèrent plus souvent la sécurité financière, tandis que les collègues plus jeunes accordent plus d'importance à la flexibilité ou aux possibilités de formation.",
+          "• Établissez une liste d'avantages : choisissez d'offrir un plan uniforme ou différents plans sur mesure. Une offre individuelle répond mieux aux besoins spécifiques, même si elle est un peu plus complexe à gérer.",
+          "• Communiquez clairement le plan : les travailleurs doivent savoir quels avantages sont disponibles. Utilisez les canaux de communication internes et mentionnez-le aussi lors du recrutement.",
+          "• Mesurez le résultat : évaluez l'impact de votre programme sur l'engagement, la loyauté, la rétention et la satisfaction. Ces données vous aident à ajuster et à optimiser davantage le plan.",
+          "## Conclusion",
+          "Les avantages extralégaux sont un élément essentiel pour attirer, fidéliser et motiver les talents au sein d'une organisation. En investissant dans le bien-être et le développement des collaborateurs, les entreprises peuvent non seulement augmenter la satisfaction au travail et la productivité, mais aussi renforcer leur avantage concurrentiel. La mise en place d'un programme d'avantages extralégaux bien pensé contribue à un environnement de travail positif et à une culture d'entreprise plus forte.",
+          "## Intéressé ?",
+          "Contactez louic.matthijs@dhondt-insurance.com pour plus d'explications."
+        ]
+      }
+    },
+    "contactCta": "Contactez-nous",
+    "pagination": "Pagination",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "page": "Page {page}"
   },
   "Cookies": {
     "title": "Cookies sur ce site",
@@ -1831,6 +2195,1038 @@
     "disclaimer": {
       "title": "Avertissement",
       "lead": "Les conditions dans lesquelles vous utilisez ce site."
+    }
+  },
+  "PersonalInsurance": {
+    "others": {
+      "heading": "Nos autres assurances personnelles",
+      "intro": "Chez D'hondt Insurance, le conseil personnel et les assurances sur mesure sont au centre. Vous avez ainsi la garantie d'une solution parfaitement adaptée à votre situation."
+    },
+    "fire": {
+      "heading": "Votre habitation et votre contenu bien protégés",
+      "body": "Votre habitation est bien plus qu'un bâtiment. Une bonne assurance incendie est donc importante pour vous protéger contre les conséquences financières de dommages imprévus.",
+      "body2": "Chez D'hondt Insurance, nous examinons ensemble la protection qui convient à votre habitation, à vos biens et à votre situation personnelle. Nous veillons ainsi à une assurance incendie qui correspond à ce qui compte pour vous.",
+      "sections": {
+        "risks": {
+          "title": "Bien plus que l'incendie",
+          "lead": "Outre l'incendie, d'autres risques peuvent jouer un rôle. Une bonne assurance incendie protège votre habitation contre de nombreux dommages imprévus.",
+          "items": {
+            "fire": {
+              "title": "Incendie",
+              "body": "Dommages causés par le feu, la fumée et la suie."
+            },
+            "water": {
+              "title": "Dégâts des eaux",
+              "body": "Par exemple à la suite d'une conduite éclatée."
+            },
+            "storm": {
+              "title": "Tempête et grêle",
+              "body": "Dommages au toit, à la façade, aux fenêtres ou aux panneaux solaires."
+            },
+            "glass": {
+              "title": "Bris de vitrage",
+              "body": "Fenêtres, portes et autres surfaces vitrées."
+            },
+            "flood": {
+              "title": "Inondation"
+            },
+            "electrical": {
+              "title": "Appareils électriques",
+              "body": "Dommages dus à un court-circuit ou à une surtension."
+            }
+          }
+        },
+        "buildingContents": {
+          "title": "Le bâtiment et tout ce qu'il contient",
+          "lead": "Une assurance incendie protège à la fois votre habitation et votre contenu. Ensemble, nous examinons les montants et garanties adaptés à votre situation.",
+          "items": {
+            "building": {
+              "title": "Votre habitation",
+              "body": "Tout ce qui est fixé à l'habitation : murs, toit et sols, fenêtres et portes, la cuisine équipée et les sanitaires, le chauffage et l'électricité."
+            },
+            "contents": {
+              "title": "Votre contenu",
+              "body": "Tout ce que vous emportez lors d'un déménagement : vos meubles et votre décoration, vos vêtements et effets personnels, l'électronique et les appareils ménagers."
+            }
+          }
+        }
+      },
+      "extras": "Selon votre situation, des garanties <b>vol</b>, <b>protection juridique</b> ou <b>pertes indirectes</b> peuvent aussi être intéressantes.",
+      "special": {
+        "lead": "Des situations particulières peuvent aussi demander une protection supplémentaire. Nous examinons ensemble ce qui s'applique à vous.",
+        "question": "Vous avez une <mark>piscine</mark> ou un <mark>jardin</mark> avec <mark>abri de jardin</mark>, une <mark>résidence secondaire</mark>, des <mark>enfants en kot</mark> ou vous prévoyez un <mark>projet de construction ou de rénovation</mark> ?"
+      },
+      "cta": "Vous cherchez une assurance incendie sur mesure ?"
+    },
+    "car": {
+      "heading": "Prenez la route l'esprit tranquille avec une assurance auto sur mesure",
+      "body": "Une bonne assurance auto vous protège contre les conséquences financières d'un accident ou de dommages à votre voiture. Chez D'hondt Insurance, nous examinons ensemble la couverture qui convient à votre voiture, à votre usage et à votre situation personnelle. Vous venez d'acheter une voiture neuve, vous roulez en voiture d'occasion ou vous utilisez votre voiture tous les jours ? Il est alors important que votre assurance soit adaptée à votre situation.",
+      "body2": "Chez D'hondt Insurance, nous vous aidons à examiner les différentes possibilités et à composer une assurance auto qui répond à vos besoins. Vous roulez en voiture de collection ? Pour votre oldtimer aussi, nous établissons une police sur mesure.",
+      "sections": {
+        "build": {
+          "title": "Composez votre assurance auto",
+          "tiers": {
+            "basic": {
+              "eyebrow": "La base",
+              "title": "Assurance RC auto",
+              "body": "Obligatoire pour chaque voiture. Elle indemnise les dommages que vous causez à des tiers avec votre voiture."
+            },
+            "extend": {
+              "eyebrow": "Étendre",
+              "title": "Garanties supplémentaires",
+              "body": "Étendez la couverture de base selon vos besoins, par exemple avec :",
+              "list": {
+                "legalAid": "Protection juridique",
+                "driver": "Assurance conducteur",
+                "glass": "Bris de vitrage",
+                "theft": "Vol"
+              }
+            },
+            "full": {
+              "eyebrow": "Entièrement protégé",
+              "title": "Omnium",
+              "body": "Même lorsque vous causez vous-même des dommages à votre voiture, une couverture plus large peut être intéressante.",
+              "options": {
+                "mini": {
+                  "title": "Mini-omnium",
+                  "body": "Protection notamment contre l'incendie, le vol et les forces de la nature."
+                },
+                "full": {
+                  "title": "Omnium complète",
+                  "body": "Les dommages à votre propre voiture après un accident sont également couverts."
+                }
+              }
+            }
+          }
+        },
+        "oldtimer": {
+          "title": "Votre voiture de collection mérite sa propre assurance",
+          "lead": "Un oldtimer est bien plus qu'un moyen de transport. C'est souvent une passion, un investissement ou un morceau d'histoire familiale. Une assurance auto classique en tient peu compte. C'est pourquoi nous établissons une police sur mesure pour votre oldtimer.",
+          "button": "Demandez une offre pour votre oldtimer",
+          "items": {
+            "agreedValue": {
+              "title": "Valeur convenue à l'avance",
+              "body": "En cas de dommage ou de vol, votre voiture est indemnisée selon une valeur que nous fixons ensemble à l'avance, et non selon la valeur du jour."
+            },
+            "usage": {
+              "title": "Adaptée à votre usage",
+              "body": "Vous roulez surtout le week-end, vers des rassemblements ou des rallyes ? Votre police tient compte de cet usage limité."
+            },
+            "omnium": {
+              "title": "Omnium pour votre voiture de collection",
+              "body": "Protection contre l'incendie, le vol, les forces de la nature et les dommages, même lorsque votre voiture est à l'arrêt."
+            }
+          }
+        }
+      },
+      "cta": "Vous cherchez une assurance auto sur mesure ?"
+    },
+    "art": {
+      "heading": "Votre collection d'art mérite une protection sur mesure",
+      "body": "Une œuvre d'art n'a souvent pas seulement une valeur financière, elle a aussi une signification personnelle ou émotionnelle. Une assurance standard n'offre donc pas toujours la protection nécessaire.",
+      "body2": "Avec une assurance objets d'art, vous protégez votre collection contre différents risques. Chez D'hondt Insurance, nous examinons ensemble les risques pertinents pour votre collection.",
+      "sections": {
+        "risks": {
+          "title": "Qu'est-ce qui est couvert ?",
+          "lead": "Selon votre situation, l'assurance peut notamment couvrir ces risques.",
+          "items": {
+            "theft": {
+              "title": "Vol",
+              "body": "Vol ou tentative de vol de vos œuvres d'art ou de votre collection."
+            },
+            "damage": {
+              "title": "Dégâts",
+              "body": "Dommages accidentels, par exemple lors d'une chute ou de l'accrochage."
+            },
+            "fire": {
+              "title": "Incendie",
+              "body": "Dommages causés à vos œuvres par le feu, la fumée et la suie."
+            },
+            "loss": {
+              "title": "Perte",
+              "body": "Lorsqu'une œuvre d'art est égarée, par exemple lors d'un déménagement."
+            },
+            "water": {
+              "title": "Dégâts des eaux",
+              "body": "Dommages dus à une fuite, une conduite éclatée ou une inondation."
+            }
+          }
+        },
+        "locations": {
+          "title": "À la maison, en transit ou exposée",
+          "lead": "L'endroit où se trouvent vos œuvres détermine en partie la protection nécessaire. Pendant un transport, un déménagement ou une exposition, une couverture adaptée peut aussi être importante.",
+          "items": {
+            "home": {
+              "title": "À la maison",
+              "body": "La manière dont vos œuvres sont conservées détermine en partie la couverture nécessaire."
+            },
+            "transit": {
+              "title": "En transit",
+              "body": "Pendant un transport ou un déménagement, une œuvre d'art court un risque accru."
+            },
+            "exhibited": {
+              "title": "Exposée",
+              "body": "Même lorsque votre œuvre est exposée, une couverture adaptée reste importante."
+            }
+          }
+        }
+      },
+      "cta": "Vous cherchez une assurance objets d'art sur mesure ?"
+    },
+    "family": {
+      "heading": "Bien protégé dans la vie de tous les jours",
+      "body": "Un accident est vite arrivé. Une assurance familiale vous protège contre les conséquences financières lorsque vous ou un membre de votre famille causez involontairement des dommages à autrui.",
+      "body2": "Chez D'hondt Insurance, nous examinons ensemble la protection qui vous convient, à vous et à votre famille. Nous veillons ainsi à une assurance familiale adaptée à votre situation personnelle.",
+      "sections": {
+        "insured": {
+          "title": "Qui est assuré ?",
+          "lead": "Une assurance familiale ne protège pas seulement vous-même, mais toute la famille.",
+          "items": {
+            "partner": {
+              "title": "Vous et votre partenaire",
+              "body": "Le preneur d'assurance et la personne qui cohabite avec lui ou elle."
+            },
+            "pets": {
+              "title": "Vos animaux domestiques",
+              "body": "Dommages causés par votre chien, votre chat ou un autre animal domestique."
+            },
+            "children": {
+              "title": "Vos enfants",
+              "body": "Même lorsqu'ils sont en kot ou séjournent temporairement ailleurs."
+            },
+            "help": {
+              "title": "Baby-sitter et aide ménagère",
+              "body": "Lorsqu'ils causent des dommages dans le cadre de votre vie privée."
+            },
+            "household": {
+              "title": "Toutes les personnes qui vivent chez vous",
+              "body": "Toutes les personnes qui vivent sous le même toit."
+            }
+          }
+        },
+        "examples": {
+          "title": "Un accident est vite arrivé",
+          "lead": "L'assurance familiale intervient lorsque vous ou un membre de votre famille causez involontairement des dommages à quelqu'un d'autre dans la vie de tous les jours. Il peut s'agir par exemple de dommages à vélo, en faisant du sport ou en jouant, mais aussi d'un accident chez quelqu'un ou de dommages causés par votre animal.",
+          "items": {
+            "onTheRoad": {
+              "title": "Sur la route",
+              "body": "Vous heurtez par accident une voiture garée à vélo, ou votre enfant renverse un passant."
+            },
+            "sport": {
+              "title": "Au sport et au jeu",
+              "body": "Un ballon de foot atterrit dans la fenêtre des voisins."
+            },
+            "pet": {
+              "title": "Avec votre animal",
+              "body": "Votre chien s'échappe sur la route et provoque un accident."
+            }
+          }
+        }
+      },
+      "extras": "Outre les dommages eux-mêmes, des frais supplémentaires peuvent aussi jouer un rôle. Pensez à la <b>protection juridique</b> ou à une couverture pour des <b>risques spécifiques</b>.",
+      "special": {
+        "lead": "Des situations particulières peuvent aussi demander une protection supplémentaire. Nous examinons ensemble ce qui s'applique à vous.",
+        "question": "Vos <mark>enfants</mark> partent en <mark>kot</mark>, vous avez une <mark>résidence secondaire</mark>, des <mark>animaux domestiques</mark> ou des <mark>activités</mark> présentant un risque accru de dommages ?"
+      },
+      "cta": "Vous cherchez une assurance familiale sur mesure ?"
+    },
+    "pleasureBoats": {
+      "heading": "Votre bateau de plaisance bien protégé",
+      "body": "Votre bateau de plaisance est synonyme de liberté, de détente et de beaux moments sur l'eau. Une bonne assurance est donc importante pour vous protéger contre les conséquences financières de dommages ou d'accidents imprévus.",
+      "body2": "Chez D'hondt Insurance, nous examinons ensemble la protection qui convient à votre bateau et à votre façon de naviguer. Nous veillons ainsi à une assurance qui correspond à ce qui compte pour vous.",
+      "sections": {
+        "risks": {
+          "title": "Qu'est-ce qui est couvert ?",
+          "lead": "Outre les dommages au bateau, d'autres risques peuvent jouer un rôle.",
+          "items": {
+            "theft": {
+              "title": "Vol",
+              "body": "Du bateau lui-même, du moteur ou de pièces."
+            },
+            "fire": {
+              "title": "Incendie",
+              "body": "Dommages causés par le feu à bord ou au port."
+            },
+            "storm": {
+              "title": "Tempête",
+              "body": "Dommages dus au vent, aux vagues ou aux intempéries."
+            },
+            "vandalism": {
+              "title": "Vandalisme",
+              "body": "Dommages intentionnels causés par des tiers, également à terre."
+            },
+            "transport": {
+              "title": "Transport",
+              "body": "Dommages lorsque votre bateau est transporté par la route."
+            },
+            "collision": {
+              "title": "Abordage",
+              "body": "Une collision avec un autre bateau, le quai ou un objet."
+            }
+          }
+        },
+        "onBoard": {
+          "title": "Bien protégé à bord aussi",
+          "lead": "Selon votre situation, des garanties complémentaires peuvent aussi être intéressantes, par exemple pour les occupants, l'équipement à bord ou l'assistance sur l'eau.",
+          "items": {
+            "occupants": {
+              "title": "Occupants",
+              "body": "Protection des personnes à bord en cas d'accident."
+            },
+            "equipment": {
+              "title": "Équipement à bord",
+              "body": "Appareils de navigation, voiles, matériel de sauvetage et autres équipements."
+            },
+            "assistance": {
+              "title": "Assistance sur l'eau",
+              "body": "Assistance lorsque vous rencontrez une panne ou un problème en cours de navigation."
+            }
+          }
+        }
+      },
+      "extras": "La bonne couverture dépend du <b>type de bateau</b>, de son <b>usage</b> et de sa <b>valeur</b>.",
+      "special": {
+        "lead": "Des situations particulières peuvent aussi demander une protection supplémentaire. Nous examinons ensemble ce qui s'applique à vous.",
+        "question": "Votre bateau est en <mark>hivernage</mark>, en <mark>entretien ou réparation</mark>, ou vous naviguez dans des <mark>eaux belges ou étrangères</mark> ?"
+      },
+      "cta": "Vous cherchez une assurance pour votre bateau de plaisance ?"
+    },
+    "shared": {
+      "contact": "Contactez-nous",
+      "ctaBody": "Nos experts se feront un plaisir de vous aider.",
+      "extrasTitle": "Garanties complémentaires",
+      "specialTitle": "Situations particulières",
+      "specialButton": "Discutez de votre situation",
+      "option": "Option {number}",
+      "badges": {
+        "help": "Nous vous aidons",
+        "required": "Obligatoire"
+      }
+    },
+    "sportEvent": {
+      "heading": "Sportif et serein",
+      "body": "Que vous fassiez du sport vous-même, que vous souteniez un club ou que vous organisiez un événement : quelque chose peut toujours mal tourner. Une blessure, des dégâts au matériel ou un accident d'un visiteur ont vite des conséquences financières.",
+      "body2": "Chez D'hondt Insurance, nous examinons ensemble la couverture qui convient à votre activité. Vous pouvez ainsi vous concentrer entièrement sur le sport ou l'événement.",
+      "sections": {
+        "risks": {
+          "title": "Qu'est-ce qui est couvert ?",
+          "lead": "Selon votre situation, l'assurance peut notamment couvrir ces risques.",
+          "items": {
+            "accidents": {
+              "title": "Accidents corporels",
+              "body": "Frais médicaux et indemnités après un accident pendant la pratique sportive."
+            },
+            "cancellation": {
+              "title": "Annulation",
+              "body": "Les frais lorsqu'un événement ne peut pas avoir lieu."
+            },
+            "liability": {
+              "title": "Responsabilité civile",
+              "body": "Les dommages que vous causez à autrui en tant que sportif ou organisateur."
+            },
+            "rentedEquipment": {
+              "title": "Matériel loué",
+              "body": "Dommages aux tentes, podiums ou infrastructures que vous louez."
+            },
+            "sportsEquipment": {
+              "title": "Matériel de sport",
+              "body": "Vol ou dommages à votre vélo, vos skis, votre set de golf ou autre matériel."
+            }
+          }
+        },
+        "roles": {
+          "title": "Pour ceux qui font du sport et pour ceux qui organisent",
+          "lead": "Un sportif a d'autres besoins qu'un organisateur. C'est pourquoi nous adaptons l'assurance à votre rôle et à votre activité.",
+          "items": {
+            "athlete": {
+              "title": "En tant que sportif",
+              "body": "Protection en cas d'accident à l'entraînement ou en compétition, et pour votre matériel de sport."
+            },
+            "organiser": {
+              "title": "En tant qu'organisateur",
+              "body": "Votre responsabilité envers les participants et les visiteurs, et les dommages au matériel loué."
+            },
+            "cancellation": {
+              "title": "En cas d'annulation",
+              "body": "Lorsque votre événement ne peut pas avoir lieu de façon inattendue, par exemple à cause du mauvais temps."
+            }
+          }
+        }
+      },
+      "cta": "Vous cherchez une assurance sport sur mesure ?"
+    },
+    "legalAid": {
+      "heading": "Être fort en cas de litige",
+      "body": "Un différend avec les voisins, une discussion avec votre employeur ou un entrepreneur qui ne respecte pas ses engagements : un conflit va parfois plus loin que vous ne le voudriez. Celui qui défend alors ses droits est vite confronté à des frais élevés.",
+      "body2": "Une assurance protection juridique prend ces frais en charge. Vous défendez ainsi votre point de vue sans que la facture vous arrête. Chez D'hondt Insurance, nous cherchons ensemble la formule qui convient à votre situation.",
+      "sections": {
+        "disputes": {
+          "title": "Pour quels litiges ?",
+          "lead": "Selon votre police, la protection juridique peut intervenir dans de nombreuses situations de la vie quotidienne.",
+          "items": {
+            "work": {
+              "title": "Travail",
+              "body": "Un conflit avec votre employeur au sujet de votre contrat, de votre salaire ou de votre licenciement."
+            },
+            "housing": {
+              "title": "Logement",
+              "body": "Une discussion avec le propriétaire, les voisins ou un entrepreneur."
+            },
+            "traffic": {
+              "title": "Circulation",
+              "body": "Après un accident, ou lorsque vous êtes poursuivi pour une infraction routière."
+            },
+            "purchases": {
+              "title": "Achats",
+              "body": "Une boutique en ligne ou un vendeur qui ne livre pas ce qui était promis."
+            },
+            "tax": {
+              "title": "Fiscalité",
+              "body": "Un contrôle ou un différend avec l'administration fiscale."
+            }
+          }
+        },
+        "reimbursed": {
+          "title": "Qu'est-ce qui est remboursé ?",
+          "lead": "D'une première tentative de médiation à une affaire devant le tribunal : l'assurance prend en charge les frais nécessaires pour défendre vos droits.\n\nLe dommage lui-même et les éventuelles amendes ne sont pas couverts. Un montant minimum du litige s'applique souvent aussi.",
+          "items": {
+            "lawyer": {
+              "title": "Votre avocat",
+              "body": "Les honoraires de l'avocat qui défend vos intérêts. Dans de nombreuses polices, vous le choisissez vous-même."
+            },
+            "experts": {
+              "title": "Experts et conseillers",
+              "body": "Un expert, un comptable ou un conseiller fiscal qui étaye votre dossier."
+            },
+            "procedure": {
+              "title": "Frais de procédure",
+              "body": "Frais de justice, frais d'huissier et autres dépenses liées à la procédure."
+            }
+          }
+        },
+        "linked": {
+          "title": "Liée ou séparée ?",
+          "lead": "La protection juridique existe sous deux formes. Celle qui vous convient le mieux dépend de ce que vous voulez assurer.",
+          "items": {
+            "addOn": {
+              "title": "En complément d'une autre police",
+              "body": "Vous ajoutez la protection juridique à votre assurance auto, incendie ou familiale. Simple et avantageux, mais la couverture ne vaut que pour les litiges liés à cette police, comme une discussion après un accident de la route."
+            },
+            "standalone": {
+              "title": "En assurance séparée",
+              "body": "Vous ajoutez la protection juridique à votre assurance auto, incendie ou familiale. Simple et avantageux, mais la couverture ne vaut que pour les litiges liés à cette police, comme une discussion après un accident de la route."
+            }
+          }
+        }
+      },
+      "cta": "Vous cherchez une assurance protection juridique sur mesure ?"
+    },
+    "hospitalisation": {
+      "heading": "Soigné en toute sérénité",
+      "body": "Une hospitalisation survient généralement de façon inattendue. En plus des soins, la facture peut vite grimper, surtout en chambre individuelle ou avec des suppléments d'honoraires. Une assurance hospitalisation prend ces frais en charge, pour que vous puissiez vous concentrer sur votre rétablissement.",
+      "body2": "Chez D'hondt Insurance, nous examinons ensemble la formule qui vous convient, à vous et à votre famille, que vous souhaitiez être assuré individuellement ou que vous ayez déjà une assurance groupe via votre employeur.",
+      "sections": {
+        "reimbursed": {
+          "title": "Qu'est-ce qui est remboursé ?",
+          "lead": "Selon la formule choisie, votre assurance hospitalisation peut notamment rembourser ces frais.",
+          "items": {
+            "stay": {
+              "title": "Séjour à l'hôpital",
+              "body": "Les frais de votre chambre et de votre séjour pendant une hospitalisation."
+            },
+            "dayCare": {
+              "title": "Hospitalisation de jour",
+              "body": "Également une intervention sans nuitée à l'hôpital."
+            },
+            "fees": {
+              "title": "Suppléments d'honoraires",
+              "body": "Les suppléments que les médecins et spécialistes peuvent facturer."
+            },
+            "seriousIllness": {
+              "title": "Maladies graves",
+              "body": "Les traitements en cas de maladie grave, même sans hospitalisation."
+            },
+            "beforeAfter": {
+              "title": "Avant et après l'hospitalisation",
+              "body": "Examens, consultations et traitements autour de votre hospitalisation."
+            },
+            "medication": {
+              "title": "Médicaments et matériel",
+              "body": "Médicaments, prothèses et matériel médical pendant votre hospitalisation."
+            }
+          }
+        },
+        "formula": {
+          "title": "Une formule qui vous convient",
+          "lead": "Le choix de votre chambre détermine en partie le montant de la facture. En chambre individuelle, les médecins peuvent facturer des suppléments d'honoraires. Votre police détermine quelle chambre et quels frais sont couverts.",
+          "items": {
+            "individual": {
+              "title": "Police individuelle",
+              "body": "Pour vous et votre famille, indépendamment de votre employeur."
+            },
+            "employer": {
+              "title": "Via votre employeur",
+              "body": "Une assurance groupe, éventuellement complétée pour votre partenaire et vos enfants."
+            },
+            "afterCareer": {
+              "title": "Après votre carrière",
+              "body": "Grâce à une poursuite individuelle, vous restez assuré même après votre pension."
+            }
+          }
+        }
+      },
+      "cta": "Vous cherchez une assurance hospitalisation sur mesure ?"
+    },
+    "pensionDeath": {
+      "heading": "Construire demain dès aujourd'hui",
+      "body": "Pour la plupart des gens, la pension légale ne suffit pas pour maintenir le même niveau de vie après leur carrière. Ceux qui se constituent un complément à temps disposent plus tard d'une plus grande marge financière.",
+      "body2": "Tout aussi important : ce qui se passe lorsque vous n'êtes plus là. Avec la bonne couverture décès, vous ne laissez pas votre partenaire et vos enfants face à des soucis financiers. Chez D'hondt Insurance, nous examinons les deux avec vous.",
+      "sections": {
+        "pillars": {
+          "title": "Votre pension repose sur quatre piliers",
+          "lead": "Outre la pension légale, il existe trois façons de vous constituer un complément. Pour le deuxième et le troisième pilier, nous vous aidons.",
+          "items": {
+            "statutory": {
+              "title": "Pension légale",
+              "body": "La pension de l'État. Son montant dépend de votre carrière, de vos revenus et de votre statut de salarié, de fonctionnaire ou d'indépendant."
+            },
+            "workplace": {
+              "title": "Pension complémentaire via votre travail",
+              "body": "Pour les salariés, souvent une assurance groupe via l'employeur. Les indépendants peuvent se constituer une PLCI, les dirigeants d'entreprise un engagement individuel de pension (EIP)."
+            },
+            "savings": {
+              "title": "Épargne-pension et épargne à long terme",
+              "body": "Pour tous, quel que soit votre statut. Vous vous constituez vous-même une épargne et bénéficiez, sous conditions, d'un avantage fiscal."
+            },
+            "free": {
+              "title": "Épargne et placements libres",
+              "body": "Tout ce que vous épargnez ou placez en plus, sans avantage fiscal spécifique."
+            }
+          }
+        },
+        "death": {
+          "title": "Prenez soin de ceux que vous laissez",
+          "lead": "Un décès est déjà assez lourd sur le plan émotionnel. Une assurance décès veille à ce que votre famille ne connaisse pas de difficultés financières, par exemple pour rembourser l'habitation ou poursuivre les études des enfants.",
+          "items": {
+            "term": {
+              "title": "Assurance décès temporaire",
+              "body": "Vous choisissez vous-même la durée. Si vous décédez pendant cette période, vos bénéficiaires reçoivent le montant convenu."
+            },
+            "mortgage": {
+              "title": "Assurance solde restant dû",
+              "body": "Rembourse totalement ou partiellement votre crédit hypothécaire en cas de décès. Si vous empruntez à deux, vous choisissez quelle part est assurée par partenaire."
+            },
+            "funeral": {
+              "title": "Assurance obsèques",
+              "body": "Couvre les frais des funérailles, pour que vos proches ne doivent pas les supporter eux-mêmes."
+            }
+          }
+        }
+      },
+      "extras": "Vous pouvez <b>combiner</b> l'épargne-pension et l'épargne à long terme. Pour les deux, un <b>avantage fiscal</b> s'applique sous conditions.",
+      "special": {
+        "lead": "Chaque statut a ses propres possibilités pour compléter votre pension et protéger votre famille. Nous les passons volontiers en revue pour vous.",
+        "question": "Vous êtes <mark>salarié</mark>, <mark>indépendant</mark> ou <mark>dirigeant d'entreprise</mark>, ou vous prévoyez bientôt d'acheter <mark>une habitation</mark> ?"
+      },
+      "cta": "Envie de savoir comment assurer votre avenir ?"
+    }
+  },
+  "InsuranceDetail": {
+    "heading": "Assurances sur mesure",
+    "contact": "Contactez-nous",
+    "liability": {
+      "intro": "Un moment d'inattention, une machine qui lâche ou une livraison qui ne se passe pas comme prévu : dans toute entreprise, quelque chose peut mal tourner. Si un client, un fournisseur ou un passant subit un dommage, votre entreprise en est tenue responsable.",
+      "tabsHeading": "Nos assurances responsabilité",
+      "heroHeading": "Être fort face à une réclamation",
+      "intro2": "Une assurance responsabilité prend ces réclamations en charge, pendant vos activités et après la livraison de votre produit ou service. Nous analysons vos risques en profondeur, choisissons l'assureur qui vous convient le mieux et adaptons votre police lorsque votre entreprise évolue.",
+      "practice": "Un technicien laisse un robinet ouvert chez un client. L'eau endommage deux étages. La RC exploitation indemnise la réparation du bâtiment et le contenu du client."
+    },
+    "goods": {
+      "intro": "Un incendie dans l'entrepôt, une machine qui tombe en panne ou une tempête qui endommage le toit : un seul incident peut paralyser votre entreprise pendant des semaines. Il ne s'agit alors pas seulement du dommage lui-même, mais aussi du chiffre d'affaires que vous perdez.",
+      "blocks": {
+        "art": {
+          "title": "Assurance objets d'art",
+          "body": "Un tableau saisissant, une magnifique sculpture ou toute une collection… vous souhaitez que vos objets d'art précieux et exclusifs soient bien assurés. Des collections privées aux pièces de musée, nous prévoyons toujours une assurance objets d'art sur mesure.",
+          "toggles": {
+            "secureArt": {
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "Le vol, l'incendie, les dégâts des eaux, les dommages et la perte de vos œuvres, qu'elles soient accrochées dans votre entreprise, entreposées, transportées ou prêtées pour une exposition."
+            },
+            "whatCovered": {
+              "label": "Bon à savoir",
+              "body": "Avec une valeur convenue à l'avance, il n'y a pas de discussion sur la valeur de l'œuvre en cas de sinistre. Une estimation récente est donc importante."
+            }
+          }
+        }
+      },
+      "tabsHeading": "Protection de votre matériel",
+      "heroHeading": "Votre entreprise, bien protégée",
+      "intro2": "Avec une protection ciblée de votre patrimoine, vous couvrez les risques pour vos bâtiments, aménagements, stocks et machines, et vous assurez la continuité de votre entreprise. Nous analysons vos risques et composons un ensemble d'assurances adapté à votre entreprise.",
+      "practice": "Après un incendie dans un atelier, le bâtiment est réparé en trois mois, mais entre-temps la production était à l'arrêt. L'assurance pertes d'exploitation indemnise le bénéfice perdu et les salaires pendant cette période."
+    },
+    "construction": {
+      "intro": "Les projets de construction sont de plus en plus complexes et les conséquences financières d'un dommage peuvent être considérables. Des dommages imprévus pendant les travaux aux responsabilités après coup : une bonne protection est essentielle pour sécuriser votre investissement et l'avancement de votre projet.",
+      "tabsHeading": "Nos assurances construction",
+      "heroHeading": "Votre chantier assuré, de la première pierre jusqu'à bien après la réception",
+      "practice": "Pendant des travaux de terrassement, la façade des voisins s'affaisse de quelques centimètres. La TRC avec troubles de voisinage indemnise la réparation, sans discussion sur qui est en faute."
+    },
+    "vehicles": {
+      "intro": "Un véhicule de société est un outil de travail. S'il est immobilisé ou cause des dommages, cela coûte du temps et de l'argent. Nous assurons un véhicule ou toute une flotte, de la voiture au camion et à l'autocar, et suivons avec vous votre sinistralité.",
+      "blocks": {
+        "carLiability": {
+          "title": "RC véhicule",
+          "body": "L'assurance RC auto est obligatoire pour tout véhicule sur la voie publique. Elle indemnise les dommages que vous causez à des tiers avec votre véhicule, y compris à vos passagers.",
+          "toggles": {
+            "completeCover": {
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "Les dommages corporels et matériels que vous causez à des tiers avec votre véhicule, en Belgique et à l'étranger."
+            },
+            "whatCovered": {
+              "label": "Bon à savoir",
+              "body": "Les dommages à votre propre véhicule et les blessures du conducteur en tort ne sont pas couverts. Pour cela, il existe l'omnium et l'assurance conducteur."
+            },
+            "extensions": {
+              "label": "Extensions possibles",
+              "body": "En option, vous étendez la couverture avec la protection juridique, une assurance conducteur, le bris de vitrage ou l'assistance dépannage."
+            }
+          }
+        },
+        "carOmnium": {
+          "title": "Omnium véhicule",
+          "body": "Pour les véhicules neufs et récents et les voitures en leasing, une omnium est indiquée. Vous choisissez entre une mini-omnium et une omnium complète, adaptée à la valeur et à l'âge de votre véhicule.",
+          "toggles": {
+            "tailoredOmnium": {
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "Mini-omnium : incendie, vol, bris de vitrage, forces de la nature et collision avec des animaux. Omnium complète : en plus, les dommages à votre propre véhicule, même si vous êtes en tort, et le vandalisme."
+            },
+            "whatCovered": {
+              "label": "Bon à savoir",
+              "body": "Soyez attentif au mode d'indemnisation (amortissement par mois) et à la franchise. Nous vous expliquons quand une omnium est encore rentable et l'adaptons lorsque votre véhicule vieillit."
+            }
+          }
+        },
+        "truckLiability": {
+          "title": "RC camion/tracteur",
+          "body": "L'assurance RC pour camions et tracteurs est obligatoire. Elle indemnise les dommages que votre chauffeur cause à des tiers avec le véhicule, en Belgique et à l'international.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "Les dommages corporels et matériels causés à des tiers, y compris lorsqu'ils sont causés par la semi-remorque ou la remorque attelée."
+            },
+            "whatCovered": {
+              "label": "Bon à savoir",
+              "body": "Votre prime dépend fortement de votre sinistralité. Nous la suivons avec vous et y associons de la prévention, comme des formations pour chauffeurs via notre partenaire Toecan."
+            }
+          }
+        },
+        "truckOmnium": {
+          "title": "Omnium camion/tracteur",
+          "body": "Pour les véhicules utilitaires, une omnium (casco) est très utile. Outre les dommages propres, elle couvre aussi des risques spécifiques au transport professionnel, comme les dommages dus au déplacement ou à la chute du chargement.",
+          "toggles": {
+            "transportSector": {
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "Les dommages à votre propre camion, tracteur ou semi-remorque à la suite d'un accident, d'un incendie, d'un vol, des forces de la nature ou du chargement lui-même."
+            },
+            "whatCovered": {
+              "label": "Bon à savoir",
+              "body": "Il est préférable d'assurer séparément les grues de chargement, bennes et autres superstructures via le bris de machines. Leur fonctionnement est ainsi également couvert."
+            }
+          }
+        },
+        "busLiability": {
+          "title": "RC bus",
+          "body": "Pour chaque bus et autocar, une assurance RC est obligatoire, avec en plus la responsabilité objective pour le transport rémunéré de personnes. Vos passagers et les autres usagers de la route sont ainsi protégés. Tous les assureurs ne veulent pas couvrir ce risque ; nous cherchons pour vous le bon partenaire.",
+          "toggles": {
+            "legallyRequired": {
+              "label": "Obligatoire ?",
+              "body": "Oui. Chaque bus doit avoir une assurance RC, et pour le transport rémunéré de personnes, la responsabilité objective envers les passagers s'y ajoute."
+            },
+            "whatCovered": {
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "Les dommages corporels et matériels causés par le bus aux passagers et aux tiers à l'extérieur du bus."
+            }
+          }
+        },
+        "busOmnium": {
+          "title": "Omnium bus",
+          "body": "Un nouveau bus représente un investissement important, ce qui rend une assurance omnium vivement recommandée. Un autocar est de préférence le plus souvent possible sur la route, et ces nombreux kilomètres comportent des risques. Le bris de vitrage est ainsi fréquent en raison des grandes vitres. C'est l'un des nombreux frais pour lesquels l'omnium bus intervient.",
+          "toggles": {
+            "coachOmnium": {
+              "label": "Assurer vos autocars en omnium",
+              "body": "Une omnium sur mesure pour autocars et bus, adaptée à la valeur du véhicule et au nombre de kilomètres parcourus."
+            },
+            "whatCovered": {
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "Les dommages à votre propre bus à la suite notamment d'un accident, d'un bris de vitrage, d'un incendie, d'un vol et des forces de la nature."
+            }
+          }
+        },
+        "transportMachineBreakdown": {
+          "title": "Bris de machines transport",
+          "body": "Une bonne assurance est cruciale lors du transport de matériel de travail. Lorsque des monte-meubles, grues… coûteux sont endommagés pendant le transport, l'assurance bris de machines intervient. Cette police vaut pour toutes les machines pouvant être attelées à un camion ou à un tracteur.",
+          "toggles": {
+            "machinesInTransit": {
+              "label": "Transporter vos machines en toute sérénité",
+              "body": "Vos machines attelées restent assurées pendant le chargement, le transport et le déchargement."
+            },
+            "whatCovered": {
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "La réparation ou le remplacement de machines endommagées pendant le transport, comme les monte-meubles et les grues."
+            }
+          }
+        }
+      },
+      "tabsHeading": "Nos assurances véhicules",
+      "heroHeading": "Un véhicule ou cent : votre flotte roule, nous nous occupons du reste",
+      "practice": "Une entreprise voit sa sinistralité augmenter chaque année. Nous analysons les accidents par chauffeur, y associons une formation de prévention et négocions une meilleure prime à l'échéance."
+    },
+    "transport": {
+      "intro": "En tant que transporteur, vous êtes responsable des marchandises que vous transportez, des remorques que vous louez et des services que vous proposez. Nous assurons le transport depuis 1993 et connaissons les pièges dans les conditions.",
+      "tabsHeading": "Nos assurances transport",
+      "heroHeading": "Vous roulez, nous nous occupons du chargement, du matériel et de la responsabilité",
+      "blocks": {
+        "cargoInsurance": {
+          "title": "Assurance marchandises",
+          "body": "Les marchandises elles-mêmes assurées contre tous les risques pendant le transport, quel que soit le responsable. Pour les chargeurs, commerçants et transporteurs qui veulent offrir une sécurité supplémentaire à leur client.",
+          "toggles": {
+            "whatCovered": {
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "Les dommages aux marchandises et leur perte pendant le transport, indemnisés à leur valeur réelle."
+            },
+            "goodToKnow": {
+              "label": "Bon à savoir",
+              "body": "Indemnise la valeur réelle, et non le maximum légal par kilo comme pour la CMR."
+            }
+          }
+        },
+        "transportPackages": {
+          "title": "TIP et Go & Deliver",
+          "body": "Nos propres packs regroupant flotte, CMR, protection juridique et plus encore en une seule solution : TIP pour les transporteurs, Go & Deliver pour les coursiers."
+        }
+      },
+      "practice": "Un chargement d'électronique est volé sur un parking en France. La police CMR du transporteur paie jusqu'au maximum légal par kilo. L'assurance marchandises de son client couvre la différence."
+    },
+    "marine": {
+      "intro": "Les activités maritimes comportent des risques très variés, des dommages aux bateaux à la perte ou à l'endommagement de marchandises. Avec les bonnes assurances, vous protégez votre bateau, votre cargaison et vos autres intérêts maritimes, en mer comme sur les voies navigables intérieures.",
+      "blocks": {
+        "pleasureBoats": {
+          "title": "Bateaux de plaisance",
+          "body": "Si vous êtes passionné par votre bateau de plaisance, vous voulez en profiter sans soucis. Si des problèmes devaient survenir, une bonne assurance sur mesure est non seulement rassurante mais aussi nécessaire. Chez D'hondt Insurance Marine, nous proposons volontiers une telle assurance pour bateaux de plaisance, comme les voiliers, les jet-skis, les assurances charter, etc.",
+          "toggles": {
+            "possibleCover": {
+              "label": "Couvertures possibles",
+              "body": "De la casco et la responsabilité au vol, à l'équipement à bord et à l'assistance sur l'eau."
+            },
+            "whatCovered": {
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "Les dommages à votre bateau et ceux que vous causez à des tiers avec celui-ci, sur l'eau, au port et pendant l'hivernage."
+            }
+          }
+        }
+      },
+      "tabsHeading": "Nos assurances maritimes",
+      "heroHeading": "Sur l'eau, d'autres règles s'appliquent. Nous les connaissons.",
+      "practice": "Un importateur fait expédier des machines depuis l'Asie. À l'arrivée, un conteneur a subi des dégâts des eaux. La police cargo indemnise la valeur des marchandises, même si la compagnie maritime n'est guère responsable."
+    },
+    "workAccidents": {
+      "intro": "Un accident du travail peut avoir un impact important sur vos collaborateurs et votre entreprise. Une bonne assurance offre une protection financière lorsqu'un travailleur a un accident pendant le travail ou sur le chemin du travail, et vous aide à respecter vos obligations légales.",
+      "tabsHeading": "Protection contre les accidents du travail",
+      "heroHeading": "Vos collaborateurs travaillent en sécurité, et vous êtes en règle avec la loi",
+      "practice": "Un magasinier tombe d'une échelle et reste trois mois à la maison. L'assureur paie les frais médicaux et le salaire. Nous suivons le dossier et examinons avec vous comment éviter une telle chute à l'avenir."
+    },
+    "digitalRisks": {
+      "intro": "Chez D'hondt Insurance, nous vous aidons à protéger votre entreprise contre les risques numériques. Nous adaptons la couverture à vos activités et prévoyons une protection appropriée en cas de cyberattaques, de fuites de données et d'autres incidents numériques.",
+      "tabsHeading": "Protection contre les risques numériques",
+      "heroHeading": "Piraté ? Dans les premières heures, une équipe est prête.",
+      "blocks": {
+        "fraud": {
+          "title": "Fraude",
+          "toggles": {
+            "whatCovered": {
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "Les pertes dues à la fraude au président, aux fausses factures ou aux numéros de compte modifiés."
+            },
+            "goodToKnow": {
+              "label": "Bon à savoir",
+              "body": "Souvent une extension de la police cyber que vous devez demander séparément."
+            }
+          }
+        }
+      },
+      "practice": "Un cabinet comptable est victime d'un ransomware. En quelques heures, l'assureur fait intervenir des spécialistes, les systèmes sont restaurés à partir de la sauvegarde et la perte de chiffre d'affaires de cinq jours est indemnisée."
+    },
+    "events": {
+      "intro": "Chez D'hondt Insurance, nous prévoyons une protection adaptée de votre événement, de la préparation à la clôture. Nous tenons compte des risques liés à votre événement, pour que vous puissiez organiser l'esprit tranquille.",
+      "tabsHeading": "Nos assurances événements",
+      "heroHeading": "Votre événement assuré, même quand les choses tournent mal",
+      "practice": "Un concert en plein air doit être annulé à cause d'une alerte tempête. L'assurance annulation indemnise la location de la scène et du matériel ainsi que les cachets déjà payés."
+    },
+    "bicycle": {
+      "intro": "Un vélo est souvent un investissement précieux qui mérite la bonne protection. Chez D'hondt Insurance, nous prévoyons une assurance adaptée à votre vélo et à votre usage, avec une protection notamment contre le vol et les dommages. Vous prenez ainsi la route sans soucis, avec une sécurité supplémentaire.",
+      "blocks": {
+        "bicycle": {
+          "title": "Assurance vélo",
+          "body": "De plus en plus d'employeurs proposent un vélo (électrique). Un vol ou une chute coûte vite quelques milliers d'euros. Avec une seule police, vous assurez un vélo de course, un vélo cargo ou un vélo électrique, ou toute votre flotte de vélos, contre le vol et les dommages, avec une assistance dépannage en route.",
+          "toggles": {
+            "carefreeCycling": {
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "Le vol du vélo et de la batterie, les dommages matériels dus à un accident, une chute ou du vandalisme, et l'assistance dépannage en route, même en cas de crevaison ou de batterie vide."
+            },
+            "whatCovered": {
+              "label": "Bon à savoir",
+              "body": "Les assureurs demandent généralement un cadenas agréé. Pour une flotte de vélos, vous nous communiquez simplement les entrées et sorties de personnel. Un speed pedelec doit en outre avoir une assurance RC."
+            }
+          }
+        }
+      },
+      "tabsHeading": "Notre assurance vélo",
+      "heroHeading": "Des vélos de société sans souci de vol ou de dommages",
+      "practice": "Un travailleur attache son speed pedelec à la gare. Le soir, il a disparu. La police indemnise un nouveau vélo selon le tableau d'amortissement."
+    },
+    "sport": {
+      "intro": "Une blessure ou un accident peut affecter non seulement vos activités sportives, mais aussi vos revenus et vos projets d'avenir. Nous prévoyons une assurance accidents individuelle qui vous protège contre les conséquences financières d'une interruption inattendue de votre carrière sportive.",
+      "blocks": {
+        "personalAccident": {
+          "title": "Assurance accidents individuelle pour sportifs",
+          "body": "Une assurance accidents individuelle offre une sécurité de revenu aux footballeurs et sportifs professionnels. Si vous ne pouvez pas pratiquer votre sport professionnel pendant un certain temps à cause d'une blessure ou d'une maladie, cette assurance couvre la perte de revenus. Elle intervient aussi lorsque votre carrière prend fin prématurément.",
+          "toggles": {
+            "incomeGuarantee": {
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "L'incapacité de travail temporaire et permanente due à un accident sportif ou à une maladie, avec une indemnité pour votre perte de revenus, et un capital si votre carrière prend fin prématurément."
+            },
+            "whatCovered": {
+              "label": "Bon à savoir",
+              "body": "Vérifiez quels sports, compétitions et pays sont couverts, et si l'entraînement et la maladie sont également assurés."
+            }
+          }
+        }
+      },
+      "tabsHeading": "Nos assurances sport",
+      "heroHeading": "Une blessure ne doit pas arrêter vos revenus"
+    },
+    "breadcrumbRoot": "Assurances",
+    "questions": "Encore des questions ? <link>Contactez-nous</link> pour plus d'infos.",
+    "businessLegalAid": {
+      "heroHeading": "Un litige ? Vous n'êtes pas seul.",
+      "intro": "Frais d'avocat, de justice et d'expertise en cas de litiges avec des clients, des fournisseurs, des bailleurs ou les pouvoirs publics.",
+      "tabsHeading": "Protection juridique pour votre entreprise",
+      "blocks": {
+        "legalAssistance": {
+          "title": "Protection juridique entreprise",
+          "toggles": {
+            "whatCovered": {
+              "label": "Qu'est-ce qui est couvert ?",
+              "body": "Frais d'avocat, de justice et d'expertise en cas de litiges avec des clients, des fournisseurs, des bailleurs ou les pouvoirs publics."
+            },
+            "goodToKnow": {
+              "label": "Bon à savoir",
+              "body": "Un délai d'attente s'applique généralement aux litiges contractuels, ainsi qu'un montant minimum du litige."
+            }
+          }
+        }
+      }
+    },
+    "practiceHeading": "Dans la pratique"
+  },
+  "SectorProfile": {
+    "challengesHeading": "Les défis de votre secteur",
+    "insurancesHeading": "Les assurances qui vous conviennent",
+    "moreAbout": "En savoir plus sur {title}",
+    "contactCta": "Contactez-nous",
+    "contact": {
+      "heading": "Votre interlocuteur fixe",
+      "pending": "Pour chaque secteur, vous avez chez nous un interlocuteur fixe qui connaît votre dossier. Appelez-nous ou envoyez-nous un message, et nous vous mettons immédiatement en contact avec la bonne personne.",
+      "call": "Appeler le {phone}",
+      "write": "Envoyer un message"
+    },
+    "transportLogistics": {
+      "intro": {
+        "heading": "Assurances pour les entreprises de transport et de logistique",
+        "body": "Le transport est notre spécialité depuis 1993. Nous connaissons les risques de la route, de l'entrepôt et du chargement, et nous parlons la langue des planificateurs, des chauffeurs et des chargeurs.",
+        "body2": "Vous avez un seul interlocuteur pour votre flotte, votre responsabilité CMR et vos bâtiments, et quelqu'un qui intervient immédiatement en cas de sinistre."
+      },
+      "challenges": {
+        "cargoClaims": {
+          "title": "Réclamations sur la marchandise",
+          "body": "Le vol, les dommages ou le retard des marchandises entraînent vite une réclamation de votre client, même à l'étranger."
+        },
+        "fleetCosts": {
+          "title": "Une flotte qui coûte",
+          "body": "Les dommages aux camions et remorques et une sinistralité en hausse pèsent sur votre marge."
+        },
+        "standstill": {
+          "title": "L'arrêt",
+          "body": "Un accident ou un incendie dans l'entrepôt bloque votre planning, tandis que les frais fixes continuent de courir."
+        }
+      }
+    },
+    "construction": {
+      "intro": {
+        "heading": "Assurances pour les entreprises de construction et les entrepreneurs",
+        "body": "Sur un chantier, beaucoup de choses peuvent mal tourner : des dommages à l'ouvrage lui-même, aux voisins ou à votre matériel. Et même après la réception, vous restez responsable pendant des années.",
+        "body2": "Nous composons un ensemble qui couvre vos chantiers, vos équipes et vos machines, de la première pierre jusqu'à dix ans après la réception."
+      },
+      "challenges": {
+        "siteDamage": {
+          "title": "Dommages sur le chantier",
+          "body": "Un affaissement, un incendie ou une tempête touche l'ouvrage en cours et les bâtiments des voisins."
+        },
+        "tenYear": {
+          "title": "Responsabilité décennale",
+          "body": "Après la réception, vous restez responsable pendant dix ans des vices graves affectant la stabilité."
+        },
+        "crews": {
+          "title": "La sécurité de vos équipes",
+          "body": "Le travail en hauteur et avec des engins lourds fait des accidents du travail un risque réel."
+        }
+      }
+    },
+    "productionFood": {
+      "intro": {
+        "heading": "Assurances pour les entreprises de production et alimentaires",
+        "body": "Une entreprise de production tourne grâce à ses machines, ses stocks et un planning serré. Si un maillon lâche, vous le sentez immédiatement dans votre chiffre d'affaires.",
+        "body2": "Nous protégeons vos bâtiments et machines, votre responsabilité après livraison et votre chiffre d'affaires lorsque la production s'arrête, y compris en cas de rappel de produits."
+      },
+      "challenges": {
+        "breakdown": {
+          "title": "Bris de machines et arrêt",
+          "body": "Une ligne de production en panne coûte de l'argent chaque jour, même lorsque le dommage lui-même est réparé."
+        },
+        "productLiability": {
+          "title": "Responsabilité après livraison",
+          "body": "Un défaut dans un produit peut causer des dommages chez votre client ou entraîner un rappel de produits."
+        },
+        "fire": {
+          "title": "Incendie et stocks",
+          "body": "Un incendie ne touche pas seulement votre bâtiment, mais aussi vos matières premières et vos produits finis."
+        }
+      }
+    },
+    "tradeRetailHospitality": {
+      "intro": {
+        "heading": "Assurances pour le commerce, les magasins et l'horeca",
+        "body": "Recevoir des clients implique une responsabilité particulière. Un visiteur qui chute, un incendie en cuisine ou un cambriolage dans le magasin peut fermer votre établissement pendant des jours.",
+        "body2": "Nous prévoyons les couvertures légalement obligatoires, protégeons votre aménagement et vos stocks, et compensons votre perte de chiffre d'affaires si vous devez fermer temporairement."
+      },
+      "challenges": {
+        "visitors": {
+          "title": "Visiteurs et clients",
+          "body": "Quiconque exploite un lieu accessible au public est responsable des dommages aux visiteurs, y compris en cas d'incendie ou d'explosion."
+        },
+        "theft": {
+          "title": "Vol et cambriolage",
+          "body": "Les stocks, la caisse et l'aménagement sont une cible prisée."
+        },
+        "closure": {
+          "title": "Fermeture temporaire",
+          "body": "Après un incendie ou des dégâts des eaux, le loyer et les salaires continuent de courir, alors que les revenus disparaissent."
+        }
+      }
+    },
+    "professionsIt": {
+      "intro": {
+        "heading": "Assurances pour les professions libérales et les entreprises IT",
+        "body": "Votre capital, c'est votre savoir. Une erreur dans un conseil, un plan ou un morceau de code peut coûter cher à votre client, et la facture revient chez vous.",
+        "body2": "Nous couvrons votre responsabilité professionnelle, vos données et systèmes et votre matériel, pour que vous puissiez vous consacrer à vos clients."
+      },
+      "challenges": {
+        "professionalError": {
+          "title": "Une faute professionnelle",
+          "body": "Une erreur dans un conseil ou une mission entraîne un dommage financier chez votre client."
+        },
+        "cyber": {
+          "title": "Les cyberattaques",
+          "body": "Un ransomware ou une fuite de données bloque votre travail et touche aussi les données de vos clients."
+        },
+        "contracts": {
+          "title": "Des contrats plus stricts",
+          "body": "Les donneurs d'ordre demandent de plus en plus souvent une attestation d'assurance et des montants assurés plus élevés."
+        }
+      }
+    },
+    "passengerTransport": {
+      "intro": {
+        "heading": "Assurances pour le transport de personnes et les entreprises d'autocars",
+        "body": "Transporter des personnes implique une grande responsabilité. La loi impose des assurances strictes, et un seul accident peut faire d'emblée de nombreuses victimes.",
+        "body2": "Nous assurons vos bus et autocars, vos passagers et vos chauffeurs, et nous vous aidons à maîtriser votre sinistralité."
+      },
+      "challenges": {
+        "passengers": {
+          "title": "Responsable des passagers",
+          "body": "En cas d'accident, vous êtes responsable des dommages subis par tous vos occupants."
+        },
+        "vehicleDamage": {
+          "title": "Dommages à vos véhicules",
+          "body": "Un autocar endommagé est immobilisé et vous coûte des trajets et des clients."
+        },
+        "claimHistory": {
+          "title": "Une sinistralité en hausse",
+          "body": "Les petits accidents s'additionnent et font grimper votre prime à l'échéance."
+        }
+      }
+    },
+    "maritime": {
+      "intro": {
+        "heading": "Assurances pour le secteur maritime",
+        "body": "Sur l'eau, d'autres règles s'appliquent. La navigation intérieure, le cargo, les activités portuaires et la plaisance demandent chacun des couvertures spécialisées.",
+        "body2": "Nous connaissons les polices maritimes et les assureurs qui les proposent, et adaptons la couverture à votre bateau, votre cargaison ou votre activité."
+      },
+      "challenges": {
+        "hull": {
+          "title": "Dommages au navire",
+          "body": "Un abordage, un échouement ou une avarie touche votre navire et vos revenus."
+        },
+        "cargo": {
+          "title": "La cargaison en route",
+          "body": "En cas de dommage à la cargaison, la compagnie maritime n'est souvent guère responsable."
+        },
+        "portLiability": {
+          "title": "La responsabilité au port",
+          "body": "Les réparateurs, les fournisseurs et les terminaux portent chacun leurs propres risques."
+        }
+      }
+    },
+    "sportEvents": {
+      "intro": {
+        "heading": "Assurances pour le sport et les événements",
+        "body": "Un événement ou un club sportif rassemble beaucoup de monde, et donc beaucoup de risques. Le mauvais temps, un accident ou une annulation peut faire exploser votre budget d'un coup.",
+        "body2": "Nous assurons votre événement, votre matériel et votre responsabilité d'organisateur, et protégeons le revenu des sportifs."
+      },
+      "challenges": {
+        "cancellation": {
+          "title": "L'annulation",
+          "body": "Une alerte tempête ou un artiste qui se désiste vous oblige à annuler."
+        },
+        "visitorAccidents": {
+          "title": "Les accidents de visiteurs",
+          "body": "En tant qu'organisateur, vous êtes responsable de la sécurité du public et des bénévoles."
+        },
+        "athleteIncome": {
+          "title": "Le revenu des sportifs",
+          "body": "Une blessure peut mettre à l'arrêt une carrière sportive et le revenu qui en dépend."
+        }
+      }
+    },
+    "executivesHoldings": {
+      "intro": {
+        "heading": "Assurances pour les dirigeants d'entreprise et les holdings",
+        "body": "En tant qu'administrateur ou gérant, vous êtes personnellement responsable des décisions prises dans votre entreprise. Une réclamation peut toucher votre patrimoine privé.",
+        "body2": "Nous vous protégeons en tant que dirigeant d'entreprise, ainsi que les sociétés de votre groupe et les bâtiments et véhicules détenus par votre holding."
+      },
+      "challenges": {
+        "directorsLiability": {
+          "title": "Responsabilité personnelle",
+          "body": "Les actionnaires, les créanciers ou un curateur peuvent vous mettre en cause pour une faute de gestion."
+        },
+        "disputes": {
+          "title": "Les litiges",
+          "body": "Un conflit avec un partenaire, un client ou les pouvoirs publics coûte du temps et des frais d'avocat."
+        },
+        "groupOverview": {
+          "title": "Une vue d'ensemble dans un groupe",
+          "body": "Plusieurs sociétés signifient souvent des polices dispersées et des couvertures en double."
+        }
+      }
     }
   }
 }
