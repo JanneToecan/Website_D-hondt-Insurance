@@ -102,8 +102,8 @@ function AdviceBand() {
 }
 
 /**
- * The "Onze verzekeringen" grid. Business: 11 categories in rows of four, the
- * last closed by the advice tile. Personal: 9 in rows of three, then the advice
+ * The "Onze verzekeringen" grid. Business: 12 categories in rows of four, the
+ * advice tile after the last (with 12 it starts a row of its own). Personal: 9 in rows of three, then the advice
  * as a full-width band.
  * `tinted` picks which rows get the sky band — "outer" (home) or "middle"
  * (verzekeringen overview). `withHeader` shows the eyebrow + "meer info" pill;

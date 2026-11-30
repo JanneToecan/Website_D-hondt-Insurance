@@ -5,10 +5,11 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { SIDE_PHOTO_ASPECT } from "@/components/ui/textWidths";
 import { BODY_TEXT } from "@/components/ui/typography";
 
-const STEPS = ["one", "two", "three"] as const;
+// Four steps since 2026-11-28: "Wij blijven uw aanspreekpunt" was added.
+const STEPS = ["one", "two", "three", "four"] as const;
 
 /**
- * "Onze werkwijze": intro + office photo (left) and 3 numbered steps (right).
+ * "Onze werkwijze": intro + office photo (left) and 4 numbered steps (right).
  *
  * The wireframe does *not* split the container in half. The pair is right-
  * aligned inside it at the widths drawn there — a 22.5rem prose/photo column
@@ -28,8 +29,11 @@ export function ApproachSteps() {
       <div className="flex flex-col gap-16 lg:flex-row lg:justify-end lg:gap-24 xl:gap-[10.5rem]">
         <div className="w-full lg:w-[22.5rem]">
           <SectionHeading
+            // The intro is optional: its text moved into step four (2026-11-28).
             description={
-              <p className={`mt-5 ${BODY_TEXT} text-brand-ink`}>{t("methodIntro")}</p>
+              t("methodIntro") ? (
+                <p className={`mt-5 ${BODY_TEXT} text-brand-ink`}>{t("methodIntro")}</p>
+              ) : undefined
             }
           >
             {t("methodEyebrow")}

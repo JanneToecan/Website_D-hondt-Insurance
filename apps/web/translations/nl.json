@@ -177,6 +177,10 @@
     "pensionDeath": {
       "label": "Pensioen & overlijden",
       "teaser": "Bouw aan uw pensioen en bescherm wie u achterlaat."
+    },
+    "businessLegalAid": {
+      "label": "Rechtsbijstand",
+      "teaser": "Een geschil? U staat er niet alleen voor."
     }
   },
   "PersonalInsurance": {
@@ -720,7 +724,8 @@
       "intro": "Eén moment van onoplettendheid, een machine die het begeeft of een levering die niet loopt zoals gepland: in elke onderneming kan iets mislopen. Lijdt een klant, leverancier of voorbijganger daardoor schade, dan wordt uw bedrijf daarvoor verantwoordelijk gehouden.",
       "tabsHeading": "Onze aansprakelijkheidsverzekeringen",
       "heroHeading": "Sterk staan bij een schadeclaim",
-      "intro2": "Een aansprakelijkheidsverzekering neemt die claims voor haar rekening, tijdens uw activiteiten én nadat uw product of dienst geleverd is. Wij brengen uw risico’s grondig in kaart, kiezen de verzekeraar die het best bij u past en passen uw polis aan wanneer uw bedrijf verandert."
+      "intro2": "Een aansprakelijkheidsverzekering neemt die claims voor haar rekening, tijdens uw activiteiten én nadat uw product of dienst geleverd is. Wij brengen uw risico’s grondig in kaart, kiezen de verzekeraar die het best bij u past en passen uw polis aan wanneer uw bedrijf verandert.",
+      "practice": "Een technicus laat bij een klant een kraan openstaan. Het water beschadigt twee verdiepingen. De BA uitbating vergoedt de herstelling van het gebouw en de inboedel van de klant."
     },
     "goods": {
       "intro": "Een brand in het magazijn, een machine die stilvalt of een storm die het dak beschadigt: één incident kan uw onderneming weken stilleggen. Dan gaat het niet alleen om de schade zelf, maar ook om de omzet die u misloopt.",
@@ -742,12 +747,14 @@
       },
       "tabsHeading": "Bescherming van uw materieel",
       "heroHeading": "Uw bedrijf, goed beschermd",
-      "intro2": "Met een gerichte bescherming van uw patrimonium dekt u risico’s voor uw gebouwen, inrichting, voorraad en machines af en verzekert u de continuïteit van uw onderneming. Wij brengen uw risico’s in kaart en stellen een verzekeringspakket samen dat bij uw bedrijf past."
+      "intro2": "Met een gerichte bescherming van uw patrimonium dekt u risico’s voor uw gebouwen, inrichting, voorraad en machines af en verzekert u de continuïteit van uw onderneming. Wij brengen uw risico’s in kaart en stellen een verzekeringspakket samen dat bij uw bedrijf past.",
+      "practice": "Na een brand in een atelier is het gebouw na drie maanden hersteld, maar intussen liep de productie stil. De verzekering bedrijfsschade vergoedt de verloren winst en de lonen tijdens die periode."
     },
     "construction": {
       "intro": "Bouwprojecten worden steeds complexer en de financiële gevolgen van schade kunnen aanzienlijk zijn. Van onvoorziene schade tijdens de werken tot aansprakelijkheden achteraf: een goede bescherming is essentieel om uw investering en de voortgang van uw project veilig te stellen.",
       "tabsHeading": "Onze bouwverzekeringen",
-      "heroHeading": "Uw werf verzekerd, van de eerste steen tot lang na de oplevering"
+      "heroHeading": "Uw werf verzekerd, van de eerste steen tot lang na de oplevering",
+      "practice": "Tijdens graafwerken verzakt de gevel van de buren een paar centimeter. De ABR met burenhinder vergoedt de herstelling, zonder discussie over wie in fout is."
     },
     "vehicles": {
       "intro": "Een bedrijfswagen is een werkinstrument. Staat hij stil of veroorzaakt hij schade, dan kost dat geld en tijd. We verzekeren één wagen of een volledige vloot, van personenwagen tot vrachtwagen en autocar, en volgen uw schadestatistiek mee op.",
@@ -856,12 +863,34 @@
         }
       },
       "tabsHeading": "Onze voertuigverzekeringen",
-      "heroHeading": "Eén wagen of honderd: uw vloot rijdt, wij regelen de rest"
+      "heroHeading": "Eén wagen of honderd: uw vloot rijdt, wij regelen de rest",
+      "practice": "Een bedrijf ziet zijn schadelast elk jaar stijgen. We bespreken de ongevallen per chauffeur, koppelen er een preventieopleiding aan en onderhandelen bij de vervaldag een betere premie."
     },
     "transport": {
       "intro": "Als vervoerder bent u aansprakelijk voor de goederen die u vervoert, voor de trailers die u huurt en voor de diensten die u aanbiedt. Wij verzekeren transport sinds 1993 en kennen de valkuilen in de voorwaarden.",
       "tabsHeading": "Onze transportverzekeringen",
-      "heroHeading": "U rijdt, wij zorgen voor lading, materiaal en aansprakelijkheid"
+      "heroHeading": "U rijdt, wij zorgen voor lading, materiaal en aansprakelijkheid",
+      "blocks": {
+        "cargoInsurance": {
+          "title": "Goederenverzekering",
+          "body": "De goederen zelf verzekerd tegen alle risico's tijdens transport, ongeacht wie aansprakelijk is. Voor verladers, handelaars en vervoerders die hun klant extra zekerheid willen bieden.",
+          "toggles": {
+            "whatCovered": {
+              "label": "Wat wordt gedekt?",
+              "body": "Schade aan en verlies van de goederen tijdens het transport, vergoed op hun werkelijke waarde."
+            },
+            "goodToKnow": {
+              "label": "Goed om te weten",
+              "body": "Vergoedt de werkelijke waarde, niet het wettelijke maximum per kilo zoals bij CMR."
+            }
+          }
+        },
+        "transportPackages": {
+          "title": "TIP en Go & Deliver",
+          "body": "Onze eigen pakketten met vloot, CMR, rechtsbijstand en meer in één oplossing: TIP voor transporteurs, Go & Deliver voor koeriers."
+        }
+      },
+      "practice": "Een lading elektronica wordt gestolen op een parking in Frankrijk. De CMR-polis van de vervoerder betaalt tot het wettelijke maximum per kilo. De goederenverzekering van zijn klant past het verschil bij."
     },
     "marine": {
       "intro": "Maritieme activiteiten brengen uiteenlopende risico’s met zich mee, van schade aan vaartuigen tot verlies of beschadiging van goederen. Met de juiste verzekeringen beschermt u uw vaartuig, lading en andere maritieme belangen, zowel op zee als op binnenwateren.",
@@ -882,22 +911,41 @@
         }
       },
       "tabsHeading": "Onze maritieme verzekeringen",
-      "heroHeading": "Op het water gelden andere regels. Wij kennen ze."
+      "heroHeading": "Op het water gelden andere regels. Wij kennen ze.",
+      "practice": "Een importeur laat machines verschepen vanuit Azië. Bij aankomst heeft een container waterschade. De cargopolis vergoedt de waarde van de goederen, ook al is de rederij nauwelijks aansprakelijk."
     },
     "workAccidents": {
       "intro": "Een arbeidsongeval kan een grote impact hebben op uw medewerkers en onderneming. Een goede verzekering biedt financiële bescherming wanneer een werknemer tijdens het werk of op weg van en naar het werk een ongeval krijgt, en helpt u te voldoen aan uw wettelijke verplichtingen.",
       "tabsHeading": "Bescherming bij arbeidsongevallen",
-      "heroHeading": "Uw mensen veilig aan het werk, en u in orde met de wet"
+      "heroHeading": "Uw mensen veilig aan het werk, en u in orde met de wet",
+      "practice": "Een magazijnier valt van een ladder en is drie maanden thuis. De verzekeraar betaalt de medische kosten en het loon. Wij volgen het dossier op en bekijken met u hoe zo'n val voortaan te vermijden is."
     },
     "digitalRisks": {
       "intro": "Bij D’hondt Insurance helpen we u om uw onderneming te beschermen tegen digitale risico’s. We stemmen de dekking af op uw activiteiten en zorgen voor een passende bescherming bij cyberaanvallen, datalekken en andere digitale incidenten.",
       "tabsHeading": "Bescherming tegen digitale risico’s",
-      "heroHeading": "Gehackt? Binnen de eerste uren staat er een team klaar."
+      "heroHeading": "Gehackt? Binnen de eerste uren staat er een team klaar.",
+      "blocks": {
+        "fraud": {
+          "title": "Fraude",
+          "toggles": {
+            "whatCovered": {
+              "label": "Wat wordt gedekt?",
+              "body": "Verlies door CEO-fraude, valse facturen of gewijzigde rekeningnummers."
+            },
+            "goodToKnow": {
+              "label": "Goed om te weten",
+              "body": "Vaak een uitbreiding op de cyberpolis die u apart moet aanvragen."
+            }
+          }
+        }
+      },
+      "practice": "Een boekhoudkantoor wordt getroffen door ransomware. Binnen enkele uren schakelt de verzekeraar specialisten in, de systemen worden hersteld uit de back-up en het omzetverlies van vijf dagen wordt vergoed."
     },
     "events": {
       "intro": "Bij D’hondt Insurance zorgen we voor een passende bescherming van uw evenement, van de voorbereiding tot de afloop. We houden rekening met de risico’s die bij uw evenement komen kijken, zodat u met een gerust gevoel kunt organiseren.",
       "tabsHeading": "Onze eventverzekeringen",
-      "heroHeading": "Uw evenement verzekerd, ook als het tegenzit"
+      "heroHeading": "Uw evenement verzekerd, ook als het tegenzit",
+      "practice": "Een openluchtconcert moet worden afgelast door een stormwaarschuwing. De annulatieverzekering vergoedt de huur van podium en materiaal en de gages die al betaald waren."
     },
     "bicycle": {
       "intro": "Een fiets is vaak een waardevolle investering en verdient de juiste bescherming. Bij D’hondt Insurance zorgen we voor een verzekering die past bij uw fiets en gebruik, met bescherming tegen onder meer diefstal en schade. Zo kunt u zorgeloos de baan op, met extra zekerheid onderweg.",
@@ -918,7 +966,8 @@
         }
       },
       "tabsHeading": "Onze fietsverzekering",
-      "heroHeading": "Bedrijfsfietsen zonder zorgen over diefstal of schade"
+      "heroHeading": "Bedrijfsfietsen zonder zorgen over diefstal of schade",
+      "practice": "Een werknemer zet zijn speedpedelec vast aan het station. 's Avonds is hij weg. De polis vergoedt een nieuwe fiets volgens de afschrijvingstabel."
     },
     "sport": {
       "intro": "Een blessure of ongeval kan niet alleen uw sportactiviteiten, maar ook uw inkomen en toekomstplannen beïnvloeden. Wij zorgen voor een persoonlijke ongevallenverzekering die u beschermt tegen de financiële gevolgen van een onverwachte onderbreking van uw sportieve carrière.",
@@ -942,7 +991,28 @@
       "heroHeading": "Een blessure mag uw inkomen niet stilleggen"
     },
     "breadcrumbRoot": "Verzekeringen",
-    "questions": "Nog vragen? <link>Contacteer ons</link> voor meer info."
+    "questions": "Nog vragen? <link>Contacteer ons</link> voor meer info.",
+    "businessLegalAid": {
+      "heroHeading": "Een geschil? U staat er niet alleen voor.",
+      "intro": "Advocaat-, gerechts- en expertisekosten bij geschillen met klanten, leveranciers, verhuurders of de overheid.",
+      "tabsHeading": "Rechtsbijstand voor uw onderneming",
+      "blocks": {
+        "legalAssistance": {
+          "title": "Rechtsbijstand onderneming",
+          "toggles": {
+            "whatCovered": {
+              "label": "Wat wordt gedekt?",
+              "body": "Advocaat-, gerechts- en expertisekosten bij geschillen met klanten, leveranciers, verhuurders of de overheid."
+            },
+            "goodToKnow": {
+              "label": "Goed om te weten",
+              "body": "Er geldt meestal een wachttijd voor contractuele geschillen en een minimumbedrag voor het geschil."
+            }
+          }
+        }
+      }
+    },
+    "practiceHeading": "Uit de praktijk"
   },
   "InsurancesPage": {
     "title": "Verzekeringen",
@@ -970,7 +1040,7 @@
     "intro": "Uw zorgen zijn onze zorgen. Een correcte risicoanalyse is de basis van een betrouwbaar verzekeringspakket. Daarom komen we graag bij u langs, op kantoor of op de werkvloer, om te zien hoe uw bedrijf echt draait. Pas dan stellen we een voorstel op maat samen.",
     "heroImage": "Adviseur in gesprek met een klant",
     "methodEyebrow": "Zo werken wij",
-    "methodIntro": "Na de ondertekening begint ons werk pas. We regelen wijzigingen en attesten, staan u bij als er schade is en bekijken elk jaar samen of uw verzekeringen nog passen bij uw bedrijf. Eén vaste contactpersoon kent uw dossier en is rechtstreeks bereikbaar.",
+    "methodIntro": "",
     "methodImage": "Ons kantoor in Brugge",
     "steps": {
       "one": {
@@ -984,6 +1054,10 @@
       "three": {
         "title": "U krijgt een voorstel op maat",
         "body": "We vragen offertes op bij verschillende verzekeraars en leggen ze helder naast elkaar, met premie, dekking en vrijstelling. U beslist, wij leggen uit wat het verschil is. Daarna blijven we uw aanspreekpunt."
+      },
+      "four": {
+        "title": "Wij blijven uw aanspreekpunt",
+        "body": "Na de ondertekening begint ons werk pas. We regelen wijzigingen en attesten, staan u bij als er schade is en bekijken elk jaar samen of alles nog klopt."
       }
     }
   },
@@ -2816,7 +2890,8 @@
     "support": "Bijstand 24/7: zie het nummer op uw polis",
     "newsletter": "Schrijf u in op onze nieuwsbrief",
     "mailUs": "Mail ons",
-    "callUs": "Bel ons"
+    "callUs": "Bel ons",
+    "complaints": "Klachten"
   },
   "Contact": {
     "title": "Contact",
@@ -4405,7 +4480,8 @@
         },
         {
           "t": "p",
-          "v": "Voor al uw vragen en problemen kan u in eerste instantie terecht bij ons kantoor. We zijn steeds bereikbaar via telefoon, e-mail of fax."
+          "v": "Voor al uw vragen en problemen kan u in eerste instantie terecht bij ons kantoor. We zijn steeds bereikbaar via telefoon, e-mail of fax.",
+          "id": "complaints"
         },
         {
           "t": "p",

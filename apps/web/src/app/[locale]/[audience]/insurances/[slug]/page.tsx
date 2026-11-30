@@ -9,6 +9,7 @@ import {
 } from "@/config/insurances";
 import { PersonalInsurancePage } from "@/components/insurances/PersonalInsurancePage";
 import { InsuranceHero } from "@/components/insurances/InsuranceHero";
+import { InsurancePractice } from "@/components/insurances/InsurancePractice";
 import { InsuranceTabs } from "@/components/insurances/InsuranceTabs";
 
 type Params = { locale: string; audience: string; slug: string };
@@ -89,6 +90,7 @@ export default async function InsurancePage({
           heading={t(`${business.key}.tabsHeading`)}
           blocks={business.detail.blocks}
         />
+        <InsurancePractice insuranceKey={business.key} />
       </>
     );
   }

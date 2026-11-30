@@ -177,6 +177,10 @@
     "pensionDeath": {
       "label": "Pension & death",
       "teaser": "Build up your pension and protect the people you leave behind."
+    },
+    "businessLegalAid": {
+      "label": "Legal assistance",
+      "teaser": "A dispute? You don't have to face it alone."
     }
   },
   "PersonalInsurance": {
@@ -720,7 +724,8 @@
       "intro": "One moment of inattention, a machine that breaks down or a delivery that does not go to plan: in any business, something can go wrong. If a client, supplier or passer-by suffers damage as a result, your company is held responsible.",
       "tabsHeading": "Our liability insurances",
       "heroHeading": "Standing strong against a claim",
-      "intro2": "Liability insurance takes care of those claims, both during your activities and after your product or service has been delivered. We map your risks thoroughly, choose the insurer that suits you best and adjust your policy when your business changes."
+      "intro2": "Liability insurance takes care of those claims, both during your activities and after your product or service has been delivered. We map your risks thoroughly, choose the insurer that suits you best and adjust your policy when your business changes.",
+      "practice": "A technician leaves a tap running at a customer's premises. The water damages two floors. The public liability policy pays for repairing the building and the customer's contents."
     },
     "goods": {
       "intro": "A fire in the warehouse, a machine that breaks down or a storm that damages the roof: one incident can bring your business to a standstill for weeks. And it is not just the damage itself, but also the revenue you lose.",
@@ -742,12 +747,14 @@
       },
       "tabsHeading": "Protecting your equipment",
       "heroHeading": "Your business, well protected",
-      "intro2": "With targeted protection of your assets, you cover the risks to your buildings, fittings, stock and machinery and secure the continuity of your business. We map your risks and put together an insurance package that fits your company."
+      "intro2": "With targeted protection of your assets, you cover the risks to your buildings, fittings, stock and machinery and secure the continuity of your business. We map your risks and put together an insurance package that fits your company.",
+      "practice": "After a fire in a workshop, the building is repaired within three months, but production stood still in the meantime. The business interruption policy pays the lost profit and the wages for that period."
     },
     "construction": {
       "intro": "Construction projects are becoming ever more complex, and the financial consequences of damage can be considerable. From unforeseen damage during the works to liabilities afterwards: good protection is essential to safeguard your investment and the progress of your project.",
       "tabsHeading": "Our construction insurances",
-      "heroHeading": "Tailored insurance"
+      "heroHeading": "Tailored insurance",
+      "practice": "During excavation work, the neighbours' facade subsides a few centimetres. The contractors' all risks policy with neighbour nuisance cover pays for the repair, without any argument about who is at fault."
     },
     "vehicles": {
       "intro": "Vehicles are indispensable to your day-to-day operations. An accident, damage or a technical fault can cause high costs and disrupt your activities. With the right insurance you limit the financial impact of unexpected situations.",
@@ -856,12 +863,34 @@
         }
       },
       "tabsHeading": "Our vehicle insurances",
-      "heroHeading": "Tailored insurance"
+      "heroHeading": "Tailored insurance",
+      "practice": "A company sees its claims rise every year. We go through the accidents per driver, link them to prevention training and negotiate a better premium at renewal."
     },
     "transport": {
       "intro": "Transporting goods comes with risks, from damage or loss to unexpected delays. With the right transport insurance you protect your goods and your business against the financial consequences and bring more certainty to your logistics operations.",
       "tabsHeading": "Our transport insurances",
-      "heroHeading": "Tailored insurance"
+      "heroHeading": "Tailored insurance",
+      "blocks": {
+        "cargoInsurance": {
+          "title": "Cargo insurance",
+          "body": "The goods themselves insured against all risks in transit, whoever is liable. For shippers, traders and hauliers who want to give their customers extra certainty.",
+          "toggles": {
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Damage to and loss of the goods in transit, compensated at their actual value."
+            },
+            "goodToKnow": {
+              "label": "Good to know",
+              "body": "Pays the actual value, not the legal maximum per kilo as under CMR."
+            }
+          }
+        },
+        "transportPackages": {
+          "title": "TIP and Go & Deliver",
+          "body": "Our own packages combining fleet, CMR, legal assistance and more in one solution: TIP for hauliers, Go & Deliver for couriers."
+        }
+      },
+      "practice": "A load of electronics is stolen from a car park in France. The haulier's CMR policy pays up to the legal maximum per kilo. His customer's cargo insurance makes up the difference."
     },
     "marine": {
       "intro": "Maritime activities involve a wide range of risks, from damage to vessels to loss of or damage to goods. With the right insurance you protect your vessel, cargo and other maritime interests, both at sea and on inland waterways.",
@@ -882,22 +911,41 @@
         }
       },
       "tabsHeading": "Our marine insurances",
-      "heroHeading": "Tailored insurance"
+      "heroHeading": "Tailored insurance",
+      "practice": "An importer has machines shipped from Asia. On arrival, one container has water damage. The cargo policy pays the value of the goods, even though the shipping line is hardly liable."
     },
     "workAccidents": {
       "intro": "An accident at work can have a major impact on your employees and your business. Good insurance offers financial protection when an employee has an accident at work or on the way to and from work, and helps you meet your legal obligations.",
       "tabsHeading": "Protection against workplace accidents",
-      "heroHeading": "Tailored insurance"
+      "heroHeading": "Tailored insurance",
+      "practice": "A warehouse worker falls from a ladder and is off for three months. The insurer pays the medical costs and the wages. We follow up the file and look with you at how to prevent such a fall in future."
     },
     "digitalRisks": {
       "intro": "At D’hondt Insurance we help you protect your business against digital risks. We tailor the cover to your activities and arrange the right protection against cyberattacks, data breaches and other digital incidents.",
       "tabsHeading": "Protection against digital risks",
-      "heroHeading": "Tailored insurance"
+      "heroHeading": "Tailored insurance",
+      "blocks": {
+        "fraud": {
+          "title": "Fraud",
+          "toggles": {
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Losses from CEO fraud, fake invoices or changed bank account numbers."
+            },
+            "goodToKnow": {
+              "label": "Good to know",
+              "body": "Often an extension to the cyber policy that you have to request separately."
+            }
+          }
+        }
+      },
+      "practice": "An accountancy firm is hit by ransomware. Within hours the insurer calls in specialists, the systems are restored from backup and five days of lost turnover are compensated."
     },
     "events": {
       "intro": "At D’hondt Insurance we arrange the right protection for your event, from preparation to wrap-up. We take the risks of your event into account, so you can organise it with peace of mind.",
       "tabsHeading": "Our event insurances",
-      "heroHeading": "Tailored insurance"
+      "heroHeading": "Tailored insurance",
+      "practice": "An open-air concert has to be called off because of a storm warning. The cancellation insurance pays the hire of the stage and equipment and the fees already paid to the artists."
     },
     "bicycle": {
       "intro": "A bike is often a valuable investment and deserves the right protection. At D’hondt Insurance we arrange insurance that suits your bike and how you use it, with protection against theft and damage among others. So you can ride carefree, with extra security on the way.",
@@ -918,7 +966,8 @@
         }
       },
       "tabsHeading": "Our bicycle insurance",
-      "heroHeading": "Tailored insurance"
+      "heroHeading": "Tailored insurance",
+      "practice": "An employee locks his speed pedelec at the station. By evening it is gone. The policy pays for a new bike according to the depreciation table."
     },
     "sport": {
       "intro": "An injury or accident can affect not only your sport, but also your income and plans for the future. We arrange personal accident insurance that protects you against the financial consequences of an unexpected break in your sporting career.",
@@ -942,7 +991,28 @@
       "heroHeading": "Tailored insurance"
     },
     "breadcrumbRoot": "Insurances",
-    "questions": "Any questions? <link>Contact us</link> for more info."
+    "questions": "Any questions? <link>Contact us</link> for more info.",
+    "businessLegalAid": {
+      "heroHeading": "A dispute? You don't have to face it alone.",
+      "intro": "Lawyer, court and expert fees in disputes with customers, suppliers, landlords or the government.",
+      "tabsHeading": "Legal assistance for your business",
+      "blocks": {
+        "legalAssistance": {
+          "title": "Legal assistance for businesses",
+          "toggles": {
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Lawyer, court and expert fees in disputes with customers, suppliers, landlords or the government."
+            },
+            "goodToKnow": {
+              "label": "Good to know",
+              "body": "There is usually a waiting period for contractual disputes and a minimum amount in dispute."
+            }
+          }
+        }
+      }
+    },
+    "practiceHeading": "In practice"
   },
   "InsurancesPage": {
     "title": "Insurance",
@@ -984,6 +1054,10 @@
       "three": {
         "title": "The ideal solution",
         "body": "Based on all the information gathered, we propose a tailored insurance package. We combine different policies so that everything you consider important is well insured. You can be sure of complete cover fully tuned to your business."
+      },
+      "four": {
+        "title": "We remain your point of contact",
+        "body": "Our work only really starts once you've signed. We handle changes and certificates, stand by you when there is a claim and review together every year whether everything is still right."
       }
     }
   },
@@ -2271,7 +2345,8 @@
     "support": "24/7 assistance",
     "newsletter": "Subscribe to our newsletter",
     "mailUs": "Mail us",
-    "callUs": "Call us"
+    "callUs": "Call us",
+    "complaints": "Complaints"
   },
   "Contact": {
     "title": "Contact",

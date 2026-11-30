@@ -141,7 +141,12 @@ export function InsuranceTabs({
               <h3 className="text-xl font-semibold uppercase leading-snug tracking-wide text-brand-navy sm:text-2xl">
                 {title}
               </h3>
-              <p className={`mt-4 ${BODY_TEXT} text-brand-ink`}>{t(`${base(block)}.body`)}</p>
+              {/* A product can be toggles only (Fraude) or text only (TIP en
+                  Go & Deliver), per the 2026-11-28 additions. */}
+              {t.has(`${base(block)}.body`) ? (
+                <p className={`mt-4 ${BODY_TEXT} text-brand-ink`}>{t(`${base(block)}.body`)}</p>
+              ) : null}
+              {block.toggles.length > 0 ? (
               <div className="mt-8 border-t border-brand-navy/20">
                 {block.toggles.map((toggle) => (
                   <Toggle
@@ -152,6 +157,7 @@ export function InsuranceTabs({
                   />
                 ))}
               </div>
+              ) : null}
             </div>
 
             {/* No top offset: the photo's gap to the panel's top edge matches its

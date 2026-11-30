@@ -38,7 +38,7 @@ export type BusinessInsurance = InsuranceCategory & {
 const INSURANCES = "/images/insurances";
 const SECTOR_COPY = "SectorDetail";
 
-/** The 11 business categories, in wireframe order (01–11). */
+/** The 12 business categories: the 11 of the wireframe (01–11), then legal aid. */
 export const BUSINESS_INSURANCES: BusinessInsurance[] = [
   // Figma `1339:5042` (docs/assets/figma/insurance-liability-1339-5042.png).
   {
@@ -106,6 +106,14 @@ export const BUSINESS_INSURANCES: BusinessInsurance[] = [
     detail: {
       heroImage: `${INSURANCES}/hands-protecting-model-house.webp`,
       blocks: [
+        // Brand first, as the basis (client, 2026-11-28).
+        {
+          key: "fire",
+          copy: `${SECTOR_COPY}.it.blocks.fire`,
+          image: `${INSURANCES}/signing-contract-advisor.webp`,
+          imageSide: "right",
+          toggles: ["materialDamage", "whatCovered"],
+        },
         {
           key: "businessDamage",
           copy: `${SECTOR_COPY}.production.blocks.businessDamage`,
@@ -127,13 +135,6 @@ export const BUSINESS_INSURANCES: BusinessInsurance[] = [
             "/images/sectors/it/male-hands-holding-professional-camera-looks-photos-sitting-cafe-with-laptop-8353-6240-aspect-ratio-590-480.avif",
           imageSide: "left",
           toggles: ["electronicsSecured", "whatCovered", "additionalCover"],
-        },
-        {
-          key: "fire",
-          copy: `${SECTOR_COPY}.it.blocks.fire`,
-          image: `${INSURANCES}/signing-contract-advisor.webp`,
-          imageSide: "right",
-          toggles: ["materialDamage", "whatCovered"],
         },
         {
           key: "art",
@@ -250,6 +251,17 @@ export const BUSINESS_INSURANCES: BusinessInsurance[] = [
           imageSide: "right",
           toggles: ["completeSolution", "whatCovered"],
         },
+        // Added 2026-11-28 (client's text document). No photos yet.
+        {
+          key: "cargoInsurance",
+          imageSide: "left",
+          toggles: ["whatCovered", "goodToKnow"],
+        },
+        {
+          key: "transportPackages",
+          imageSide: "right",
+          toggles: [],
+        },
       ],
     },
   },
@@ -322,6 +334,12 @@ export const BUSINESS_INSURANCES: BusinessInsurance[] = [
           imageSide: "right",
           toggles: ["assistanceProtection", "whatCovered"],
         },
+        // Added 2026-11-28 (client's text document). No photo yet.
+        {
+          key: "fraud",
+          imageSide: "left",
+          toggles: ["whatCovered", "goodToKnow"],
+        },
       ],
     },
   },
@@ -384,6 +402,23 @@ export const BUSINESS_INSURANCES: BusinessInsurance[] = [
           image: `${INSURANCES}/footballer-stadium-seats.webp`,
           imageSide: "right",
           toggles: ["incomeGuarantee", "whatCovered"],
+        },
+      ],
+    },
+  },
+  // Added 2026-11-28 (client's text document): legal aid for businesses.
+  // Not drawn in Figma yet, and there is no photo of its own; the hero
+  // image is unused by the business hero, the tab shows a placeholder.
+  {
+    key: "businessLegalAid",
+    slug: "legal-aid",
+    detail: {
+      heroImage: `${INSURANCES}/signing-contract-advisor.webp`,
+      blocks: [
+        {
+          key: "legalAssistance",
+          imageSide: "right",
+          toggles: ["whatCovered", "goodToKnow"],
         },
       ],
     },

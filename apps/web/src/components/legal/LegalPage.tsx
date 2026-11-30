@@ -14,7 +14,9 @@ import { routing } from "@/i18n/routing";
  * one `<ul>` so the markup is real lists rather than paragraphs that look like
  * lists.
  */
-type Block = { t: "p" | "li"; v: string };
+// `id` makes a paragraph a link target, e.g. MiFID's complaints paragraph
+// (`/mifid#complaints`, linked from the footer).
+type Block = { t: "p" | "li"; v: string; id?: string };
 
 export function LegalPage({ docKey }: { docKey: string }) {
   const doc = getLegalDoc(docKey);
@@ -142,7 +144,11 @@ function Blocks({
             ))}
           </ul>
         ) : (
-          <p key={index} className={`${BODY_TEXT} text-brand-slate`}>
+          <p
+            key={index}
+            id={group.id}
+            className={`scroll-mt-32 ${BODY_TEXT} text-brand-slate`}
+          >
             {group.v}
           </p>
         ),

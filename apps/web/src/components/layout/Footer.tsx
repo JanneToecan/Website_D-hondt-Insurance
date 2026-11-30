@@ -18,11 +18,15 @@ const MENU = [
 // Product/tool names are proper nouns — not translated.
 const TOOLS = ["Mobility", "Mobiss", "Toecan", "Building", "Klantenzone", "Sector catalog"];
 
-const LEGAL = [
+// The page names are proper nouns and stay as they are; "Klachten" is a word,
+// so it is translated (`Footer.complaints`). It points at the complaints
+// paragraph (Ombudsman) on the MiFID page (client request, 2026-11-28).
+const LEGAL: { label?: string; key?: "complaints"; href: string }[] = [
   { label: "Privacy", href: "/privacy" },
   { label: "Cookies", href: "/cookies" },
   { label: "Disclaimer", href: "/disclaimer" },
   { label: "MiFID", href: "/mifid" },
+  { key: "complaints", href: "/mifid#complaints" },
 ];
 
 // Brand glyphs (24×24, currentColor) for the footer social row.
@@ -220,7 +224,7 @@ export function Footer() {
               aria-label="Legal"
             >
               {LEGAL.map((item) => (
-                <Fragment key={item.label}>
+                <Fragment key={item.href}>
                   {/* Decorative separator — also divides the links from the © line. */}
                   <span aria-hidden="true" className="text-white/40">
                     -
@@ -229,7 +233,7 @@ export function Footer() {
                     href={item.href}
                     className="underline underline-offset-4 hover:text-white"
                   >
-                    {item.label}
+                    {item.key ? t(item.key) : item.label}
                   </Link>
                 </Fragment>
               ))}
