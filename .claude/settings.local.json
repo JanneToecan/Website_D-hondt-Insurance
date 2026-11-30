@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.dhondt-insurance.com)"
+    ],
+    "additionalDirectories": [
+      "C:\\Repositories\\Dhondt\\Backend"
+    ]
+  },
+  "enabledPlugins": {
+    "figma@claude-plugins-official": true
+  }
+}

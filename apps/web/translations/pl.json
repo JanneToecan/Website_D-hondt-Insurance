@@ -1,0 +1,1828 @@
+{
+  "Nav": {
+    "business": "Firma",
+    "personal": "Osoby prywatne",
+    "sectors": "Sektory",
+    "insurances": "Rozwiązania",
+    "tools": "Narzędzia cyfrowe",
+    "contact": "Kontakt",
+    "about": "O nas",
+    "jobs": "Praca",
+    "news": "Aktualności",
+    "claim": "Zgłoś szkodę",
+    "approach": "Nasze podejście",
+    "openMenu": "Otwórz menu",
+    "closeMenu": "Zamknij menu"
+  },
+  "Home": {
+    "tagline": "We protect <em>your future</em>",
+    "introLead": "W D'hondt Insurance wszystko kręci się wokół bezpieczeństwa i spokoju, dopasowanego do Twojego życia i firmy.",
+    "intro": "Tym, co nas wyróżnia, jest połączenie dogłębnej wiedzy eksperckiej, cyfrowej efektywności i indywidualnego podejścia. Niezależnie od tego, czy jesteś przedsiębiorcą, osobą samozatrudnioną czy klientem indywidualnym: sprawiamy, że złożone ubezpieczenia stają się jasne i praktyczne.",
+    "intro2": "Dzięki wieloletniemu doświadczeniu i solidnej znajomości branży łączymy doradztwo z inteligentną cyfryzacją. Dzięki temu nasi klienci zyskują szybkość, przejrzystość i lepszy ogląd.",
+    "intro3": "W D'hondt Insurance wybierasz przemyślane doradztwo i właściwą ochronę — bez niespodzianek, z maksymalnym bezpieczeństwem.",
+    "heroImage": {
+      "business": "Zespół D'hondt Insurance",
+      "personal": "Rodzina w drodze"
+    },
+    "why": {
+      "eyebrow": "Dlaczego D'hondt Insurance",
+      "body": "Jesteśmy ubezpieczycielem każdej firmy MŚP. Przewoźnik, firma budowlana czy stolarz? Mówimy — dosłownie i w przenośni — Twoim językiem. U nas nie ma pośredników ani skomplikowanych konstrukcji, lecz zawsze konkretne i przejrzyste doradztwo.",
+      "cta": "Nasze podejście",
+      "image": "Nasze biuro w Brugii"
+    },
+    "pillars": {
+      "entrepreneurs": {
+        "title": "Przedsiębiorcy",
+        "body": "Idealny partner ubezpieczeniowy dla każdej firmy MŚP, małej i dużej."
+      },
+      "international": {
+        "title": "Ponad granicami",
+        "body": "Oferujemy rozwiązania za granicą."
+      },
+      "transport": {
+        "title": "Transport i cyfryzacja",
+        "body": "Specjalista w zakresie ubezpieczeń transportowych i cyfryzacji."
+      }
+    },
+    "personal": {
+      "eyebrow": "Nasze ubezpieczenia osobiste",
+      "intro": "Jesteśmy przy Tobie także prywatnie. Odkryj nasze ubezpieczenia dla Ciebie, Twojej rodziny i Twojego majątku.",
+      "prev": "Poprzednie ubezpieczenie",
+      "next": "Następne ubezpieczenie"
+    },
+    "promo": {
+      "claim": {
+        "title": "Powstała szkoda?",
+        "subtitle": "Zgłoś ją szybko i łatwo online",
+        "cta": "Zgłoś szkodę"
+      },
+      "contact": {
+        "title": "Masz pytanie lub potrzebujesz porady?",
+        "subtitle": "Jesteśmy do Twojej dyspozycji",
+        "cta": "Skontaktuj się"
+      }
+    },
+    "insurances": {
+      "eyebrow": "Nasze ubezpieczenia",
+      "more": "Więcej informacji",
+      "advice": {
+        "title": "Doradztwo na miarę",
+        "body": "Nie masz pewności, jakiego ubezpieczenia potrzebujesz? Nasi specjaliści chętnie Ci pomogą.",
+        "cta": "Skontaktuj się"
+      }
+    },
+    "jobs": {
+      "title": "Praca – dołącz do zespołu D'hondt Insurance!",
+      "body": "W D'hondt Insurance każdego dnia budujemy bezpieczeństwo dla naszych klientów – i dla naszego zespołu. Jesteśmy ciepłą, rodzinną organizacją, w której liczy się człowiek.\n\nCzy jesteś gotów na ekscytującą karierę w świecie ubezpieczeń, w środowisku, w którym zaufanie, ludzkie podejście i wiedza idą w parze? W takim razie chcielibyśmy Cię poznać.\n\nOdkryj nasze oferty pracy i stań się częścią historii D'hondt.",
+      "cta": "Zobacz wszystkie oferty",
+      "imageLeft": "Współpracownicy przy pracy",
+      "imageRight": "Nasz zespół"
+    },
+    "news": {
+      "eyebrow": "Aktualności",
+      "heading": "Bądź na bieżąco",
+      "body": "Informujemy Cię o najnowszych aktualnościach w D'hondt Insurance, zmianach w ubezpieczeniach i nowych polisach.",
+      "more": "Czytaj więcej"
+    }
+  },
+  "Insurances": {
+    "liability": {
+      "label": "Odpowiedzialność cywilna",
+      "teaser": "Od OC działalności po odpowiedzialność zawodową: ochrona, gdy zostaniesz pociągnięty do odpowiedzialności."
+    },
+    "goods": {
+      "label": "Majątek",
+      "teaser": "Ubezpiecz swoje budynki, maszyny i zapasy od ognia, kradzieży i nie tylko."
+    },
+    "construction": {
+      "label": "Ryzyka budowlane",
+      "teaser": "Obejmij ochroną budowy, sprzęt i odpowiedzialność przez cały proces budowlany."
+    },
+    "vehicles": {
+      "label": "Pojazdy",
+      "teaser": "Od samochodu dostawczego po całą flotę: ubezpieczenie skrojone na miarę w trasie."
+    },
+    "transport": {
+      "label": "Transport",
+      "teaser": "Chroń towary w transporcie i swoją działalność transportową na całym świecie."
+    },
+    "marine": {
+      "label": "Marine",
+      "teaser": "Specjalistyczne ochrony dla żeglugi śródlądowej, ładunków i ryzyk morskich."
+    },
+    "workAccidents": {
+      "label": "Wypadki przy pracy",
+      "teaser": "Prawnie wymagana ochrona Twoich pracowników w pracy i poza nią."
+    },
+    "digitalRisks": {
+      "label": "Ryzyka cyfrowe",
+      "teaser": "Ochrona cybernetyczna przed wyciekami danych, atakami hakerskimi i szkodami cyfrowymi."
+    },
+    "events": {
+      "label": "Wydarzenia",
+      "teaser": "Ubezpiecz swoje wydarzenie od odwołania, odpowiedzialności i szkód."
+    },
+    "bicycle": {
+      "label": "Rower",
+      "teaser": "Od rowerów firmowych po leasing rowerów: ubezpieczone od szkód i kradzieży."
+    },
+    "sport": {
+      "label": "Sport",
+      "teaser": "Ochrona dla klubów, sportowców i wydarzeń sportowych."
+    },
+    "fire": {
+      "label": "Ogień",
+      "teaser": "Chroń swój dom i jego wyposażenie przed pożarem, burzą i zalaniem."
+    },
+    "car": {
+      "label": "Samochód",
+      "teaser": "Od OC po AC: właściwe ubezpieczenie samochodu dla każdego kierowcy."
+    },
+    "family": {
+      "label": "OC w życiu prywatnym",
+      "teaser": "Pokrywa szkody, które Ty lub Twoja rodzina przypadkowo wyrządzicie innym."
+    },
+    "sportEvent": {
+      "label": "Sport i wydarzenia",
+      "teaser": "Ubezpieczony podczas uprawiania sportu i na wydarzeniach."
+    }
+  },
+  "InsurancesPage": {
+    "title": "Ubezpieczenia",
+    "subtitle": "Bezpiecznie i dobrze ubezpieczony w trasie",
+    "intro": "Nasza oferta obejmuje od ubezpieczeń odpowiedzialności cywilnej po ochronę AC oraz od ubezpieczeń autokarów po ubezpieczenia dzieł sztuki. Dzięki tak szerokiej gamie rozwiązań zawsze tworzymy pakiet ubezpieczeń idealnie dopasowany do Twoich potrzeb.",
+    "imageLeft": "Klient i doradca w środowisku produkcyjnym",
+    "imageRight": "Wizyta na budowie w sprzęcie ochronnym",
+    "transport": {
+      "title": "Transport Insurance Package",
+      "body": "Bezpiecznie i dobrze ubezpieczony w trasie dzięki najbardziej kompleksowemu i bezpiecznemu pakietowi ubezpieczeń dla przewoźnika. Poznaj Transport Insurance Package od D'hondt Insurance.",
+      "cta": "Więcej informacji",
+      "image": "Ciężarówka na autostradzie"
+    }
+  },
+  "Approach": {
+    "title": "Nasze podejście",
+    "subtitle": "Razem naprzód",
+    "intro": "Twoje troski są naszymi troskami. Prawidłowa analiza ryzyka to podstawa niezawodnego pakietu ubezpieczeń. Chętnie odwiedzimy Cię, aby ocenić sytuację Twojej firmy i wspólnie przygotować ofertę na miarę. W ten sposób naprawdę robimy różnicę w praktyce.",
+    "heroImage": "Doradca w rozmowie z klientem",
+    "methodEyebrow": "Jak pracujemy",
+    "methodIntro": "Jako gracz międzynarodowy w pełni stawiamy na indywidualne podejście. Zawsze opracowujemy polisy skrojone na miarę, aby Twoja firma – transportowa czy budowlana – była ubezpieczona tak, jak należy. Oddziały w kilku krajach lub mała, ambitna firma MŚP? Ubezpieczymy to dla Ciebie – zawsze dajemy z siebie wszystko.",
+    "methodImage": "Nasze biuro w Brugii",
+    "steps": {
+      "one": {
+        "title": "Rozmowa wstępna",
+        "body": "Podczas pierwszej rozmowy lepiej poznajemy Ciebie i Twoją firmę. Jaka jest Twoja podstawowa działalność? Gdzie kryją się ewentualne ryzyka? Co koniecznie chcesz mieć objęte ochroną? Odpowiedzi na te pytania dają nam pełniejszy obraz, będący podstawą oferty ubezpieczeniowej."
+      },
+      "two": {
+        "title": "Aktywne polisy",
+        "body": "Jeśli masz już kilka polis, sprawdzamy, czy obejmują one wszystkie omawiane ryzyka. Ujawniamy ewentualne luki i szukamy najlepszego sposobu ich uzupełnienia."
+      },
+      "three": {
+        "title": "Najlepsze rozwiązanie",
+        "body": "Na podstawie wszystkich zebranych informacji proponujemy pakiet ubezpieczeń na miarę. Łączymy różne polisy tak, aby wszystko, co dla Ciebie ważne, było dobrze ubezpieczone. Możesz więc mieć pewność pełnej ochrony, w pełni dopasowanej do Twojej firmy."
+      }
+    }
+  },
+  "About": {
+    "title": "O nas",
+    "eyebrow": "Kim jesteśmy",
+    "intro": "Jesteśmy ubezpieczycielem każdej firmy z sektora MŚP. Przewoźnik, firma budowlana czy zawodowy sportowiec? Mówimy Twoim językiem – dosłownie i w przenośni. Bez pośredników i skomplikowanych konstrukcji, po prostu konkretne i przejrzyste doradztwo.",
+    "story": {
+      "title": "Międzynarodowa historia",
+      "body": "Ponad 20 lat temu podążyliśmy za jednym z naszych klientów do Polski. Ta międzynarodowa obecność w ciągu ostatnich 5 lat tylko się umocniła. Zależy nam, by zagwarantować Twojej firmie za granicą taką samą obsługę jak w Belgii. Zawsze współpracujemy bezpośrednio z zagranicznymi ubezpieczycielami. Nasi ludzie, nasza obsługa! Bez zamieszania z sieciami czy angażowania lokalnych brokerów.\n\nW naszych najbardziej strategicznych krajach (Polska, Niemcy) mamy własne biura. W Hiszpanii i we Francji obecnie tworzymy własne oddziały. Dzięki tej gruntownej internacjonalizacji w D'hondt Insurance mówimy ponad 13 różnymi językami."
+    },
+    "figures": {
+      "title": "Kilka liczb",
+      "employees": "Pracowników w naszej firmie",
+      "languages": "Różnych języków"
+    },
+    "leadership": {
+      "title": "Poznaj nasz zarząd",
+      "intro": "W D'hondt Insurance doświadczony i zaangażowany zespół zarządzający jest gotowy, by z wiedzą i pewnością poprowadzić Cię przez Twoje ubezpieczeniowe wybory.",
+      "groupImage": "Zespół zarządzający D'hondt Insurance",
+      "roles": {
+        "directorChair": "Dyrektor / Przewodniczący Zarządu",
+        "director": "Dyrektor",
+        "ceo": "Dyrektor generalny",
+        "coo": "Dyrektor operacyjny"
+      }
+    },
+    "digital": {
+      "title": "Cyfryzacja jako atut",
+      "body": "Wykraczamy daleko poza klasycznego brokera. Dzięki naszej dogłębnej specjalizacji w transporcie zauważyliśmy szereg powtarzających się problemów w tym sektorze.\n\nZ tych potrzeb i naszej wiedzy fachowej opracowaliśmy różne narzędzia online, które ułatwiają zarządzanie flotą w różnych krajach. Pomyśl o Mobility, Mobiss i naszym partnerze Toecan. Również dla innych sektorów inwestujemy w cyfryzację, na przykład za pomocą narzędzia mybroker.be, w którym nasi klienci mogą cyfrowo przeglądać swoje polisy.",
+      "cta": "Zobacz nasze narzędzia cyfrowe",
+      "image": "Współpracownik przy pracy podczas spotkania z klientem"
+    },
+    "sports": {
+      "title": "Sport jako wspólna więź",
+      "body": "Zależy nam na budowaniu osobistej więzi z naszymi klientami. Sport odgrywa w tym ważną rolę. Od lat D'hondt Insurance jest wewnętrznym brokerem kilku klubów piłkarskich. Dzięki temu na każdy mecz u siebie możemy zaprosić kilku klientów w ramach jednej z naszych przyjemnych formuł biznesowych.\n\nWspieramy również szereg lokalnych inicjatyw i jesteśmy aktywni w świecie motoryzacji.",
+      "image": "Stadion Jan Breydel w Brugii",
+      "partners": "Kluby, które wspieramy"
+    },
+    "heroImage": "Nasz zespół przed przeładowarką kontenerów na terminalu"
+  },
+  "Tools": {
+    "title": "Narzędzia",
+    "eyebrow": "Wszystkie nasze narzędzia cyfrowe w jednym miejscu",
+    "intro": "W D'hondt Insurance stawiamy na cyfryzację. Opierając się na własnej wiedzy w sektorze transportu, opracowaliśmy narzędzia takie jak Mobility i Mobiss. Jesteśmy również partnerem Toecan, firmy specjalizującej się w rozwiązaniach z zakresu bezpieczeństwa drogowego.",
+    "heroImage": "Współpracownicy wspólnie oglądający narzędzie cyfrowe na laptopie",
+    "more": "Dowiedz się więcej",
+    "videosEyebrow": "Nasze narzędzia w akcji",
+    "videos": {
+      "mobility": "Jak działa Mobility",
+      "mobiss": "Jak działa Mobiss"
+    },
+    "items": {
+      "mobility": "Jako specjalista w sektorach budowlanym i transportowym D'hondt Insurance opracowało narzędzie, które pozwala Ci szybko i sprawnie zarządzać flotą. Uzyskaj pełny przegląd swojej floty i ogranicz administracyjne zamieszanie. Jesteś już klientem? Wtedy udostępniamy Ci Mobility automatycznie.",
+      "mobiss": "To narzędzie D'hondt Insurance jest Twoją pomocną dłonią w drodze. Zobacz swój certyfikat ubezpieczenia w dowolnym miejscu i czasie oraz pobierz go bezpośrednio z narzędzia. Miałeś wypadek? Żaden problem — zgłoś szkodę bezpośrednio swojemu brokerowi.",
+      "building": "To narzędzie D'hondt Insurance wspiera Cię w zarządzaniu Twoimi budynkami i nieruchomościami. Otrzymujesz przejrzysty przegląd ubezpieczonych obiektów, możesz śledzić szkody i przeglądać wszystkie istotne dokumenty w jednym centralnym miejscu.",
+      "toecan": "Toecan koncentruje się głównie na opracowywaniu systemów i procedur, które poprzez ciągłe szkolenia przyczyniają się do poprawy bezpieczeństwa drogowego i zmniejszenia liczby wypadków.",
+      "klantenzone": "Za pośrednictwem MyBroker możesz w każdej chwili przeglądać swój dossier ubezpieczeniowy. Zobacz wszystkie swoje polisy, szkody i umowy w jednym miejscu. Platforma jest dobrze zabezpieczona i pozwala też komunikować się bezpośrednio z Twoim brokerem."
+    }
+  },
+  "Sectors": {
+    "services": "Usługi",
+    "waste": "Środowisko i Recykling",
+    "media": "Media i Rozrywka",
+    "it": "IT i Technologia",
+    "construction": "Budownictwo",
+    "financial": "Instytucje finansowe",
+    "nonprofit": "Non-profit",
+    "realEstate": "Nieruchomości",
+    "hospitality": "Gastronomia i hotelarstwo",
+    "logistics": "Logistyka i transport",
+    "production": "Produkcja",
+    "food": "Żywność i Browarnictwo",
+    "energy": "Energia",
+    "marine": "Marine",
+    "retail": "Handel detaliczny",
+    "selfEmployed": "Samozatrudnieni"
+  },
+  "SectorDetail": {
+    "contactCta": "Skontaktuj się",
+    "media": {
+      "intro": {
+        "heading": "Doradztwo ubezpieczeniowe dla sektora mediów i rozrywki",
+        "body": "Firmy z branży mediów i wydarzeń często pracują pod presją napiętych harmonogramów, z cennym sprzętem i przy wydarzeniach, w które zaangażowanych jest wiele stron. Odwołanie imprezy, uszkodzenie sprzętu elektronicznego czy incydent podczas wydarzenia mogą szybko pociągnąć za sobą poważne konsekwencje finansowe.",
+        "body2": "Dlatego ważne jest, aby dobrze chronić przed nieprzewidzianymi sytuacjami zarówno Twoją organizację, jak i samo wydarzenie. Od odpowiedzialności organizatora po odwołanie imprezy i szkody w sprzęcie: dzięki temu możesz skupić się na tworzeniu i organizowaniu mocnych produkcji i wydarzeń."
+      },
+      "blocks": {
+        "event": {
+          "title": "Ubezpieczenie imprez",
+          "body": "Chcesz dać z siebie wszystko, by bezbłędnie zorganizować swoją imprezę? W takim razie nie może zabraknąć ubezpieczenia imprezy. Ta polisa chroni Cię, gdy wydarzenie musi zostać przełożone lub odwołane z powodu nieprzewidzianych okoliczności.",
+          "toggles": {
+            "financialConsequences": {
+              "label": "Konsekwencje finansowe objęte ochroną",
+              "body": "Czy Twoje wydarzenie musi zostać przełożone lub odwołane z powodu nieprzewidzianych okoliczności? Polisa amortyzuje związane z tym konsekwencje finansowe."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Przełożenie lub odwołanie Twojego wydarzenia z powodu nieprzewidzianych okoliczności, takich jak zła pogoda czy siła wyższa."
+            }
+          }
+        },
+        "cancellation": {
+          "title": "Ubezpieczenie od odwołania imprezy",
+          "body": "Odwołanie imprezy… Jako organizator masz nadzieję, że nigdy nie będziesz musiał tego robić, ale lepiej się przed tym zabezpieczyć. Ubezpieczenie od odwołania imprezy pokrywa finansowe konsekwencje odwołania. Pomyśl o niepodlegających zwrotowi kosztach organizacji, zaplanowanym zysku i nie tylko.",
+          "toggles": {
+            "cancelWithoutWorries": {
+              "label": "Odwołaj bez finansowych zmartwień",
+              "body": "Jeśli jednak musisz odwołać wydarzenie, poniesione już koszty zostają pokryte, więc nie zostajesz stratny."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Niepodlegające zwrotowi koszty organizacji i zaplanowany zysk, które przepadają przy odwołaniu Twojego wydarzenia."
+            }
+          }
+        },
+        "organiserLiability": {
+          "title": "Odpowiedzialność organizatora",
+          "body": "To ubezpieczenie odpowiedzialności zostało stworzone specjalnie dla tych, którzy organizują imprezy publiczne. Może obejmować zarówno jednodniowy turniej organizowany w ramach Twojej firmy, jak i stowarzyszenia czy organizacje, które chcą ubezpieczyć się na cały rok pracy. Odpowiedzialność organizatora pokrywa wszelkie szkody powstałe podczas wydarzenia po stronie członków, wolontariuszy, uczestników i innych osób.",
+          "toggles": {
+            "helpingHands": {
+              "label": "Chroni również pomocne dłonie",
+              "body": "Nie tylko Twoja organizacja, ale również członkowie, wolontariusze i uczestnicy są chronieni przed szkodami powstałymi podczas wydarzenia."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Szkody wyrządzone osobom trzecim podczas Twojego wydarzenia, spowodowane przez członków, wolontariuszy lub uczestników."
+            }
+          }
+        },
+        "electronics": {
+          "title": "Ubezpieczenie all-risk elektroniki",
+          "body": "Ochrona all-risk elektroniki to must-have dla firm, w których maszyny, komputery i inne instalacje elektryczne odgrywają dużą rolę. Zarówno w firmie, jak i w drodze: to ubezpieczenie pokrywa nieprzewidywalne szkody fizyczne oraz (próbę) kradzieży.",
+          "toggles": {
+            "electronicsSecured": {
+              "label": "Elektronika zabezpieczona",
+              "body": "Twoje kamery, komputery i inna elektronika pozostają ubezpieczone, zarówno na miejscu, jak i w drodze."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Nieprzewidywalne szkody fizyczne w Twojej elektronice oraz (próba) kradzieży, gdziekolwiek szkoda by nie powstała."
+            },
+            "additionalCover": {
+              "label": "Dodatkowa ochrona",
+              "body": "Oprócz podstawowej ochrony można zapewnić dodatkowe gwarancje dla konkretnych urządzeń lub sytuacji."
+            }
+          }
+        }
+      }
+    },
+    "waste": {
+      "intro": {
+        "heading": "Doradztwo ubezpieczeniowe dla firm z branży ochrony środowiska i recyklingu",
+        "body": "Firmy z branży ochrony środowiska i recyklingu działają w sektorze, w którym ryzyka operacyjne, techniczne i środowiskowe są ze sobą ściśle powiązane. Uszkodzenie instalacji, zanieczyszczenie środowiska czy incydent podczas prowadzenia działalności mogą mieć poważne konsekwencje finansowe. Dobra ochrona ubezpieczeniowa",
+        "body2": "pomaga Twojej firmie udźwignąć te ryzyka i zapewnić ciągłość działalności. Istotną rolę może tu odgrywać także odpowiedzialność Twojej firmy lub jej członków zarządu. Dzięki temu możesz z pewnością prowadzić biznes w sektorze, który nieustannie się zmienia."
+      },
+      "blocks": {
+        "environmentalLiability": {
+          "title": "Ubezpieczenie odpowiedzialności środowiskowej",
+          "body": "Nawet jeśli Twoja firma sama nie wytwarza substancji zanieczyszczających, możesz nieświadomie spowodować szkodę środowiskową — pomyśl o skażonym terenie firmy. Standardowe ubezpieczenie zwykle nie pokrywa takich roszczeń. Ta specjalna ochrona środowiskowa tak.",
+          "toggles": {
+            "againstClaims": {
+              "label": "Przeciwko roszczeniom z tytułu szkód środowiskowych",
+              "body": "Polisa wkracza, gdy zostajesz pociągnięty do odpowiedzialności za szkodę środowiskową, nawet jeśli spowodowałeś ją nieświadomie."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Między innymi oczyszczenie skażonego terenu, szkody w glebie lub wodzie oraz wynikające z nich roszczenia osób trzecich."
+            }
+          }
+        },
+        "businessDamage": {
+          "title": "Przerwa w działalności",
+          "body": "Czy Twoja działalność stanęła po pożarze lub innej poważnej szkodzie? Na materialne szkody możesz liczyć na swoją polisę ogniową, ale utracony zysk podczas przestoju pozostaje. Ochrona od przerwy w działalności amortyzuje te straty finansowe, aby Twoja firma mogła przetrwać trudny okres.",
+          "toggles": {
+            "economicRecovery": {
+              "label": "Wsparcie podczas odbudowy gospodarczej",
+              "body": "Polisa pomaga przetrwać okres przestoju Twojej działalności i finansowo stawia Twoją firmę na nogi, aż do przywrócenia normalnego funkcjonowania."
+            },
+            "compensationFormulas": {
+              "label": "Możliwe formuły odszkodowania?",
+              "body": "W zależności od Twojej sytuacji wybierasz odszkodowanie oparte na zysku brutto, kosztach stałych lub wcześniej uzgodnionej kwocie."
+            }
+          }
+        },
+        "machineBreakdown": {
+          "title": "Awaria maszyn",
+          "body": "Maszyny i instalacje są niezbędne w firmie z branży środowiskowej lub recyklingowej. Gdy maszyna nagle ulega awarii z powodu błędu obsługi, zwarcia lub usterki mechanicznej, Twoja działalność może stanąć. Ochrona od awarii maszyn chroni Twoje maszyny i Twoją firmę przed skutkami finansowymi.",
+          "toggles": {
+            "protectMachinePark": {
+              "label": "Ochrona Twojego parku maszynowego",
+              "body": "Twoje maszyny i instalacje pozostają chronione przed nagłą awarią, dzięki czemu unikasz kosztownych przestojów i utrzymujesz działalność zgodnie z harmonogramem."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Naprawa lub wymiana po awarii spowodowanej na przykład błędem obsługi, zwarciem lub usterką mechaniczną."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Odpowiedzialność eksploatacyjna i po dostawie",
+          "body": "Odpowiedzialność eksploatacyjna bywa postrzegana jako ubezpieczenie 'rodzinne' dla świata biznesu. Ta polisa pokrywa wszelkie szkody wyrządzone osobom trzecim wewnątrz i na zewnątrz firmy.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Ubezpieczenie szkód wyrządzonych osobom trzecim",
+              "body": "Szkody osobowe lub materialne, które Ty lub Twój personel wyrządzacie osobom trzecim podczas prowadzenia firmy, są rekompensowane."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Szkody wyrządzone osobom trzecim, zarówno wewnątrz, jak i na zewnątrz firmy, powstałe podczas lub po dostawie Twoich produktów lub usług."
+            },
+            "extensions": {
+              "label": "Możliwe rozszerzenia",
+              "body": "Opcjonalnie rozszerz ochronę, na przykład o powierzone mienie lub szkody, które ujawniają się dopiero po dostawie."
+            }
+          }
+        },
+        "directorsLiability": {
+          "title": "Odpowiedzialność członków zarządu",
+          "body": "Jako członek zarządu lub decydent chcesz, aby Twoja firma działała prawidłowo i sprawnie. A jednak błąd może się zdarzyć szybko, z możliwą osobistą odpowiedzialnością w konsekwencji. Ubezpieczenie odpowiedzialności członków zarządu chroni Cię i pomaga zachować bezpieczeństwo Twojego prywatnego majątku.",
+          "toggles": {
+            "personalAssets": {
+              "label": "Majątek osobisty chroniony",
+              "body": "W przypadku błędu zarządczego Twój prywatny majątek jest chroniony, aby osobista odpowiedzialność nie wpędziła Cię w kłopoty."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Osobista odpowiedzialność członków zarządu i decydentów za błędy w wykonywaniu ich mandatu."
+            }
+          }
+        }
+      }
+    },
+    "it": {
+      "intro": {
+        "heading": "Doradztwo ubezpieczeniowe dla firm IT i technologicznych",
+        "body": "Firmy IT i technologiczne w dużym stopniu zależą od systemów cyfrowych, sprzętu elektronicznego i niezawodnego środowiska pracy. Incydent cybernetyczny, uszkodzenie urządzeń elektronicznych czy pożar mogą poważnie zakłócić codzienne funkcjonowanie i wygenerować nieoczekiwane koszty. Dzięki przemyślanemu",
+        "body2": "rozwiązaniu ubezpieczeniowemu chronisz swoją firmę przed ryzykami związanymi z Twoją działalnością. Twoja firma pozostaje chroniona zarówno przed szkodami cyfrowymi, jak i materialnymi, a Ty możesz liczyć na pewność, gdy coś nieoczekiwanie pójdzie nie tak, i dalej skupiać się na swojej pracy."
+      },
+      "blocks": {
+        "cyber": {
+          "title": "Ubezpieczenie cybernetyczne",
+          "body": "W naszym cyfrowym społeczeństwie cyberataki na firmy niestety stają się coraz częstsze, również w małych przedsiębiorstwach. Konsekwencji nie należy lekceważyć: produkcja staje, żądany jest okup, cierpi na tym wiarygodność… Ubezpieczenie cybernetyczne oferuje wsparcie na wielu frontach i pomaga Twojej firmie stanąć na nogi.",
+          "toggles": {
+            "assistanceProtection": {
+              "label": "Pomoc i ochrona finansowa",
+              "body": "W przypadku incydentu cybernetycznego zespół jest gotowy, by wesprzeć Cię technicznie, a konsekwencje finansowe, takie jak przerwa w działalności czy okup, są pokrywane."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Konsekwencje cyberataku lub wycieku danych, od przywrócenia Twoich systemów i odpowiedzialności po przerwę w działalności z powodu przestoju."
+            }
+          }
+        },
+        "electronics": {
+          "title": "Ubezpieczenie all-risk elektroniki",
+          "body": "Must-have dla firm, w których maszyny, komputery i inne instalacje elektryczne odgrywają dużą rolę. Zarówno w firmie, jak i w drodze: to ubezpieczenie pokrywa nieprzewidywalne szkody fizyczne oraz (próbę) kradzieży.",
+          "toggles": {
+            "machinesSecured": {
+              "label": "Maszyny i elektronika zabezpieczone",
+              "body": "Twoje maszyny, komputery i instalacje elektroniczne pozostają ubezpieczone, zarówno w biurze, jak i w drodze."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Nieprzewidywalne szkody fizyczne w Twojej elektronice oraz (próba) kradzieży, gdziekolwiek szkoda by nie powstała."
+            },
+            "additionalCover": {
+              "label": "Dodatkowa ochrona",
+              "body": "Oprócz podstawowej ochrony można zapewnić dodatkowe gwarancje dla konkretnych urządzeń lub sytuacji."
+            },
+            "policyExtensions": {
+              "label": "Możliwe rozszerzenia Twojej polisy",
+              "body": "Opcjonalnie rozszerz ochronę, na przykład o wynajęty sprzęt, odzyskiwanie danych lub straty następcze."
+            }
+          }
+        },
+        "fire": {
+          "title": "Ubezpieczenie ogniowe",
+          "body": "Wysokiej jakości ochrona ogniowa to niezbędna część pakietu ubezpieczeniowego każdej firmy. Polisa pokrywa szkody materialne wyrządzone budynkom między innymi przez ogień, burzę, wodę i piorun, dzięki czemu możesz szybko rozpocząć odbudowę.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Odszkodowanie za szkody materialne",
+              "body": "Szkody materialne w Twoim budynku i jego wyposażeniu są rekompensowane, dzięki czemu możesz szybko rozpocząć odbudowę."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Szkody w budynkach spowodowane między innymi przez ogień, burzę, wodę i piorun, wraz z obecnym wyposażeniem."
+            }
+          }
+        }
+      }
+    },
+    "marine": {
+      "intro": {
+        "heading": "Doradztwo ubezpieczeniowe dla sektora morskiego",
+        "body": "Sektor morski niesie ze sobą szczególne ryzyka, zarówno na wodzie, jak i podczas załadunku, rozładunku i transportu towarów. Uszkodzenie jednostek, utrata lub uszkodzenie ładunku oraz nieprzewidziane incydenty mogą mieć ogromny wpływ na Twoją działalność i firmę. Dzięki przemyślanemu",
+        "body2": "rozwiązaniu ubezpieczeniowemu chronisz swoją firmę przed ryzykami typowymi dla sektora morskiego. Możesz liczyć na pewność i wsparcie w zakresie żeglugi śródlądowej, ładunku i innej działalności morskiej, a Twoja firma pozostaje chroniona także wtedy, gdy wydarzy się coś nieoczekiwanego."
+      },
+      "blocks": {
+        "inlandShipping": {
+          "title": "Żegluga śródlądowa",
+          "body": "Jako szyper, Twoja jednostka robocza jest niezbędna dla Twojej działalności. Błędna ocena, uszkodzenie silnika, zanieczyszczenie śruby napędowej czy uszkodzenie sterówki mogą poważnie zakłócić Twoją działalność i dochód. Dzięki odpowiedniej ochronie przez D'hondt Insurance Marine zabezpieczasz się przed szkodami materialnymi, odpowiedzialnością, pomocą prawną oraz ochroną opcjonalną, taką jak utrata czasu czy samochód na pokładzie.",
+          "toggles": {
+            "possibleCover": {
+              "label": "Możliwa ochrona",
+              "body": "Od szkód materialnych i odpowiedzialności po pomoc prawną oraz ochronę opcjonalną, taką jak utrata czasu czy samochód na pokładzie — polisa jest dopasowana do Twojej jednostki."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Szkody w Twojej jednostce roboczej spowodowane na przykład błędną oceną, uszkodzeniem silnika, zanieczyszczeniem śruby napędowej lub uszkodzeniem sterówki."
+            }
+          }
+        },
+        "cargo": {
+          "title": "Ładunek",
+          "body": "Podczas transportu towarów zawsze mogą pojawić się problemy. Towary mogą zostać uszkodzone, zgubione, skradzione lub dostarczone z opóźnieniem. W takich przypadkach przewoźnik często ponosi odpowiedzialność tylko częściowo lub wcale. Dlatego ważne jest, aby wykupić odpowiednią ochronę ładunku, w czym chętnie Ci pomożemy.",
+          "toggles": {
+            "possibleCover": {
+              "label": "Możliwa ochrona",
+              "body": "Ochrona ładunku chroni Twoje towary podczas transportu przed uszkodzeniem, utratą, kradzieżą i opóźnioną dostawą."
+            },
+            "specificExtensions": {
+              "label": "Szczególne rozszerzenia",
+              "body": "Dla specjalnych ładunków lub tras do Twojej polisy ładunku można dodać dodatkowe gwarancje."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Uszkodzenie, utrata lub kradzież transportowanych towarów, nawet gdy przewoźnik ponosi odpowiedzialność tylko częściowo lub wcale."
+            }
+          }
+        },
+        "otherMaritime": {
+          "title": "Inne ubezpieczenia morskie",
+          "body": "W przypadku ochrony innych ryzyk w świecie morskim zawsze możesz zwrócić się do D'hondt Insurance Marine. Możesz ponosić ryzyka jako stoczniowiec, monter czy dostawca części okrętowych. Albo można ubezpieczyć przed każdym możliwym ryzykiem jednostki zaopatrzeniowe i wsparcia offshore, porty i terminale.",
+          "toggles": {
+            "possibleCover": {
+              "label": "Możliwa ochrona",
+              "body": "Od stoczniowców i dostawców części okrętowych po jednostki offshore, porty i terminale — wspólnie sprawdzamy, jakiej ochrony potrzebujesz."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Szeroki zakres ryzyk, jakie ponosisz w świecie morskim, dopasowany do Twojej konkretnej działalności."
+            }
+          }
+        }
+      }
+    },
+    "production": {
+      "intro": {
+        "heading": "Doradztwo ubezpieczeniowe dla firm produkcyjnych",
+        "body": "Firmy produkcyjne w dużym stopniu zależą od sprawnego działania maszyn, instalacji i procesów. Usterka techniczna, awaria maszyny czy problem z dostarczonym produktem mogą wstrzymać produkcję i pociągnąć za sobą nieoczekiwane koszty. Dzięki przemyślanemu rozwiązaniu ubezpieczeniowemu chronisz swoją",
+        "body2": "firmę przed finansowymi skutkami takich zdarzeń. Chronione są nie tylko Twoje moce produkcyjne, ale także ciągłość działania firmy, gdy coś nieoczekiwanie pójdzie nie tak. Od przestoju i kosztów naprawy po skutki wycofania produktu: nie zostajesz z tym sam."
+      },
+      "blocks": {
+        "businessDamage": {
+          "title": "Przerwa w działalności",
+          "body": "Po pożarze lub innej poważnej szkodzie na szkody materialne możesz liczyć na swoją polisę ogniową. Ale co ze stratami finansowymi, takimi jak utracony zysk? Ochrona od przerwy w działalności amortyzuje straty w okresie, gdy Twoja działalność jest wstrzymana lub utrudniona przez szkodę. Innymi słowy, to solidna kotwica w trudnych czasach.",
+          "toggles": {
+            "economicRecovery": {
+              "label": "Wsparcie podczas odbudowy gospodarczej",
+              "body": "Polisa pomaga przetrwać okres przestoju Twojej działalności i finansowo stawia Twoją firmę na nogi, aż do przywrócenia normalnego funkcjonowania."
+            },
+            "compensationFormulas": {
+              "label": "Możliwe formuły odszkodowania?",
+              "body": "W zależności od Twojej sytuacji wybierasz odszkodowanie oparte na zysku brutto, kosztach stałych lub wcześniej uzgodnionej kwocie."
+            }
+          }
+        },
+        "machineBreakdown": {
+          "title": "Awaria maszyn",
+          "body": "Błąd ludzki często leży u źródła awarii maszyn. Aż 40% wadliwych silników spalinowych, a nawet 80% zepsutych maszyn drukarskich wynika z błędu ludzkiego. Drobne niedopatrzenia mogą mieć poważne konsekwencje finansowe dla Twojej firmy, więc ochrona od awarii maszyn z pewnością nie jest zbędnym luksusem!",
+          "toggles": {
+            "protectMachinePark": {
+              "label": "Ochrona Twojego parku maszynowego",
+              "body": "Twoje maszyny pozostają chronione przed nagłą awarią, dzięki czemu unikasz kosztownych przestojów i utrzymujesz produkcję zgodnie z harmonogramem."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Naprawa lub wymiana po awarii spowodowanej na przykład błędami obsługi, zwarciem lub usterką mechaniczną."
+            },
+            "policyExtensions": {
+              "label": "Możliwe rozszerzenia Twojej polisy",
+              "body": "Opcjonalnie rozszerz ochronę na przykład o straty następcze, wynajęty sprzęt lub dodatkowe maszyny."
+            }
+          }
+        },
+        "recall": {
+          "title": "Wycofanie produktu",
+          "body": "Czy musisz wycofać produkt z rynku, ponieważ stanowi zagrożenie dla użytkownika? Wycofanie często wiąże się z wysokimi kosztami, od odzyskania i wymiany produktów po szkody wizerunkowe. Ubezpieczenie od wycofania produktu pokrywa te koszty, dzięki czemu wycofanie nie wpędza Twojej firmy w kłopoty.",
+          "toggles": {
+            "possibleCover": {
+              "label": "Możliwa ochrona",
+              "body": "Od kosztów wycofania i wymiany produktów po komunikację wokół wycofania: polisę od wycofania można skomponować szeroko."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Koszty wycofania, wymiany lub zniszczenia wadliwego produktu, który stanowi zagrożenie dla użytkownika."
+            }
+          }
+        }
+      }
+    },
+    "logistics": {
+      "intro": {
+        "heading": "Doradztwo ubezpieczeniowe dla firm transportowych i logistycznych",
+        "body": "Transport i logistyka każdego dnia wiążą się z najróżniejszymi ryzykami. Uszkodzenie pojazdów, utrata lub uszkodzenie towarów, wypadki i kwestie odpowiedzialności mogą mieć ogromny wpływ finansowy na Twoją firmę. Dzięki przemyślanemu rozwiązaniu ubezpieczeniowemu chronisz swoją",
+        "body2": "działalność przed ryzykami typowymi dla Twojego sektora. Możesz liczyć na pewność i wsparcie, gdy coś nieoczekiwanie pójdzie nie tak, a ciągłość działania Twojej firmy pozostaje zapewniona. Bo dobre ubezpieczenie to nie tylko pokrycie szkód, ale także możliwość dalszego prowadzenia biznesu z pewnością."
+      },
+      "blocks": {
+        "cmr": {
+          "title": "CMR",
+          "body": "Czy jako firma przewozowa transportujesz towary w kraju i/lub za granicą? W takim razie ochrona CMR to konieczność. Ta polisa wkracza, gdy dochodzi do uszkodzenia, utraty lub kradzieży w okresie, w którym odpowiadasz za towary.",
+          "toggles": {
+            "anyTransport": {
+              "label": "Dopasowana do każdego rodzaju transportu",
+              "body": "Krajowy czy międzynarodowy, małe lub duże wolumeny: polisa CMR jest dopasowana do rodzaju transportu, który realizujesz."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Uszkodzenie, utrata lub kradzież transportowanych towarów w okresie, w którym odpowiadasz za nie jako przewoźnik."
+            },
+            "extraCover": {
+              "label": "Dodatkowa ochrona w naszej polisie CMR",
+              "body": "Do Twojej polisy można dodać dodatkowe gwarancje, takie jak ochrona podczas załadunku i rozładunku, tymczasowego składowania czy specjalnych towarów."
+            }
+          }
+        },
+        "tca": {
+          "title": "TCA: odpowiedzialność za naczepy / kontenery",
+          "body": "Ochrona odpowiedzialności za naczepy i kontenery, w skrócie TCA, jest przydatna, gdy regularnie wynajmujesz lub pożyczasz kontenery, naczepy, przyczepy i tym podobne. To ubezpieczenie pokrywa uszkodzenie lub utratę takiego wynajętego sprzętu.",
+          "toggles": {
+            "rentedContainers": {
+              "label": "Wynajęte kontenery",
+              "body": "Polisa TCA pokrywa kontenery, naczepy i przyczepy, które wynajmujesz lub pożyczasz i za które odpowiadasz."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Uszkodzenie lub utrata wynajętego lub pożyczonego sprzętu w okresie, w którym znajduje się pod Twoją opieką."
+            }
+          }
+        },
+        "lpp": {
+          "title": "LPP: polisa ochrony logistycznej",
+          "body": "Jako przewoźnik nie masz ochoty na administracyjne zamieszanie z kilkoma osobnymi polisami odpowiedzialności? Dzięki LPP masz w ręku jedno przejrzyste i kompletne rozwiązanie ubezpieczeniowe. Od odpowiedzialności kontraktowej po zawodową — wszystko jest objęte ochroną!",
+          "toggles": {
+            "completeSolution": {
+              "label": "Kompletne rozwiązanie ubezpieczeniowe",
+              "body": "Jedna przejrzysta polisa łączy Twoją odpowiedzialność kontraktową i zawodową, dzięki czemu nie musisz żonglować osobnymi ubezpieczeniami."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Odpowiedzialność, jaką ponosi przewoźnik podczas swojej działalności, od błędów kontraktowych po szkody wyrządzone osobom trzecim."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Odpowiedzialność eksploatacyjna i po dostawie",
+          "body": "Odpowiedzialność eksploatacyjna bywa postrzegana jako ubezpieczenie 'rodzinne' dla świata biznesu. Ta polisa pokrywa wszelkie szkody wyrządzone osobom trzecim wewnątrz i na zewnątrz firmy.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Ubezpieczenie szkód wyrządzonych osobom trzecim",
+              "body": "Szkody osobowe lub materialne, które Ty lub Twój personel wyrządzacie osobom trzecim podczas prowadzenia firmy, są rekompensowane."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Szkody wyrządzone osobom trzecim, zarówno wewnątrz, jak i na zewnątrz firmy, powstałe podczas lub po dostawie Twoich produktów lub usług."
+            },
+            "extensions": {
+              "label": "Możliwe rozszerzenia",
+              "body": "Opcjonalnie rozszerz ochronę, na przykład o powierzone mienie lub szkody, które ujawniają się dopiero po dostawie."
+            }
+          }
+        },
+        "professionalLiability": {
+          "title": "Odpowiedzialność zawodowa",
+          "body": "Ta polisa została stworzona specjalnie dla wolnych zawodów i profesji intelektualnych. Wkracza, gdy lekarze, prawnicy, biura podróży i tym podobni nieumyślnie wyrządzają szkodę przez błąd zawodowy lub kontraktowy. W wielu przypadkach jest również obowiązkowa.",
+          "toggles": {
+            "professionsCover": {
+              "label": "Ochrona dla wolnych zawodów",
+              "body": "Opracowana specjalnie dla wolnych zawodów i profesji intelektualnych, takich jak lekarze, prawnicy czy biura podróży."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Nieumyślna szkoda, którą wyrządzasz przez błąd zawodowy lub kontraktowy w toku wykonywania swojego zawodu."
+            }
+          }
+        },
+        "fire": {
+          "title": "Ubezpieczenie ogniowe",
+          "body": "Aby pokryć szkody w Twoim lokalu firmowym i jego wyposażeniu spowodowane pożarem, wybuchem lub innymi objętymi ochroną ryzykami. Wysokiej jakości ochrona ogniowa to niezbędna część pakietu ubezpieczeniowego każdej firmy.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Odszkodowanie za szkody materialne",
+              "body": "Szkody materialne w Twoim lokalu firmowym i jego wyposażeniu są rekompensowane, dzięki czemu możesz szybko wznowić działalność."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Szkody spowodowane pożarem, wybuchem, burzą, wodą i pokrewnymi ryzykami w Twoim budynku i obecnym wyposażeniu."
+            }
+          }
+        }
+      }
+    },
+    "construction": {
+      "intro": {
+        "heading": "Doradztwo ubezpieczeniowe dla sektora budowlanego",
+        "body": "Nieoczekiwane szkody lub wady budowlane mogą mocno obciążyć zarówno klientów, jak i profesjonalistów budowlanych. Dzięki ochronie przed ryzykami budowlanymi wybierasz pewność i spokój ducha: Twój projekt i Twoja firma pozostają chronione przed kosztami, które w innym przypadku miałyby ogromny wpływ.",
+        "body2": "Nasi specjaliści znają sektor budowlany od podszewki. Wspólnie z Tobą mapują ryzyka, jakie ponoszą Twoje projekty, i układają polisę precyzyjnie do nich dopasowaną — od małych remontów po duże projekty nowej zabudowy. Dzięki temu nic nie jest pozostawione przypadkowi."
+      },
+      "blocks": {
+        "abr": {
+          "title": "Wszystkie ryzyka placu budowy (ABR)",
+          "body": "Planujesz wybudować zupełnie nowy kompleks dla swojej firmy? W takim razie polisa ABR to mądry pomysł. W przeciwieństwie do zwykłej polisy ogniowej, to ubezpieczenie pokrywa każde ryzyko w ramach projektu budowlanego — pomyśl o szkodach na placu budowy lub w materiałach.",
+          "toggles": {
+            "peaceOfMind": {
+              "label": "Buduj ze spokojem ducha",
+              "body": "Od pierwszej łopaty w ziemi po odbiór możesz być spokojny: polisa ABR amortyzuje nieoczekiwane szkody przez cały czas trwania Twojego projektu budowlanego."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Między innymi szkody materialne w budowanym obiekcie, szkody w materiałach budowlanych na placu budowy oraz odpowiedzialność każdej zaangażowanej strony podczas prac."
+            }
+          }
+        },
+        "tenYearLiability": {
+          "title": "Odpowiedzialność dziesięcioletnia",
+          "body": "Architekt, wykonawca czy inny usługodawca w sektorze budowlanym? Dla Ciebie to ubezpieczenie obowiązkowe, które niesie same korzyści. Twoja firma jest chroniona przed wysokimi kosztami, gdyby doszło do poważnej szkody konstrukcyjnej lub innej wady budowlanej.",
+          "toggles": {
+            "seriousDefects": {
+              "label": "Polisa na poważne wady",
+              "body": "Odpowiedzialność dziesięcioletnia obejmuje poważne wady, które zagrażają stabilności lub wytrzymałości budynku, przez okres do dziesięciu lat po odbiorze."
+            },
+            "coveredProjects": {
+              "label": "Które projekty są objęte ochroną?",
+              "body": "Ustawowy obowiązek ubezpieczenia dotyczy budownictwa mieszkaniowego, gdzie udział architekta jest obowiązkowy; można również objąć inne projekty."
+            }
+          }
+        },
+        "fire": {
+          "title": "Ubezpieczenie ogniowe",
+          "body": "Podczas prac ogień, burza, wnikanie wody czy piorun mogą wyrządzić znaczne szkody w budowanych obiektach. Dzięki specjalistycznej ochronie ogniowej dla projektów budowlanych jesteś chroniony przed tymi szkodami materialnymi, dzięki czemu odbudowa może szybko ruszyć bez poważnych konsekwencji finansowych.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Odszkodowanie za szkody materialne",
+              "body": "Szkody materialne w budowanym obiekcie są rekompensowane, dzięki czemu możesz rozpocząć odbudowę bez ponoszenia pełnego kosztu samodzielnie."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Szkody spowodowane ogniem, burzą, gradem, wodą i piorunem w konstrukcji oraz materiałach obecnych na placu budowy podczas prac."
+            }
+          }
+        },
+        "machineBreakdown": {
+          "title": "Ubezpieczenie od awarii maszyn",
+          "body": "Dźwigi, koparki, sprężarki i inny sprzęt budowlany mogą ulec awarii przez błąd ludzki lub nieprzewidziane zdarzenia. Ubezpieczenie od awarii maszyn chroni Twój sprzęt budowlany i Twoją firmę przed skutkami finansowymi, dzięki czemu Twój plac budowy szybko wraca do sprawności.",
+          "toggles": {
+            "peaceOfMind": {
+              "label": "Buduj ze spokojem ducha",
+              "body": "Twój park maszynowy pozostaje chroniony, nawet podczas nagłych awarii: unikasz kosztownych przestojów i utrzymujesz harmonogram."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Naprawa lub wymiana po awarii spowodowanej na przykład błędami obsługi, zwarciami lub usterkami mechanicznymi w Twoim sprzęcie budowlanym."
+            },
+            "extensions": {
+              "label": "Możliwe rozszerzenia",
+              "body": "Opcjonalnie rozszerz ochronę o wynajęty sprzęt, dodatkowe maszyny lub straty następcze z powodu przestoju na Twoim placu budowy."
+            }
+          }
+        }
+      }
+    },
+    "hospitality": {
+      "intro": {
+        "heading": "Doradztwo ubezpieczeniowe dla sektora gastronomii i hotelarstwa",
+        "body": "W gastronomii i hotelarstwie wszystko kręci się wokół obsługi, gościnności i sprawnego codziennego funkcjonowania. Pożar, szkoda w lokalu, wypadek przy pracy czy roszczenie z tytułu odpowiedzialności mogą jednak nieoczekiwanie wstrzymać działalność Twojej firmy i wygenerować wysokie koszty.",
+        "body2": "Dobra ochrona ubezpieczeniowa pomaga zapewnić ciągłość działania Twojego lokalu i ograniczyć skutki finansowe. Dzięki temu możesz dalej skupiać się na swoich gościach, pracownikach i rozwoju swojego biznesu."
+      },
+      "blocks": {
+        "fire": {
+          "title": "Ubezpieczenie ogniowe",
+          "body": "Wysokiej jakości ochrona ogniowa to niezbędna część pakietu ubezpieczeniowego każdej firmy. Polisa pokrywa szkody materialne wyrządzone budynkom między innymi przez ogień, burzę, wodę i piorun, dzięki czemu możesz szybko rozpocząć odbudowę.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Odszkodowanie za szkody materialne",
+              "body": "Szkody materialne w Twoim budynku i jego wyposażeniu są rekompensowane, dzięki czemu możesz szybko rozpocząć odbudowę."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Szkody w budynkach spowodowane między innymi przez ogień, burzę, wodę i piorun, wraz z obecnym wyposażeniem."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Odpowiedzialność eksploatacyjna i po dostawie",
+          "body": "Odpowiedzialność eksploatacyjna bywa postrzegana jako ubezpieczenie 'rodzinne' dla świata biznesu. Ta polisa pokrywa wszelkie szkody wyrządzone osobom trzecim wewnątrz i na zewnątrz firmy.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Ubezpieczenie szkód wyrządzonych osobom trzecim",
+              "body": "Szkody osobowe lub materialne, które Ty lub Twój personel wyrządzacie osobom trzecim podczas prowadzenia firmy, są rekompensowane."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Szkody wyrządzone osobom trzecim, zarówno wewnątrz, jak i na zewnątrz firmy, powstałe podczas lub po dostawie Twoich produktów lub usług."
+            },
+            "extensions": {
+              "label": "Możliwe rozszerzenia",
+              "body": "Opcjonalnie rozszerz ochronę, na przykład o powierzone mienie lub szkody, które ujawniają się dopiero po dostawie."
+            }
+          }
+        },
+        "businessDamage": {
+          "title": "Przerwa w działalności",
+          "body": "Po pożarze lub innej poważnej szkodzie na szkody materialne możesz liczyć na swoją polisę ogniową. Ale co ze stratami finansowymi, takimi jak utracony zysk? Ochrona od przerwy w działalności amortyzuje straty w okresie, gdy Twoja działalność jest wstrzymana lub utrudniona przez szkodę. Innymi słowy, to solidna kotwica w trudnych czasach.",
+          "toggles": {
+            "economicRecovery": {
+              "label": "Wsparcie podczas odbudowy gospodarczej",
+              "body": "Polisa pomaga przetrwać okres przestoju Twojej działalności i finansowo stawia Twoją firmę na nogi, aż do przywrócenia normalnego funkcjonowania."
+            },
+            "compensationFormulas": {
+              "label": "Możliwe formuły odszkodowania?",
+              "body": "W zależności od Twojej sytuacji wybierasz odszkodowanie oparte na zysku brutto, kosztach stałych lub wcześniej uzgodnionej kwocie."
+            }
+          }
+        },
+        "workplaceAccidents": {
+          "title": "Wypadki przy pracy",
+          "body": "Gdy tylko zatrudniasz choćby jednego pracownika, ubezpieczenie od wypadków przy pracy jest w Belgii obowiązkowe. Ubezpieczenie wkracza na wielu płaszczyznach, gdy dojdzie do wypadku. Można je rozszerzyć o liczne dodatkowe gwarancje, tak aby ochrona była w 100% dopasowana do działalności Twojej firmy i Twoich pracowników.",
+          "toggles": {
+            "peaceOfMind": {
+              "label": "Twoja pewność przy wypadkach przy pracy",
+              "body": "Utracone wynagrodzenie, koszty leczenia i trwała niezdolność do pracy Twoich pracowników są pokrywane przez polisę."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Wypadki w miejscu pracy oraz w drodze do pracy i z pracy, ze zwrotem kosztów leczenia i utraconego wynagrodzenia."
+            },
+            "extensions": {
+              "label": "Możliwość rozszerzenia o dodatki",
+              "body": "Ochronę można rozszerzyć, na przykład na życie prywatne, wyższe limity wynagrodzenia czy wypadki podczas podróży za granicą."
+            }
+          }
+        }
+      }
+    },
+    "retail": {
+      "intro": {
+        "heading": "Doradztwo ubezpieczeniowe dla sektora handlu detalicznego",
+        "body": "W handlu detalicznym w centrum uwagi są klienci, produkty i sprawne funkcjonowanie sklepu. Pożar, szkoda wyrządzona klientom lub osobom trzecim, incydent cybernetyczny czy problem z dostarczonym produktem mogą nieoczekiwanie dotknąć Twoją firmę i zakłócić jej codzienne działanie. Odpowiednia ochrona ubezpieczeniowa pomaga ograniczyć finansowe",
+        "body2": "skutki takich sytuacji i jak najszybciej wznowić działalność. Od ochrony Twojego sklepu i pracowników po zabezpieczenie odpowiedzialności i ryzyk cyfrowych: dzięki temu możesz dalej skupiać się na swoich klientach i codziennej pracy, z niezbędną pewnością."
+      },
+      "blocks": {
+        "fire": {
+          "title": "Ubezpieczenie ogniowe",
+          "body": "Wysokiej jakości ochrona ogniowa to niezbędna część pakietu ubezpieczeniowego każdej firmy. Polisa pokrywa szkody materialne wyrządzone budynkom między innymi przez ogień, burzę, wodę i piorun, dzięki czemu możesz szybko rozpocząć odbudowę.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Odszkodowanie za szkody materialne",
+              "body": "Szkody materialne w Twoim budynku i jego wyposażeniu są rekompensowane, dzięki czemu możesz szybko rozpocząć odbudowę."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Szkody w budynkach spowodowane między innymi przez ogień, burzę, wodę i piorun, wraz z obecnym wyposażeniem."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Odpowiedzialność eksploatacyjna i po dostawie",
+          "body": "Odpowiedzialność eksploatacyjna bywa postrzegana jako ubezpieczenie 'rodzinne' dla świata biznesu. Ta polisa pokrywa wszelkie szkody wyrządzone osobom trzecim wewnątrz i na zewnątrz firmy.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Ubezpieczenie szkód wyrządzonych osobom trzecim",
+              "body": "Szkody osobowe lub materialne, które Ty lub Twój personel wyrządzacie osobom trzecim podczas prowadzenia firmy, są rekompensowane."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Szkody wyrządzone osobom trzecim, zarówno wewnątrz, jak i na zewnątrz firmy, powstałe podczas lub po dostawie Twoich produktów lub usług."
+            },
+            "extensions": {
+              "label": "Możliwe rozszerzenia",
+              "body": "Opcjonalnie rozszerz ochronę, na przykład o powierzone mienie lub szkody, które ujawniają się dopiero po dostawie."
+            }
+          }
+        },
+        "objectiveLiability": {
+          "title": "Odpowiedzialność obiektywna",
+          "body": "Kto prowadzi miejsce ogólnodostępne, jest ustawowo zobowiązany do zawarcia ubezpieczenia odpowiedzialności obiektywnej. Ta polisa chroni odwiedzających sklepy, domy towarowe, centra handlowe itp., jeśli podczas pobytu na miejscu staną się ofiarami szkód spowodowanych pożarem lub wybuchem.",
+          "toggles": {
+            "fireExplosionCover": {
+              "label": "Ochrona na wypadek pożaru i wybuchu",
+              "body": "Odwiedzający, którzy doznają obrażeń lub szkód w wyniku pożaru lub wybuchu w Twoim lokalu, otrzymują odszkodowanie, niezależnie od tego, czy popełniłeś błąd."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Szkody osobowe i materialne odwiedzających Twoje ogólnodostępne miejsce, spowodowane pożarem lub wybuchem."
+            }
+          }
+        },
+        "cyber": {
+          "title": "Ubezpieczenie cybernetyczne",
+          "body": "W naszym cyfrowym społeczeństwie cyberataki na firmy niestety stają się coraz częstsze, również w małych przedsiębiorstwach. Konsekwencji nie należy lekceważyć: produkcja staje, żądany jest okup, cierpi na tym wiarygodność… Ubezpieczenie cybernetyczne oferuje wsparcie na wielu frontach i pomaga Twojej firmie stanąć na nogi.",
+          "toggles": {
+            "assistanceProtection": {
+              "label": "Pomoc i ochrona finansowa",
+              "body": "W przypadku incydentu cybernetycznego zespół jest gotowy, by wesprzeć Cię technicznie, a konsekwencje finansowe, takie jak przerwa w działalności czy okup, są pokrywane."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Konsekwencje cyberataku lub wycieku danych, od przywrócenia Twoich systemów i odpowiedzialności po przerwę w działalności z powodu przestoju."
+            }
+          }
+        }
+      }
+    },
+    "food": {
+      "intro": {
+        "heading": "Doradztwo ubezpieczeniowe dla sektora spożywczego i browarniczego",
+        "body": "W sektorze spożywczym i browarniczym jakość, ciągłość i niezawodna produkcja mają kluczowe znaczenie. Awaria maszyny, pożar, problem z produktem czy szkoda mogą wstrzymać produkcję i jednocześnie pociągnąć za sobą poważne konsekwencje finansowe. Dobra ochrona ubezpieczeniowa pomaga chronić zarówno Twoje instalacje",
+        "body2": "i ciągłość działania, jak i Twoją odpowiedzialność. Także wtedy, gdy produkt musi zostać wycofany z rynku, ważne jest, by Twoja firma mogła liczyć na właściwe wsparcie. Dzięki temu możesz dalej skupiać się na bezpiecznej produkcji i dalszym rozwoju swojej firmy."
+      },
+      "blocks": {
+        "recall": {
+          "title": "Wycofanie produktu",
+          "body": "Organizacja wycofania produktu… Jako producent masz nadzieję, że nigdy nie będziesz musiał tego robić. Szkody dla działalności często sięgają znacznie dalej niż same koszty wycofania. Ubezpieczenie od wycofania produktu chroni Cię przed wszelkimi możliwymi kosztami, takimi jak utracony zysk, kampanie wizerunkowe i nie tylko.",
+          "toggles": {
+            "possibleCover": {
+              "label": "Możliwa ochrona",
+              "body": "Od kosztów wycofania i wymiany produktów po komunikację wokół wycofania: polisę od wycofania można skomponować szeroko."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Koszty wycofania, wymiany lub zniszczenia wadliwego produktu, który stanowi zagrożenie dla użytkownika."
+            }
+          }
+        },
+        "machineBreakdown": {
+          "title": "Awaria maszyn",
+          "body": "Błąd ludzki często leży u źródła awarii maszyn. Aż 40% wadliwych silników spalinowych, a nawet 80% zepsutych maszyn drukarskich wynika z błędu ludzkiego. Drobne niedopatrzenia mogą mieć poważne konsekwencje finansowe dla Twojej firmy, więc ochrona od awarii maszyn z pewnością nie jest zbędnym luksusem!",
+          "toggles": {
+            "protectMachinePark": {
+              "label": "Ochrona Twojego parku maszynowego",
+              "body": "Twoje maszyny pozostają chronione przed nagłą awarią, dzięki czemu unikasz kosztownych przestojów i utrzymujesz produkcję zgodnie z harmonogramem."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Naprawa lub wymiana po awarii spowodowanej na przykład błędami obsługi, zwarciem lub usterką mechaniczną."
+            },
+            "policyExtensions": {
+              "label": "Możliwe rozszerzenia Twojej polisy",
+              "body": "Opcjonalnie rozszerz ochronę na przykład o straty następcze, wynajęty sprzęt lub dodatkowe maszyny."
+            }
+          }
+        },
+        "businessDamage": {
+          "title": "Przerwa w działalności",
+          "body": "Po pożarze lub innej poważnej szkodzie na szkody materialne możesz liczyć na swoją polisę ogniową. Ale co ze stratami finansowymi, takimi jak utracony zysk? Ochrona od przerwy w działalności amortyzuje straty w okresie, gdy Twoja działalność jest wstrzymana lub utrudniona przez szkodę. Innymi słowy, to solidna kotwica w trudnych czasach.",
+          "toggles": {
+            "economicRecovery": {
+              "label": "Wsparcie podczas odbudowy gospodarczej",
+              "body": "Polisa pomaga przetrwać okres przestoju Twojej działalności i finansowo stawia Twoją firmę na nogi, aż do przywrócenia normalnego funkcjonowania."
+            },
+            "compensationFormulas": {
+              "label": "Możliwe formuły odszkodowania?",
+              "body": "W zależności od Twojej sytuacji wybierasz odszkodowanie oparte na zysku brutto, kosztach stałych lub wcześniej uzgodnionej kwocie."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Odpowiedzialność eksploatacyjna i po dostawie",
+          "body": "Odpowiedzialność eksploatacyjna bywa postrzegana jako ubezpieczenie 'rodzinne' dla świata biznesu. Ta polisa pokrywa wszelkie szkody wyrządzone osobom trzecim wewnątrz i na zewnątrz firmy.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Ubezpieczenie szkód wyrządzonych osobom trzecim",
+              "body": "Szkody osobowe lub materialne, które Ty lub Twój personel wyrządzacie osobom trzecim podczas prowadzenia firmy, są rekompensowane."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Szkody wyrządzone osobom trzecim, zarówno wewnątrz, jak i na zewnątrz firmy, powstałe podczas lub po dostawie Twoich produktów lub usług."
+            },
+            "extensions": {
+              "label": "Możliwe rozszerzenia",
+              "body": "Opcjonalnie rozszerz ochronę, na przykład o powierzone mienie lub szkody, które ujawniają się dopiero po dostawie."
+            }
+          }
+        },
+        "fire": {
+          "title": "Ubezpieczenie ogniowe",
+          "body": "Wysokiej jakości ochrona ogniowa to niezbędna część pakietu ubezpieczeniowego każdej firmy. Polisa pokrywa szkody materialne wyrządzone budynkom między innymi przez ogień, burzę, wodę i piorun, dzięki czemu możesz szybko rozpocząć odbudowę.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Odszkodowanie za szkody materialne",
+              "body": "Szkody materialne w Twoim budynku i jego wyposażeniu są rekompensowane, dzięki czemu możesz szybko rozpocząć odbudowę."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Szkody w budynkach spowodowane między innymi przez ogień, burzę, wodę i piorun, wraz z obecnym wyposażeniem."
+            }
+          }
+        }
+      }
+    },
+    "energy": {
+      "intro": {
+        "heading": "Doradztwo ubezpieczeniowe dla sektora energetycznego",
+        "body": "Sektor energetyczny w dużym stopniu zależy od instalacji technicznych i nieprzerwanego działania. Awaria maszyny, usterka techniczna czy szkoda środowiskowa mogą przerwać produkcję lub świadczenie usług i mieć poważne konsekwencje finansowe dla Twojej firmy. Dobra ochrona ubezpieczeniowa pomaga zabezpieczyć zarówno Twoje instalacje,",
+        "body2": "jak i ciągłość działania Twojej firmy oraz ograniczyć skutki nieprzewidzianych incydentów. Dzięki temu możesz nadal liczyć na pewność potrzebną do prowadzenia działalności bezpiecznie, efektywnie i bez zbędnych przerw, także wtedy, gdy nieoczekiwanie dojdzie do incydentu."
+      },
+      "blocks": {
+        "environmentalLiability": {
+          "title": "Ubezpieczenie odpowiedzialności środowiskowej",
+          "body": "Nawet jeśli Twoja firma sama nie wytwarza substancji zanieczyszczających, możesz nieświadomie spowodować szkodę środowiskową — pomyśl o skażonym terenie firmy. Standardowe ubezpieczenie zwykle nie pokrywa takich roszczeń. Ta specjalna ochrona środowiskowa tak.",
+          "toggles": {
+            "againstClaims": {
+              "label": "Przeciwko roszczeniom z tytułu szkód środowiskowych",
+              "body": "Polisa wkracza, gdy zostajesz pociągnięty do odpowiedzialności za szkodę środowiskową, nawet jeśli spowodowałeś ją nieświadomie."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Między innymi oczyszczenie skażonego terenu, szkody w glebie lub wodzie oraz wynikające z nich roszczenia osób trzecich."
+            }
+          }
+        },
+        "machineBreakdown": {
+          "title": "Awaria maszyn",
+          "body": "Błąd ludzki często leży u źródła awarii maszyn. Aż 40% wadliwych silników spalinowych, a nawet 80% zepsutych maszyn drukarskich wynika z błędu ludzkiego. Drobne niedopatrzenia mogą mieć poważne konsekwencje finansowe dla Twojej firmy, więc ochrona od awarii maszyn z pewnością nie jest zbędnym luksusem!",
+          "toggles": {
+            "protectMachinePark": {
+              "label": "Ochrona Twojego parku maszynowego",
+              "body": "Twoje maszyny pozostają chronione przed nagłą awarią, dzięki czemu unikasz kosztownych przestojów i utrzymujesz produkcję zgodnie z harmonogramem."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Naprawa lub wymiana po awarii spowodowanej na przykład błędami obsługi, zwarciem lub usterką mechaniczną."
+            },
+            "policyExtensions": {
+              "label": "Możliwe rozszerzenia Twojej polisy",
+              "body": "Opcjonalnie rozszerz ochronę na przykład o straty następcze, wynajęty sprzęt lub dodatkowe maszyny."
+            }
+          }
+        },
+        "businessDamage": {
+          "title": "Przerwa w działalności",
+          "body": "Po pożarze lub innej poważnej szkodzie na szkody materialne możesz liczyć na swoją polisę ogniową. Ale co ze stratami finansowymi, takimi jak utracony zysk? Ochrona od przerwy w działalności amortyzuje straty w okresie, gdy Twoja działalność jest wstrzymana lub utrudniona przez szkodę. Innymi słowy, to solidna kotwica w trudnych czasach.",
+          "toggles": {
+            "economicRecovery": {
+              "label": "Wsparcie podczas odbudowy gospodarczej",
+              "body": "Polisa pomaga przetrwać okres przestoju Twojej działalności i finansowo stawia Twoją firmę na nogi, aż do przywrócenia normalnego funkcjonowania."
+            },
+            "compensationFormulas": {
+              "label": "Możliwe formuły odszkodowania?",
+              "body": "W zależności od Twojej sytuacji wybierasz odszkodowanie oparte na zysku brutto, kosztach stałych lub wcześniej uzgodnionej kwocie."
+            }
+          }
+        }
+      }
+    },
+    "financial": {
+      "intro": {
+        "heading": "Doradztwo ubezpieczeniowe dla sektora finansowego",
+        "body": "W sektorze finansowym w centrum uwagi są zaufanie, wiedza fachowa i rzetelna obsługa. Błąd zawodowy, roszczenie z tytułu odpowiedzialności, incydent cybernetyczny czy spór z klientem mogą jednak mieć poważne konsekwencje finansowe i wizerunkowe dla Twojej firmy. Solidna ochrona ubezpieczeniowa pomaga chronić zarówno Twoją",
+        "body2": "organizację, jak i jej członków zarządu i pracowników przed ryzykami związanymi z ich obowiązkami. Dzięki temu możesz dalej pracować z pewnością i zapewniać klientom profesjonalną obsługę, jakiej oczekują, także wtedy, gdy coś nieoczekiwanie pójdzie nie tak."
+      },
+      "blocks": {
+        "professionalLiability": {
+          "title": "Odpowiedzialność zawodowa",
+          "body": "Ta polisa została stworzona specjalnie dla wolnych zawodów i profesji intelektualnych. Wkracza, gdy lekarze, prawnicy, biura podróży i tym podobni nieumyślnie wyrządzają szkodę przez błąd zawodowy lub kontraktowy. W wielu przypadkach jest również obowiązkowa.",
+          "toggles": {
+            "professionsCover": {
+              "label": "Ochrona dla wolnych zawodów",
+              "body": "Opracowana specjalnie dla wolnych zawodów i profesji intelektualnych, takich jak lekarze, prawnicy czy biura podróży."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Nieumyślna szkoda, którą wyrządzasz przez błąd zawodowy lub kontraktowy w toku wykonywania swojego zawodu."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Odpowiedzialność eksploatacyjna i po dostawie",
+          "body": "Odpowiedzialność eksploatacyjna bywa postrzegana jako ubezpieczenie 'rodzinne' dla świata biznesu. Ta polisa pokrywa wszelkie szkody wyrządzone osobom trzecim wewnątrz i na zewnątrz firmy.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Ubezpieczenie szkód wyrządzonych osobom trzecim",
+              "body": "Szkody osobowe lub materialne, które Ty lub Twój personel wyrządzacie osobom trzecim podczas prowadzenia firmy, są rekompensowane."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Szkody wyrządzone osobom trzecim, zarówno wewnątrz, jak i na zewnątrz firmy, powstałe podczas lub po dostawie Twoich produktów lub usług."
+            },
+            "extensions": {
+              "label": "Możliwe rozszerzenia",
+              "body": "Opcjonalnie rozszerz ochronę, na przykład o powierzone mienie lub szkody, które ujawniają się dopiero po dostawie."
+            }
+          }
+        },
+        "directorsLiability": {
+          "title": "Odpowiedzialność członków zarządu",
+          "body": "Jako członek zarządu lub decydent chcesz, aby Twoja firma działała prawidłowo i sprawnie. A jednak błąd może się zdarzyć szybko, z możliwą osobistą odpowiedzialnością w konsekwencji. Ubezpieczenie odpowiedzialności członków zarządu chroni Cię i pomaga zachować bezpieczeństwo Twojego prywatnego majątku.",
+          "toggles": {
+            "personalAssets": {
+              "label": "Majątek osobisty chroniony",
+              "body": "W przypadku błędu zarządczego Twój prywatny majątek jest chroniony, aby osobista odpowiedzialność nie wpędziła Cię w kłopoty."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Osobista odpowiedzialność członków zarządu i decydentów za błędy w wykonywaniu ich mandatu."
+            }
+          }
+        },
+        "cyber": {
+          "title": "Ubezpieczenie cybernetyczne",
+          "body": "W naszym cyfrowym społeczeństwie cyberataki na firmy niestety stają się coraz częstsze, również w małych przedsiębiorstwach. Konsekwencji nie należy lekceważyć: produkcja staje, żądany jest okup, cierpi na tym wiarygodność… Ubezpieczenie cybernetyczne oferuje wsparcie na wielu frontach i pomaga Twojej firmie stanąć na nogi.",
+          "toggles": {
+            "assistanceProtection": {
+              "label": "Pomoc i ochrona finansowa",
+              "body": "W przypadku incydentu cybernetycznego zespół jest gotowy, by wesprzeć Cię technicznie, a konsekwencje finansowe, takie jak przerwa w działalności czy okup, są pokrywane."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Konsekwencje cyberataku lub wycieku danych, od przywrócenia Twoich systemów i odpowiedzialności po przerwę w działalności z powodu przestoju."
+            }
+          }
+        }
+      }
+    },
+    "realEstate": {
+      "intro": {
+        "heading": "Doradztwo ubezpieczeniowe dla sektora nieruchomości",
+        "body": "W sektorze nieruchomości szkody, ryzyka budowlane i odpowiedzialność mogą mieć ogromny wpływ na projekty i inwestycje. Pożar, szkoda na placu budowy czy wada, która ujawnia się dopiero po odbiorze, mogą prowadzić do znacznych kosztów i opóźnień.",
+        "body2": "Dobra ochrona ubezpieczeniowa pomaga chronić Twoje nieruchomości, projekty i obowiązki na wszystkich etapach. Dzięki temu możesz z pewnością inwestować, rozwijać projekty i zarządzać nieruchomościami, będąc przygotowanym na nieprzewidziane zdarzenia."
+      },
+      "blocks": {
+        "fire": {
+          "title": "Ubezpieczenie ogniowe",
+          "body": "Wysokiej jakości ochrona ogniowa to niezbędna część pakietu ubezpieczeniowego każdej firmy. Polisa pokrywa szkody materialne wyrządzone budynkom między innymi przez ogień, burzę, wodę i piorun, dzięki czemu możesz szybko rozpocząć odbudowę.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Odszkodowanie za szkody materialne",
+              "body": "Szkody materialne w Twoim budynku i jego wyposażeniu są rekompensowane, dzięki czemu możesz szybko rozpocząć odbudowę."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Szkody w budynkach spowodowane między innymi przez ogień, burzę, wodę i piorun, wraz z obecnym wyposażeniem."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Odpowiedzialność eksploatacyjna i po dostawie",
+          "body": "Odpowiedzialność eksploatacyjna bywa postrzegana jako ubezpieczenie 'rodzinne' dla świata biznesu. Ta polisa pokrywa wszelkie szkody wyrządzone osobom trzecim wewnątrz i na zewnątrz firmy.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Ubezpieczenie szkód wyrządzonych osobom trzecim",
+              "body": "Szkody osobowe lub materialne, które Ty lub Twój personel wyrządzacie osobom trzecim podczas prowadzenia firmy, są rekompensowane."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Szkody wyrządzone osobom trzecim, zarówno wewnątrz, jak i na zewnątrz firmy, powstałe podczas lub po dostawie Twoich produktów lub usług."
+            },
+            "extensions": {
+              "label": "Możliwe rozszerzenia",
+              "body": "Opcjonalnie rozszerz ochronę, na przykład o powierzone mienie lub szkody, które ujawniają się dopiero po dostawie."
+            }
+          }
+        },
+        "abr": {
+          "title": "Wszystkie ryzyka placu budowy (ABR)",
+          "body": "Planujesz wybudować zupełnie nowy kompleks dla swojej firmy? W takim razie polisa ABR to mądry pomysł. W przeciwieństwie do zwykłej polisy ogniowej, to ubezpieczenie pokrywa każde ryzyko w ramach projektu budowlanego — pomyśl o szkodach na placu budowy lub w materiałach.",
+          "toggles": {
+            "peaceOfMind": {
+              "label": "Buduj ze spokojem ducha",
+              "body": "Od pierwszej łopaty w ziemi po odbiór możesz być spokojny: polisa ABR amortyzuje nieoczekiwane szkody przez cały czas trwania Twojego projektu budowlanego."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Między innymi szkody materialne w budowanym obiekcie, szkody w materiałach budowlanych na placu budowy oraz odpowiedzialność każdej zaangażowanej strony podczas prac."
+            }
+          }
+        },
+        "tenYearLiability": {
+          "title": "Odpowiedzialność dziesięcioletnia",
+          "body": "Architekt, wykonawca czy inny usługodawca w sektorze budowlanym? Dla Ciebie to ubezpieczenie obowiązkowe, które niesie same korzyści. Twoja firma jest chroniona przed wysokimi kosztami, gdyby doszło do poważnej szkody konstrukcyjnej lub innej wady budowlanej.",
+          "toggles": {
+            "seriousDefects": {
+              "label": "Polisa na poważne wady",
+              "body": "Odpowiedzialność dziesięcioletnia obejmuje poważne wady, które zagrażają stabilności lub wytrzymałości budynku, przez okres do dziesięciu lat po odbiorze."
+            },
+            "coveredProjects": {
+              "label": "Które projekty są objęte ochroną?",
+              "body": "Ustawowy obowiązek ubezpieczenia dotyczy budownictwa mieszkaniowego, gdzie udział architekta jest obowiązkowy; można również objąć inne projekty."
+            }
+          }
+        }
+      }
+    },
+    "services": {
+      "intro": {
+        "heading": "Doradztwo ubezpieczeniowe dla firm usługowych",
+        "body": "Firmy usługowe w dużym stopniu zależą od swoich pracowników, wiedzy fachowej i zaufania klientów. Błąd zawodowy, roszczenie z tytułu odpowiedzialności, incydent cybernetyczny czy wypadek przy pracy mogą zakłócić codzienne funkcjonowanie i pociągnąć za sobą nieoczekiwane skutki finansowe. Dobra ochrona ubezpieczeniowa pomaga",
+        "body2": "zabezpieczyć Twoją firmę, pracowników i obowiązki przed ryzykami związanymi z Twoją działalnością. Dzięki temu możesz dalej skupiać się na swoich klientach i usługach, z niezbędną pewnością, gdy coś nieoczekiwanie pójdzie nie tak."
+      },
+      "blocks": {
+        "professionalLiability": {
+          "title": "Odpowiedzialność zawodowa",
+          "body": "Ta polisa została stworzona specjalnie dla wolnych zawodów i profesji intelektualnych. Wkracza, gdy lekarze, prawnicy, biura podróży i tym podobni nieumyślnie wyrządzają szkodę przez błąd zawodowy lub kontraktowy. W wielu przypadkach jest również obowiązkowa.",
+          "toggles": {
+            "professionsCover": {
+              "label": "Ochrona dla wolnych zawodów",
+              "body": "Opracowana specjalnie dla wolnych zawodów i profesji intelektualnych, takich jak lekarze, prawnicy czy biura podróży."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Nieumyślna szkoda, którą wyrządzasz przez błąd zawodowy lub kontraktowy w toku wykonywania swojego zawodu."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Odpowiedzialność eksploatacyjna i po dostawie",
+          "body": "Odpowiedzialność eksploatacyjna bywa postrzegana jako ubezpieczenie 'rodzinne' dla świata biznesu. Ta polisa pokrywa wszelkie szkody wyrządzone osobom trzecim wewnątrz i na zewnątrz firmy.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Ubezpieczenie szkód wyrządzonych osobom trzecim",
+              "body": "Szkody osobowe lub materialne, które Ty lub Twój personel wyrządzacie osobom trzecim podczas prowadzenia firmy, są rekompensowane."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Szkody wyrządzone osobom trzecim, zarówno wewnątrz, jak i na zewnątrz firmy, powstałe podczas lub po dostawie Twoich produktów lub usług."
+            },
+            "extensions": {
+              "label": "Możliwe rozszerzenia",
+              "body": "Opcjonalnie rozszerz ochronę, na przykład o powierzone mienie lub szkody, które ujawniają się dopiero po dostawie."
+            }
+          }
+        },
+        "cyber": {
+          "title": "Ubezpieczenie cybernetyczne",
+          "body": "W naszym cyfrowym społeczeństwie cyberataki na firmy niestety stają się coraz częstsze, również w małych przedsiębiorstwach. Konsekwencji nie należy lekceważyć: produkcja staje, żądany jest okup, cierpi na tym wiarygodność… Ubezpieczenie cybernetyczne oferuje wsparcie na wielu frontach i pomaga Twojej firmie stanąć na nogi.",
+          "toggles": {
+            "assistanceProtection": {
+              "label": "Pomoc i ochrona finansowa",
+              "body": "W przypadku incydentu cybernetycznego zespół jest gotowy, by wesprzeć Cię technicznie, a konsekwencje finansowe, takie jak przerwa w działalności czy okup, są pokrywane."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Konsekwencje cyberataku lub wycieku danych, od przywrócenia Twoich systemów i odpowiedzialności po przerwę w działalności z powodu przestoju."
+            }
+          }
+        },
+        "workplaceAccidents": {
+          "title": "Wypadki przy pracy",
+          "body": "Gdy tylko zatrudniasz choćby jednego pracownika, ubezpieczenie od wypadków przy pracy jest w Belgii obowiązkowe. Ubezpieczenie wkracza na wielu płaszczyznach, gdy dojdzie do wypadku. Można je rozszerzyć o liczne dodatkowe gwarancje, tak aby ochrona była w 100% dopasowana do działalności Twojej firmy i Twoich pracowników.",
+          "toggles": {
+            "peaceOfMind": {
+              "label": "Twoja pewność przy wypadkach przy pracy",
+              "body": "Utracone wynagrodzenie, koszty leczenia i trwała niezdolność do pracy Twoich pracowników są pokrywane przez polisę."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Wypadki w miejscu pracy oraz w drodze do pracy i z pracy, ze zwrotem kosztów leczenia i utraconego wynagrodzenia."
+            },
+            "extensions": {
+              "label": "Możliwość rozszerzenia o dodatki",
+              "body": "Ochronę można rozszerzyć, na przykład na życie prywatne, wyższe limity wynagrodzenia czy wypadki podczas podróży za granicą."
+            }
+          }
+        }
+      }
+    },
+    "selfEmployed": {
+      "intro": {
+        "heading": "Doradztwo ubezpieczeniowe dla samozatrudnionych",
+        "body": "Jako osoba samozatrudniona każdego dnia odpowiadasz za swoich klientów, swoją działalność i swoją firmę. Wypadek, szkoda, roszczenie z tytułu odpowiedzialności czy tymczasowa przerwa w działalności mogą więc mieć ogromny wpływ na Twój dochód i prowadzenie firmy. Dobra ochrona ubezpieczeniowa",
+        "body2": "pomaga chronić Twoją firmę i Twoją osobistą odpowiedzialność przed nieprzewidzianymi ryzykami i skutkami finansowymi. Dzięki temu możesz z pewnością prowadzić działalność, nadal zapewniać klientom potrzebną obsługę i skupiać się na dalszym rozwoju swojej firmy."
+      },
+      "blocks": {
+        "professionalLiability": {
+          "title": "Odpowiedzialność zawodowa",
+          "body": "Ta polisa została stworzona specjalnie dla wolnych zawodów i profesji intelektualnych. Wkracza, gdy lekarze, prawnicy, biura podróży i tym podobni nieumyślnie wyrządzają szkodę przez błąd zawodowy lub kontraktowy. W wielu przypadkach jest również obowiązkowa.",
+          "toggles": {
+            "professionsCover": {
+              "label": "Ochrona dla wolnych zawodów",
+              "body": "Opracowana specjalnie dla wolnych zawodów i profesji intelektualnych, takich jak lekarze, prawnicy czy biura podróży."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Nieumyślna szkoda, którą wyrządzasz przez błąd zawodowy lub kontraktowy w toku wykonywania swojego zawodu."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Odpowiedzialność eksploatacyjna i po dostawie",
+          "body": "Odpowiedzialność eksploatacyjna bywa postrzegana jako ubezpieczenie 'rodzinne' dla świata biznesu. Ta polisa pokrywa wszelkie szkody wyrządzone osobom trzecim wewnątrz i na zewnątrz firmy.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Ubezpieczenie szkód wyrządzonych osobom trzecim",
+              "body": "Szkody osobowe lub materialne, które Ty lub Twój personel wyrządzacie osobom trzecim podczas prowadzenia firmy, są rekompensowane."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Szkody wyrządzone osobom trzecim, zarówno wewnątrz, jak i na zewnątrz firmy, powstałe podczas lub po dostawie Twoich produktów lub usług."
+            },
+            "extensions": {
+              "label": "Możliwe rozszerzenia",
+              "body": "Opcjonalnie rozszerz ochronę, na przykład o powierzone mienie lub szkody, które ujawniają się dopiero po dostawie."
+            }
+          }
+        },
+        "cyber": {
+          "title": "Ubezpieczenie cybernetyczne",
+          "body": "W naszym cyfrowym społeczeństwie cyberataki na firmy niestety stają się coraz częstsze, również w małych przedsiębiorstwach. Konsekwencji nie należy lekceważyć: produkcja staje, żądany jest okup, cierpi na tym wiarygodność… Ubezpieczenie cybernetyczne oferuje wsparcie na wielu frontach i pomaga Twojej firmie stanąć na nogi.",
+          "toggles": {
+            "assistanceProtection": {
+              "label": "Pomoc i ochrona finansowa",
+              "body": "W przypadku incydentu cybernetycznego zespół jest gotowy, by wesprzeć Cię technicznie, a konsekwencje finansowe, takie jak przerwa w działalności czy okup, są pokrywane."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Konsekwencje cyberataku lub wycieku danych, od przywrócenia Twoich systemów i odpowiedzialności po przerwę w działalności z powodu przestoju."
+            }
+          }
+        },
+        "workplaceAccidents": {
+          "title": "Wypadki przy pracy",
+          "body": "Gdy tylko zatrudniasz choćby jednego pracownika, ubezpieczenie od wypadków przy pracy jest w Belgii obowiązkowe. Ubezpieczenie wkracza na wielu płaszczyznach, gdy dojdzie do wypadku. Można je rozszerzyć o liczne dodatkowe gwarancje, tak aby ochrona była w 100% dopasowana do działalności Twojej firmy i Twoich pracowników.",
+          "toggles": {
+            "peaceOfMind": {
+              "label": "Twoja pewność przy wypadkach przy pracy",
+              "body": "Utracone wynagrodzenie, koszty leczenia i trwała niezdolność do pracy Twoich pracowników są pokrywane przez polisę."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Wypadki w miejscu pracy oraz w drodze do pracy i z pracy, ze zwrotem kosztów leczenia i utraconego wynagrodzenia."
+            },
+            "extensions": {
+              "label": "Możliwość rozszerzenia o dodatki",
+              "body": "Ochronę można rozszerzyć, na przykład na życie prywatne, wyższe limity wynagrodzenia czy wypadki podczas podróży za granicą."
+            }
+          }
+        }
+      }
+    },
+    "nonprofit": {
+      "intro": {
+        "heading": "Doradztwo ubezpieczeniowe dla sektora non-profit",
+        "body": "Organizacje non-profit i stowarzyszenia każdego dnia działają na rzecz swoich członków, wolontariuszy i celów społecznych. Działania, wydarzenia oraz korzystanie z budynków czy sprzętu wiążą się jednak również z ryzykiem. Incydent lub szkoda mogą prowadzić do",
+        "body2": "roszczeń z tytułu odpowiedzialności i nieoczekiwanych skutków finansowych dla Twojej organizacji. Odpowiednia ochrona ubezpieczeniowa pomaga chronić Twoje stowarzyszenie i osoby za nie odpowiedzialne, dzięki czemu możesz dalej z pewnością angażować się w swoją działalność i cele."
+      },
+      "blocks": {
+        "organiserLiability": {
+          "title": "Odpowiedzialność organizatora",
+          "body": "To ubezpieczenie odpowiedzialności zostało stworzone specjalnie dla tych, którzy organizują imprezy publiczne. Może obejmować zarówno jednodniowy turniej organizowany w ramach Twojej firmy, jak i stowarzyszenia czy organizacje, które chcą ubezpieczyć się na cały rok pracy. Odpowiedzialność organizatora pokrywa wszelkie szkody powstałe podczas wydarzenia po stronie członków, wolontariuszy, uczestników i innych osób.",
+          "toggles": {
+            "helpingHands": {
+              "label": "Chroni również pomocne dłonie",
+              "body": "Nie tylko Twoja organizacja, ale również członkowie, wolontariusze i uczestnicy są chronieni przed szkodami powstałymi podczas wydarzenia."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Szkody wyrządzone osobom trzecim podczas Twojego wydarzenia, spowodowane przez członków, wolontariuszy lub uczestników."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Odpowiedzialność eksploatacyjna i po dostawie",
+          "body": "Odpowiedzialność eksploatacyjna bywa postrzegana jako ubezpieczenie 'rodzinne' dla świata biznesu. Ta polisa pokrywa wszelkie szkody wyrządzone osobom trzecim wewnątrz i na zewnątrz firmy.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Ubezpieczenie szkód wyrządzonych osobom trzecim",
+              "body": "Szkody osobowe lub materialne, które Ty lub Twój personel wyrządzacie osobom trzecim podczas prowadzenia firmy, są rekompensowane."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Szkody wyrządzone osobom trzecim, zarówno wewnątrz, jak i na zewnątrz firmy, powstałe podczas lub po dostawie Twoich produktów lub usług."
+            },
+            "extensions": {
+              "label": "Możliwe rozszerzenia",
+              "body": "Opcjonalnie rozszerz ochronę, na przykład o powierzone mienie lub szkody, które ujawniają się dopiero po dostawie."
+            }
+          }
+        },
+        "objectiveLiability": {
+          "title": "Odpowiedzialność obiektywna",
+          "body": "Kto prowadzi miejsce ogólnodostępne, jest ustawowo zobowiązany do zawarcia ubezpieczenia odpowiedzialności obiektywnej. Ta polisa chroni odwiedzających sklepy, domy towarowe, centra handlowe itp., jeśli podczas pobytu na miejscu staną się ofiarami szkód spowodowanych pożarem lub wybuchem.",
+          "toggles": {
+            "fireExplosionCover": {
+              "label": "Ochrona na wypadek pożaru i wybuchu",
+              "body": "Odwiedzający, którzy doznają obrażeń lub szkód w wyniku pożaru lub wybuchu w Twoim lokalu, otrzymują odszkodowanie, niezależnie od tego, czy popełniłeś błąd."
+            },
+            "whatCovered": {
+              "label": "Co jest objęte ochroną?",
+              "body": "Szkody osobowe i materialne odwiedzających Twoje ogólnodostępne miejsce, spowodowane pożarem lub wybuchem."
+            }
+          }
+        }
+      }
+    }
+  },
+  "SectorStub": {
+    "contactCta": "Skontaktuj się",
+    "intro": {
+      "heading": "Doradztwo ubezpieczeniowe dla tego sektora",
+      "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+      "body2": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+    },
+    "blocks": {
+      "one": {
+        "title": "Na miarę Twojego sektora",
+        "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+      },
+      "two": {
+        "title": "Nasza ochrona",
+        "body": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+      }
+    }
+  },
+  "Claim": {
+    "title": "Zgłoszenie szkody",
+    "eyebrow": "Szybka i rzetelna obsługa",
+    "intro": "Chcesz zgłosić szkodę? W D'hondt Insurance dbamy o szybką i rzetelną obsługę Twojego zgłoszenia. Wypełnij poniższy formularz, a skontaktujemy się z Tobą jak najszybciej z odpowiednią poradą dotyczącą Twojej szkody.",
+    "heroImage": "Doradca i klient przy biurku",
+    "phoneLabel": "Telefon",
+    "mailLabel": "E-mail",
+    "form": {
+      "company": "Firma",
+      "vat": "Numer VAT",
+      "street": "Ulica i nr",
+      "postalCode": "Kod pocztowy",
+      "city": "Miejscowość",
+      "insuredLastName": "Nazwisko ubezpieczającego",
+      "insuredFirstName": "Imię ubezpieczającego",
+      "email": "Adres e-mail",
+      "phone": "Numer telefonu",
+      "message": "Szczegółowy opis szkody",
+      "attachments": "Dodaj załączniki (opcjonalnie)",
+      "privacy": "Akceptuję <link>politykę prywatności</link> D'hondt Insurance.",
+      "recaptcha": "Ta strona jest chroniona przez reCAPTCHA; obowiązują polityka prywatności i warunki korzystania z usług Google.",
+      "submit": "Zgłoś szkodę"
+    },
+    "status": {
+      "submitting": "Wysyłanie...",
+      "successTitle": "Otrzymaliśmy Twoje zgłoszenie szkody",
+      "successBody": "Przeanalizujemy Twoje zgłoszenie jak najszybciej i skontaktujemy się z Tobą. Zanotuj numer referencyjny na wypadek, gdybyś do nas dzwonił.",
+      "successReference": "Numer referencyjny: {reference}",
+      "errorTitle": "Wysyłanie nie powiodło się",
+      "errorBody": "Nie udało się wysłać Twojego zgłoszenia szkody. Spróbuj ponownie lub zadzwoń do nas pod numer +32 50 46 10 46.",
+      "retry": "Spróbuj ponownie"
+    }
+  },
+  "Newsletter": {
+    "title": "Zapisz się do naszego newslettera",
+    "intro": "Bądź na bieżąco z nowymi przepisami, praktycznymi wskazówkami i aktualnościami z D'hondt Insurance. W każdej chwili możesz się wypisać.",
+    "form": {
+      "email": "Adres e-mail",
+      "privacy": "Akceptuję <link>politykę prywatności</link> D'hondt Insurance.",
+      "recaptcha": "Ta strona jest chroniona przez reCAPTCHA; obowiązują polityka prywatności i warunki korzystania z usług Google.",
+      "submit": "Zapisz się"
+    },
+    "status": {
+      "submitting": "Wysyłanie...",
+      "pendingTitle": "Potwierdź zapis",
+      "pendingBody": "Wysłaliśmy Ci e-mail. Kliknij link w tej wiadomości, aby potwierdzić zapis. Bez tego potwierdzenia nie dodamy Twojego adresu.",
+      "alreadyTitle": "Jesteś już zapisany",
+      "alreadyBody": "Ten adres e-mail jest już na naszej liście. Nie musisz nic robić.",
+      "errorTitle": "Zapis nie powiódł się",
+      "errorBody": "Nie udało się przetworzyć Twojego zapisu. Spróbuj ponownie lub zadzwoń do nas pod numer +32 50 46 10 46.",
+      "retry": "Spróbuj ponownie"
+    }
+  },
+  "Footer": {
+    "reach": "Ciekawi, co możemy dla Ciebie zrobić?",
+    "menu": "Menu",
+    "toolsHeading": "Nasze narzędzia",
+    "hours": "Godziny otwarcia",
+    "weekdays": "Pon – Pt",
+    "weekend": "Sob – Nd",
+    "closed": "zamknięte",
+    "support": "Pomoc 24/7",
+    "newsletter": "Zapisz się do newslettera"
+  },
+  "Contact": {
+    "title": "Kontakt",
+    "eyebrow": "Potrzebujesz osobistej porady?",
+    "intro": "Nasz zespół zawsze chętnie wysłucha Twoich potrzeb i ambicji. Skontaktuj się z nami już dziś — chętnie pomożemy!",
+    "heroImage": "Pracownik z zestawem słuchawkowym przy telefonie",
+    "phoneLabel": "Telefon",
+    "mailLabel": "E-mail",
+    "form": {
+      "firstName": "Imię",
+      "lastName": "Nazwisko",
+      "email": "Adres e-mail",
+      "phone": "Numer telefonu",
+      "company": "Firma",
+      "activity": "Główna działalność",
+      "vat": "Numer VAT",
+      "street": "Ulica i nr",
+      "postalCode": "Kod pocztowy",
+      "city": "Miejscowość",
+      "message": "Twoje pytania, uwagi, interesujące Cię polisy …",
+      "attachments": "Dodaj załączniki (opcjonalnie)",
+      "privacy": "Akceptuję <link>politykę prywatności</link> D'hondt Insurance.",
+      "recaptcha": "Ta strona jest chroniona przez reCAPTCHA; obowiązują polityka prywatności i warunki korzystania z usług Google.",
+      "submit": "Wyślij wiadomość"
+    },
+    "status": {
+      "submitting": "Wysyłanie...",
+      "successTitle": "Dziękujemy za wiadomość",
+      "successBody": "Otrzymaliśmy Twoją wiadomość i skontaktujemy się z Tobą jak najszybciej.",
+      "successReference": "Numer referencyjny: {reference}",
+      "errorTitle": "Wysyłanie nie powiodło się",
+      "errorBody": "Nie udało się wysłać Twojej wiadomości. Spróbuj ponownie lub zadzwoń do nas pod numer +32 50 46 10 46.",
+      "retry": "Spróbuj ponownie"
+    },
+    "offices": {
+      "eyebrow": "Nasze biura",
+      "intro": "W D'hondt Insurance doświadczony i zaangażowany zespół zarządzający jest gotów doradzić Ci z wiedzą i zaufaniem przy wyborze ubezpieczeń.",
+      "brugge": "Brugia",
+      "moeskroen": "Mouscron",
+      "warsaw": "Warszawa (Polska)"
+    }
+  },
+  "Jobs": {
+    "title": "Oferty pracy",
+    "eyebrow": "Szukasz nowej pracy?",
+    "intro": "W D'hondt szukamy zmotywowanych ludzi: współpracowników, którzy lubią zakasać rękawy, pracować razem i dostarczać jakość. Niezależnie od tego, czy dopiero zaczynasz, czy masz już doświadczenie — jeśli chcesz pomóc robić różnicę, poczujesz się u nas jak w domu.",
+    "heroImage": "Nasze biuro w układzie open space",
+    "listHeading": "Dołącz do naszego zespołu",
+    "sections": {
+      "description": "Opis stanowiska",
+      "tasks": "Zakres obowiązków",
+      "profile": "Wymagane kwalifikacje",
+      "offer": "Co oferujemy"
+    },
+    "apply": "Aplikuj teraz",
+    "applyAria": "Aplikuj na {title}",
+    "employmentLabel": "Rodzaj zatrudnienia",
+    "empty": "Obecnie nie ma otwartych stanowisk. Śmiało wyślij nam spontaniczną aplikację.",
+    "vacancies": {
+      "account-manager-boar": {
+        "title": "Account Manager ds. ubezpieczeń majątkowych",
+        "location": "Sint-Andries (Brugia)",
+        "contract": "Pełny etat",
+        "intro": "Jako broker ubezpieczeń majątkowych (BOAR) odpowiadasz za doradzanie klientom w zakresie najlepszych rozwiązań ubezpieczeniowych dla ich potrzeb osobistych lub biznesowych. Proaktywnie budujesz relacje, analizujesz ich ryzyka i potrzeby oraz doradzasz im najbardziej odpowiednie rozwiązania w segmencie ubezpieczeń majątkowych (BOAR).",
+        "tasks": [
+          "Oceniasz potrzeby ubezpieczeniowe klientów i udzielasz profesjonalnego doradztwa.",
+          "Negocjujesz z naszym działem underwritingu, aby ulokować polisy u różnych ubezpieczycieli.",
+          "Zarządzasz relacjami z klientami i zapewniasz bieżące wsparcie.",
+          "Pomagasz klientom przy wyjątkowych szkodach."
+        ],
+        "profile": [
+          "Wykształcenie wyższe lub uniwersyteckie.",
+          "Doświadczenie w sektorze ubezpieczeń jest atutem.",
+          "Silne umiejętności komunikacyjne i orientacja na klienta.",
+          "Doskonałe umiejętności negocjacyjne i myślenie analityczne.",
+          "Biegła znajomość niderlandzkiego; francuski i angielski są atutem."
+        ],
+        "offer": [
+          "Konkurencyjny pakiet wynagrodzeń z premiami i świadczeniami dodatkowymi.",
+          "Możliwości rozwoju zawodowego i szkoleń.",
+          "Dynamiczne i wspierające środowisko pracy."
+        ]
+      },
+      "claims-handler": {
+        "title": "Specjalista ds. likwidacji szkód",
+        "location": "Brugia",
+        "contract": "Pełny etat — umowa na czas nieokreślony",
+        "intro": "Jako specjalista ds. likwidacji szkód odpowiadasz za profesjonalne zarządzanie dossierami szkód przypisanych Ci klientów.",
+        "tasks": [
+          "Jesteś uprzywilejowanym punktem kontaktowym dla przypisanych Ci klientów biznesowych.",
+          "Zajmujesz się profesjonalnym zarządzaniem ich dossierami ubezpieczeniowymi.",
+          "Prowadzisz dossier od jego początku i dbasz o prawidłowe przetwarzanie, w szczególności w zakresie szkód.",
+          "Wspierasz account managera w jego kontaktach handlowych z klientem."
+        ],
+        "profile": [
+          "Licencjat z finansów i ubezpieczeń z kilkuletnim doświadczeniem lub doświadczenie na podobnym stanowisku.",
+          "Pracujesz w sposób zorganizowany, dokładny, samodzielny i nastawiony na rozwiązywanie problemów.",
+          "Wyrażasz się biegle w języku francuskim i angielskim, zarówno w mowie, jak i w piśmie.",
+          "Jesteś dobrym komunikatorem z wyraźną orientacją na klienta i obsługę."
+        ],
+        "offer": [
+          "Stałe stanowisko na pełny etat w dynamicznej firmie, która ceni rozwój osobisty.",
+          "Rynkowe wynagrodzenie uzupełnione świadczeniami dodatkowymi.",
+          "Rola z odpowiedzialnością i autonomią.",
+          "Elastyczne godziny pracy i możliwość pracy z domu."
+        ]
+      },
+      "administrative-assistant": {
+        "title": "Asystent administracyjny",
+        "location": "Sint-Andries (Brugia)",
+        "contract": "Pełny etat — umowa na czas nieokreślony",
+        "intro": "D'hondt Insurance poszukuje asystenta administracyjnego do swojego biura w Brugii — niezależnego brokera ubezpieczeniowego specjalizującego się w ubezpieczeniach transportowych i budowlanych.",
+        "tasks": [
+          "Jesteś uprzywilejowanym punktem kontaktowym dla przypisanych Ci klientów biznesowych.",
+          "Zajmujesz się profesjonalnym zarządzaniem i przetwarzaniem ich dossierów ubezpieczeniowych.",
+          "Prowadzisz dossiery od ich początku.",
+          "Wspierasz account managera w jego kontaktach handlowych."
+        ],
+        "profile": [
+          "Pracujesz w sposób zorganizowany, dokładny, samodzielny i nastawiony na rozwiązywanie problemów.",
+          "Wyrażasz się w języku niderlandzkim, francuskim i angielskim, zarówno w mowie, jak i w piśmie.",
+          "Jesteś dobrym komunikatorem z orientacją na klienta i obsługę."
+        ],
+        "offer": [
+          "Stałe stanowisko na pełny etat w dynamicznej firmie.",
+          "Rynkowe wynagrodzenie ze świadczeniami dodatkowymi.",
+          "Rola z odpowiedzialnością i autonomią."
+        ]
+      },
+      "internal-sales": {
+        "title": "Przedstawiciel handlowy wewnętrzny",
+        "location": "Brugia",
+        "contract": "Pełny etat — umowa na czas nieokreślony",
+        "intro": "D'hondt Insurance poszukuje wewnętrznego przedstawiciela handlowego do swojego biura w Brugii, do zarządzania portfelem klientów B2B i zapewniania kompleksowego wsparcia ubezpieczeniowego.",
+        "tasks": [
+          "Po wewnętrznym szkoleniu zostaje Ci przydzielony własny portfel klientów (B2B).",
+          "Zapewniasz klientowi kompleksowe wsparcie, doradztwo i obsługę.",
+          "Sporządzasz oferty i prospektujesz nowe grupy docelowe.",
+          "Utrzymujesz aktualne dane klientów i napędzasz cross-selling w ramach istniejącego portfela.",
+          "Zajmujesz się komunikacją z klientami przez telefon i e-mail.",
+          "Wspólnie z współpracownikami zapewniasz obsługę posprzedażową i dążysz do optymalnej satysfakcji klienta.",
+          "Wspierasz handlowy zespół terenowy."
+        ],
+        "profile": [
+          "Licencjat lub wykształcenie średnie z odpowiednim doświadczeniem handlowo-administracyjnym.",
+          "Biegła znajomość niderlandzkiego, francuskiego i angielskiego (w mowie i piśmie); dodatkowe języki są atutem.",
+          "Lubisz pracę w zespole i masz oko do szczegółów.",
+          "Silne umiejętności administracyjne i doskonały komunikator; doświadczenie w kontakcie telefonicznym jest niezbędne.",
+          "Wytrwały, zdyscyplinowany, odpowiedzialny i asertywny."
+        ],
+        "offer": [
+          "Stałe stanowisko na pełny etat w dynamicznej firmie, która ceni rozwój osobisty.",
+          "Rynkowe wynagrodzenie ze świadczeniami dodatkowymi.",
+          "Rola z odpowiedzialnością i autonomią."
+        ]
+      },
+      "sme-portfolio-manager": {
+        "title": "Menedżer portfela MŚP",
+        "location": "Brugia",
+        "contract": "Pełny etat — umowa na czas nieokreślony",
+        "intro": "Jako menedżer portfela MŚP odpowiadasz za profesjonalne zarządzanie dossierami ubezpieczeniowymi przypisanych Ci klientów.",
+        "tasks": [
+          "Jesteś uprzywilejowanym punktem kontaktowym dla przypisanych Ci klientów.",
+          "Zajmujesz się profesjonalnym zarządzaniem ich dossierami ubezpieczeniowymi.",
+          "Prowadzisz dossier od jego początku i dbasz o prawidłowe przetwarzanie w kierunku produkcji.",
+          "Wspierasz account managera w jego kontaktach handlowych."
+        ],
+        "profile": [
+          "Licencjat z finansów i ubezpieczeń z doświadczeniem lub doświadczenie w świecie MŚP.",
+          "Pracujesz w sposób zorganizowany, dokładny, samodzielny i nastawiony na rozwiązywanie problemów.",
+          "Mówisz biegle po francusku i angielsku, zarówno w mowie, jak i w piśmie.",
+          "Jesteś dobrym komunikatorem z orientacją na klienta i obsługę."
+        ],
+        "offer": [
+          "Stałe stanowisko na pełny etat w dynamicznej firmie.",
+          "Rynkowe wynagrodzenie ze świadczeniami dodatkowymi.",
+          "Rola z odpowiedzialnością i autonomią."
+        ]
+      },
+      "life-insurance-advisor": {
+        "title": "Doradca ds. ubezpieczeń na życie",
+        "location": "Sint-Andries (Brugia)",
+        "contract": "Pełny etat",
+        "intro": "D'hondt Insurance rozszerza swoje usługi w zakresie ubezpieczeń na życie i poszukuje zmotywowanego doradcy ubezpieczeniowego do wsparcia zarówno klientów prywatnych, jak i biznesowych.",
+        "tasks": [
+          "Budujesz i zarządzasz własnym portfelem klientów w segmencie ubezpieczeń na życie.",
+          "Analizujesz potrzeby klientów w zakresie budowy emerytury, ochrony na wypadek śmierci, długoterminowego oszczędzania, IPT, VAPZ i innych.",
+          "Sporządzasz spersonalizowane propozycje we współpracy z naszymi partnerami.",
+          "Współtworzysz strategiczny rozwój usług ubezpieczeń na życie w D'hondt Insurance.",
+          "Budujesz relacje z klientami oparte na zaufaniu i długoterminowej współpracy."
+        ],
+        "profile": [
+          "Doświadczenie w sektorze ubezpieczeń, najlepiej w ubezpieczeniach na życie i inwestycjach.",
+          "Wymagane uprawnienia FSMA lub gotowość do ich uzyskania.",
+          "Nastawienie handlowe i umiejętność samodzielnej pracy.",
+          "Silne umiejętności komunikacji zawodowej, zarówno w mowie, jak i w piśmie.",
+          "Oko do szczegółów i silne poczucie odpowiedzialności.",
+          "Zorientowany na klienta z perspektywą długoterminową."
+        ],
+        "offer": [
+          "Ambitna rola z autonomią i przestrzenią do rozwoju.",
+          "Aktywny udział w budowaniu kluczowego filaru naszej firmy.",
+          "Rynkowe wynagrodzenie odpowiadające Twojemu doświadczeniu.",
+          "Wsparcie w szkoleniach i rozwoju zawodowym.",
+          "Współpracujące środowisko zespołowe i rozbudowany pakiet świadczeń dodatkowych.",
+          "Samochód służbowy."
+        ]
+      },
+      "internship": {
+        "title": "Staż",
+        "tag": "Dla studentów",
+        "meta": [
+          "Dla studentów",
+          "Początek i czas trwania: do uzgodnienia"
+        ],
+        "intro": "Chcesz w trakcie studiów odkryć, jak naprawdę pracuje broker ubezpieczeniowy? W D’hondt Insurance możesz trafić do różnych działów. Poznasz zawód brokera od środka, będziesz pracować przy prawdziwych sprawach klientów i będziesz mieć u boku osobistego opiekuna stażu.",
+        "headings": {
+          "description": "O stażu",
+          "tasks": "Możliwe działy",
+          "profile": "Dla kogo"
+        },
+        "apply": "Zgłoś swoją kandydaturę",
+        "tasks": [
+          "**Produkcja:** przygotowywanie ofert i polis dla firm i klientów indywidualnych.",
+          "**Likwidacja szkód:** współprowadzenie spraw szkodowych, od zgłoszenia do wypłaty odszkodowania.",
+          "**Administracja:** sprawna obsługa administracji polis i klientów.",
+          "Masz na myśli coś innego? Daj nam znać."
+        ],
+        "profile": [
+          "Studiujesz na kierunku licencjackim lub w szkole policealnej: finanse i ubezpieczenia, zarządzanie, office management, prawo, …",
+          "Chętnie się uczysz, jesteś dokładny i komunikatywny."
+        ],
+        "offer": [
+          "Urozmaicony staż w kilku działach.",
+          "Szkolenie w miejscu pracy, razem z doświadczonymi współpracownikami.",
+          "Przyjazną atmosferę, w której szybko staniesz się częścią zespołu."
+        ]
+      }
+    },
+    "spontaneous": {
+      "title": "Aplikacja spontaniczna",
+      "body": "Żadna oferta nie pasuje do Ciebie w pełni? Prześlij nam niezobowiązująco swoje CV i list motywacyjny oraz daj znać, w jakim obszarze chciałbyś pracować. Szybko skontaktujemy się z Tobą, aby omówić możliwości.",
+      "cta": "Aplikuj spontanicznie"
+    },
+    "application": {
+      "title": "Aplikuj",
+      "intro": "Chcesz aplikować do D'hondt Insurance? Niezależnie od tego, czy chodzi o otwartą ofertę pracy, czy o spontaniczną aplikację: wypełnij formularz, a skontaktujemy się z Tobą jak najszybciej.",
+      "close": "Zamknij",
+      "phoneLabel": "Telefon",
+      "mailLabel": "E-mail",
+      "form": {
+        "firstName": "Imię",
+        "lastName": "Nazwisko",
+        "email": "Adres e-mail",
+        "phone": "Numer telefonu",
+        "vacancy": "Na jakie stanowisko aplikujesz?",
+        "spontaneous": "Aplikacja spontaniczna",
+        "availableFrom": "Dostępny od",
+        "street": "Ulica i nr",
+        "postalCode": "Kod pocztowy",
+        "city": "Miejscowość",
+        "diploma": "Najwyższe uzyskane wykształcenie",
+        "motivation": "Napisz tutaj, dlaczego chcesz do nas dołączyć.",
+        "cv": "Dodaj CV",
+        "cvNote": "PDF lub Word, maks. 4 MB.",
+        "privacy": "Wyrażam zgodę na przetwarzanie moich danych na potrzeby tego formularza, zgodnie z <link>polityką prywatności</link>.",
+        "recaptcha": "Ta strona jest chroniona przez reCAPTCHA; obowiązują polityka prywatności i warunki korzystania z usług Google.",
+        "submit": "Wyślij aplikację",
+        "cvTooLarge": "Ten plik jest za duży (maks. 4 MB).",
+        "cvWrongType": "Wybierz plik PDF lub Word.",
+        "cvRemove": "Usuń"
+      },
+      "status": {
+        "submitting": "Wysyłanie...",
+        "successTitle": "Otrzymaliśmy Twoją aplikację",
+        "successBody": "Dziękujemy za zainteresowanie. Przeanalizujemy Twoją kandydaturę i skontaktujemy się z Tobą jak najszybciej.",
+        "successReference": "Numer referencyjny: {reference}",
+        "errorTitle": "Wysyłanie nie powiodło się",
+        "errorBody": "Nie udało się wysłać Twojej aplikacji. Spróbuj ponownie lub napisz do nas na adres hr@dhondt-insurance.com.",
+        "retry": "Spróbuj ponownie"
+      }
+    },
+    "why": {
+      "title": "Dlaczego D’hondt?",
+      "items": [
+        {
+          "title": "Krótka droga",
+          "body": "Bez długich objazdów: Twoje pytania i pomysły szybko trafiają we właściwe miejsce, a decyzje zapadają blisko ludzi."
+        },
+        {
+          "title": "Rozwój zawodowy",
+          "body": "Uczestniczysz w szkoleniach i każdego dnia uczysz się od współpracowników z wieloletnim doświadczeniem. Krok po kroku budujesz własną wiedzę ekspercką."
+        },
+        {
+          "title": "Zgrany zespół",
+          "body": "Razem bierzemy się do pracy i razem świętujemy sukcesy. Współpracownicy chętnie sobie pomagają, także w pracowite dni."
+        },
+        {
+          "title": "Patrzymy w przyszłość",
+          "body": "Łączymy osobiste doradztwo z inteligentną technologią, m.in. w zarządzaniu flotą i zapobieganiu szkodom. Współtworzysz biuro jutra."
+        },
+        {
+          "title": "Osobiste podejście",
+          "body": "W D’hondt Insurance najważniejsi są ludzie, po obu stronach biurka. Nasi klienci otrzymują doradztwo szyte na miarę od kogoś, kto ich zna. A jako współpracownik otrzymujesz tę samą uwagę: otwarte drzwi, uważne ucho i przestrzeń do rozwoju."
+        }
+      ]
+    }
+  },
+  "News": {
+    "title": "Aktualności",
+    "eyebrow": "Bądź na bieżąco",
+    "intro": "Informujemy Cię o najnowszych aktualizacjach w D'hondt Insurance, wydarzeniach w świecie ubezpieczeń i nowych polisach.",
+    "heroImage": "Klient obsługiwany w recepcji D'hondt Insurance",
+    "readMore": "Czytaj więcej",
+    "backToNews": "Powrót do aktualności",
+    "searchLabel": "Szukaj w aktualnościach",
+    "filterAll": "Wszystkie artykuły",
+    "noResults": "Żaden artykuł nie pasuje do Twojego wyszukiwania.",
+    "empty": "Nie ma jeszcze żadnych artykułów. Zajrzyj wkrótce ponownie.",
+    "categories": {
+      "insights": "Analizy",
+      "news-updates": "Wiadomości i aktualizacje",
+      "tips-advice": "Wskazówki i porady"
+    },
+    "articles": {}
+  },
+  "Cookies": {
+    "title": "Pliki cookie na tej stronie",
+    "body": "Używamy niezbędnych plików cookie, aby strona mogła działać. Inne pliki cookie zapisujemy wyłącznie za Twoją zgodą. Więcej informacji znajdziesz w naszej <link>polityce plików cookie</link>.",
+    "acceptAll": "Zaakceptuj wszystkie",
+    "rejectAll": "Odrzuć wszystkie",
+    "preferences": "Ustaw preferencje",
+    "saveChoice": "Zapisz wybór",
+    "categories": {
+      "necessary": {
+        "label": "Niezbędne",
+        "description": "Potrzebne do działania strony. Nie można ich wyłączyć."
+      },
+      "analytics": {
+        "label": "Statystyki",
+        "description": "Pomagają nam zrozumieć, jak odwiedzający korzystają ze strony."
+      },
+      "marketing": {
+        "label": "Marketing",
+        "description": "Służą do lepszego dopasowania reklam."
+      }
+    }
+  },
+  "Legal": {
+    "contact": "Masz pytania dotyczące tej strony? Napisz do nas na info@dhondt-insurance.com lub zadzwoń pod numer +32 50 46 10 46.",
+    "placeholderNotice": "Ta strona nie jest jeszcze ostateczna. Tekst prawny dostarczy D'hondt Insurance; struktura poniżej jest już ustalona.",
+    "dutchOnlyNotice": "Ten dokument jest dostępny wyłącznie w języku niderlandzkim. Wiążąca prawnie jest poniższa wersja niderlandzka.",
+    "privacy": {
+      "title": "Polityka prywatności",
+      "lead": "Jak D'hondt Insurance przetwarza Twoje dane osobowe, w jakim celu i jakie masz prawa."
+    },
+    "cookies": {
+      "title": "Polityka cookies",
+      "lead": "Jakich plików cookie używa ta strona i jak zmienić swój wybór."
+    },
+    "mifid": {
+      "title": "Zasady postępowania AssurMiFID",
+      "lead": "Wymagane prawem informacje o naszych usługach jako brokera ubezpieczeniowego."
+    },
+    "disclaimer": {
+      "title": "Zastrzeżenia prawne",
+      "lead": "Warunki korzystania z tej strony."
+    }
+  }
+}

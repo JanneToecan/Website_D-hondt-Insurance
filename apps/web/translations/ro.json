@@ -1,0 +1,1828 @@
+{
+  "Nav": {
+    "business": "Companii",
+    "personal": "Persoane fizice",
+    "sectors": "Sectoare",
+    "insurances": "Soluții",
+    "tools": "Instrumente digitale",
+    "contact": "Contact",
+    "about": "Despre noi",
+    "jobs": "Cariere",
+    "news": "Noutăți",
+    "claim": "Declarare daună",
+    "approach": "Abordarea noastră",
+    "openMenu": "Deschideți meniul",
+    "closeMenu": "Închideți meniul"
+  },
+  "Home": {
+    "tagline": "We protect <em>your future</em>",
+    "introLead": "La D'hondt Insurance totul se învârte în jurul siguranței și liniștii, adaptat vieții și afacerii dumneavoastră.",
+    "intro": "Ceea ce ne diferențiază este combinația dintre expertiză aprofundată, eficiență digitală și o abordare personală. Fie că sunteți antreprenor, liber-profesionist sau persoană fizică: facem ca asigurările complexe să fie clare și practice.",
+    "intro2": "Datorită anilor de experiență și cunoașterii solide a domeniului, combinăm consultanța cu o digitalizare inteligentă. Astfel, clienții noștri câștigă în rapiditate, claritate și o imagine de ansamblu.",
+    "intro3": "La D'hondt Insurance alegeți consultanță bine gândită și o acoperire corectă — fără surprize, cu siguranță maximă.",
+    "heroImage": {
+      "business": "Echipa D'hondt Insurance",
+      "personal": "Familie în deplasare"
+    },
+    "why": {
+      "eyebrow": "De ce D'hondt Insurance",
+      "body": "Suntem asigurătorul fiecărui IMM. Transportator, firmă de construcții sau tâmplar? Vorbim limba dumneavoastră — la propriu și la figurat. La noi nu există intermediari sau construcții complicate, ci întotdeauna consultanță clară și transparentă.",
+      "cta": "Abordarea noastră",
+      "image": "Biroul nostru din Bruges"
+    },
+    "pillars": {
+      "entrepreneurs": {
+        "title": "Antreprenori",
+        "body": "Partenerul de asigurări prin excelență al fiecărui IMM, mic sau mare."
+      },
+      "international": {
+        "title": "Dincolo de granițe",
+        "body": "Oferim soluții în străinătate."
+      },
+      "transport": {
+        "title": "Transport și digitalizare",
+        "body": "Specialist în asigurări de transport și digitalizare."
+      }
+    },
+    "personal": {
+      "eyebrow": "Asigurările noastre personale",
+      "intro": "Suntem alături de dumneavoastră și în viața privată. Descoperiți asigurările noastre pentru dumneavoastră, familia și bunurile dumneavoastră.",
+      "prev": "Asigurarea anterioară",
+      "next": "Asigurarea următoare"
+    },
+    "promo": {
+      "claim": {
+        "title": "Ați suferit o daună?",
+        "subtitle": "Raportați-o rapid și simplu online",
+        "cta": "Declarați dauna"
+      },
+      "contact": {
+        "title": "Aveți o întrebare sau nevoie de consultanță?",
+        "subtitle": "Suntem la dispoziția dumneavoastră",
+        "cta": "Contactați-ne"
+      }
+    },
+    "insurances": {
+      "eyebrow": "Asigurările noastre",
+      "more": "Mai multe informații",
+      "advice": {
+        "title": "Consultanță personalizată",
+        "body": "Nu sunteți sigur de ce asigurare aveți nevoie? Specialiștii noștri vă ajută cu plăcere.",
+        "cta": "Contactați-ne"
+      }
+    },
+    "jobs": {
+      "title": "Cariere – vino să lucrezi la D'hondt Insurance!",
+      "body": "La D'hondt Insurance construim în fiecare zi siguranță pentru clienții noștri – și pentru echipa noastră. Suntem o organizație caldă, de tip familial, în care oamenii sunt pe primul loc.\n\nEști pregătit pentru o carieră provocatoare în lumea asigurărilor, într-un mediu în care încrederea, umanitatea și expertiza merg mână în mână? Atunci am dori să te cunoaștem.\n\nDescoperă posturile noastre vacante și devino parte din povestea D'hondt.",
+      "cta": "Vezi toate posturile",
+      "imageLeft": "Colegi la lucru",
+      "imageRight": "Echipa noastră"
+    },
+    "news": {
+      "eyebrow": "Noutăți",
+      "heading": "Rămâneți la curent",
+      "body": "Vă ținem la curent cu cele mai recente noutăți de la D'hondt Insurance, evoluțiile din domeniul asigurărilor și noile polițe.",
+      "more": "Citește mai mult"
+    }
+  },
+  "Insurances": {
+    "liability": {
+      "label": "Răspundere civilă",
+      "teaser": "De la răspunderea de exploatare la răspunderea profesională: protecție atunci când sunteți tras la răspundere."
+    },
+    "goods": {
+      "label": "Patrimoniu",
+      "teaser": "Asigurați-vă clădirile, utilajele și stocurile împotriva incendiului, furtului și altele."
+    },
+    "construction": {
+      "label": "Riscuri de construcție",
+      "teaser": "Acoperiți șantierele, materialele și răspunderea pe tot parcursul procesului de construcție."
+    },
+    "vehicles": {
+      "label": "Vehicule",
+      "teaser": "De la camionetă la flota completă: asigurat personalizat pe șosea."
+    },
+    "transport": {
+      "label": "Transport",
+      "teaser": "Protejați mărfurile în tranzit și activitățile dumneavoastră de transport la nivel mondial."
+    },
+    "marine": {
+      "label": "Marine",
+      "teaser": "Acoperiri specializate pentru navigația interioară, marfă și riscuri maritime."
+    },
+    "workAccidents": {
+      "label": "Accidente de muncă",
+      "teaser": "Protecție obligatorie legal pentru angajații dumneavoastră, la și în afara locului de muncă."
+    },
+    "digitalRisks": {
+      "label": "Riscuri digitale",
+      "teaser": "Acoperire cibernetică împotriva scurgerilor de date, hacking-ului și daunelor digitale."
+    },
+    "events": {
+      "label": "Evenimente",
+      "teaser": "Asigurați-vă evenimentul împotriva anulării, răspunderii și daunelor."
+    },
+    "bicycle": {
+      "label": "Bicicletă",
+      "teaser": "De la biciclete de firmă la leasing de biciclete: asigurate împotriva daunelor și furtului."
+    },
+    "sport": {
+      "label": "Sport",
+      "teaser": "Acoperiri pentru cluburi, sportivi și evenimente sportive."
+    },
+    "fire": {
+      "label": "Incendiu",
+      "teaser": "Protejați-vă locuința și bunurile împotriva incendiului, furtunii și daunelor provocate de apă."
+    },
+    "car": {
+      "label": "Auto",
+      "teaser": "De la RCA la casco complet: asigurarea auto potrivită pentru fiecare șofer."
+    },
+    "family": {
+      "label": "Răspundere civilă familială",
+      "teaser": "Despăgubește daunele pe care dumneavoastră sau familia le provocați accidental altora."
+    },
+    "sportEvent": {
+      "label": "Sport și evenimente",
+      "teaser": "Asigurat la practicarea sportului și la evenimente."
+    }
+  },
+  "InsurancesPage": {
+    "title": "Asigurări",
+    "subtitle": "La drum, bine asigurat și în siguranță",
+    "intro": "Oferta noastră cuprinde de la asigurări de răspundere civilă până la acoperiri casco complete și de la asigurări pentru autocare până la asigurări de opere de artă. Datorită acestei game largi de soluții, alcătuim întotdeauna un pachet de asigurări care se potrivește perfect nevoilor dumneavoastră.",
+    "imageLeft": "Client și consilier într-un mediu de producție",
+    "imageRight": "Vizită pe șantier cu echipament de siguranță",
+    "transport": {
+      "title": "Transport Insurance Package",
+      "body": "La drum, bine asigurat și în siguranță, cu cel mai complet și sigur pachet de asigurări pentru un transportator. Descoperiți Transport Insurance Package de la D'hondt Insurance.",
+      "cta": "Mai multe informații",
+      "image": "Camion pe autostradă"
+    }
+  },
+  "Approach": {
+    "title": "Abordarea noastră",
+    "subtitle": "Împreună înainte",
+    "intro": "Grijile dumneavoastră sunt și grijile noastre. O analiză corectă a riscurilor este baza unui pachet de asigurări de încredere. Venim cu plăcere la dumneavoastră pentru a evalua situația companiei și pentru a alcătui împreună o propunere personalizată. Astfel facem cu adevărat diferența în practică.",
+    "heroImage": "Consilier în discuție cu un client",
+    "methodEyebrow": "Modul nostru de lucru",
+    "methodIntro": "Ca jucător internațional, mizăm pe deplin pe o abordare personală. Elaborăm întotdeauna polițe personalizate, astfel încât compania dumneavoastră, de transport sau de construcții, să fie asigurată așa cum trebuie. Sedii în mai multe țări sau un IMM mic cu ambiție? Vă asigurăm, ne dăm întotdeauna toată silința.",
+    "methodImage": "Biroul nostru din Bruges",
+    "steps": {
+      "one": {
+        "title": "Discuție exploratorie",
+        "body": "În cadrul unei prime discuții, vă cunoaștem mai bine pe dumneavoastră și afacerea dumneavoastră. Care este activitatea de bază? Unde se ascund eventualele riscuri? Ce doriți neapărat să fie acoperit? Răspunsurile la aceste întrebări ne oferă o imagine mai completă, ca bază pentru propunerea de asigurare."
+      },
+      "two": {
+        "title": "Polițe active",
+        "body": "Dacă aveți deja mai multe asigurări în derulare, verificăm dacă acestea acoperă toate riscurile discutate. Scoatem la iveală eventualele lacune și analizăm cum le putem acoperi cel mai bine."
+      },
+      "three": {
+        "title": "Soluția ideală",
+        "body": "Pe baza tuturor informațiilor obținute, vă propunem un pachet de asigurări personalizat. Combinăm diferite polițe astfel încât tot ceea ce este important pentru dumneavoastră să fie bine asigurat. Astfel puteți fi sigur de o acoperire completă, perfect adaptată companiei dumneavoastră."
+      }
+    }
+  },
+  "About": {
+    "title": "Despre noi",
+    "eyebrow": "Cine suntem",
+    "intro": "Suntem asigurătorul fiecărui IMM. Transportator, firmă de construcții sau sportiv profesionist? Vorbim limba dumneavoastră – la propriu și la figurat. Fără intermediari sau construcții complicate aici, doar consultanță la obiect și transparentă.",
+    "story": {
+      "title": "O poveste internațională",
+      "body": "În urmă cu peste 20 de ani am urmat unul dintre clienții noștri în Polonia. Această prezență internațională nu a făcut decât să se consolideze în ultimii 5 ani. Insistăm să garantăm afacerii dumneavoastră același serviciu în străinătate ca în Belgia. Lucrăm întotdeauna direct cu asigurătorii străini. Oamenii noștri, serviciul nostru! Fără bătăi de cap cu rețele sau cu implicarea unor brokeri locali.\n\nÎn țările noastre cele mai strategice (Polonia, Germania) avem propriile birouri. În Spania și Franța ne înființăm în prezent propriile birouri. Această internaționalizare temeinică înseamnă că la D'hondt Insurance vorbim peste 13 limbi diferite."
+    },
+    "figures": {
+      "title": "Câteva cifre",
+      "employees": "Angajați în compania noastră",
+      "languages": "Limbi diferite"
+    },
+    "leadership": {
+      "title": "Cunoașteți conducerea noastră",
+      "intro": "La D'hondt Insurance, o echipă de conducere experimentată și dedicată este pregătită să vă ghideze prin alegerile dumneavoastră în materie de asigurări, cu cunoștințe și încredere.",
+      "groupImage": "Echipa de conducere a D'hondt Insurance",
+      "roles": {
+        "directorChair": "Director / Președinte al Consiliului",
+        "director": "Director",
+        "ceo": "Director general (CEO)",
+        "coo": "Director operațional (COO)"
+      }
+    },
+    "digital": {
+      "title": "Digitalizarea ca atu",
+      "body": "Mergem cu mult dincolo de brokerul clasic. Prin specializarea noastră aprofundată în transport, am observat o serie de puncte sensibile recurente în sector.\n\nDin aceste nevoi și din experiența noastră am dezvoltat diverse instrumente online care facilitează gestionarea flotelor în diferite țări. Gândiți-vă la Mobility, Mobiss și partenerul nostru Toecan. Și pentru alte sectoare investim în digitalizare, de exemplu cu instrumentul mybroker.be, unde clienții noștri își pot consulta polițele în format digital.",
+      "cta": "Vedeți instrumentele noastre digitale",
+      "image": "Un coleg la lucru în timpul unei întâlniri cu clientul"
+    },
+    "sports": {
+      "title": "Sportul ca legătură comună",
+      "body": "Insistăm să construim o legătură personală cu clienții noștri. Sportul joacă un rol important în acest sens. De ani buni, D'hondt Insurance este brokerul intern al mai multor cluburi de fotbal. Acest lucru ne permite să invităm câțiva clienți la fiecare meci pe teren propriu, în cadrul uneia dintre formulele noastre de business plăcute.\n\nSusținem, de asemenea, o serie de inițiative locale și suntem activi în lumea automobilistică.",
+      "image": "Stadionul Jan Breydel din Bruges",
+      "partners": "Cluburile pe care le susținem"
+    },
+    "heroImage": "Echipa noastră în fața unui manipulator de containere la terminal"
+  },
+  "Tools": {
+    "title": "Instrumente",
+    "eyebrow": "Toate instrumentele noastre digitale într-un singur loc",
+    "intro": "La D'hondt Insurance ne dedicăm digitalizării. Pe baza experienței noastre în sectorul transporturilor, am dezvoltat instrumente precum Mobility și Mobiss. Suntem, de asemenea, partener al Toecan, o companie specializată în soluții de siguranță rutieră.",
+    "heroImage": "Colegi care privesc împreună un instrument digital pe un laptop",
+    "more": "Aflați mai multe",
+    "videosEyebrow": "Instrumentele noastre în acțiune",
+    "videos": {
+      "mobility": "Cum funcționează Mobility",
+      "mobiss": "Cum funcționează Mobiss"
+    },
+    "items": {
+      "mobility": "Ca specialist în sectoarele construcțiilor și transporturilor, D'hondt Insurance a dezvoltat un instrument care vă permite să vă gestionați flota rapid și eficient. Obțineți o imagine completă a flotei dumneavoastră și reduceți birocrația. Sunteți deja client? Atunci vă punem la dispoziție Mobility în mod automat.",
+      "mobiss": "Acest instrument D'hondt Insurance este mâna dumneavoastră de ajutor pe drum. Vizualizați certificatul de asigurare oricând și oriunde și descărcați-l direct din instrument. Ați avut un accident? Nicio problemă — raportați dauna direct brokerului dumneavoastră.",
+      "building": "Acest instrument D'hondt Insurance vă sprijină în gestionarea clădirilor și proprietăților dumneavoastră. Obțineți o imagine clară a spațiilor asigurate, puteți urmări daunele și puteți consulta toate documentele relevante într-un singur loc central.",
+      "toecan": "Toecan se concentrează în principal pe dezvoltarea de sisteme și proceduri care, prin formare continuă, contribuie la îmbunătățirea siguranței rutiere și la reducerea numărului de accidente.",
+      "klantenzone": "Prin MyBroker vă puteți consulta dosarul de asigurare în orice moment. Vizualizați toate polițele, daunele și contractele dumneavoastră într-un singur loc. Platforma este bine securizată și vă permite, de asemenea, să comunicați direct cu brokerul dumneavoastră."
+    }
+  },
+  "Sectors": {
+    "services": "Servicii",
+    "waste": "Mediu și Reciclare",
+    "media": "Media și Divertisment",
+    "it": "IT și Tehnologie",
+    "construction": "Construcții",
+    "financial": "Instituții financiare",
+    "nonprofit": "Non-profit",
+    "realEstate": "Imobiliare",
+    "hospitality": "HoReCa",
+    "logistics": "Logistică și transport",
+    "production": "Producție",
+    "food": "Alimente și Bere",
+    "energy": "Energie",
+    "marine": "Marine",
+    "retail": "Retail",
+    "selfEmployed": "Liber-profesioniști"
+  },
+  "SectorDetail": {
+    "contactCta": "Luați legătura",
+    "media": {
+      "intro": {
+        "heading": "Consultanță în asigurări pentru sectorul media și divertisment",
+        "body": "Companiile din media și evenimente lucrează adesea cu termene strânse, echipamente valoroase și evenimente la care sunt implicate multe părți. O anulare, deteriorarea echipamentelor electronice sau un incident în timpul unui eveniment pot avea rapid consecințe financiare majore.",
+        "body2": "De aceea este important să vă protejați bine atât organizația, cât și evenimentul în sine împotriva situațiilor neprevăzute. De la răspunderea ca organizator până la anulare și deteriorarea echipamentelor: astfel vă puteți concentra pe crearea și organizarea unor producții și evenimente de calitate."
+      },
+      "blocks": {
+        "event": {
+          "title": "Asigurare de eveniment",
+          "body": "Doriți să vă implicați total pentru o organizare impecabilă a evenimentului dumneavoastră? Atunci asigurarea de eveniment nu ar trebui să lipsească. Această poliță vă protejează atunci când evenimentul trebuie amânat sau anulat din cauza unor circumstanțe neprevăzute.",
+          "toggles": {
+            "financialConsequences": {
+              "label": "Consecințe financiare acoperite",
+              "body": "Evenimentul dumneavoastră trebuie amânat sau anulat din cauza unor circumstanțe neprevăzute? Polița preia consecințele financiare ale acestui fapt."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Amânarea sau anularea evenimentului dumneavoastră din cauza unor circumstanțe neprevăzute, precum vremea nefavorabilă sau forța majoră."
+            }
+          }
+        },
+        "cancellation": {
+          "title": "Asigurare de anulare a evenimentului",
+          "body": "Anularea unui eveniment… Ca organizator, sperați să nu fiți nevoit niciodată să o faceți, dar este mai bine să vă protejați împotriva acestui lucru. Asigurarea de anulare a evenimentului intervine pentru consecințele financiare ale unei anulări. Gândiți-vă la costuri de organizare nerecuperabile, profituri bugetate și multe altele.",
+          "toggles": {
+            "cancelWithoutWorries": {
+              "label": "Anulați fără griji financiare",
+              "body": "Dacă totuși trebuie să anulați un eveniment, costurile deja suportate sunt preluate, astfel încât să nu rămâneți în pierdere."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Costurile de organizare nerecuperabile și profiturile bugetate care se pierd atunci când evenimentul dumneavoastră este anulat."
+            }
+          }
+        },
+        "organiserLiability": {
+          "title": "Răspunderea organizatorului",
+          "body": "Această asigurare de răspundere este creată special pentru cei care organizează evenimente publice. Aceasta poate varia de la un turneu de o zi organizat în cadrul afacerii dumneavoastră până la asociații sau organizații care doresc să se asigure pentru un an întreg de lucru. Răspunderea organizatorului intervine pentru toate daunele suferite în timpul unui eveniment de către membri, voluntari, participanți și alții.",
+          "toggles": {
+            "helpingHands": {
+              "label": "Protejează și mâinile de ajutor",
+              "body": "Nu numai organizația dumneavoastră, ci și membrii, voluntarii și participanții sunt protejați pentru daunele care apar în timpul evenimentului."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Daunele produse terților în timpul evenimentului dumneavoastră, cauzate de membri, voluntari sau participanți."
+            }
+          }
+        },
+        "electronics": {
+          "title": "Electronice all-risk",
+          "body": "Acoperirea all-risk pentru electronice este indispensabilă pentru afacerile în care mașinile, calculatoarele și alte instalații electrice joacă un rol major. Atât în sediul firmei, cât și pe teren: această asigurare intervine pentru daune fizice imprevizibile și (tentativă de) furt.",
+          "toggles": {
+            "electronicsSecured": {
+              "label": "Electronice asigurate",
+              "body": "Camerele, calculatoarele și celelalte echipamente electronice rămân asigurate, atât la locație, cât și în deplasare."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Daunele fizice imprevizibile aduse echipamentelor dumneavoastră electronice și (tentativa de) furt, oriunde s-ar produce dauna."
+            },
+            "additionalCover": {
+              "label": "Acoperire suplimentară",
+              "body": "Pe lângă acoperirea de bază, se pot oferi garanții suplimentare pentru dispozitive sau situații specifice."
+            }
+          }
+        }
+      }
+    },
+    "waste": {
+      "intro": {
+        "heading": "Consultanță în asigurări pentru afaceri din domeniul mediului și reciclării",
+        "body": "Companiile din domeniul mediului și al reciclării activează într-un sector în care riscurile operaționale, tehnice și de mediu sunt strâns legate între ele. Deteriorarea instalațiilor, poluarea mediului sau un incident în timpul desfășurării activităților dumneavoastră pot avea consecințe financiare majore. O protecție de asigurare adecvată",
+        "body2": "vă ajută afacerea să facă față acestor riscuri și să asigure continuitatea activităților. Și răspunderea companiei sau a administratorilor poate juca aici un rol important. Astfel puteți continua să faceți afaceri cu încredere într-un sector aflat în permanentă mișcare."
+      },
+      "blocks": {
+        "environmentalLiability": {
+          "title": "Asigurare de răspundere de mediu",
+          "body": "Chiar și atunci când afacerea dumneavoastră nu produce ea însăși substanțe poluante, puteți provoca fără să știți daune de mediu — gândiți-vă la un teren de afaceri contaminat. Asigurările standard de obicei nu intervin pentru aceste daune. Această acoperire specială de mediu o face.",
+          "toggles": {
+            "againstClaims": {
+              "label": "Împotriva pretențiilor privind daunele de mediu",
+              "body": "Polița intervine atunci când sunteți tras la răspundere pentru daune de mediu, chiar și atunci când le-ați cauzat fără să știți."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Printre altele, curățarea unui teren contaminat, daunele aduse solului sau apei și pretențiile terților care rezultă din acestea."
+            }
+          }
+        },
+        "businessDamage": {
+          "title": "Întreruperea activității",
+          "body": "Activitatea dumneavoastră este oprită după un incendiu sau o altă daună gravă? Vă puteți baza pe polița dumneavoastră de incendiu pentru dauna materială, dar profitul pierdut pe durata opririi rămâne. Acoperirea pentru întreruperea activității preia aceste pierderi financiare, astfel încât afacerea dumneavoastră să poată depăși perioada dificilă.",
+          "toggles": {
+            "economicRecovery": {
+              "label": "Sprijin în timpul redresării economice",
+              "body": "Polița acoperă perioada în care activitatea dumneavoastră este oprită și vă ajută afacerea să se redreseze financiar, până la restabilirea operațiunilor normale."
+            },
+            "compensationFormulas": {
+              "label": "Formule de despăgubire posibile?",
+              "body": "În funcție de situația dumneavoastră, alegeți despăgubirea pe baza profitului brut, a costurilor fixe sau a unei sume convenite în prealabil."
+            }
+          }
+        },
+        "machineBreakdown": {
+          "title": "Avaria utilajelor",
+          "body": "Mașinile și instalațiile sunt indispensabile într-o afacere din domeniul mediului sau al reciclării. Când o mașină se defectează brusc din cauza unei erori de operare, a unui scurtcircuit sau a unui defect mecanic, activitatea dumneavoastră se poate opri. Acoperirea pentru avaria utilajelor vă protejează utilajele și afacerea împotriva impactului financiar.",
+          "toggles": {
+            "protectMachinePark": {
+              "label": "Protejarea utilajelor dumneavoastră",
+              "body": "Mașinile și instalațiile dumneavoastră rămân protejate împotriva defectării bruște, astfel încât evitați perioadele costisitoare de nefuncționare și vă mențineți activitatea conform programului."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Repararea sau înlocuirea în urma unei avarii cauzate, de exemplu, de o eroare de operare, un scurtcircuit sau un defect mecanic."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Răspundere de exploatare și post-livrare",
+          "body": "Răspunderea de exploatare este uneori văzută ca asigurarea „de familie” pentru lumea afacerilor. Această poliță acoperă toate daunele aduse terților cauzate în interiorul sau în afara afacerii.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Asigurarea daunelor aduse terților",
+              "body": "Daunele corporale sau materiale pe care dumneavoastră sau personalul dumneavoastră le cauzați terților în timpul desfășurării activității sunt despăgubite."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Daunele aduse terților, atât în interiorul, cât și în afara afacerii, cauzate în timpul sau după livrarea produselor ori serviciilor dumneavoastră."
+            },
+            "extensions": {
+              "label": "Extinderi posibile",
+              "body": "Extindeți opțional acoperirea, de exemplu la bunurile încredințate sau la daunele care ies la iveală abia după livrare."
+            }
+          }
+        },
+        "directorsLiability": {
+          "title": "Răspunderea administratorilor",
+          "body": "Ca administrator sau factor de decizie, doriți ca firma dumneavoastră să funcționeze corect și eficient. Totuși, o greșeală se poate întâmpla rapid, cu o posibilă răspundere personală ca urmare. Asigurarea de răspundere a administratorilor vă protejează și ajută la păstrarea în siguranță a patrimoniului dumneavoastră personal.",
+          "toggles": {
+            "personalAssets": {
+              "label": "Patrimoniul personal protejat",
+              "body": "În cazul unei erori de administrare, patrimoniul dumneavoastră personal este protejat, astfel încât răspunderea personală să nu vă pună în dificultate."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Răspunderea personală a administratorilor și a factorilor de decizie pentru erorile în exercitarea mandatului lor."
+            }
+          }
+        }
+      }
+    },
+    "it": {
+      "intro": {
+        "heading": "Consultanță în asigurări pentru afaceri IT și tech",
+        "body": "Companiile IT și tech depind în mare măsură de sisteme digitale, echipamente electronice și un mediu de lucru fiabil. Un incident cibernetic, deteriorarea dispozitivelor electronice sau un incendiu pot perturba grav activitatea zilnică și pot genera costuri neprevăzute. Cu o soluție de asigurare",
+        "body2": "bine gândită vă protejați afacerea împotriva riscurilor specifice activităților dumneavoastră. Astfel compania rămâne protejată atât împotriva daunelor digitale, cât și a celor materiale, vă puteți baza pe siguranță atunci când ceva nu merge conform planului și vă puteți concentra în continuare pe activitatea dumneavoastră."
+      },
+      "blocks": {
+        "cyber": {
+          "title": "Asigurare cibernetică",
+          "body": "În societatea noastră digitală, atacurile cibernetice asupra afacerilor devin din păcate tot mai frecvente, inclusiv la companiile mici. Consecințele nu trebuie subestimate: producția se oprește, se cere răscumpărare, fiabilitatea are de suferit… Asigurarea cibernetică oferă sprijin pe mai multe fronturi și vă ajută afacerea să se redreseze.",
+          "toggles": {
+            "assistanceProtection": {
+              "label": "Asistență și protecție financiară",
+              "body": "În cazul unui incident cibernetic, o echipă este pregătită să vă sprijine tehnic, iar consecințele financiare, precum întreruperea activității sau răscumpărarea, sunt preluate."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Consecințele unui atac cibernetic sau ale unei breșe de date, de la restaurarea sistemelor și răspundere până la întreruperea activității cauzată de nefuncționare."
+            }
+          }
+        },
+        "electronics": {
+          "title": "Electronice all-risk",
+          "body": "Indispensabilă pentru afacerile în care mașinile, calculatoarele și alte instalații electrice joacă un rol major. Atât în sediul firmei, cât și pe teren: această asigurare intervine pentru daune fizice imprevizibile și (tentativă de) furt.",
+          "toggles": {
+            "machinesSecured": {
+              "label": "Mașini și electronice asigurate",
+              "body": "Mașinile, calculatoarele și instalațiile electronice rămân asigurate, atât la birou, cât și în deplasare."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Daunele fizice imprevizibile aduse echipamentelor dumneavoastră electronice și (tentativa de) furt, oriunde s-ar produce dauna."
+            },
+            "additionalCover": {
+              "label": "Acoperire suplimentară",
+              "body": "Pe lângă acoperirea de bază, se pot oferi garanții suplimentare pentru dispozitive sau situații specifice."
+            },
+            "policyExtensions": {
+              "label": "Extinderi posibile ale poliței dumneavoastră",
+              "body": "Extindeți opțional acoperirea, de exemplu la echipamentele închiriate, recuperarea datelor sau pierderile indirecte."
+            }
+          }
+        },
+        "fire": {
+          "title": "Asigurare de incendiu",
+          "body": "O acoperire de incendiu de calitate este o parte esențială a pachetului de asigurări al oricărei afaceri. Polița acoperă daunele materiale aduse clădirilor de, printre altele, incendiu, furtună, apă și fulger, astfel încât să puteți începe rapid reconstrucția.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Despăgubire pentru daune materiale",
+              "body": "Daunele materiale aduse clădirii și conținutului acesteia sunt despăgubite, astfel încât să puteți începe rapid reconstrucția."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Daunele aduse clădirilor de, printre altele, incendiu, furtună, apă și fulger, împreună cu conținutul prezent."
+            }
+          }
+        }
+      }
+    },
+    "marine": {
+      "intro": {
+        "heading": "Consultanță în asigurări pentru sectorul maritim",
+        "body": "Sectorul maritim implică riscuri specifice, atât pe apă, cât și în timpul încărcării, descărcării și transportului mărfurilor. Deteriorarea navelor, pierderea sau deteriorarea încărcăturii și incidentele neprevăzute pot avea un impact major asupra activităților și afacerii dumneavoastră. Cu o soluție de asigurare",
+        "body2": "bine gândită vă protejați compania împotriva riscurilor proprii sectorului maritim. Astfel vă puteți baza pe siguranță și sprijin pentru navigația interioară, încărcătură și alte activități maritime, iar afacerea dumneavoastră rămâne protejată și în fața evenimentelor neprevăzute."
+      },
+      "blocks": {
+        "inlandShipping": {
+          "title": "Navigație interioară",
+          "body": "Ca navigator, nava dumneavoastră de lucru este esențială pentru afacerea dumneavoastră. O eroare de apreciere, avarierea motorului, înfășurarea elicei sau deteriorarea timoneriei vă pot perturba serios activitatea și veniturile. Cu o acoperire adecvată prin D'hondt Insurance Marine vă protejați împotriva daunelor materiale, a răspunderii, a asistenței juridice și a unor acoperiri opționale precum pierderea de timp și un automobil la bord.",
+          "toggles": {
+            "possibleCover": {
+              "label": "Acoperire posibilă",
+              "body": "De la daune materiale și răspundere până la asistență juridică și acoperiri opționale precum pierderea de timp sau un automobil la bord — polița este croită pe măsura navei dumneavoastră."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Deteriorarea navei dumneavoastră de lucru cauzată, de exemplu, de o eroare de apreciere, avarierea motorului, înfășurarea elicei sau deteriorarea timoneriei."
+            }
+          }
+        },
+        "cargo": {
+          "title": "Încărcătură",
+          "body": "Problemele pot apărea întotdeauna la transportul mărfurilor. Mărfurile pot fi deteriorate, pierdute, furate sau livrate cu întârziere. În aceste cazuri, transportatorul este adesea doar parțial răspunzător sau nu este deloc răspunzător. De aceea este important să încheiați o acoperire adecvată pentru încărcătură, iar noi vă ajutăm cu plăcere în acest sens.",
+          "toggles": {
+            "possibleCover": {
+              "label": "Acoperire posibilă",
+              "body": "Acoperirea pentru încărcătură vă protejează mărfurile în timpul transportului împotriva deteriorării, pierderii, furtului și livrării cu întârziere."
+            },
+            "specificExtensions": {
+              "label": "Extinderi specifice",
+              "body": "Pentru încărcături sau rute speciale, se pot adăuga garanții suplimentare la polița dumneavoastră de încărcătură."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Deteriorarea, pierderea sau furtul mărfurilor transportate, chiar și atunci când transportatorul este doar parțial răspunzător sau nu este deloc răspunzător."
+            }
+          }
+        },
+        "otherMaritime": {
+          "title": "Alte asigurări maritime",
+          "body": "Pentru acoperirea altor riscuri din lumea maritimă puteți apela oricând la D'hondt Insurance Marine. Puteți avea riscuri ca reparator de nave, montator sau furnizor de piese pentru nave. Sau navele de aprovizionare și sprijin offshore, porturile și terminalele pot fi asigurate împotriva oricărui risc posibil.",
+          "toggles": {
+            "possibleCover": {
+              "label": "Acoperire posibilă",
+              "body": "De la reparatori de nave și furnizori de piese pentru nave până la nave offshore, porturi și terminale — analizăm împreună de ce acoperire aveți nevoie."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Gama largă de riscuri pe care le aveți în lumea maritimă, croită pe măsura activității dumneavoastră specifice."
+            }
+          }
+        }
+      }
+    },
+    "production": {
+      "intro": {
+        "heading": "Consultanță în asigurări pentru afaceri de producție",
+        "body": "Companiile de producție depind în mare măsură de buna funcționare a mașinilor, instalațiilor și proceselor. O defecțiune tehnică, o avarie a utilajelor sau o problemă cu un produs livrat pot opri producția și pot genera costuri neprevăzute. Cu o soluție de asigurare bine gândită vă protejați",
+        "body2": "afacerea împotriva consecințelor financiare ale unor astfel de evenimente. Astfel rămân protejate nu doar capacitatea de producție, ci și continuitatea companiei atunci când ceva nu merge conform planului. De la oprirea activității și costurile de reparație până la consecințele unei rechemări de produse: nu sunteți singur."
+      },
+      "blocks": {
+        "businessDamage": {
+          "title": "Întreruperea activității",
+          "body": "După un incendiu sau o altă daună gravă vă puteți baza pe polița dumneavoastră de incendiu pentru dauna materială. Dar cum rămâne cu pierderea financiară, precum profitul pierdut? Acoperirea pentru întreruperea activității preia pierderile din perioada în care activitatea dumneavoastră este oprită sau îngreunată de daună. Cu alte cuvinte, este o ancoră solidă în momente dificile.",
+          "toggles": {
+            "economicRecovery": {
+              "label": "Sprijin în timpul redresării economice",
+              "body": "Polița acoperă perioada în care activitatea dumneavoastră este oprită și vă ajută afacerea să se redreseze financiar, până la restabilirea operațiunilor normale."
+            },
+            "compensationFormulas": {
+              "label": "Formule de despăgubire posibile?",
+              "body": "În funcție de situația dumneavoastră, alegeți despăgubirea pe baza profitului brut, a costurilor fixe sau a unei sume convenite în prealabil."
+            }
+          }
+        },
+        "machineBreakdown": {
+          "title": "Avaria utilajelor",
+          "body": "Eroarea umană se află adesea la originea defectării mașinilor. Nu mai puțin de 40% dintre motoarele cu combustie defecte și chiar 80% dintre presele de tipar stricate se datorează erorii umane. Micile neatenții pot avea consecințe financiare majore pentru afacerea dumneavoastră, așa că acoperirea pentru avaria utilajelor cu siguranță nu este un lux inutil!",
+          "toggles": {
+            "protectMachinePark": {
+              "label": "Protejarea utilajelor dumneavoastră",
+              "body": "Mașinile dumneavoastră rămân protejate împotriva defectării bruște, astfel încât evitați perioadele costisitoare de nefuncționare și vă mențineți producția conform programului."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Repararea sau înlocuirea în urma unei avarii cauzate, de exemplu, de erori de operare, un scurtcircuit sau un defect mecanic."
+            },
+            "policyExtensions": {
+              "label": "Extinderi posibile ale poliței dumneavoastră",
+              "body": "Extindeți opțional acoperirea la, de exemplu, pierderile indirecte, echipamentele închiriate sau mașinile suplimentare."
+            }
+          }
+        },
+        "recall": {
+          "title": "Rechemarea produselor",
+          "body": "Trebuie să retrageți un produs de pe piață pentru că prezintă un risc pentru utilizator? O rechemare vine adesea cu costuri ridicate, de la retragerea și înlocuirea produselor până la prejudiciul de imagine. Asigurarea de rechemare preia aceste costuri, astfel încât o rechemare să nu vă pună afacerea în dificultate.",
+          "toggles": {
+            "possibleCover": {
+              "label": "Acoperire posibilă",
+              "body": "De la costul rechemării și înlocuirii produselor până la comunicarea legată de rechemare: polița de rechemare poate fi alcătuită pe larg."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Costurile rechemării, înlocuirii sau distrugerii unui produs defect care prezintă un risc pentru utilizator."
+            }
+          }
+        }
+      }
+    },
+    "logistics": {
+      "intro": {
+        "heading": "Consultanță în asigurări pentru afaceri de transport și logistică",
+        "body": "Transportul și logistica implică zilnic riscuri dintre cele mai diverse. Deteriorarea vehiculelor, pierderea sau deteriorarea mărfurilor, accidentele și problemele de răspundere pot avea un impact financiar major asupra afacerii dumneavoastră. Cu o soluție de asigurare bine gândită vă protejați",
+        "body2": "activitățile împotriva riscurilor specifice sectorului dumneavoastră. Astfel vă puteți baza pe siguranță și sprijin atunci când ceva nu merge conform planului, iar continuitatea afacerii rămâne garantată. Pentru că a fi bine asigurat nu înseamnă doar a face față daunelor, ci și a continua să faceți afaceri cu încredere."
+      },
+      "blocks": {
+        "cmr": {
+          "title": "CMR",
+          "body": "Transportați mărfuri în țară și/sau în străinătate ca firmă de transport? Atunci acoperirea CMR este indispensabilă. Această poliță intervine atunci când se produce o deteriorare, pierdere sau furt în perioada în care sunteți responsabil pentru mărfuri.",
+          "toggles": {
+            "anyTransport": {
+              "label": "Croită pe măsura fiecărui tip de transport",
+              "body": "Național sau internațional, volume mici sau mari: polița CMR este croită pe măsura tipului de transport pe care îl efectuați."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Deteriorarea, pierderea sau furtul mărfurilor transportate în perioada în care sunteți responsabil pentru ele în calitate de transportator."
+            },
+            "extraCover": {
+              "label": "Acoperire suplimentară în polița noastră CMR",
+              "body": "La polița dumneavoastră se pot adăuga garanții suplimentare, precum acoperirea în timpul încărcării și descărcării, depozitarea temporară sau mărfurile speciale."
+            }
+          }
+        },
+        "tca": {
+          "title": "TCA: răspundere pentru remorci / containere",
+          "body": "Acoperirea de răspundere pentru remorci și containere, pe scurt TCA, merită atunci când închiriați sau împrumutați cu regularitate containere, remorci, semiremorci și altele asemenea. Această asigurare intervine pentru deteriorarea sau pierderea unor astfel de echipamente închiriate.",
+          "toggles": {
+            "rentedContainers": {
+              "label": "Containere închiriate",
+              "body": "Polița TCA intervine pentru containerele, remorcile și semiremorcile pe care le închiriați sau împrumutați și pentru care sunteți răspunzător."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Deteriorarea sau pierderea echipamentului închiriat sau împrumutat în perioada în care se află în grija dumneavoastră."
+            }
+          }
+        },
+        "lpp": {
+          "title": "LPP: poliță de protecție logistică",
+          "body": "Ca transportator, nu vă place birocrația mai multor polițe de răspundere separate? Cu LPP aveți la îndemână o soluție de asigurare clară și completă. De la răspunderea contractuală până la cea profesională, totul este acoperit!",
+          "toggles": {
+            "completeSolution": {
+              "label": "O soluție de asigurare completă",
+              "body": "O singură poliță clară grupează răspunderea dumneavoastră contractuală și profesională, astfel încât să nu fie nevoie să jonglați cu asigurări separate."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Răspunderile pe care le are un transportator în timpul activității sale, de la erori contractuale până la daune aduse terților."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Răspundere de exploatare și post-livrare",
+          "body": "Răspunderea de exploatare este uneori văzută ca asigurarea „de familie” pentru lumea afacerilor. Această poliță acoperă toate daunele aduse terților cauzate în interiorul sau în afara afacerii.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Asigurarea daunelor aduse terților",
+              "body": "Daunele corporale sau materiale pe care dumneavoastră sau personalul dumneavoastră le cauzați terților în timpul desfășurării activității sunt despăgubite."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Daunele aduse terților, atât în interiorul, cât și în afara afacerii, cauzate în timpul sau după livrarea produselor ori serviciilor dumneavoastră."
+            },
+            "extensions": {
+              "label": "Extinderi posibile",
+              "body": "Extindeți opțional acoperirea, de exemplu la bunurile încredințate sau la daunele care ies la iveală abia după livrare."
+            }
+          }
+        },
+        "professionalLiability": {
+          "title": "Răspundere profesională",
+          "body": "Această poliță este creată special pentru profesiile liberale și intelectuale. Ea intervine atunci când medici, avocați, agenții de turism și altele asemenea cauzează în mod neintenționat daune printr-o eroare profesională sau contractuală. Este, de asemenea, obligatorie în multe cazuri.",
+          "toggles": {
+            "professionsCover": {
+              "label": "Acoperire pentru profesiile liberale",
+              "body": "Dezvoltată special pentru profesiile liberale și intelectuale, precum medici, avocați sau agenții de turism."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Daunele neintenționate pe care le cauzați printr-o eroare profesională sau o eroare contractuală în exercitarea profesiei dumneavoastră."
+            }
+          }
+        },
+        "fire": {
+          "title": "Asigurare de incendiu",
+          "body": "Pentru a acoperi daunele aduse sediului afacerii și conținutului acestuia cauzate de incendiu, explozie sau alte riscuri asigurate. O acoperire de incendiu de calitate este o parte esențială a pachetului de asigurări al oricărei afaceri.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Despăgubire pentru daune materiale",
+              "body": "Daunele materiale aduse sediului afacerii și conținutului acestuia sunt despăgubite, astfel încât să vă puteți relua rapid activitatea."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Daunele cauzate de incendiu, explozie, furtună, apă și riscuri conexe clădirii dumneavoastră și conținutului prezent."
+            }
+          }
+        }
+      }
+    },
+    "construction": {
+      "intro": {
+        "heading": "Consultanță în asigurări pentru sectorul construcțiilor",
+        "body": "Daunele neașteptate sau defectele de construcție pot apăsa greu, atât asupra clienților, cât și asupra profesioniștilor din construcții. Cu o acoperire împotriva riscurilor de construcție alegeți certitudinea și liniștea: proiectul și afacerea dumneavoastră rămân protejate împotriva unor costuri care altfel ar avea un impact major.",
+        "body2": "Specialiștii noștri cunosc sectorul construcțiilor în cele mai mici detalii. Împreună cu dumneavoastră cartografiază riscurile pe care le au proiectele dumneavoastră și alcătuiesc o poliță croită exact pe măsura lor — de la mici renovări până la mari proiecte de construcții noi. Astfel, nimic nu este lăsat la voia întâmplării."
+      },
+      "blocks": {
+        "abr": {
+          "title": "Toate riscurile șantierului de construcții (ABR)",
+          "body": "Plănuiți să construiți un complex complet nou pentru afacerea dumneavoastră? Atunci o poliță ABR este o idee inteligentă. Spre deosebire de o poliță de incendiu obișnuită, această asigurare acoperă fiecare risc din cadrul unui proiect de construcție — gândiți-vă la daunele pe șantier sau la materiale.",
+          "toggles": {
+            "peaceOfMind": {
+              "label": "Construiți cu liniște sufletească",
+              "body": "De la prima cazma în pământ până la recepție puteți fi liniștit: polița ABR preia daunele neașteptate pe toată durata proiectului dumneavoastră de construcție."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Printre altele, daunele materiale aduse clădirii în construcție, daunele aduse materialelor de construcție de pe șantier și răspunderea fiecărei părți implicate în timpul lucrărilor."
+            }
+          }
+        },
+        "tenYearLiability": {
+          "title": "Răspundere decenală",
+          "body": "Arhitect, antreprenor sau alt prestator de servicii în sectorul construcțiilor? Pentru dumneavoastră aceasta este o asigurare obligatorie care aduce numai avantaje. Afacerea dumneavoastră este protejată împotriva unor costuri ridicate în cazul în care ar apărea daune structurale grave sau un alt defect de construcție.",
+          "toggles": {
+            "seriousDefects": {
+              "label": "O poliță pentru defecte grave",
+              "body": "Răspunderea decenală acoperă defectele grave care pun în pericol stabilitatea sau soliditatea clădirii, timp de până la zece ani după recepție."
+            },
+            "coveredProjects": {
+              "label": "Ce proiecte sunt acoperite?",
+              "body": "Obligația legală de asigurare se aplică construcțiilor rezidențiale în care implicarea unui arhitect este obligatorie; și alte proiecte pot fi incluse."
+            }
+          }
+        },
+        "fire": {
+          "title": "Asigurare de incendiu",
+          "body": "În timpul lucrărilor, incendiul, furtuna, infiltrarea apei sau fulgerul pot cauza daune considerabile clădirilor în construcție. Cu o acoperire de incendiu specializată pentru proiecte de construcții sunteți protejat împotriva acestor daune materiale, astfel încât reconstrucția să poată fi reluată rapid și fără consecințe financiare grele.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Despăgubire pentru daune materiale",
+              "body": "Daunele materiale aduse clădirii în construcție sunt despăgubite, astfel încât să puteți începe reconstrucția fără a suporta singur întregul cost."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Daunele cauzate de incendiu, furtună, grindină, apă și fulger structurii și materialelor prezente pe șantier în timpul lucrărilor."
+            }
+          }
+        },
+        "machineBreakdown": {
+          "title": "Asigurare pentru avaria utilajelor",
+          "body": "Macaralele, excavatoarele, compresoarele și alte echipamente de șantier se pot defecta din cauza erorii umane sau a unor incidente neprevăzute. Asigurarea pentru avaria utilajelor vă protejează echipamentele de construcție și afacerea împotriva impactului financiar, astfel încât șantierul dumneavoastră să fie rapid operațional din nou.",
+          "toggles": {
+            "peaceOfMind": {
+              "label": "Construiți cu liniște sufletească",
+              "body": "Utilajele dumneavoastră rămân protejate, chiar și în timpul defectărilor bruște: evitați perioadele costisitoare de nefuncționare și vă mențineți programul la zi."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Repararea sau înlocuirea în urma unei avarii cauzate, de exemplu, de erori de operare, scurtcircuite sau defecte mecanice ale echipamentelor dumneavoastră de șantier."
+            },
+            "extensions": {
+              "label": "Extinderi posibile",
+              "body": "Extindeți opțional acoperirea la echipamentele închiriate, mașinile suplimentare sau pierderile indirecte cauzate de nefuncționarea de pe șantierul dumneavoastră."
+            }
+          }
+        }
+      }
+    },
+    "hospitality": {
+      "intro": {
+        "heading": "Consultanță în asigurări pentru sectorul HoReCa",
+        "body": "În HoReCa totul se învârte în jurul serviciului, al hospitalității și al unei bune funcționări zilnice. Totuși, un incendiu, daunele aduse localului, un accident la locul de muncă sau o cerere de despăgubire pentru răspundere vă pot opri afacerea pe neașteptate și pot genera costuri ridicate.",
+        "body2": "O protecție de asigurare adecvată ajută la asigurarea continuității afacerii și la limitarea consecințelor financiare. Astfel vă puteți concentra în continuare pe oaspeții, angajații dumneavoastră și dezvoltarea localului."
+      },
+      "blocks": {
+        "fire": {
+          "title": "Asigurare de incendiu",
+          "body": "O acoperire de incendiu de calitate este o parte esențială a pachetului de asigurări al oricărei afaceri. Polița acoperă daunele materiale aduse clădirilor de, printre altele, incendiu, furtună, apă și fulger, astfel încât să puteți începe rapid reconstrucția.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Despăgubire pentru daune materiale",
+              "body": "Daunele materiale aduse clădirii și conținutului acesteia sunt despăgubite, astfel încât să puteți începe rapid reconstrucția."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Daunele aduse clădirilor de, printre altele, incendiu, furtună, apă și fulger, împreună cu conținutul prezent."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Răspundere de exploatare și post-livrare",
+          "body": "Răspunderea de exploatare este uneori văzută ca asigurarea „de familie” pentru lumea afacerilor. Această poliță acoperă toate daunele aduse terților cauzate în interiorul sau în afara afacerii.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Asigurarea daunelor aduse terților",
+              "body": "Daunele corporale sau materiale pe care dumneavoastră sau personalul dumneavoastră le cauzați terților în timpul desfășurării activității sunt despăgubite."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Daunele aduse terților, atât în interiorul, cât și în afara afacerii, cauzate în timpul sau după livrarea produselor ori serviciilor dumneavoastră."
+            },
+            "extensions": {
+              "label": "Extinderi posibile",
+              "body": "Extindeți opțional acoperirea, de exemplu la bunurile încredințate sau la daunele care ies la iveală abia după livrare."
+            }
+          }
+        },
+        "businessDamage": {
+          "title": "Întreruperea activității",
+          "body": "După un incendiu sau o altă daună gravă vă puteți baza pe polița dumneavoastră de incendiu pentru dauna materială. Dar cum rămâne cu pierderea financiară, precum profitul pierdut? Acoperirea pentru întreruperea activității preia pierderile din perioada în care activitatea dumneavoastră este oprită sau îngreunată de daună. Cu alte cuvinte, este o ancoră solidă în momente dificile.",
+          "toggles": {
+            "economicRecovery": {
+              "label": "Sprijin în timpul redresării economice",
+              "body": "Polița acoperă perioada în care activitatea dumneavoastră este oprită și vă ajută afacerea să se redreseze financiar, până la restabilirea operațiunilor normale."
+            },
+            "compensationFormulas": {
+              "label": "Formule de despăgubire posibile?",
+              "body": "În funcție de situația dumneavoastră, alegeți despăgubirea pe baza profitului brut, a costurilor fixe sau a unei sume convenite în prealabil."
+            }
+          }
+        },
+        "workplaceAccidents": {
+          "title": "Accidente de muncă",
+          "body": "De îndată ce aveți un singur angajat, asigurarea pentru accidente de muncă este obligatorie prin lege în Belgia. Asigurarea intervine pe mai multe planuri atunci când se produce un accident. Ea poate fi extinsă cu numeroase acoperiri suplimentare, astfel încât conținutul să fie 100% adaptat activităților și angajaților dumneavoastră.",
+          "toggles": {
+            "peaceOfMind": {
+              "label": "Siguranța dumneavoastră în caz de accident de muncă",
+              "body": "Pierderea de venit, cheltuielile medicale și incapacitatea permanentă de muncă a angajaților dumneavoastră sunt preluate de poliță."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Accidentele la locul de muncă și pe drumul spre și de la serviciu, cu despăgubirea cheltuielilor medicale și a pierderii de venit."
+            },
+            "extensions": {
+              "label": "Extensibilă cu opțiuni suplimentare",
+              "body": "Acoperirea poate fi extinsă, de exemplu la viața privată, la plafoane salariale mai mari sau la accidentele din timpul deplasărilor în străinătate."
+            }
+          }
+        }
+      }
+    },
+    "retail": {
+      "intro": {
+        "heading": "Consultanță în asigurări pentru sectorul retail",
+        "body": "În retail, clienții, produsele și buna funcționare a magazinului sunt esențiale. Un incendiu, daunele aduse clienților sau terților, un incident cibernetic sau o problemă cu un produs livrat vă pot afecta afacerea pe neașteptate și pot perturba activitatea zilnică. O protecție de asigurare potrivită ajută la limitarea consecințelor",
+        "body2": "financiare ale unor astfel de situații și la reluarea cât mai rapidă a activităților. De la protecția magazinului și a angajaților până la acoperirea răspunderii și a riscurilor digitale: astfel vă puteți concentra în continuare pe clienți și pe activitatea zilnică, cu siguranța de care aveți nevoie."
+      },
+      "blocks": {
+        "fire": {
+          "title": "Asigurare de incendiu",
+          "body": "O acoperire de incendiu de calitate este o parte esențială a pachetului de asigurări al oricărei afaceri. Polița acoperă daunele materiale aduse clădirilor de, printre altele, incendiu, furtună, apă și fulger, astfel încât să puteți începe rapid reconstrucția.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Despăgubire pentru daune materiale",
+              "body": "Daunele materiale aduse clădirii și conținutului acesteia sunt despăgubite, astfel încât să puteți începe rapid reconstrucția."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Daunele aduse clădirilor de, printre altele, incendiu, furtună, apă și fulger, împreună cu conținutul prezent."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Răspundere de exploatare și post-livrare",
+          "body": "Răspunderea de exploatare este uneori văzută ca asigurarea „de familie” pentru lumea afacerilor. Această poliță acoperă toate daunele aduse terților cauzate în interiorul sau în afara afacerii.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Asigurarea daunelor aduse terților",
+              "body": "Daunele corporale sau materiale pe care dumneavoastră sau personalul dumneavoastră le cauzați terților în timpul desfășurării activității sunt despăgubite."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Daunele aduse terților, atât în interiorul, cât și în afara afacerii, cauzate în timpul sau după livrarea produselor ori serviciilor dumneavoastră."
+            },
+            "extensions": {
+              "label": "Extinderi posibile",
+              "body": "Extindeți opțional acoperirea, de exemplu la bunurile încredințate sau la daunele care ies la iveală abia după livrare."
+            }
+          }
+        },
+        "objectiveLiability": {
+          "title": "Răspundere obiectivă",
+          "body": "Cine exploatează un spațiu accesibil publicului este obligat prin lege să încheie o asigurare de răspundere obiectivă. Această poliță protejează vizitatorii magazinelor, magazinelor universale, centrelor comerciale etc. dacă, pe durata prezenței lor, devin victime ale unor daune cauzate de incendiu sau explozie.",
+          "toggles": {
+            "fireExplosionCover": {
+              "label": "Acoperire în caz de incendiu și explozie",
+              "body": "Vizitatorii care sunt răniți sau suferă daune în urma unui incendiu sau a unei explozii în localul dumneavoastră sunt despăgubiți, indiferent dacă ați comis sau nu o greșeală."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Daunele corporale și materiale suferite de vizitatorii spațiului dumneavoastră accesibil publicului, cauzate de incendiu sau explozie."
+            }
+          }
+        },
+        "cyber": {
+          "title": "Asigurare cibernetică",
+          "body": "În societatea noastră digitală, atacurile cibernetice asupra afacerilor devin din păcate tot mai frecvente, inclusiv la companiile mici. Consecințele nu trebuie subestimate: producția se oprește, se cere răscumpărare, fiabilitatea are de suferit… Asigurarea cibernetică oferă sprijin pe mai multe fronturi și vă ajută afacerea să se redreseze.",
+          "toggles": {
+            "assistanceProtection": {
+              "label": "Asistență și protecție financiară",
+              "body": "În cazul unui incident cibernetic, o echipă este pregătită să vă sprijine tehnic, iar consecințele financiare, precum întreruperea activității sau răscumpărarea, sunt preluate."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Consecințele unui atac cibernetic sau ale unei breșe de date, de la restaurarea sistemelor și răspundere până la întreruperea activității cauzată de nefuncționare."
+            }
+          }
+        }
+      }
+    },
+    "food": {
+      "intro": {
+        "heading": "Consultanță în asigurări pentru sectorul alimentar și al berii",
+        "body": "În sectorul alimentar și al producției de bere, calitatea, continuitatea și o producție fiabilă sunt esențiale. O avarie a utilajelor, un incendiu, o problemă cu un produs sau o daună pot opri producția și pot avea, în același timp, consecințe financiare majore. O protecție de asigurare adecvată ajută la protejarea atât a instalațiilor",
+        "body2": "și a continuității afacerii, cât și a răspunderii dumneavoastră. Și atunci când un produs trebuie rechemat, este important ca afacerea dumneavoastră să se poată baza pe sprijinul potrivit. Astfel vă puteți concentra în continuare pe o producție sigură și pe dezvoltarea afacerii."
+      },
+      "blocks": {
+        "recall": {
+          "title": "Rechemarea produselor",
+          "body": "Organizarea unei rechemări de produse… ca producător sperați să nu fiți nevoit niciodată să o faceți. Prejudiciul pentru afacere depășește adesea cu mult costurile rechemării în sine. O asigurare de rechemare vă protejează împotriva oricărui cost posibil, precum pierderea de profit, campaniile de imagine și multe altele.",
+          "toggles": {
+            "possibleCover": {
+              "label": "Acoperire posibilă",
+              "body": "De la costul rechemării și înlocuirii produselor până la comunicarea legată de rechemare: polița de rechemare poate fi alcătuită pe larg."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Costurile rechemării, înlocuirii sau distrugerii unui produs defect care prezintă un risc pentru utilizator."
+            }
+          }
+        },
+        "machineBreakdown": {
+          "title": "Avaria utilajelor",
+          "body": "Eroarea umană se află adesea la originea defectării mașinilor. Nu mai puțin de 40% dintre motoarele cu combustie defecte și chiar 80% dintre presele de tipar stricate se datorează erorii umane. Micile neatenții pot avea consecințe financiare majore pentru afacerea dumneavoastră, așa că acoperirea pentru avaria utilajelor cu siguranță nu este un lux inutil!",
+          "toggles": {
+            "protectMachinePark": {
+              "label": "Protejarea utilajelor dumneavoastră",
+              "body": "Mașinile dumneavoastră rămân protejate împotriva defectării bruște, astfel încât evitați perioadele costisitoare de nefuncționare și vă mențineți producția conform programului."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Repararea sau înlocuirea în urma unei avarii cauzate, de exemplu, de erori de operare, un scurtcircuit sau un defect mecanic."
+            },
+            "policyExtensions": {
+              "label": "Extinderi posibile ale poliței dumneavoastră",
+              "body": "Extindeți opțional acoperirea la, de exemplu, pierderile indirecte, echipamentele închiriate sau mașinile suplimentare."
+            }
+          }
+        },
+        "businessDamage": {
+          "title": "Întreruperea activității",
+          "body": "După un incendiu sau o altă daună gravă vă puteți baza pe polița dumneavoastră de incendiu pentru dauna materială. Dar cum rămâne cu pierderea financiară, precum profitul pierdut? Acoperirea pentru întreruperea activității preia pierderile din perioada în care activitatea dumneavoastră este oprită sau îngreunată de daună. Cu alte cuvinte, este o ancoră solidă în momente dificile.",
+          "toggles": {
+            "economicRecovery": {
+              "label": "Sprijin în timpul redresării economice",
+              "body": "Polița acoperă perioada în care activitatea dumneavoastră este oprită și vă ajută afacerea să se redreseze financiar, până la restabilirea operațiunilor normale."
+            },
+            "compensationFormulas": {
+              "label": "Formule de despăgubire posibile?",
+              "body": "În funcție de situația dumneavoastră, alegeți despăgubirea pe baza profitului brut, a costurilor fixe sau a unei sume convenite în prealabil."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Răspundere de exploatare și post-livrare",
+          "body": "Răspunderea de exploatare este uneori văzută ca asigurarea „de familie” pentru lumea afacerilor. Această poliță acoperă toate daunele aduse terților cauzate în interiorul sau în afara afacerii.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Asigurarea daunelor aduse terților",
+              "body": "Daunele corporale sau materiale pe care dumneavoastră sau personalul dumneavoastră le cauzați terților în timpul desfășurării activității sunt despăgubite."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Daunele aduse terților, atât în interiorul, cât și în afara afacerii, cauzate în timpul sau după livrarea produselor ori serviciilor dumneavoastră."
+            },
+            "extensions": {
+              "label": "Extinderi posibile",
+              "body": "Extindeți opțional acoperirea, de exemplu la bunurile încredințate sau la daunele care ies la iveală abia după livrare."
+            }
+          }
+        },
+        "fire": {
+          "title": "Asigurare de incendiu",
+          "body": "O acoperire de incendiu de calitate este o parte esențială a pachetului de asigurări al oricărei afaceri. Polița acoperă daunele materiale aduse clădirilor de, printre altele, incendiu, furtună, apă și fulger, astfel încât să puteți începe rapid reconstrucția.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Despăgubire pentru daune materiale",
+              "body": "Daunele materiale aduse clădirii și conținutului acesteia sunt despăgubite, astfel încât să puteți începe rapid reconstrucția."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Daunele aduse clădirilor de, printre altele, incendiu, furtună, apă și fulger, împreună cu conținutul prezent."
+            }
+          }
+        }
+      }
+    },
+    "energy": {
+      "intro": {
+        "heading": "Consultanță în asigurări pentru sectorul energetic",
+        "body": "Sectorul energetic depinde în mare măsură de instalațiile tehnice și de o funcționare continuă. O avarie a utilajelor, o defecțiune tehnică sau daunele de mediu pot întrerupe producția sau serviciile și pot avea consecințe financiare majore pentru afacerea dumneavoastră. O protecție de asigurare adecvată ajută la garantarea atât a instalațiilor",
+        "body2": "dumneavoastră, cât și a continuității afacerii, și la limitarea impactului incidentelor neprevăzute. Astfel vă puteți baza în continuare pe siguranța de care aveți nevoie pentru a vă desfășura activitățile în mod sigur, eficient și fără întreruperi inutile, chiar și atunci când se produce pe neașteptate un incident."
+      },
+      "blocks": {
+        "environmentalLiability": {
+          "title": "Asigurare de răspundere de mediu",
+          "body": "Chiar și atunci când afacerea dumneavoastră nu produce ea însăși substanțe poluante, puteți provoca fără să știți daune de mediu — gândiți-vă la un teren de afaceri contaminat. Asigurările standard de obicei nu intervin pentru aceste daune. Această acoperire specială de mediu o face.",
+          "toggles": {
+            "againstClaims": {
+              "label": "Împotriva pretențiilor privind daunele de mediu",
+              "body": "Polița intervine atunci când sunteți tras la răspundere pentru daune de mediu, chiar și atunci când le-ați cauzat fără să știți."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Printre altele, curățarea unui teren contaminat, daunele aduse solului sau apei și pretențiile terților care rezultă din acestea."
+            }
+          }
+        },
+        "machineBreakdown": {
+          "title": "Avaria utilajelor",
+          "body": "Eroarea umană se află adesea la originea defectării mașinilor. Nu mai puțin de 40% dintre motoarele cu combustie defecte și chiar 80% dintre presele de tipar stricate se datorează erorii umane. Micile neatenții pot avea consecințe financiare majore pentru afacerea dumneavoastră, așa că acoperirea pentru avaria utilajelor cu siguranță nu este un lux inutil!",
+          "toggles": {
+            "protectMachinePark": {
+              "label": "Protejarea utilajelor dumneavoastră",
+              "body": "Mașinile dumneavoastră rămân protejate împotriva defectării bruște, astfel încât evitați perioadele costisitoare de nefuncționare și vă mențineți producția conform programului."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Repararea sau înlocuirea în urma unei avarii cauzate, de exemplu, de erori de operare, un scurtcircuit sau un defect mecanic."
+            },
+            "policyExtensions": {
+              "label": "Extinderi posibile ale poliței dumneavoastră",
+              "body": "Extindeți opțional acoperirea la, de exemplu, pierderile indirecte, echipamentele închiriate sau mașinile suplimentare."
+            }
+          }
+        },
+        "businessDamage": {
+          "title": "Întreruperea activității",
+          "body": "După un incendiu sau o altă daună gravă vă puteți baza pe polița dumneavoastră de incendiu pentru dauna materială. Dar cum rămâne cu pierderea financiară, precum profitul pierdut? Acoperirea pentru întreruperea activității preia pierderile din perioada în care activitatea dumneavoastră este oprită sau îngreunată de daună. Cu alte cuvinte, este o ancoră solidă în momente dificile.",
+          "toggles": {
+            "economicRecovery": {
+              "label": "Sprijin în timpul redresării economice",
+              "body": "Polița acoperă perioada în care activitatea dumneavoastră este oprită și vă ajută afacerea să se redreseze financiar, până la restabilirea operațiunilor normale."
+            },
+            "compensationFormulas": {
+              "label": "Formule de despăgubire posibile?",
+              "body": "În funcție de situația dumneavoastră, alegeți despăgubirea pe baza profitului brut, a costurilor fixe sau a unei sume convenite în prealabil."
+            }
+          }
+        }
+      }
+    },
+    "financial": {
+      "intro": {
+        "heading": "Consultanță în asigurări pentru sectorul financiar",
+        "body": "În sectorul financiar, încrederea, expertiza și serviciile corecte sunt esențiale. Totuși, o eroare profesională, o cerere de despăgubire pentru răspundere, un incident cibernetic sau un litigiu cu un client pot avea consecințe financiare și reputaționale majore pentru afacerea dumneavoastră. O protecție de asigurare solidă ajută la protejarea atât a",
+        "body2": "organizației, cât și a administratorilor și angajaților săi împotriva riscurilor care decurg din responsabilitățile lor. Astfel puteți lucra în continuare cu încredere și le puteți oferi clienților serviciile profesionale pe care le așteaptă, chiar și atunci când ceva nu merge conform planului."
+      },
+      "blocks": {
+        "professionalLiability": {
+          "title": "Răspundere profesională",
+          "body": "Această poliță este creată special pentru profesiile liberale și intelectuale. Ea intervine atunci când medici, avocați, agenții de turism și altele asemenea cauzează în mod neintenționat daune printr-o eroare profesională sau contractuală. Este, de asemenea, obligatorie în multe cazuri.",
+          "toggles": {
+            "professionsCover": {
+              "label": "Acoperire pentru profesiile liberale",
+              "body": "Dezvoltată special pentru profesiile liberale și intelectuale, precum medici, avocați sau agenții de turism."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Daunele neintenționate pe care le cauzați printr-o eroare profesională sau o eroare contractuală în exercitarea profesiei dumneavoastră."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Răspundere de exploatare și post-livrare",
+          "body": "Răspunderea de exploatare este uneori văzută ca asigurarea „de familie” pentru lumea afacerilor. Această poliță acoperă toate daunele aduse terților cauzate în interiorul sau în afara afacerii.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Asigurarea daunelor aduse terților",
+              "body": "Daunele corporale sau materiale pe care dumneavoastră sau personalul dumneavoastră le cauzați terților în timpul desfășurării activității sunt despăgubite."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Daunele aduse terților, atât în interiorul, cât și în afara afacerii, cauzate în timpul sau după livrarea produselor ori serviciilor dumneavoastră."
+            },
+            "extensions": {
+              "label": "Extinderi posibile",
+              "body": "Extindeți opțional acoperirea, de exemplu la bunurile încredințate sau la daunele care ies la iveală abia după livrare."
+            }
+          }
+        },
+        "directorsLiability": {
+          "title": "Răspunderea administratorilor",
+          "body": "Ca administrator sau factor de decizie, doriți ca firma dumneavoastră să funcționeze corect și eficient. Totuși, o greșeală se poate întâmpla rapid, cu o posibilă răspundere personală ca urmare. Asigurarea de răspundere a administratorilor vă protejează și ajută la păstrarea în siguranță a patrimoniului dumneavoastră personal.",
+          "toggles": {
+            "personalAssets": {
+              "label": "Patrimoniul personal protejat",
+              "body": "În cazul unei erori de administrare, patrimoniul dumneavoastră personal este protejat, astfel încât răspunderea personală să nu vă pună în dificultate."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Răspunderea personală a administratorilor și a factorilor de decizie pentru erorile în exercitarea mandatului lor."
+            }
+          }
+        },
+        "cyber": {
+          "title": "Asigurare cibernetică",
+          "body": "În societatea noastră digitală, atacurile cibernetice asupra afacerilor devin din păcate tot mai frecvente, inclusiv la companiile mici. Consecințele nu trebuie subestimate: producția se oprește, se cere răscumpărare, fiabilitatea are de suferit… Asigurarea cibernetică oferă sprijin pe mai multe fronturi și vă ajută afacerea să se redreseze.",
+          "toggles": {
+            "assistanceProtection": {
+              "label": "Asistență și protecție financiară",
+              "body": "În cazul unui incident cibernetic, o echipă este pregătită să vă sprijine tehnic, iar consecințele financiare, precum întreruperea activității sau răscumpărarea, sunt preluate."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Consecințele unui atac cibernetic sau ale unei breșe de date, de la restaurarea sistemelor și răspundere până la întreruperea activității cauzată de nefuncționare."
+            }
+          }
+        }
+      }
+    },
+    "realEstate": {
+      "intro": {
+        "heading": "Consultanță în asigurări pentru sectorul imobiliar",
+        "body": "În sectorul imobiliar, daunele, riscurile de construcție și răspunderile pot avea un impact major asupra proiectelor și investițiilor. Un incendiu, daunele de pe șantier sau un defect care apare abia după recepție pot duce la costuri și întârzieri considerabile.",
+        "body2": "O protecție de asigurare adecvată ajută la protejarea proprietăților, proiectelor și responsabilităților dumneavoastră pe parcursul diferitelor etape. Astfel puteți investi, dezvolta și administra cu încredere, fiind în același timp pregătit pentru evenimente neprevăzute."
+      },
+      "blocks": {
+        "fire": {
+          "title": "Asigurare de incendiu",
+          "body": "O acoperire de incendiu de calitate este o parte esențială a pachetului de asigurări al oricărei afaceri. Polița acoperă daunele materiale aduse clădirilor de, printre altele, incendiu, furtună, apă și fulger, astfel încât să puteți începe rapid reconstrucția.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Despăgubire pentru daune materiale",
+              "body": "Daunele materiale aduse clădirii și conținutului acesteia sunt despăgubite, astfel încât să puteți începe rapid reconstrucția."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Daunele aduse clădirilor de, printre altele, incendiu, furtună, apă și fulger, împreună cu conținutul prezent."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Răspundere de exploatare și post-livrare",
+          "body": "Răspunderea de exploatare este uneori văzută ca asigurarea „de familie” pentru lumea afacerilor. Această poliță acoperă toate daunele aduse terților cauzate în interiorul sau în afara afacerii.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Asigurarea daunelor aduse terților",
+              "body": "Daunele corporale sau materiale pe care dumneavoastră sau personalul dumneavoastră le cauzați terților în timpul desfășurării activității sunt despăgubite."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Daunele aduse terților, atât în interiorul, cât și în afara afacerii, cauzate în timpul sau după livrarea produselor ori serviciilor dumneavoastră."
+            },
+            "extensions": {
+              "label": "Extinderi posibile",
+              "body": "Extindeți opțional acoperirea, de exemplu la bunurile încredințate sau la daunele care ies la iveală abia după livrare."
+            }
+          }
+        },
+        "abr": {
+          "title": "Toate riscurile șantierului de construcții (ABR)",
+          "body": "Plănuiți să construiți un complex complet nou pentru afacerea dumneavoastră? Atunci o poliță ABR este o idee inteligentă. Spre deosebire de o poliță de incendiu obișnuită, această asigurare acoperă fiecare risc din cadrul unui proiect de construcție — gândiți-vă la daunele pe șantier sau la materiale.",
+          "toggles": {
+            "peaceOfMind": {
+              "label": "Construiți cu liniște sufletească",
+              "body": "De la prima cazma în pământ până la recepție puteți fi liniștit: polița ABR preia daunele neașteptate pe toată durata proiectului dumneavoastră de construcție."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Printre altele, daunele materiale aduse clădirii în construcție, daunele aduse materialelor de construcție de pe șantier și răspunderea fiecărei părți implicate în timpul lucrărilor."
+            }
+          }
+        },
+        "tenYearLiability": {
+          "title": "Răspundere decenală",
+          "body": "Arhitect, antreprenor sau alt prestator de servicii în sectorul construcțiilor? Pentru dumneavoastră aceasta este o asigurare obligatorie care aduce numai avantaje. Afacerea dumneavoastră este protejată împotriva unor costuri ridicate în cazul în care ar apărea daune structurale grave sau un alt defect de construcție.",
+          "toggles": {
+            "seriousDefects": {
+              "label": "O poliță pentru defecte grave",
+              "body": "Răspunderea decenală acoperă defectele grave care pun în pericol stabilitatea sau soliditatea clădirii, timp de până la zece ani după recepție."
+            },
+            "coveredProjects": {
+              "label": "Ce proiecte sunt acoperite?",
+              "body": "Obligația legală de asigurare se aplică construcțiilor rezidențiale în care implicarea unui arhitect este obligatorie; și alte proiecte pot fi incluse."
+            }
+          }
+        }
+      }
+    },
+    "services": {
+      "intro": {
+        "heading": "Consultanță în asigurări pentru companiile de servicii",
+        "body": "Companiile de servicii depind în mare măsură de angajații lor, de expertiză și de încrederea clienților. O eroare profesională, o cerere de despăgubire pentru răspundere, un incident cibernetic sau un accident de muncă pot perturba activitatea zilnică și pot avea consecințe financiare neprevăzute. O protecție de asigurare adecvată ajută la",
+        "body2": "acoperirea afacerii, a angajaților și a responsabilităților dumneavoastră împotriva riscurilor specifice activităților pe care le desfășurați. Astfel vă puteți concentra în continuare pe clienți și pe serviciile oferite, cu siguranța de care aveți nevoie atunci când ceva nu merge conform planului."
+      },
+      "blocks": {
+        "professionalLiability": {
+          "title": "Răspundere profesională",
+          "body": "Această poliță este creată special pentru profesiile liberale și intelectuale. Ea intervine atunci când medici, avocați, agenții de turism și altele asemenea cauzează în mod neintenționat daune printr-o eroare profesională sau contractuală. Este, de asemenea, obligatorie în multe cazuri.",
+          "toggles": {
+            "professionsCover": {
+              "label": "Acoperire pentru profesiile liberale",
+              "body": "Dezvoltată special pentru profesiile liberale și intelectuale, precum medici, avocați sau agenții de turism."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Daunele neintenționate pe care le cauzați printr-o eroare profesională sau o eroare contractuală în exercitarea profesiei dumneavoastră."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Răspundere de exploatare și post-livrare",
+          "body": "Răspunderea de exploatare este uneori văzută ca asigurarea „de familie” pentru lumea afacerilor. Această poliță acoperă toate daunele aduse terților cauzate în interiorul sau în afara afacerii.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Asigurarea daunelor aduse terților",
+              "body": "Daunele corporale sau materiale pe care dumneavoastră sau personalul dumneavoastră le cauzați terților în timpul desfășurării activității sunt despăgubite."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Daunele aduse terților, atât în interiorul, cât și în afara afacerii, cauzate în timpul sau după livrarea produselor ori serviciilor dumneavoastră."
+            },
+            "extensions": {
+              "label": "Extinderi posibile",
+              "body": "Extindeți opțional acoperirea, de exemplu la bunurile încredințate sau la daunele care ies la iveală abia după livrare."
+            }
+          }
+        },
+        "cyber": {
+          "title": "Asigurare cibernetică",
+          "body": "În societatea noastră digitală, atacurile cibernetice asupra afacerilor devin din păcate tot mai frecvente, inclusiv la companiile mici. Consecințele nu trebuie subestimate: producția se oprește, se cere răscumpărare, fiabilitatea are de suferit… Asigurarea cibernetică oferă sprijin pe mai multe fronturi și vă ajută afacerea să se redreseze.",
+          "toggles": {
+            "assistanceProtection": {
+              "label": "Asistență și protecție financiară",
+              "body": "În cazul unui incident cibernetic, o echipă este pregătită să vă sprijine tehnic, iar consecințele financiare, precum întreruperea activității sau răscumpărarea, sunt preluate."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Consecințele unui atac cibernetic sau ale unei breșe de date, de la restaurarea sistemelor și răspundere până la întreruperea activității cauzată de nefuncționare."
+            }
+          }
+        },
+        "workplaceAccidents": {
+          "title": "Accidente de muncă",
+          "body": "De îndată ce aveți un singur angajat, asigurarea pentru accidente de muncă este obligatorie prin lege în Belgia. Asigurarea intervine pe mai multe planuri atunci când se produce un accident. Ea poate fi extinsă cu numeroase acoperiri suplimentare, astfel încât conținutul să fie 100% adaptat activităților și angajaților dumneavoastră.",
+          "toggles": {
+            "peaceOfMind": {
+              "label": "Siguranța dumneavoastră în caz de accident de muncă",
+              "body": "Pierderea de venit, cheltuielile medicale și incapacitatea permanentă de muncă a angajaților dumneavoastră sunt preluate de poliță."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Accidentele la locul de muncă și pe drumul spre și de la serviciu, cu despăgubirea cheltuielilor medicale și a pierderii de venit."
+            },
+            "extensions": {
+              "label": "Extensibilă cu opțiuni suplimentare",
+              "body": "Acoperirea poate fi extinsă, de exemplu la viața privată, la plafoane salariale mai mari sau la accidentele din timpul deplasărilor în străinătate."
+            }
+          }
+        }
+      }
+    },
+    "selfEmployed": {
+      "intro": {
+        "heading": "Consultanță în asigurări pentru liber-profesioniști",
+        "body": "Ca liber-profesionist, purtați zilnic responsabilitatea pentru clienții, activitățile și afacerea dumneavoastră. Un accident, o daună, o cerere de despăgubire pentru răspundere sau o întrerupere temporară a activității pot avea, prin urmare, un impact major asupra venitului și a modului în care vă conduceți afacerea. O protecție de asigurare adecvată",
+        "body2": "ajută la protejarea afacerii și a responsabilității dumneavoastră personale împotriva riscurilor și consecințelor financiare neprevăzute. Astfel puteți face afaceri cu încredere, puteți oferi în continuare clienților serviciile de care au nevoie și vă puteți concentra pe dezvoltarea afacerii."
+      },
+      "blocks": {
+        "professionalLiability": {
+          "title": "Răspundere profesională",
+          "body": "Această poliță este creată special pentru profesiile liberale și intelectuale. Ea intervine atunci când medici, avocați, agenții de turism și altele asemenea cauzează în mod neintenționat daune printr-o eroare profesională sau contractuală. Este, de asemenea, obligatorie în multe cazuri.",
+          "toggles": {
+            "professionsCover": {
+              "label": "Acoperire pentru profesiile liberale",
+              "body": "Dezvoltată special pentru profesiile liberale și intelectuale, precum medici, avocați sau agenții de turism."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Daunele neintenționate pe care le cauzați printr-o eroare profesională sau o eroare contractuală în exercitarea profesiei dumneavoastră."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Răspundere de exploatare și post-livrare",
+          "body": "Răspunderea de exploatare este uneori văzută ca asigurarea „de familie” pentru lumea afacerilor. Această poliță acoperă toate daunele aduse terților cauzate în interiorul sau în afara afacerii.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Asigurarea daunelor aduse terților",
+              "body": "Daunele corporale sau materiale pe care dumneavoastră sau personalul dumneavoastră le cauzați terților în timpul desfășurării activității sunt despăgubite."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Daunele aduse terților, atât în interiorul, cât și în afara afacerii, cauzate în timpul sau după livrarea produselor ori serviciilor dumneavoastră."
+            },
+            "extensions": {
+              "label": "Extinderi posibile",
+              "body": "Extindeți opțional acoperirea, de exemplu la bunurile încredințate sau la daunele care ies la iveală abia după livrare."
+            }
+          }
+        },
+        "cyber": {
+          "title": "Asigurare cibernetică",
+          "body": "În societatea noastră digitală, atacurile cibernetice asupra afacerilor devin din păcate tot mai frecvente, inclusiv la companiile mici. Consecințele nu trebuie subestimate: producția se oprește, se cere răscumpărare, fiabilitatea are de suferit… Asigurarea cibernetică oferă sprijin pe mai multe fronturi și vă ajută afacerea să se redreseze.",
+          "toggles": {
+            "assistanceProtection": {
+              "label": "Asistență și protecție financiară",
+              "body": "În cazul unui incident cibernetic, o echipă este pregătită să vă sprijine tehnic, iar consecințele financiare, precum întreruperea activității sau răscumpărarea, sunt preluate."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Consecințele unui atac cibernetic sau ale unei breșe de date, de la restaurarea sistemelor și răspundere până la întreruperea activității cauzată de nefuncționare."
+            }
+          }
+        },
+        "workplaceAccidents": {
+          "title": "Accidente de muncă",
+          "body": "De îndată ce aveți un singur angajat, asigurarea pentru accidente de muncă este obligatorie prin lege în Belgia. Asigurarea intervine pe mai multe planuri atunci când se produce un accident. Ea poate fi extinsă cu numeroase acoperiri suplimentare, astfel încât conținutul să fie 100% adaptat activităților și angajaților dumneavoastră.",
+          "toggles": {
+            "peaceOfMind": {
+              "label": "Siguranța dumneavoastră în caz de accident de muncă",
+              "body": "Pierderea de venit, cheltuielile medicale și incapacitatea permanentă de muncă a angajaților dumneavoastră sunt preluate de poliță."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Accidentele la locul de muncă și pe drumul spre și de la serviciu, cu despăgubirea cheltuielilor medicale și a pierderii de venit."
+            },
+            "extensions": {
+              "label": "Extensibilă cu opțiuni suplimentare",
+              "body": "Acoperirea poate fi extinsă, de exemplu la viața privată, la plafoane salariale mai mari sau la accidentele din timpul deplasărilor în străinătate."
+            }
+          }
+        }
+      }
+    },
+    "nonprofit": {
+      "intro": {
+        "heading": "Consultanță în asigurări pentru sectorul non-profit",
+        "body": "Organizațiile non-profit și asociațiile se implică zilnic pentru membrii, voluntarii și obiectivele lor sociale. Totuși, activitățile, evenimentele și utilizarea clădirilor sau a echipamentelor implică și riscuri. Un incident sau o daună pot duce la",
+        "body2": "cereri de despăgubire pentru răspundere și la consecințe financiare neprevăzute pentru organizația dumneavoastră. O protecție de asigurare potrivită ajută la protejarea asociației și a responsabililor ei, astfel încât să vă puteți implica în continuare cu încredere în activitatea și obiectivele dumneavoastră."
+      },
+      "blocks": {
+        "organiserLiability": {
+          "title": "Răspunderea organizatorului",
+          "body": "Această asigurare de răspundere este creată special pentru cei care organizează evenimente publice. Aceasta poate varia de la un turneu de o zi organizat în cadrul afacerii dumneavoastră până la asociații sau organizații care doresc să se asigure pentru un an întreg de lucru. Răspunderea organizatorului intervine pentru toate daunele suferite în timpul unui eveniment de către membri, voluntari, participanți și alții.",
+          "toggles": {
+            "helpingHands": {
+              "label": "Protejează și mâinile de ajutor",
+              "body": "Nu numai organizația dumneavoastră, ci și membrii, voluntarii și participanții sunt protejați pentru daunele care apar în timpul evenimentului."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Daunele produse terților în timpul evenimentului dumneavoastră, cauzate de membri, voluntari sau participanți."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Răspundere de exploatare și post-livrare",
+          "body": "Răspunderea de exploatare este uneori văzută ca asigurarea „de familie” pentru lumea afacerilor. Această poliță acoperă toate daunele aduse terților cauzate în interiorul sau în afara afacerii.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Asigurarea daunelor aduse terților",
+              "body": "Daunele corporale sau materiale pe care dumneavoastră sau personalul dumneavoastră le cauzați terților în timpul desfășurării activității sunt despăgubite."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Daunele aduse terților, atât în interiorul, cât și în afara afacerii, cauzate în timpul sau după livrarea produselor ori serviciilor dumneavoastră."
+            },
+            "extensions": {
+              "label": "Extinderi posibile",
+              "body": "Extindeți opțional acoperirea, de exemplu la bunurile încredințate sau la daunele care ies la iveală abia după livrare."
+            }
+          }
+        },
+        "objectiveLiability": {
+          "title": "Răspundere obiectivă",
+          "body": "Cine exploatează un spațiu accesibil publicului este obligat prin lege să încheie o asigurare de răspundere obiectivă. Această poliță protejează vizitatorii magazinelor, magazinelor universale, centrelor comerciale etc. dacă, pe durata prezenței lor, devin victime ale unor daune cauzate de incendiu sau explozie.",
+          "toggles": {
+            "fireExplosionCover": {
+              "label": "Acoperire în caz de incendiu și explozie",
+              "body": "Vizitatorii care sunt răniți sau suferă daune în urma unui incendiu sau a unei explozii în localul dumneavoastră sunt despăgubiți, indiferent dacă ați comis sau nu o greșeală."
+            },
+            "whatCovered": {
+              "label": "Ce este acoperit?",
+              "body": "Daunele corporale și materiale suferite de vizitatorii spațiului dumneavoastră accesibil publicului, cauzate de incendiu sau explozie."
+            }
+          }
+        }
+      }
+    }
+  },
+  "SectorStub": {
+    "contactCta": "Contactați-ne",
+    "intro": {
+      "heading": "Consultanță în asigurări pentru acest sector",
+      "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+      "body2": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+    },
+    "blocks": {
+      "one": {
+        "title": "Adaptat sectorului dumneavoastră",
+        "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+      },
+      "two": {
+        "title": "Acoperirile noastre",
+        "body": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+      }
+    }
+  },
+  "Claim": {
+    "title": "Declarare daună",
+    "eyebrow": "Urmărire rapidă și corectă",
+    "intro": "Doriți să declarați o daună? La D'hondt Insurance ne ocupăm de urmărirea rapidă și corectă a declarației dumneavoastră de daună. Completați formularul de mai jos și vă vom contacta cât mai curând posibil cu sfaturi potrivite privind dauna dumneavoastră.",
+    "heroImage": "Consilier și client la un birou",
+    "phoneLabel": "Telefon",
+    "mailLabel": "E-mail",
+    "form": {
+      "company": "Companie",
+      "vat": "Cod TVA",
+      "street": "Stradă & nr.",
+      "postalCode": "Cod poștal",
+      "city": "Localitate",
+      "insuredLastName": "Numele asiguratului",
+      "insuredFirstName": "Prenumele asiguratului",
+      "email": "Adresă de e-mail",
+      "phone": "Număr de telefon",
+      "message": "Descrierea detaliată a daunei",
+      "attachments": "Adăugați atașamente (opțional)",
+      "privacy": "Sunt de acord cu <link>politica de confidențialitate</link> a D'hondt Insurance.",
+      "recaptcha": "Acest site este protejat de reCAPTCHA; se aplică politica de confidențialitate și termenii și condițiile Google.",
+      "submit": "Trimiteți declarația de daună"
+    },
+    "status": {
+      "submitting": "Se trimite...",
+      "successTitle": "Declarația dumneavoastră de daună a fost primită",
+      "successBody": "Vă analizăm dosarul cât mai curând posibil și vă contactăm. Notați-vă referința pentru cazul în care ne sunați.",
+      "successReference": "Referință: {reference}",
+      "errorTitle": "Trimiterea nu a reușit",
+      "errorBody": "Declarația dumneavoastră de daună nu a putut fi trimisă. Încercați din nou sau sunați-ne la +32 50 46 10 46.",
+      "retry": "Încercați din nou"
+    }
+  },
+  "Newsletter": {
+    "title": "Abonați-vă la newsletterul nostru",
+    "intro": "Rămâneți la curent cu noile reglementări, sfaturi practice și noutățile D'hondt Insurance. Vă puteți dezabona oricând.",
+    "form": {
+      "email": "Adresă de e-mail",
+      "privacy": "Sunt de acord cu <link>politica de confidențialitate</link> a D'hondt Insurance.",
+      "recaptcha": "Acest site este protejat de reCAPTCHA; se aplică politica de confidențialitate și termenii și condițiile Google.",
+      "submit": "Abonare"
+    },
+    "status": {
+      "submitting": "Se trimite...",
+      "pendingTitle": "Confirmați abonarea",
+      "pendingBody": "V-am trimis un e-mail. Faceți clic pe linkul din acel e-mail pentru a vă confirma abonarea. Fără această confirmare nu vă adăugăm adresa.",
+      "alreadyTitle": "Sunteți deja abonat",
+      "alreadyBody": "Această adresă de e-mail se află deja pe lista noastră. Nu trebuie să faceți nimic.",
+      "errorTitle": "Abonarea nu a reușit",
+      "errorBody": "Abonarea dumneavoastră nu a putut fi procesată. Încercați din nou sau sunați-ne la +32 50 46 10 46.",
+      "retry": "Încercați din nou"
+    }
+  },
+  "Footer": {
+    "reach": "Curioși ce putem face pentru dumneavoastră?",
+    "menu": "Meniu",
+    "toolsHeading": "Instrumentele noastre",
+    "hours": "Program birou",
+    "weekdays": "Lun – Vin",
+    "weekend": "Sâm – Dum",
+    "closed": "închis",
+    "support": "Asistență 24/7",
+    "newsletter": "Abonați-vă la newsletter"
+  },
+  "Contact": {
+    "title": "Contact",
+    "eyebrow": "Aveți nevoie de sfaturi personalizate?",
+    "intro": "Echipa noastră este mereu pregătită să vă asculte nevoile și ambițiile. Contactați-ne astăzi — vă ajutăm cu plăcere!",
+    "heroImage": "Angajat cu cască telefonică",
+    "phoneLabel": "Telefon",
+    "mailLabel": "E-mail",
+    "form": {
+      "firstName": "Prenume",
+      "lastName": "Nume",
+      "email": "Adresă de e-mail",
+      "phone": "Număr de telefon",
+      "company": "Companie",
+      "activity": "Activitate principală",
+      "vat": "Cod TVA",
+      "street": "Stradă & nr.",
+      "postalCode": "Cod poștal",
+      "city": "Localitate",
+      "message": "Întrebările, observațiile, polițele dorite …",
+      "attachments": "Adăugați atașamente (opțional)",
+      "privacy": "Sunt de acord cu <link>politica de confidențialitate</link> a D'hondt Insurance.",
+      "recaptcha": "Acest site este protejat de reCAPTCHA; se aplică politica de confidențialitate și termenii și condițiile Google.",
+      "submit": "Trimite mesajul"
+    },
+    "status": {
+      "submitting": "Se trimite...",
+      "successTitle": "Vă mulțumim pentru mesaj",
+      "successBody": "Am primit mesajul dumneavoastră și vă vom contacta cât mai curând posibil.",
+      "successReference": "Referință: {reference}",
+      "errorTitle": "Trimiterea nu a reușit",
+      "errorBody": "Mesajul dumneavoastră nu a putut fi trimis. Încercați din nou sau sunați-ne la +32 50 46 10 46.",
+      "retry": "Încercați din nou"
+    },
+    "offices": {
+      "eyebrow": "Birourile noastre",
+      "intro": "La D'hondt Insurance, o echipă de conducere experimentată și dedicată este pregătită să vă ghideze cu cunoștințe și încredere în alegerile dumneavoastră de asigurare.",
+      "brugge": "Bruges",
+      "moeskroen": "Mouscron",
+      "warsaw": "Varșovia (Polonia)"
+    }
+  },
+  "Jobs": {
+    "title": "Locuri de muncă",
+    "eyebrow": "Căutați un nou loc de muncă?",
+    "intro": "La D'hondt căutăm oameni motivați: colegi cărora le place să pună mâna la treabă, să lucreze împreună și să livreze calitate. Fie că sunteți la început de drum sau experimentat — dacă doriți să contribuiți la a face diferența, vă veți simți ca acasă.",
+    "heroImage": "Biroul nostru open-space",
+    "listHeading": "Alăturați-vă echipei noastre",
+    "sections": {
+      "description": "Descrierea postului",
+      "tasks": "Responsabilități",
+      "profile": "Calificări necesare",
+      "offer": "Ce oferim"
+    },
+    "apply": "Aplicați acum",
+    "applyAria": "Aplicați pentru {title}",
+    "employmentLabel": "Tipul de angajare",
+    "empty": "În prezent nu există posturi deschise. Nu ezitați să ne trimiteți o candidatură spontană.",
+    "vacancies": {
+      "account-manager-boar": {
+        "title": "Account Manager Asigurări Non-Viață",
+        "location": "Sint-Andries (Bruges)",
+        "contract": "Normă întreagă",
+        "intro": "Ca broker de asigurări non-viață (BOAR), sunteți responsabil de consilierea clienților cu privire la cele mai bune soluții de asigurare pentru nevoile lor personale sau de afaceri. Construiți relații în mod proactiv, analizați riscurile și nevoile lor și îi consiliați cu privire la cele mai potrivite soluții din segmentul non-viață (BOAR).",
+        "tasks": [
+          "Evaluați nevoile de asigurare ale clienților și oferiți consultanță profesională.",
+          "Negociați cu departamentul nostru de subscriere pentru a plasa polițe la diverși asigurători.",
+          "Gestionați relațiile cu clienții și oferiți sprijin continuu.",
+          "Asistați clienții în cazul daunelor excepționale."
+        ],
+        "profile": [
+          "O diplomă de învățământ superior sau universitar.",
+          "Experiența în sectorul asigurărilor este un plus.",
+          "Abilități puternice de comunicare și orientare către client.",
+          "Excelente abilități de negociere și gândire analitică.",
+          "Fluent în neerlandeză; franceza și engleza sunt un avantaj."
+        ],
+        "offer": [
+          "Un pachet salarial competitiv cu bonusuri și beneficii extrasalariale.",
+          "Oportunități de dezvoltare profesională și formare.",
+          "Un mediu de lucru dinamic și susținător."
+        ]
+      },
+      "claims-handler": {
+        "title": "Gestionar de daune",
+        "location": "Bruges",
+        "contract": "Normă întreagă — permanent",
+        "intro": "Ca gestionar de daune, sunteți responsabil de gestionarea profesională a dosarelor de daune ale clienților care vă sunt repartizați.",
+        "tasks": [
+          "Sunteți punctul de contact privilegiat pentru clienții de afaceri care vă sunt repartizați.",
+          "Vă ocupați de gestionarea profesională a dosarelor lor de asigurare.",
+          "Urmăriți dosarul de la început și asigurați procesarea corectă, în special pentru daune.",
+          "Sprijiniți account managerul în contactele sale comerciale cu clientul."
+        ],
+        "profile": [
+          "O diplomă de licență în finanțe și asigurări cu câțiva ani de experiență, sau experiență într-un rol similar.",
+          "Lucrați într-un mod organizat, precis, independent și orientat spre rezolvarea problemelor.",
+          "Vă exprimați fluent în franceză și engleză, atât oral, cât și în scris.",
+          "Sunteți un bun comunicator, cu o orientare pronunțată către client și serviciu."
+        ],
+        "offer": [
+          "Un post permanent cu normă întreagă într-o companie dinamică ce apreciază dezvoltarea personală.",
+          "Un salariu la nivelul pieței completat cu beneficii extrasalariale.",
+          "Un rol cu responsabilitate și autonomie.",
+          "Program de lucru flexibil și posibilitatea de a lucra de acasă."
+        ]
+      },
+      "administrative-assistant": {
+        "title": "Asistent administrativ",
+        "location": "Sint-Andries (Bruges)",
+        "contract": "Normă întreagă — permanent",
+        "intro": "D'hondt Insurance caută un asistent administrativ pentru biroul său din Bruges — un broker de asigurări independent specializat în asigurări pentru transport și construcții.",
+        "tasks": [
+          "Sunteți punctul de contact privilegiat pentru clienții de afaceri care vă sunt repartizați.",
+          "Vă ocupați de gestionarea și procesarea profesională a dosarelor lor de asigurare.",
+          "Urmăriți dosarele de la început.",
+          "Sprijiniți account managerul în contactele sale comerciale."
+        ],
+        "profile": [
+          "Lucrați într-un mod organizat, precis, independent și orientat spre rezolvarea problemelor.",
+          "Vă exprimați în neerlandeză, franceză și engleză, atât oral, cât și în scris.",
+          "Sunteți un bun comunicator, cu orientare către client și serviciu."
+        ],
+        "offer": [
+          "Un post permanent cu normă întreagă într-o companie dinamică.",
+          "Un salariu la nivelul pieței cu beneficii extrasalariale.",
+          "Un rol cu responsabilitate și autonomie."
+        ]
+      },
+      "internal-sales": {
+        "title": "Reprezentant vânzări interne",
+        "location": "Bruges",
+        "contract": "Normă întreagă — permanent",
+        "intro": "D'hondt Insurance caută un reprezentant de vânzări interne pentru biroul său din Bruges, pentru a gestiona un portofoliu de clienți B2B și a oferi asistență cuprinzătoare în domeniul asigurărilor.",
+        "tasks": [
+          "După formarea internă, vi se atribuie propriul portofoliu de clienți (B2B).",
+          "Oferiți clientului asistență, consultanță și servicii de la un capăt la altul.",
+          "Întocmiți oferte și prospectați noi grupuri-țintă.",
+          "Mențineți la zi evidențele clienților și promovați vânzarea încrucișată în cadrul portofoliului existent.",
+          "Gestionați comunicarea cu clienții prin telefon și e-mail.",
+          "Împreună cu colegii dumneavoastră, oferiți servicii post-vânzare și urmăriți o satisfacție optimă a clienților.",
+          "Sprijiniți echipa comercială de teren."
+        ],
+        "profile": [
+          "O diplomă de licență sau A2 cu experiență comercial-administrativă relevantă.",
+          "Fluent în neerlandeză, franceză și engleză (oral și în scris); limbile suplimentare sunt un plus.",
+          "Vă place să lucrați în echipă și aveți simțul detaliului.",
+          "Abilități administrative puternice și un excelent comunicator; experiența cu contactul telefonic este esentială.",
+          "Perseverent, disciplinat, responsabil și asertiv."
+        ],
+        "offer": [
+          "Un post permanent cu normă întreagă într-o companie dinamică ce apreciază dezvoltarea personală.",
+          "Un salariu la nivelul pieței cu beneficii extrasalariale.",
+          "Un rol cu responsabilitate și autonomie."
+        ]
+      },
+      "sme-portfolio-manager": {
+        "title": "Manager portofoliu IMM",
+        "location": "Bruges",
+        "contract": "Normă întreagă — permanent",
+        "intro": "Ca manager de portofoliu IMM, sunteți responsabil de gestionarea profesională a dosarelor de asigurare ale clienților care vă sunt repartizați.",
+        "tasks": [
+          "Sunteți punctul de contact privilegiat pentru clienții care vă sunt repartizați.",
+          "Vă ocupați de gestionarea profesională a dosarelor lor de asigurare.",
+          "Urmăriți dosarul de la început și asigurați procesarea corectă către producție.",
+          "Sprijiniți account managerul în contactele sale comerciale."
+        ],
+        "profile": [
+          "O diplomă de licență în finanțe și asigurări cu experiență, sau experiență în lumea IMM-urilor.",
+          "Lucrați într-un mod organizat, precis, independent și orientat spre rezolvarea problemelor.",
+          "Vorbiți fluent franceză și engleză, atât oral, cât și în scris.",
+          "Sunteți un bun comunicator, cu orientare către client și serviciu."
+        ],
+        "offer": [
+          "Un post permanent cu normă întreagă într-o companie dinamică.",
+          "Un salariu la nivelul pieței cu beneficii extrasalariale.",
+          "Un rol cu responsabilitate și autonomie."
+        ]
+      },
+      "life-insurance-advisor": {
+        "title": "Consilier asigurări de viață",
+        "location": "Sint-Andries (Bruges)",
+        "contract": "Normă întreagă",
+        "intro": "D'hondt Insurance își extinde serviciile de asigurări de viață și caută un consilier de asigurări motivat pentru a sprijini atât clienții privați, cât și cei de afaceri.",
+        "tasks": [
+          "Construiți și gestionați propriul portofoliu de clienți în segmentul asigurărilor de viață.",
+          "Analizați nevoile clienților privind constituirea pensiei, acoperirea de deces, economisirea pe termen lung, IPT, VAPZ și altele.",
+          "Întocmiți propuneri personalizate în colaborare cu partenerii noștri.",
+          "Contribuiți la conturarea dezvoltării strategice a serviciilor de viață la D'hondt Insurance.",
+          "Construiți relații cu clienții bazate pe încredere și colaborare pe termen lung."
+        ],
+        "profile": [
+          "Experiență în sectorul asigurărilor, de preferință în domeniul vieții și al investițiilor.",
+          "Acreditările FSMA necesare, sau disponibilitatea de a le obține.",
+          "O mentalitate comercială și capacitatea de a lucra independent.",
+          "Abilități puternice de comunicare profesională, atât oral, cât și în scris.",
+          "Simțul detaliului și un puternic simț al responsabilității.",
+          "Orientat către client, cu o perspectivă pe termen lung."
+        ],
+        "offer": [
+          "Un rol provocator, cu autonomie și spațiu de creștere.",
+          "O parte activă în construirea unui pilon esențial al companiei noastre.",
+          "Un salariu la nivelul pieței, în concordanță cu experiența dumneavoastră.",
+          "Sprijin pentru formare și dezvoltare profesională.",
+          "Un mediu de echipă colaborativ și un pachet extins de beneficii extrasalariale.",
+          "O mașină de serviciu."
+        ]
+      },
+      "internship": {
+        "title": "Stagiu",
+        "tag": "Pentru studenți",
+        "meta": [
+          "Pentru studenți",
+          "Început și durată: de comun acord"
+        ],
+        "intro": "Doriți să descoperiți în timpul studiilor cum lucrează cu adevărat un broker de asigurări? La D’hondt Insurance puteți lucra în mai multe departamente. Astfel învățați meseria de broker din interior, lucrați la dosare reale ale clienților și aveți alături un mentor personal de stagiu.",
+        "headings": {
+          "description": "Despre stagiu",
+          "tasks": "Departamente posibile",
+          "profile": "Pentru cine"
+        },
+        "apply": "Candidați",
+        "tasks": [
+          "**Producție:** întocmirea de oferte și polițe pentru companii și persoane fizice.",
+          "**Gestionarea daunelor:** urmărirea dosarelor de daună, de la declarare până la despăgubire.",
+          "**Administrație:** procesarea rapidă a administrării polițelor și a clienților.",
+          "Aveți altceva în minte? Spuneți-ne."
+        ],
+        "profile": [
+          "Urmați studii de licență sau postliceale: finanțe și asigurări, management, office management, drept, …",
+          "Sunteți dornic să învățați, riguros și comunicativ."
+        ],
+        "offer": [
+          "Un stagiu variat, în mai multe departamente.",
+          "Formare la locul de muncă, alături de colegi cu experiență.",
+          "O atmosferă caldă de lucru, în care deveniți repede parte din echipă."
+        ]
+      }
+    },
+    "spontaneous": {
+      "title": "Candidatură spontană",
+      "body": "Niciun post nu vi se potrivește pe deplin? Trimiteți-ne fără nicio obligație CV-ul și scrisoarea de intenție și spuneți-ne în ce direcție doriți să lucrați. Vă vom contacta rapid pentru a discuta posibilitățile.",
+      "cta": "Trimiteți o candidatură spontană"
+    },
+    "application": {
+      "title": "Aplicați",
+      "intro": "Doriți să aplicați la D'hondt Insurance? Fie că este vorba de un post vacant, fie de o candidatură spontană: completați formularul și vă vom contacta cât mai curând posibil.",
+      "close": "Închideți",
+      "phoneLabel": "Telefon",
+      "mailLabel": "E-mail",
+      "form": {
+        "firstName": "Prenume",
+        "lastName": "Nume",
+        "email": "Adresă de e-mail",
+        "phone": "Număr de telefon",
+        "vacancy": "Pentru ce post aplicați?",
+        "spontaneous": "Candidatură spontană",
+        "availableFrom": "Disponibil începând cu",
+        "street": "Stradă & nr.",
+        "postalCode": "Cod poștal",
+        "city": "Localitate",
+        "diploma": "Cea mai înaltă diplomă obținută",
+        "motivation": "Scrieți aici motivația dumneavoastră.",
+        "cv": "Adăugați CV-ul",
+        "cvNote": "PDF sau Word, max. 4 MB.",
+        "privacy": "Sunt de acord cu prelucrarea datelor mele în scopul acestui formular, conform descrierii din <link>politica de confidențialitate</link>.",
+        "recaptcha": "Acest site este protejat de reCAPTCHA; se aplică politica de confidențialitate și termenii și condițiile Google.",
+        "submit": "Trimiteți candidatura",
+        "cvTooLarge": "Acest fișier este prea mare (max. 4 MB).",
+        "cvWrongType": "Alegeți un fișier PDF sau Word.",
+        "cvRemove": "Eliminați"
+      },
+      "status": {
+        "submitting": "Se trimite...",
+        "successTitle": "Candidatura dumneavoastră a fost primită",
+        "successBody": "Vă mulțumim pentru interes. Vă analizăm candidatura și vă vom contacta cât mai curând posibil.",
+        "successReference": "Referință: {reference}",
+        "errorTitle": "Trimiterea nu a reușit",
+        "errorBody": "Candidatura dumneavoastră nu a putut fi trimisă. Încercați din nou sau scrieți-ne la hr@dhondt-insurance.com.",
+        "retry": "Încercați din nou"
+      }
+    },
+    "why": {
+      "title": "De ce D’hondt?",
+      "items": [
+        {
+          "title": "Comunicare directă",
+          "body": "Fără ocolișuri: întrebările și ideile dvs. ajung repede unde trebuie, iar deciziile se iau aproape de oamenii implicați."
+        },
+        {
+          "title": "Creșteți în meserie",
+          "body": "Urmați cursuri de formare și învățați în fiecare zi de la colegi cu ani de experiență. Astfel vă construiți pas cu pas propria expertiză."
+        },
+        {
+          "title": "O echipă unită",
+          "body": "Muncim împreună și sărbătorim împreună succesele. Colegii se ajută cu plăcere, chiar și în zilele aglomerate."
+        },
+        {
+          "title": "Privim înainte",
+          "body": "Îmbinăm consultanța personalizată cu tehnologia inteligentă, printre altele în gestionarea flotelor și prevenirea daunelor. Contribuiți la biroul de mâine."
+        },
+        {
+          "title": "O abordare personală",
+          "body": "La D’hondt Insurance, oamenii sunt pe primul loc, de ambele părți ale biroului. Clienții noștri primesc consultanță personalizată de la cineva care îi cunoaște. Iar ca și coleg primiți aceeași atenție: o ușă deschisă, o ureche atentă și loc să creșteți."
+        }
+      ]
+    }
+  },
+  "News": {
+    "title": "Noutăți",
+    "eyebrow": "Rămâneți la curent",
+    "intro": "Vă ținem informat cu privire la cele mai recente actualizări de la D'hondt Insurance, evoluțiile din lumea asigurărilor și noile polițe.",
+    "heroImage": "Un client fiind ajutat la recepția D'hondt Insurance",
+    "readMore": "Citiți mai mult",
+    "backToNews": "Înapoi la noutăți",
+    "searchLabel": "Căutați în noutăți",
+    "filterAll": "Toate articolele",
+    "noResults": "Niciun articol nu corespunde căutării dumneavoastră.",
+    "empty": "Încă nu există articole de noutăți. Reveniți în curând.",
+    "categories": {
+      "insights": "Perspective",
+      "news-updates": "Noutăți și actualizări",
+      "tips-advice": "Sfaturi și recomandări"
+    },
+    "articles": {}
+  },
+  "Cookies": {
+    "title": "Cookie-uri pe acest site",
+    "body": "Folosim cookie-uri necesare pentru funcționarea site-ului. Alte cookie-uri le plasăm doar cu consimțământul dumneavoastră. Aflați mai multe în <link>politica noastră privind cookie-urile</link>.",
+    "acceptAll": "Acceptați toate",
+    "rejectAll": "Refuzați toate",
+    "preferences": "Setați preferințele",
+    "saveChoice": "Salvați alegerea",
+    "categories": {
+      "necessary": {
+        "label": "Necesare",
+        "description": "Necesare pentru funcționarea site-ului. Acestea nu pot fi dezactivate."
+      },
+      "analytics": {
+        "label": "Statistici",
+        "description": "Ne ajută să înțelegem cum folosesc vizitatorii site-ul."
+      },
+      "marketing": {
+        "label": "Marketing",
+        "description": "Folosite pentru a face reclamele mai relevante."
+      }
+    }
+  },
+  "Legal": {
+    "contact": "Aveți întrebări despre această pagină? Scrieți-ne la info@dhondt-insurance.com sau sunați la +32 50 46 10 46.",
+    "placeholderNotice": "Această pagină nu este încă definitivă. Textul juridic va fi furnizat de D'hondt Insurance; structura de mai jos este stabilită.",
+    "dutchOnlyNotice": "Acest document este disponibil numai în limba neerlandeză. Versiunea în neerlandeză de mai jos este textul cu valoare juridică.",
+    "privacy": {
+      "title": "Declarație de confidențialitate",
+      "lead": "Cum prelucrează D'hondt Insurance datele dumneavoastră cu caracter personal, de ce și ce drepturi aveți."
+    },
+    "cookies": {
+      "title": "Politica privind cookie-urile",
+      "lead": "Ce cookie-uri folosește acest site și cum vă puteți modifica alegerea."
+    },
+    "mifid": {
+      "title": "Reguli de conduită AssurMiFID",
+      "lead": "Informații obligatorii prin lege despre serviciile noastre ca broker de asigurări."
+    },
+    "disclaimer": {
+      "title": "Declinarea responsabilității",
+      "lead": "Condițiile în care utilizați acest site."
+    }
+  }
+}

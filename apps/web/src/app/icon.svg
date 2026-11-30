@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 32 32">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+      }
+
+      .cls-2 {
+        isolation: isolate;
+      }
+
+      .cls-3 {
+        mix-blend-mode: multiply;
+      }
+
+      .cls-4 {
+        clip-path: url(#clippath-1);
+      }
+
+      .cls-5 {
+        fill: #fff;
+      }
+
+      .cls-6 {
+        fill: #0F1447;
+      }
+
+      .cls-7 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <clipPath id="clippath">
+      <rect class="cls-1" y="0" width="32" height="32" />
+    </clipPath>
+    <clipPath id="clippath-1">
+      <rect class="cls-1" y="0" width="32" height="32" />
+    </clipPath>
+  </defs>
+  <g class="cls-2">
+    <g id="Laag_1" data-name="Laag 1">
+      <g class="cls-7">
+        <g class="cls-3">
+          <g class="cls-4">
+            <rect class="cls-6" y="0" width="32" height="32" />
+          </g>
+        </g>
+      </g>
+      <path class="cls-5"
+        d="M6.02,8.05h6.68c5.48,0,8.41,4.8,8.41,10.6s-2.93,10.6-8.41,10.6h-6.68V8.05ZM10.47,25.16h2.17c2.55,0,3.9-2.64,3.9-6.5s-1.35-6.5-3.9-6.5h-2.17v13.01Z" />
+      <rect class="cls-5" x="25.02" y="-19.94" width=".96" height="49.2" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,1828 @@
+{
+  "Nav": {
+    "business": "Unternehmen",
+    "personal": "Privat",
+    "sectors": "Branchen",
+    "insurances": "Lösungen",
+    "tools": "Digitale Tools",
+    "contact": "Kontakt",
+    "about": "Über uns",
+    "jobs": "Jobs",
+    "news": "News",
+    "claim": "Schadenmeldung",
+    "approach": "Vorgehen",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen"
+  },
+  "Home": {
+    "tagline": "We protect <em>your future</em>",
+    "introLead": "Bei D'hondt Insurance dreht sich alles um Sicherheit und Sorgenfreiheit, maßgeschneidert auf Ihr Leben und Ihr Unternehmen.",
+    "intro": "Was uns auszeichnet, ist die Kombination aus tiefgehender Expertise, digitaler Effizienz und einem persönlichen Ansatz. Ob Unternehmer, Selbstständiger oder Privatperson: Wir machen komplexe Versicherungen verständlich und praktisch anwendbar.",
+    "intro2": "Dank jahrelanger Erfahrung und fundierter Branchenkenntnis verbinden wir Beratung mit intelligenter Digitalisierung. So gewinnen unsere Kunden an Geschwindigkeit, Übersicht und Klarheit.",
+    "intro3": "Bei D'hondt Insurance entscheiden Sie sich für durchdachte Beratung und den richtigen Versicherungsschutz — ohne Überraschungen, mit maximaler Sicherheit.",
+    "heroImage": {
+      "business": "Team D'hondt Insurance",
+      "personal": "Familie unterwegs"
+    },
+    "why": {
+      "eyebrow": "Warum D'hondt Insurance",
+      "body": "Wir sind der Versicherer jedes KMU. Transporteur, Bauunternehmen oder Schreiner? Wir sprechen — im wörtlichen wie im übertragenen Sinne — Ihre Sprache. Bei uns gibt es keine Zwischenhändler oder komplizierten Konstruktionen, sondern stets klare und transparente Beratung.",
+      "cta": "Unser Vorgehen",
+      "image": "Unser Büro in Brügge"
+    },
+    "pillars": {
+      "entrepreneurs": {
+        "title": "Unternehmer",
+        "body": "Der ideale Versicherungspartner für jedes KMU, ob klein oder groß."
+      },
+      "international": {
+        "title": "Über Grenzen hinweg",
+        "body": "Wir bieten Lösungen im Ausland."
+      },
+      "transport": {
+        "title": "Transport & Digitalisierung",
+        "body": "Spezialist für Transportversicherungen und Digitalisierung."
+      }
+    },
+    "personal": {
+      "eyebrow": "Unsere privaten Versicherungen",
+      "intro": "Auch privat sind wir für Sie da. Entdecken Sie unsere Versicherungen für Sie, Ihre Familie und Ihr Eigentum.",
+      "prev": "Vorherige Versicherung",
+      "next": "Nächste Versicherung"
+    },
+    "promo": {
+      "claim": {
+        "title": "Schaden erlitten?",
+        "subtitle": "Melden Sie ihn schnell und einfach online",
+        "cta": "Schaden melden"
+      },
+      "contact": {
+        "title": "Eine Frage oder Beratung nötig?",
+        "subtitle": "Wir stehen für Sie bereit",
+        "cta": "Kontaktieren Sie uns"
+      }
+    },
+    "insurances": {
+      "eyebrow": "Unsere Versicherungen",
+      "more": "Mehr Infos",
+      "advice": {
+        "title": "Maßgeschneiderte Beratung",
+        "body": "Nicht sicher, welche Versicherung Sie brauchen? Unsere Spezialisten helfen Ihnen gerne weiter.",
+        "cta": "Kontaktieren Sie uns"
+      }
+    },
+    "jobs": {
+      "title": "Jobs – komm arbeiten bei D'hondt Insurance!",
+      "body": "Bei D'hondt Insurance bauen wir jeden Tag an Sicherheit für unsere Kunden – und für unser Team. Wir sind eine warme, familiäre Organisation, in der der Mensch im Mittelpunkt steht.\n\nBist du bereit für eine spannende Karriere in der Versicherungswelt, in einem Umfeld, in dem Vertrauen, Menschlichkeit und Expertise Hand in Hand gehen? Dann möchten wir dich kennenlernen.\n\nEntdecke unsere Stellenangebote und werde Teil der D'hondt-Geschichte.",
+      "cta": "Alle Jobs ansehen",
+      "imageLeft": "Kollegen bei der Arbeit",
+      "imageRight": "Unser Team"
+    },
+    "news": {
+      "eyebrow": "News",
+      "heading": "Bleiben Sie auf dem Laufenden",
+      "body": "Wir halten Sie über die neuesten Entwicklungen bei D'hondt Insurance, Veränderungen im Versicherungsbereich und neue Policen auf dem Laufenden.",
+      "more": "Mehr lesen"
+    }
+  },
+  "Insurances": {
+    "liability": {
+      "label": "Haftpflicht",
+      "teaser": "Von der Betriebshaftpflicht bis zur Berufshaftpflicht: Schutz, wenn Sie haftbar gemacht werden."
+    },
+    "goods": {
+      "label": "Sachvermögen",
+      "teaser": "Versichern Sie Ihre Gebäude, Maschinen und Vorräte gegen Feuer, Diebstahl und mehr."
+    },
+    "construction": {
+      "label": "Baurisiken",
+      "teaser": "Decken Sie Baustellen, Material und Haftung während des gesamten Bauprozesses ab."
+    },
+    "vehicles": {
+      "label": "Fahrzeuge",
+      "teaser": "Vom Lieferwagen bis zur gesamten Flotte: maßgeschneidert versichert auf der Straße."
+    },
+    "transport": {
+      "label": "Transport",
+      "teaser": "Schützen Sie Waren unterwegs und Ihre Transportaktivitäten weltweit."
+    },
+    "marine": {
+      "label": "Marine",
+      "teaser": "Spezialisierte Deckungen für Binnenschifffahrt, Fracht und maritime Risiken."
+    },
+    "workAccidents": {
+      "label": "Arbeitsunfälle",
+      "teaser": "Gesetzlich vorgeschriebener Schutz für Ihre Mitarbeiter bei und neben der Arbeit."
+    },
+    "digitalRisks": {
+      "label": "Digitale Risiken",
+      "teaser": "Cyber-Deckung gegen Datenlecks, Hacking und digitale Schäden."
+    },
+    "events": {
+      "label": "Veranstaltungen",
+      "teaser": "Versichern Sie Ihre Veranstaltung gegen Absage, Haftung und Schäden."
+    },
+    "bicycle": {
+      "label": "Fahrrad",
+      "teaser": "Von Firmenfahrrädern bis zum Fahrrad-Leasing: versichert gegen Schäden und Diebstahl."
+    },
+    "sport": {
+      "label": "Sport",
+      "teaser": "Deckungen für Vereine, Sportler und Sportveranstaltungen."
+    },
+    "fire": {
+      "label": "Feuer",
+      "teaser": "Schützen Sie Ihr Zuhause und Ihren Hausrat gegen Feuer, Sturm und Wasserschäden."
+    },
+    "car": {
+      "label": "Auto",
+      "teaser": "Von der Haftpflicht bis zur Vollkasko: die richtige Autoversicherung für jeden Fahrer."
+    },
+    "family": {
+      "label": "Privathaftpflicht",
+      "teaser": "Ersetzt Schäden, die Sie oder Ihre Familie versehentlich anderen zufügen."
+    },
+    "sportEvent": {
+      "label": "Sport & Event",
+      "teaser": "Versichert beim Sport und bei Veranstaltungen."
+    }
+  },
+  "InsurancesPage": {
+    "title": "Versicherungen",
+    "subtitle": "Sicher und gut versichert unterwegs",
+    "intro": "Unser Angebot reicht von Haftpflichtversicherungen bis zu Vollkaskodeckungen und von Reisebusversicherungen bis zu Kunstversicherungen. Dank dieser breiten Palette an Lösungen stellen wir immer ein Versicherungspaket zusammen, das perfekt zu Ihren Bedürfnissen passt.",
+    "imageLeft": "Kunde und Berater in einer Produktionsumgebung",
+    "imageRight": "Baustellenbesuch mit Sicherheitsausrüstung",
+    "transport": {
+      "title": "Transport Insurance Package",
+      "body": "Sicher und gut versichert unterwegs mit dem umfassendsten und sichersten Versicherungspaket für einen Transporteur. Lernen Sie das Transport Insurance Package von D'hondt Insurance kennen.",
+      "cta": "Mehr Infos",
+      "image": "LKW auf der Autobahn"
+    }
+  },
+  "Approach": {
+    "title": "Vorgehen",
+    "subtitle": "Gemeinsam vorwärts",
+    "intro": "Ihre Sorgen sind unsere Sorgen. Eine korrekte Risikoanalyse ist die Grundlage eines zuverlässigen Versicherungspakets. Wir besuchen Sie gerne, um die Situation Ihres Unternehmens einzuschätzen und gemeinsam einen maßgeschneiderten Vorschlag zu erstellen. So machen wir in der Praxis wirklich den Unterschied.",
+    "heroImage": "Berater im Gespräch mit einem Kunden",
+    "methodEyebrow": "Unsere Arbeitsweise",
+    "methodIntro": "Als internationaler Akteur setzen wir voll auf einen persönlichen Ansatz. Wir arbeiten immer maßgeschneiderte Policen aus, damit Ihr Unternehmen, Transport- oder Bauunternehmen so versichert ist, wie es sein soll. Niederlassungen in mehreren Ländern oder ein kleines KMU mit Ambitionen? Wir versichern es für Sie – wir geben stets unser Bestes.",
+    "methodImage": "Unser Büro in Brügge",
+    "steps": {
+      "one": {
+        "title": "Erkundungsgespräch",
+        "body": "In einem ersten Gespräch lernen wir Sie und Ihr Unternehmen besser kennen. Was ist Ihr Kerngeschäft? Wo liegen mögliche Risiken? Was möchten Sie unbedingt abgedeckt haben? Die Antworten auf diese Fragen geben uns ein vollständigeres Bild als Grundlage für den Versicherungsvorschlag."
+      },
+      "two": {
+        "title": "Bestehende Policen",
+        "body": "Wenn Sie bereits mehrere Versicherungen haben, prüfen wir, ob diese alle besprochenen Risiken abdecken. Wir decken eventuelle Lücken auf und schauen, wie wir sie am besten schließen."
+      },
+      "three": {
+        "title": "Die ideale Lösung",
+        "body": "Auf Basis aller gesammelten Informationen schlagen wir ein maßgeschneidertes Versicherungspaket vor. Wir kombinieren verschiedene Policen, sodass alles, was Ihnen wichtig ist, gut versichert ist. So können Sie sicher sein, dass Sie einen vollständigen, genau auf Ihr Unternehmen abgestimmten Schutz haben."
+      }
+    }
+  },
+  "About": {
+    "title": "Über uns",
+    "eyebrow": "Wer wir sind",
+    "intro": "Wir sind der Versicherer jedes KMU. Spediteur, Bauunternehmen oder Profisportler? Wir sprechen Ihre Sprache – im wörtlichen wie im übertragenen Sinne. Bei uns gibt es keine Zwischenhändler oder komplizierten Konstruktionen, sondern einfach eine zielgerichtete, transparente Beratung.",
+    "story": {
+      "title": "Eine internationale Geschichte",
+      "body": "Vor mehr als 20 Jahren sind wir einem unserer Kunden nach Polen gefolgt. Diese internationale Präsenz ist in den letzten 5 Jahren nur stärker geworden. Wir legen Wert darauf, Ihrem Unternehmen im Ausland denselben Service zu garantieren wie in Belgien. Wir arbeiten immer direkt mit ausländischen Versicherern zusammen. Unsere Leute, unser Service! Kein Aufwand mit Netzwerken oder dem Einschalten lokaler Makler.\n\nIn unseren strategisch wichtigsten Ländern (Polen, Deutschland) haben wir eigene Büros. In Spanien und Frankreich sind wir derzeit dabei, eigene Büros aufzubauen. Diese gründliche Internationalisierung führt dazu, dass wir bei D'hondt Insurance mehr als 13 verschiedene Sprachen sprechen."
+    },
+    "figures": {
+      "title": "Ein paar Zahlen",
+      "employees": "Mitarbeiter in unserem Unternehmen",
+      "languages": "Verschiedene Sprachen"
+    },
+    "leadership": {
+      "title": "Lernen Sie unsere Geschäftsführung kennen",
+      "intro": "Bei D'hondt Insurance steht ein erfahrenes und engagiertes Führungsteam bereit, um Sie mit Fachwissen und Zuversicht durch Ihre Versicherungsentscheidungen zu begleiten.",
+      "groupImage": "Das Führungsteam von D'hondt Insurance",
+      "roles": {
+        "directorChair": "Direktor / Vorsitzender des Vorstands",
+        "director": "Direktor",
+        "ceo": "CEO",
+        "coo": "COO"
+      }
+    },
+    "digital": {
+      "title": "Digitalisierung als Stärke",
+      "body": "Wir gehen weit über den klassischen Makler hinaus. Durch unsere tiefgehende Spezialisierung im Transportbereich sind uns einige wiederkehrende Schwachstellen in der Branche aufgefallen.\n\nAus diesen Bedürfnissen und unserer Expertise haben wir verschiedene Online-Tools entwickelt, die das Flottenmanagement über verschiedene Länder hinweg erleichtern. Denken Sie an Mobility, Mobiss und unseren Partner Toecan. Auch für andere Branchen investieren wir in die Digitalisierung, zum Beispiel mit dem Tool mybroker.be, mit dem unsere Kunden ihre Policen digital einsehen können.",
+      "cta": "Entdecken Sie unsere digitalen Tools",
+      "image": "Ein Kollege bei der Arbeit während eines Kundengesprächs"
+    },
+    "sports": {
+      "title": "Sport als verbindendes Element",
+      "body": "Wir legen Wert darauf, eine persönliche Bindung zu unseren Kunden aufzubauen. Sport spielt dabei eine wichtige Rolle. Seit Jahren ist D'hondt Insurance der Hausmakler mehrerer Fußballvereine. Das ermöglicht es uns, bei jedem Heimspiel einige Kunden zu einer unserer angenehmen Business-Formeln einzuladen.\n\nWir unterstützen außerdem eine Reihe lokaler Initiativen und sind in der Automobilwelt aktiv.",
+      "image": "Das Jan-Breydel-Stadion in Brügge",
+      "partners": "Vereine, die wir unterstützen"
+    },
+    "heroImage": "Unser Team vor einem Containerstapler am Terminal"
+  },
+  "Tools": {
+    "title": "Tools",
+    "eyebrow": "All unsere digitalen Tools an einem Ort",
+    "intro": "Bei D'hondt Insurance setzen wir uns für die Digitalisierung ein. Auf der Grundlage unserer eigenen Expertise im Transportsektor haben wir Tools wie Mobility und Mobiss entwickelt. Außerdem sind wir Partner von Toecan, einem Unternehmen, das sich auf Lösungen für die Verkehrssicherheit spezialisiert hat.",
+    "heroImage": "Kollegen, die sich gemeinsam ein digitales Tool auf einem Laptop ansehen",
+    "more": "Mehr erfahren",
+    "videosEyebrow": "Unsere Tools in Aktion",
+    "videos": {
+      "mobility": "So funktioniert Mobility",
+      "mobiss": "So funktioniert Mobiss"
+    },
+    "items": {
+      "mobility": "Als Spezialist im Bau- und Transportsektor hat D'hondt Insurance ein Tool entwickelt, mit dem Sie Ihre Flotte schnell und effizient verwalten können. Verschaffen Sie sich einen vollständigen Überblick über Ihre Flotte und reduzieren Sie den Verwaltungsaufwand. Sie sind bereits Kunde? Dann stellen wir Ihnen Mobility automatisch zur Verfügung.",
+      "mobiss": "Dieses Tool von D'hondt Insurance ist Ihre helfende Hand unterwegs. Sehen Sie Ihre Versicherungsbescheinigung jederzeit und überall ein und laden Sie sie direkt aus dem Tool herunter. Hatten Sie einen Unfall? Kein Problem – melden Sie den Schaden direkt an Ihren Makler.",
+      "building": "Dieses Tool von D'hondt Insurance unterstützt Sie bei der Verwaltung Ihrer Gebäude und Immobilien. Sie erhalten einen klaren Überblick über Ihre versicherten Objekte, können Schadensfälle verfolgen und alle relevanten Dokumente an einem zentralen Ort einsehen.",
+      "toecan": "Toecan konzentriert sich vor allem auf die Entwicklung von Systemen und Verfahren, die durch kontinuierliche Schulungen zu einer verbesserten Verkehrssicherheit und einer Verringerung der Unfallzahlen beitragen.",
+      "klantenzone": "Über MyBroker können Sie Ihre Versicherungsakte jederzeit einsehen. Betrachten Sie all Ihre Policen, Schadensfälle und Verträge an einem Ort. Die Plattform ist gut abgesichert und ermöglicht es Ihnen außerdem, direkt mit Ihrem Makler zu kommunizieren."
+    }
+  },
+  "Sectors": {
+    "services": "Dienstleistungen",
+    "waste": "Umwelt & Recycling",
+    "media": "Medien & Entertainment",
+    "it": "IT & Technologie",
+    "construction": "Bau",
+    "financial": "Finanzinstitute",
+    "nonprofit": "Non-Profit",
+    "realEstate": "Immobilien",
+    "hospitality": "Gastgewerbe",
+    "logistics": "Logistik & Transport",
+    "production": "Produktion",
+    "food": "Lebensmittel & Brauerei",
+    "energy": "Energie",
+    "marine": "Marine",
+    "retail": "Einzelhandel",
+    "selfEmployed": "Selbstständige"
+  },
+  "SectorDetail": {
+    "contactCta": "Kontakt aufnehmen",
+    "media": {
+      "intro": {
+        "heading": "Versicherungsberatung für den Medien- und Unterhaltungssektor",
+        "body": "Medien- und Eventunternehmen arbeiten oft mit engen Zeitplänen, wertvollem Equipment und Veranstaltungen, an denen viele Parteien beteiligt sind. Eine Absage, Schäden an elektronischen Geräten oder ein Zwischenfall während einer Veranstaltung können schnell große finanzielle Folgen haben.",
+        "body2": "Deshalb ist es wichtig, sowohl Ihre Organisation als auch die Veranstaltung selbst gut gegen unerwartete Situationen abzusichern. Von der Haftung als Veranstalter bis zu Absage und Schäden am Equipment: So können Sie sich darauf konzentrieren, starke Produktionen und Veranstaltungen zu gestalten und zu organisieren."
+      },
+      "blocks": {
+        "event": {
+          "title": "Veranstaltungsversicherung",
+          "body": "Möchten Sie für eine reibungslose Organisation Ihrer Veranstaltung alles geben? Dann darf eine Veranstaltungsversicherung nicht fehlen. Diese Police schützt Sie, wenn die Veranstaltung aufgrund unvorhergesehener Umstände verschoben oder abgesagt werden muss.",
+          "toggles": {
+            "financialConsequences": {
+              "label": "Finanzielle Folgen abgedeckt",
+              "body": "Muss Ihre Veranstaltung aufgrund unvorhergesehener Umstände verschoben oder abgesagt werden? Die Police fängt die finanziellen Folgen davon auf."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Die Verschiebung oder Absage Ihrer Veranstaltung aufgrund unvorhergesehener Umstände wie schlechtem Wetter oder höherer Gewalt."
+            }
+          }
+        },
+        "cancellation": {
+          "title": "Veranstaltungsausfallversicherung",
+          "body": "Eine Veranstaltung absagen … Als Organisator hoffen Sie, dass Sie es nie tun müssen, aber es ist besser, sich dagegen abzusichern. Die Veranstaltungsausfallversicherung tritt für die finanziellen Folgen einer Absage ein. Denken Sie an nicht erstattungsfähige Organisationskosten, kalkulierte Gewinne und mehr.",
+          "toggles": {
+            "cancelWithoutWorries": {
+              "label": "Absagen ohne finanzielle Sorgen",
+              "body": "Müssen Sie eine Veranstaltung tatsächlich absagen, werden die bereits entstandenen Kosten aufgefangen, sodass Sie nicht auf ihnen sitzen bleiben."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Nicht erstattungsfähige Organisationskosten und kalkulierte Gewinne, die bei der Absage Ihrer Veranstaltung verloren gehen."
+            }
+          }
+        },
+        "organiserLiability": {
+          "title": "Organisatorenhaftung",
+          "body": "Diese Haftpflichtversicherung ist speziell für diejenigen gemacht, die öffentliche Veranstaltungen organisieren. Sie kann von einem eintägigen Turnier, das innerhalb Ihres Unternehmens organisiert wird, bis hin zu Vereinen oder Organisationen reichen, die sich für ein ganzes Arbeitsjahr versichern möchten. Die Organisatorenhaftung tritt für alle Schäden ein, die während einer Veranstaltung durch Mitglieder, Freiwillige, Teilnehmer und andere entstehen.",
+          "toggles": {
+            "helpingHands": {
+              "label": "Schützt auch helfende Hände",
+              "body": "Nicht nur Ihre Organisation, sondern auch Mitglieder, Freiwillige und Teilnehmer sind für Schäden geschützt, die während der Veranstaltung entstehen."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Schäden an Dritten, die während Ihrer Veranstaltung entstehen und durch Mitglieder, Freiwillige oder Teilnehmer verursacht werden."
+            }
+          }
+        },
+        "electronics": {
+          "title": "Allgefahren-Elektronik",
+          "body": "Ein Allgefahren-Elektronikschutz ist ein Muss für Unternehmen, bei denen Maschinen, Computer und andere elektrische Anlagen eine große Rolle spielen. Sowohl im Betrieb als auch unterwegs: Diese Versicherung tritt für unvorhersehbare Sachschäden und (versuchten) Diebstahl ein.",
+          "toggles": {
+            "electronicsSecured": {
+              "label": "Elektronik abgesichert",
+              "body": "Ihre Kameras, Computer und andere Elektronik bleiben versichert, sowohl vor Ort als auch unterwegs."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Unvorhersehbare Sachschäden an Ihrer Elektronik und (versuchter) Diebstahl, wo auch immer der Schaden auftritt."
+            },
+            "additionalCover": {
+              "label": "Zusätzlicher Schutz",
+              "body": "Neben dem Basisschutz können zusätzliche Garantien für bestimmte Geräte oder Situationen vorgesehen werden."
+            }
+          }
+        }
+      }
+    },
+    "waste": {
+      "intro": {
+        "heading": "Versicherungsberatung für Umwelt- und Recyclingunternehmen",
+        "body": "Umwelt- und Recyclingunternehmen sind in einer Branche tätig, in der betriebliche, technische und umweltbezogene Risiken eng miteinander verknüpft sind. Schäden an Anlagen, Umweltverschmutzung oder ein Zwischenfall bei der Ausführung Ihrer Tätigkeiten können große finanzielle Folgen haben. Ein guter Versicherungsschutz",
+        "body2": "hilft Ihrem Unternehmen, diese Risiken aufzufangen und die Kontinuität Ihrer Tätigkeiten zu sichern. Auch die Haftung Ihres Unternehmens oder Ihrer Geschäftsführer kann dabei eine wichtige Rolle spielen. So können Sie in einer Branche, die ständig in Bewegung ist, weiterhin mit Zuversicht unternehmerisch tätig sein."
+      },
+      "blocks": {
+        "environmentalLiability": {
+          "title": "Umwelthaftpflichtversicherung",
+          "body": "Selbst wenn Ihr Unternehmen nicht selbst umweltschädliche Stoffe herstellt, können Sie unwissentlich Umweltschäden verursachen – denken Sie an ein kontaminiertes Betriebsgelände. Eine Standardversicherung tritt für solche Schäden in der Regel nicht ein. Dieser spezielle Umweltschutz schon.",
+          "toggles": {
+            "againstClaims": {
+              "label": "Gegen Ansprüche wegen Umweltschäden",
+              "body": "Die Police tritt ein, wenn Sie für Umweltschäden haftbar gemacht werden, selbst wenn Sie sie unwissentlich verursacht haben."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Unter anderem die Sanierung eines kontaminierten Geländes, Schäden an Boden oder Wasser sowie die daraus entstehenden Ansprüche Dritter."
+            }
+          }
+        },
+        "businessDamage": {
+          "title": "Betriebsunterbrechung",
+          "body": "Steht Ihre Tätigkeit nach einem Brand oder einem anderen schweren Schadensfall still? Für den Sachschaden können Sie sich auf Ihre Feuerpolice verlassen, doch der entgangene Gewinn während des Stillstands bleibt bestehen. Der Betriebsunterbrechungsschutz fängt diese finanziellen Verluste auf, sodass Ihr Unternehmen die schwierige Zeit überbrücken kann.",
+          "toggles": {
+            "economicRecovery": {
+              "label": "Unterstützung bei der wirtschaftlichen Erholung",
+              "body": "Die Police überbrückt den Zeitraum, in dem Ihre Tätigkeit stillsteht, und hilft Ihrem Unternehmen finanziell wieder auf die Beine, bis der normale Betrieb wiederhergestellt ist."
+            },
+            "compensationFormulas": {
+              "label": "Mögliche Entschädigungsformeln?",
+              "body": "Je nach Ihrer Situation wählen Sie eine Entschädigung auf Basis des Bruttogewinns, der Fixkosten oder eines im Voraus vereinbarten Betrags."
+            }
+          }
+        },
+        "machineBreakdown": {
+          "title": "Maschinenbruch",
+          "body": "Maschinen und Anlagen sind in einem Umwelt- oder Recyclingunternehmen unverzichtbar. Wenn eine Maschine plötzlich durch einen Bedienungsfehler, einen Kurzschluss oder einen mechanischen Defekt ausfällt, kann Ihre Tätigkeit zum Stillstand kommen. Der Maschinenbruchschutz schützt Ihren Maschinenpark und Ihr Unternehmen vor den finanziellen Folgen.",
+          "toggles": {
+            "protectMachinePark": {
+              "label": "Schutz Ihres Maschinenparks",
+              "body": "Ihre Maschinen und Anlagen bleiben vor plötzlichem Ausfall geschützt, sodass Sie kostspielige Stillstände vermeiden und Ihre Tätigkeit im Zeitplan halten."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Reparatur oder Ersatz nach einem Ausfall, der zum Beispiel durch einen Bedienungsfehler, einen Kurzschluss oder einen mechanischen Defekt verursacht wurde."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Betriebs- und Produkthaftpflicht",
+          "body": "Die Betriebshaftpflicht wird manchmal als die 'Familienversicherung' für die Geschäftswelt betrachtet. Diese Police deckt alle Schäden an Dritten ab, die innerhalb oder außerhalb des Unternehmens verursacht werden.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Absicherung von Schäden an Dritten",
+              "body": "Personen- oder Sachschäden, die Sie oder Ihre Mitarbeiter Dritten während des Betriebs Ihres Unternehmens zufügen, werden erstattet."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Schäden an Dritten, sowohl innerhalb als auch außerhalb des Unternehmens, die während oder nach der Lieferung Ihrer Produkte oder Dienstleistungen verursacht werden."
+            },
+            "extensions": {
+              "label": "Mögliche Erweiterungen",
+              "body": "Erweitern Sie den Schutz optional, zum Beispiel auf anvertraute Güter oder Schäden, die erst nach der Lieferung zutage treten."
+            }
+          }
+        },
+        "directorsLiability": {
+          "title": "Organhaftung",
+          "body": "Als Geschäftsführer oder Entscheidungsträger möchten Sie, dass Ihr Unternehmen korrekt und effizient läuft. Doch ein Fehler kann schnell passieren, mit möglicher persönlicher Haftung als Folge. Die Organhaftpflichtversicherung schützt Sie und trägt dazu bei, Ihr Privatvermögen zu bewahren.",
+          "toggles": {
+            "personalAssets": {
+              "label": "Privatvermögen geschützt",
+              "body": "Im Falle eines Managementfehlers ist Ihr Privatvermögen geschützt, sodass Sie die persönliche Haftung nicht in Schwierigkeiten bringt."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Die persönliche Haftung von Geschäftsführern und Entscheidungsträgern für Fehler bei der Ausübung ihres Mandats."
+            }
+          }
+        }
+      }
+    },
+    "it": {
+      "intro": {
+        "heading": "Versicherungsberatung für IT- und Technologieunternehmen",
+        "body": "IT- und Technologieunternehmen sind stark von digitalen Systemen, elektronischen Geräten und einem zuverlässigen Arbeitsumfeld abhängig. Ein Cybervorfall, Schäden an elektronischen Geräten oder ein Brand können den täglichen Betrieb ernsthaft stören und unerwartete Kosten verursachen. Mit einer durchdachten",
+        "body2": "Versicherungslösung schützen Sie Ihr Unternehmen vor den Risiken, die mit Ihrer Tätigkeit einhergehen. So bleibt Ihr Unternehmen sowohl gegen digitale als auch gegen materielle Schäden geschützt, und Sie können auf Sicherheit zählen, wenn unerwartet etwas schiefgeht – damit Sie sich weiter auf Ihre Tätigkeit konzentrieren können."
+      },
+      "blocks": {
+        "cyber": {
+          "title": "Cyberversicherung",
+          "body": "In unserer digitalen Gesellschaft werden Cyberangriffe auf Unternehmen leider immer häufiger, auch bei kleinen Betrieben. Die Folgen sind nicht zu unterschätzen: Die Produktion kommt zum Stillstand, es wird Lösegeld gefordert, die Zuverlässigkeit leidet … Die Cyberversicherung bietet Unterstützung an mehreren Fronten und hilft Ihrem Unternehmen, wieder auf die Beine zu kommen.",
+          "toggles": {
+            "assistanceProtection": {
+              "label": "Unterstützung und finanzieller Schutz",
+              "body": "Im Falle eines Cybervorfalls steht ein Team bereit, um Sie technisch zu unterstützen, und die finanziellen Folgen wie Betriebsunterbrechung oder Lösegeld werden aufgefangen."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Die Folgen eines Cyberangriffs oder Datenlecks, von der Wiederherstellung Ihrer Systeme und der Haftung bis hin zur Betriebsunterbrechung durch Stillstand."
+            }
+          }
+        },
+        "electronics": {
+          "title": "Allgefahren-Elektronik",
+          "body": "Ein Muss für Unternehmen, bei denen Maschinen, Computer und andere elektrische Anlagen eine große Rolle spielen. Sowohl im Betrieb als auch unterwegs: Diese Versicherung tritt für unvorhersehbare Sachschäden und (versuchten) Diebstahl ein.",
+          "toggles": {
+            "machinesSecured": {
+              "label": "Maschinen und Elektronik abgesichert",
+              "body": "Ihre Maschinen, Computer und elektronischen Anlagen bleiben versichert, sowohl im Büro als auch unterwegs."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Unvorhersehbare Sachschäden an Ihrer Elektronik und (versuchter) Diebstahl, wo auch immer der Schaden auftritt."
+            },
+            "additionalCover": {
+              "label": "Zusätzlicher Schutz",
+              "body": "Neben dem Basisschutz können zusätzliche Garantien für bestimmte Geräte oder Situationen vorgesehen werden."
+            },
+            "policyExtensions": {
+              "label": "Mögliche Erweiterungen Ihrer Police",
+              "body": "Erweitern Sie den Schutz optional, zum Beispiel auf gemietete Geräte, Datenwiederherstellung oder Folgeschäden."
+            }
+          }
+        },
+        "fire": {
+          "title": "Feuerversicherung",
+          "body": "Ein hochwertiger Feuerschutz ist ein wesentlicher Bestandteil des Versicherungspakets jedes Unternehmens. Die Police deckt die Sachschäden ab, die unter anderem durch Feuer, Sturm, Wasser und Blitzschlag an Gebäuden entstehen, sodass Sie schnell mit dem Wiederaufbau beginnen können.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Entschädigung für Sachschäden",
+              "body": "Der Sachschaden an Ihrem Gebäude und Inventar wird erstattet, sodass Sie schnell mit dem Wiederaufbau beginnen können."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Schäden an Gebäuden durch unter anderem Feuer, Sturm, Wasser und Blitzschlag, zusammen mit dem vorhandenen Inventar."
+            }
+          }
+        }
+      }
+    },
+    "marine": {
+      "intro": {
+        "heading": "Versicherungsberatung für den maritimen Sektor",
+        "body": "Der maritime Sektor bringt spezifische Risiken mit sich, sowohl auf dem Wasser als auch beim Be- und Entladen und beim Transport von Gütern. Schäden an Schiffen, Verlust oder Beschädigung von Ladung und unerwartete Zwischenfälle können große Auswirkungen auf Ihre Tätigkeit und Ihr Unternehmen haben. Mit einer durchdachten",
+        "body2": "Versicherungslösung schützen Sie Ihr Unternehmen vor den Risiken, die dem maritimen Sektor eigen sind. So können Sie auf Sicherheit und Unterstützung für Ihre Binnenschifffahrt, Ihre Ladung und andere maritime Tätigkeiten zählen, und Ihr Unternehmen bleibt auch bei unerwarteten Ereignissen geschützt."
+      },
+      "blocks": {
+        "inlandShipping": {
+          "title": "Binnenschifffahrt",
+          "body": "Als Schiffer ist Ihr Arbeitsschiff für Ihr Unternehmen unverzichtbar. Eine Fehleinschätzung, ein Motorschaden, eine Verfangung der Schraube oder Schäden am Steuerhaus können Ihren Betrieb und Ihr Einkommen erheblich stören. Mit einem passenden Schutz über D'hondt Insurance Marine sichern Sie sich gegen Sachschäden, Haftung, Rechtsschutz und optionale Deckungen wie Zeitverlust und ein Auto an Bord ab.",
+          "toggles": {
+            "possibleCover": {
+              "label": "Möglicher Schutz",
+              "body": "Von Sachschäden und Haftung bis hin zu Rechtsschutz und optionalen Deckungen wie Zeitverlust oder einem Auto an Bord – die Police ist auf Ihr Schiff zugeschnitten."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Schäden an Ihrem Arbeitsschiff, die zum Beispiel durch eine Fehleinschätzung, einen Motorschaden, eine Verfangung der Schraube oder Schäden am Steuerhaus verursacht werden."
+            }
+          }
+        },
+        "cargo": {
+          "title": "Ladung",
+          "body": "Beim Transport von Gütern können immer Probleme auftreten. Güter können beschädigt, verloren, gestohlen oder verspätet geliefert werden. In diesen Fällen haftet der Frachtführer oft nur teilweise oder gar nicht. Deshalb ist es wichtig, einen guten Ladungsschutz abzuschließen, und dabei helfen wir Ihnen gerne.",
+          "toggles": {
+            "possibleCover": {
+              "label": "Möglicher Schutz",
+              "body": "Der Ladungsschutz schützt Ihre Güter während des Transports vor Beschädigung, Verlust, Diebstahl und verspäteter Lieferung."
+            },
+            "specificExtensions": {
+              "label": "Spezifische Erweiterungen",
+              "body": "Für besondere Ladung oder Routen können zusätzliche Garantien zu Ihrer Ladungspolice hinzugefügt werden."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Beschädigung, Verlust oder Diebstahl der transportierten Güter, selbst wenn der Frachtführer nur teilweise oder gar nicht haftet."
+            }
+          }
+        },
+        "otherMaritime": {
+          "title": "Sonstige maritime Versicherungen",
+          "body": "Für die Absicherung anderer Risiken innerhalb der maritimen Welt können Sie sich jederzeit an D'hondt Insurance Marine wenden. Als Schiffsreparateur, Monteur oder Lieferant von Schiffsteilen können Sie Risiken tragen. Oder Offshore-Versorgungs- und -Hilfsschiffe, Häfen und Terminals können gegen jedes mögliche Risiko versichert werden.",
+          "toggles": {
+            "possibleCover": {
+              "label": "Möglicher Schutz",
+              "body": "Von Schiffsreparateuren und Lieferanten von Schiffsteilen bis hin zu Offshore-Schiffen, Häfen und Terminals – gemeinsam prüfen wir, welchen Schutz Sie benötigen."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Die große Bandbreite an Risiken, die Sie innerhalb der maritimen Welt tragen, zugeschnitten auf Ihre spezifische Tätigkeit."
+            }
+          }
+        }
+      }
+    },
+    "production": {
+      "intro": {
+        "heading": "Versicherungsberatung für produzierende Unternehmen",
+        "body": "Produktionsunternehmen sind stark auf einen reibungslosen Betrieb von Maschinen, Anlagen und Prozessen angewiesen. Eine technische Störung, ein Maschinenbruch oder ein Problem mit einem gelieferten Produkt kann die Produktion lahmlegen und unerwartete Kosten verursachen. Mit einer durchdachten Versicherungslösung schützen Sie Ihr",
+        "body2": "Unternehmen vor den finanziellen Folgen solcher Ereignisse. So bleibt nicht nur Ihre Produktionskapazität geschützt, sondern auch die Kontinuität Ihres Unternehmens, wenn unerwartet etwas schiefgeht. Von Stillstand und Reparaturkosten bis zu den Folgen eines Produktrückrufs: Sie stehen nicht allein da."
+      },
+      "blocks": {
+        "businessDamage": {
+          "title": "Betriebsunterbrechung",
+          "body": "Nach einem Brand oder einem anderen schweren Schadensfall können Sie sich für den Sachschaden auf Ihre Feuerpolice verlassen. Aber was ist mit dem finanziellen Verlust, etwa dem entgangenen Gewinn? Der Betriebsunterbrechungsschutz fängt die Verluste während des Zeitraums auf, in dem Ihre Tätigkeit stillsteht oder durch den Schaden beeinträchtigt ist. Mit anderen Worten: Er ist ein sicherer Anker in schwierigen Zeiten.",
+          "toggles": {
+            "economicRecovery": {
+              "label": "Unterstützung bei der wirtschaftlichen Erholung",
+              "body": "Die Police überbrückt den Zeitraum, in dem Ihre Tätigkeit stillsteht, und hilft Ihrem Unternehmen finanziell wieder auf die Beine, bis der normale Betrieb wiederhergestellt ist."
+            },
+            "compensationFormulas": {
+              "label": "Mögliche Entschädigungsformeln?",
+              "body": "Je nach Ihrer Situation wählen Sie eine Entschädigung auf Basis des Bruttogewinns, der Fixkosten oder eines im Voraus vereinbarten Betrags."
+            }
+          }
+        },
+        "machineBreakdown": {
+          "title": "Maschinenbruch",
+          "body": "Menschliches Versagen ist oft die Ursache für Maschinenausfälle. Bis zu 40 % der defekten Verbrennungsmotoren und sogar 80 % der kaputten Druckmaschinen sind auf menschliches Versagen zurückzuführen. Kleine Versäumnisse können erhebliche finanzielle Folgen für Ihr Unternehmen haben, weshalb ein Maschinenbruchschutz gewiss kein überflüssiger Luxus ist!",
+          "toggles": {
+            "protectMachinePark": {
+              "label": "Schutz Ihres Maschinenparks",
+              "body": "Ihre Maschinen bleiben vor plötzlichem Ausfall geschützt, sodass Sie kostspielige Stillstände vermeiden und Ihre Produktion im Zeitplan halten."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Reparatur oder Ersatz nach einem Ausfall, der zum Beispiel durch Bedienungsfehler, einen Kurzschluss oder einen mechanischen Defekt verursacht wurde."
+            },
+            "policyExtensions": {
+              "label": "Mögliche Erweiterungen Ihrer Police",
+              "body": "Erweitern Sie den Schutz optional, zum Beispiel auf Folgeschäden, gemietete Geräte oder zusätzliche Maschinen."
+            }
+          }
+        },
+        "recall": {
+          "title": "Rückruf",
+          "body": "Müssen Sie ein Produkt vom Markt nehmen, weil es ein Risiko für den Nutzer darstellt? Ein Rückruf ist oft mit hohen Kosten verbunden, vom Zurückholen und Ersetzen von Produkten bis hin zu Reputationsschäden. Die Rückrufversicherung fängt diese Kosten auf, sodass ein Rückruf Ihr Unternehmen nicht in Schwierigkeiten bringt.",
+          "toggles": {
+            "possibleCover": {
+              "label": "Möglicher Schutz",
+              "body": "Von den Kosten für das Zurückholen und Ersetzen von Produkten bis zur Kommunikation rund um den Rückruf: Die Rückrufpolice kann breit gefasst zusammengestellt werden."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Die Kosten für das Zurückholen, Ersetzen oder Vernichten eines fehlerhaften Produkts, das ein Risiko für den Nutzer darstellt."
+            }
+          }
+        }
+      }
+    },
+    "logistics": {
+      "intro": {
+        "heading": "Versicherungsberatung für Transport- und Logistikunternehmen",
+        "body": "Transport und Logistik bringen jeden Tag vielfältige Risiken mit sich. Schäden an Fahrzeugen, Verlust oder Beschädigung von Gütern, Unfälle und Haftungsfragen können große finanzielle Auswirkungen auf Ihr Unternehmen haben. Mit einer durchdachten Versicherungslösung schützen Sie Ihre",
+        "body2": "Tätigkeiten vor den Risiken, die Ihre Branche mit sich bringt. So können Sie auf Sicherheit und Unterstützung zählen, wenn unerwartet etwas schiefgeht, und die Kontinuität Ihres Unternehmens bleibt gewährleistet. Denn gut versichert zu sein bedeutet nicht nur, Schäden aufzufangen, sondern auch, mit Zuversicht weiter unternehmerisch tätig zu sein."
+      },
+      "blocks": {
+        "cmr": {
+          "title": "CMR",
+          "body": "Transportieren Sie als Transportunternehmen Güter im In- und/oder Ausland? Dann ist ein CMR-Schutz ein Muss. Diese Police tritt ein, wenn während des Zeitraums, in dem Sie für die Güter verantwortlich sind, ein Schaden, Verlust oder Diebstahl auftritt.",
+          "toggles": {
+            "anyTransport": {
+              "label": "Auf jede Art von Transport zugeschnitten",
+              "body": "National oder international, kleine oder große Volumen: Die CMR-Police ist auf die Art des Transports zugeschnitten, den Sie durchführen."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Schaden, Verlust oder Diebstahl der transportierten Güter während des Zeitraums, in dem Sie als Frachtführer für sie verantwortlich sind."
+            },
+            "extraCover": {
+              "label": "Zusätzlicher Schutz in unserer CMR-Police",
+              "body": "Zusätzliche Garantien wie Schutz während des Be- und Entladens, der Zwischenlagerung oder für besondere Güter können zu Ihrer Police hinzugefügt werden."
+            }
+          }
+        },
+        "tca": {
+          "title": "TCA: Auflieger-/Containerhaftung",
+          "body": "Der Auflieger- und Containerhaftungsschutz, kurz TCA, lohnt sich, wenn Sie regelmäßig Container, Anhänger, Sattelauflieger und Ähnliches mieten oder ausleihen. Diese Versicherung tritt für Schäden an oder Verlust von solchem gemieteten Equipment ein.",
+          "toggles": {
+            "rentedContainers": {
+              "label": "Gemietete Container",
+              "body": "Die TCA-Police tritt für Container, Anhänger und Sattelauflieger ein, die Sie mieten oder ausleihen und für die Sie haften."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Schäden an oder Verlust des gemieteten oder geliehenen Equipments während des Zeitraums, in dem es sich in Ihrer Obhut befindet."
+            }
+          }
+        },
+        "lpp": {
+          "title": "LPP: Logistics Protection Policy",
+          "body": "Als Frachtführer keine Lust auf den Verwaltungsaufwand mehrerer separater Haftpflichtpolicen? Mit LPP haben Sie eine klare und vollständige Versicherungslösung zur Hand. Von der vertraglichen bis zur beruflichen Haftung ist alles abgedeckt!",
+          "toggles": {
+            "completeSolution": {
+              "label": "Eine vollständige Versicherungslösung",
+              "body": "Eine klare Police bündelt Ihre vertragliche und berufliche Haftung, sodass Sie nicht mit separaten Versicherungen jonglieren müssen."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Die Haftungen, die ein Frachtführer während seiner Tätigkeit trägt, von vertraglichen Fehlern bis hin zu Schäden an Dritten."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Betriebs- und Produkthaftpflicht",
+          "body": "Die Betriebshaftpflicht wird manchmal als die 'Familienversicherung' für die Geschäftswelt betrachtet. Diese Police deckt alle Schäden an Dritten ab, die innerhalb oder außerhalb des Unternehmens verursacht werden.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Absicherung von Schäden an Dritten",
+              "body": "Personen- oder Sachschäden, die Sie oder Ihre Mitarbeiter Dritten während des Betriebs Ihres Unternehmens zufügen, werden erstattet."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Schäden an Dritten, sowohl innerhalb als auch außerhalb des Unternehmens, die während oder nach der Lieferung Ihrer Produkte oder Dienstleistungen verursacht werden."
+            },
+            "extensions": {
+              "label": "Mögliche Erweiterungen",
+              "body": "Erweitern Sie den Schutz optional, zum Beispiel auf anvertraute Güter oder Schäden, die erst nach der Lieferung zutage treten."
+            }
+          }
+        },
+        "professionalLiability": {
+          "title": "Berufshaftpflicht",
+          "body": "Diese Police ist speziell für die freien und intellektuellen Berufe gemacht. Sie tritt ein, wenn Ärzte, Anwälte, Reisebüros und Ähnliche unbeabsichtigt durch einen beruflichen oder vertraglichen Fehler Schaden verursachen. In vielen Fällen ist sie außerdem verpflichtend.",
+          "toggles": {
+            "professionsCover": {
+              "label": "Schutz für die freien Berufe",
+              "body": "Speziell für die freien und intellektuellen Berufe wie Ärzte, Anwälte oder Reisebüros entwickelt."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Unbeabsichtigte Schäden, die Sie durch einen beruflichen Fehler oder einen vertraglichen Fehler in der Ausübung Ihres Berufs verursachen."
+            }
+          }
+        },
+        "fire": {
+          "title": "Feuerversicherung",
+          "body": "Zur Absicherung von Schäden an Ihren Geschäftsräumen und Ihrem Inventar durch Feuer, Explosion oder andere versicherte Gefahren. Ein hochwertiger Feuerschutz ist ein wesentlicher Bestandteil des Versicherungspakets jedes Unternehmens.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Entschädigung für Sachschäden",
+              "body": "Der Sachschaden an Ihren Geschäftsräumen und Ihrem Inventar wird erstattet, sodass Sie Ihre Tätigkeit schnell wieder aufnehmen können."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Schäden durch Feuer, Explosion, Sturm, Wasser und verwandte Gefahren an Ihrem Gebäude und dem vorhandenen Inventar."
+            }
+          }
+        }
+      }
+    },
+    "construction": {
+      "intro": {
+        "heading": "Versicherungsberatung für den Bausektor",
+        "body": "Unerwartete Schäden oder Baumängel können schwer wiegen, sowohl für Bauherren als auch für Baufachleute. Mit einem Schutz gegen Baurisiken wählen Sie Sicherheit und Seelenruhe: Ihr Projekt und Ihr Unternehmen bleiben vor Kosten geschützt, die andernfalls erhebliche Auswirkungen hätten.",
+        "body2": "Unsere Spezialisten kennen den Bausektor in- und auswendig. Gemeinsam mit Ihnen erfassen sie die Risiken Ihrer Projekte und stellen eine passgenau darauf abgestimmte Police zusammen – von kleinen Renovierungen bis zu großen Neubauprojekten. So bleibt nichts dem Zufall überlassen."
+      },
+      "blocks": {
+        "abr": {
+          "title": "Bauwesenversicherung (ABR)",
+          "body": "Planen Sie, einen komplett neuen Komplex für Ihr Unternehmen zu bauen? Dann ist eine ABR-Police eine kluge Idee. Anders als eine gewöhnliche Feuerpolice deckt diese Versicherung jedes Risiko innerhalb eines Bauprojekts ab – denken Sie an Schäden auf der Baustelle oder an Materialien.",
+          "toggles": {
+            "peaceOfMind": {
+              "label": "Bauen mit Seelenruhe",
+              "body": "Vom ersten Spatenstich bis zur Übergabe können Sie beruhigt sein: Die ABR-Police fängt unerwartete Schäden während der gesamten Dauer Ihres Bauprojekts auf."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Unter anderem Sachschäden am im Bau befindlichen Gebäude, Schäden an Baumaterialien auf der Baustelle und die Haftung jeder beteiligten Partei während der Arbeiten."
+            }
+          }
+        },
+        "tenYearLiability": {
+          "title": "Zehnjährige Haftung",
+          "body": "Architekt, Bauunternehmer oder anderer Dienstleister im Bausektor? Für Sie ist dies eine verpflichtende Versicherung, die nur Vorteile bringt. Ihr Unternehmen ist vor hohen Kosten geschützt, sollten schwere strukturelle Schäden oder ein anderer Baumangel auftreten.",
+          "toggles": {
+            "seriousDefects": {
+              "label": "Eine Police für schwere Mängel",
+              "body": "Die zehnjährige Haftung (BW6) deckt schwere Mängel ab, die die Stabilität oder Festigkeit des Gebäudes gefährden, bis zu zehn Jahre nach der Übergabe."
+            },
+            "coveredProjects": {
+              "label": "Welche Projekte sind abgedeckt?",
+              "body": "Die gesetzliche Versicherungspflicht gilt für den Wohnungsbau, bei dem die Beteiligung eines Architekten verpflichtend ist; andere Projekte können ebenfalls einbezogen werden."
+            }
+          }
+        },
+        "fire": {
+          "title": "Feuerversicherung",
+          "body": "Während der Arbeiten können Feuer, Sturm, Wassereintritt oder Blitzschlag erhebliche Schäden an im Bau befindlichen Gebäuden verursachen. Mit einem spezialisierten Feuerschutz für Bauprojekte sind Sie vor diesen Sachschäden geschützt, sodass der Wiederaufbau schnell und ohne schwere finanzielle Folgen fortgesetzt werden kann.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Entschädigung für Sachschäden",
+              "body": "Sachschäden am im Bau befindlichen Gebäude werden erstattet, sodass Sie mit dem Wiederaufbau beginnen können, ohne die vollen Kosten selbst zu tragen."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Schäden durch Feuer, Sturm, Hagel, Wasser und Blitzschlag an der Struktur und den auf der Baustelle vorhandenen Materialien während der Arbeiten."
+            }
+          }
+        },
+        "machineBreakdown": {
+          "title": "Maschinenbruchversicherung",
+          "body": "Kräne, Bagger, Kompressoren und andere Baustellengeräte können durch menschliches Versagen oder unvorhergesehene Vorfälle ausfallen. Die Maschinenbruchversicherung schützt Ihre Baugeräte und Ihr Unternehmen vor den finanziellen Folgen, sodass Ihre Baustelle schnell wieder einsatzbereit ist.",
+          "toggles": {
+            "peaceOfMind": {
+              "label": "Bauen mit Seelenruhe",
+              "body": "Ihr Maschinenpark bleibt geschützt, selbst bei plötzlichen Ausfällen: Sie vermeiden kostspielige Stillstände und halten Ihren Zeitplan ein."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Reparatur oder Ersatz nach einem Ausfall, der zum Beispiel durch Bedienungsfehler, Kurzschlüsse oder mechanische Defekte an Ihren Baustellengeräten verursacht wurde."
+            },
+            "extensions": {
+              "label": "Mögliche Erweiterungen",
+              "body": "Erweitern Sie den Schutz optional auf gemietete Geräte, zusätzliche Maschinen oder Folgeschäden durch Stillstand auf Ihrer Baustelle."
+            }
+          }
+        }
+      }
+    },
+    "hospitality": {
+      "intro": {
+        "heading": "Versicherungsberatung für das Gastgewerbe",
+        "body": "Im Gastgewerbe dreht sich alles um Service, Gastfreundschaft und einen reibungslosen täglichen Betrieb. Ein Brand, Schäden am Betrieb, ein Arbeitsunfall oder ein Haftungsanspruch können Ihr Unternehmen jedoch unerwartet lahmlegen und hohe Kosten verursachen.",
+        "body2": "Ein guter Versicherungsschutz hilft, die Kontinuität Ihres Betriebs zu sichern und die finanziellen Folgen zu begrenzen. So können Sie sich weiter auf Ihre Gäste, Ihre Mitarbeiter und den Ausbau Ihres Gastronomiebetriebs konzentrieren."
+      },
+      "blocks": {
+        "fire": {
+          "title": "Feuerversicherung",
+          "body": "Ein hochwertiger Feuerschutz ist ein wesentlicher Bestandteil des Versicherungspakets jedes Unternehmens. Die Police deckt die Sachschäden ab, die unter anderem durch Feuer, Sturm, Wasser und Blitzschlag an Gebäuden entstehen, sodass Sie schnell mit dem Wiederaufbau beginnen können.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Entschädigung für Sachschäden",
+              "body": "Der Sachschaden an Ihrem Gebäude und Inventar wird erstattet, sodass Sie schnell mit dem Wiederaufbau beginnen können."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Schäden an Gebäuden durch unter anderem Feuer, Sturm, Wasser und Blitzschlag, zusammen mit dem vorhandenen Inventar."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Betriebs- und Produkthaftpflicht",
+          "body": "Die Betriebshaftpflicht wird manchmal als die 'Familienversicherung' für die Geschäftswelt betrachtet. Diese Police deckt alle Schäden an Dritten ab, die innerhalb oder außerhalb des Unternehmens verursacht werden.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Absicherung von Schäden an Dritten",
+              "body": "Personen- oder Sachschäden, die Sie oder Ihre Mitarbeiter Dritten während des Betriebs Ihres Unternehmens zufügen, werden erstattet."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Schäden an Dritten, sowohl innerhalb als auch außerhalb des Unternehmens, die während oder nach der Lieferung Ihrer Produkte oder Dienstleistungen verursacht werden."
+            },
+            "extensions": {
+              "label": "Mögliche Erweiterungen",
+              "body": "Erweitern Sie den Schutz optional, zum Beispiel auf anvertraute Güter oder Schäden, die erst nach der Lieferung zutage treten."
+            }
+          }
+        },
+        "businessDamage": {
+          "title": "Betriebsunterbrechung",
+          "body": "Nach einem Brand oder einem anderen schweren Schadensfall können Sie sich für den Sachschaden auf Ihre Feuerpolice verlassen. Aber was ist mit dem finanziellen Verlust, etwa dem entgangenen Gewinn? Der Betriebsunterbrechungsschutz fängt die Verluste während des Zeitraums auf, in dem Ihre Tätigkeit stillsteht oder durch den Schaden beeinträchtigt ist. Mit anderen Worten: Er ist ein sicherer Anker in schwierigen Zeiten.",
+          "toggles": {
+            "economicRecovery": {
+              "label": "Unterstützung bei der wirtschaftlichen Erholung",
+              "body": "Die Police überbrückt den Zeitraum, in dem Ihre Tätigkeit stillsteht, und hilft Ihrem Unternehmen finanziell wieder auf die Beine, bis der normale Betrieb wiederhergestellt ist."
+            },
+            "compensationFormulas": {
+              "label": "Mögliche Entschädigungsformeln?",
+              "body": "Je nach Ihrer Situation wählen Sie eine Entschädigung auf Basis des Bruttogewinns, der Fixkosten oder eines im Voraus vereinbarten Betrags."
+            }
+          }
+        },
+        "workplaceAccidents": {
+          "title": "Arbeitsunfälle",
+          "body": "Sobald Sie auch nur einen Mitarbeiter beschäftigen, ist eine Arbeitsunfallversicherung in Belgien gesetzlich vorgeschrieben. Die Versicherung tritt bei einem Unfall in mehreren Bereichen ein. Sie lässt sich um zahlreiche zusätzliche Deckungen erweitern, sodass der Schutz zu 100 % auf Ihre Geschäftstätigkeit und Ihre Mitarbeiter abgestimmt ist.",
+          "toggles": {
+            "peaceOfMind": {
+              "label": "Ihre Sicherheit bei Arbeitsunfällen",
+              "body": "Lohnausfall, medizinische Kosten und dauerhafte Arbeitsunfähigkeit Ihrer Mitarbeiter werden von der Police aufgefangen."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Unfälle am Arbeitsplatz und auf dem Weg zur und von der Arbeit, mit Erstattung von medizinischen Kosten und Lohnausfall."
+            },
+            "extensions": {
+              "label": "Erweiterbar mit Extras",
+              "body": "Der Schutz kann erweitert werden, zum Beispiel auf das Privatleben, höhere Lohngrenzen oder Unfälle bei Reisen ins Ausland."
+            }
+          }
+        }
+      }
+    },
+    "retail": {
+      "intro": {
+        "heading": "Versicherungsberatung für den Einzelhandel",
+        "body": "Im Einzelhandel stehen Kunden, Produkte und ein reibungsloser Ladenbetrieb im Mittelpunkt. Ein Brand, Schäden an Kunden oder Dritten, ein Cybervorfall oder ein Problem mit einem gelieferten Produkt kann Ihr Unternehmen unerwartet treffen und den täglichen Betrieb stören. Ein passender Versicherungsschutz hilft, die finanziellen",
+        "body2": "Folgen solcher Situationen zu begrenzen und Ihre Tätigkeit so schnell wie möglich fortzusetzen. Vom Schutz Ihres Geschäfts und Ihrer Mitarbeiter bis zur Absicherung von Haftung und digitalen Risiken: So können Sie sich mit der nötigen Sicherheit weiter auf Ihre Kunden und Ihren täglichen Betrieb konzentrieren."
+      },
+      "blocks": {
+        "fire": {
+          "title": "Feuerversicherung",
+          "body": "Ein hochwertiger Feuerschutz ist ein wesentlicher Bestandteil des Versicherungspakets jedes Unternehmens. Die Police deckt die Sachschäden ab, die unter anderem durch Feuer, Sturm, Wasser und Blitzschlag an Gebäuden entstehen, sodass Sie schnell mit dem Wiederaufbau beginnen können.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Entschädigung für Sachschäden",
+              "body": "Der Sachschaden an Ihrem Gebäude und Inventar wird erstattet, sodass Sie schnell mit dem Wiederaufbau beginnen können."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Schäden an Gebäuden durch unter anderem Feuer, Sturm, Wasser und Blitzschlag, zusammen mit dem vorhandenen Inventar."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Betriebs- und Produkthaftpflicht",
+          "body": "Die Betriebshaftpflicht wird manchmal als die 'Familienversicherung' für die Geschäftswelt betrachtet. Diese Police deckt alle Schäden an Dritten ab, die innerhalb oder außerhalb des Unternehmens verursacht werden.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Absicherung von Schäden an Dritten",
+              "body": "Personen- oder Sachschäden, die Sie oder Ihre Mitarbeiter Dritten während des Betriebs Ihres Unternehmens zufügen, werden erstattet."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Schäden an Dritten, sowohl innerhalb als auch außerhalb des Unternehmens, die während oder nach der Lieferung Ihrer Produkte oder Dienstleistungen verursacht werden."
+            },
+            "extensions": {
+              "label": "Mögliche Erweiterungen",
+              "body": "Erweitern Sie den Schutz optional, zum Beispiel auf anvertraute Güter oder Schäden, die erst nach der Lieferung zutage treten."
+            }
+          }
+        },
+        "objectiveLiability": {
+          "title": "Objektive Haftung",
+          "body": "Wer einen öffentlich zugänglichen Ort betreibt, ist gesetzlich verpflichtet, eine Versicherung für objektive Haftung abzuschließen. Diese Police schützt die Besucher von Geschäften, Kaufhäusern, Einkaufszentren usw., wenn sie während ihres Aufenthalts durch Brand oder Explosion zu Schaden kommen.",
+          "toggles": {
+            "fireExplosionCover": {
+              "label": "Schutz bei Brand und Explosion",
+              "body": "Besucher, die durch einen Brand oder eine Explosion in Ihrem Betrieb verletzt werden oder einen Schaden erleiden, werden entschädigt – unabhängig davon, ob Sie einen Fehler begangen haben."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Personen- und Sachschäden von Besuchern Ihrer öffentlich zugänglichen Räume, verursacht durch Brand oder Explosion."
+            }
+          }
+        },
+        "cyber": {
+          "title": "Cyberversicherung",
+          "body": "In unserer digitalen Gesellschaft werden Cyberangriffe auf Unternehmen leider immer häufiger, auch bei kleinen Betrieben. Die Folgen sind nicht zu unterschätzen: Die Produktion kommt zum Stillstand, es wird Lösegeld gefordert, die Zuverlässigkeit leidet … Die Cyberversicherung bietet Unterstützung an mehreren Fronten und hilft Ihrem Unternehmen, wieder auf die Beine zu kommen.",
+          "toggles": {
+            "assistanceProtection": {
+              "label": "Unterstützung und finanzieller Schutz",
+              "body": "Im Falle eines Cybervorfalls steht ein Team bereit, um Sie technisch zu unterstützen, und die finanziellen Folgen wie Betriebsunterbrechung oder Lösegeld werden aufgefangen."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Die Folgen eines Cyberangriffs oder Datenlecks, von der Wiederherstellung Ihrer Systeme und der Haftung bis hin zur Betriebsunterbrechung durch Stillstand."
+            }
+          }
+        }
+      }
+    },
+    "food": {
+      "intro": {
+        "heading": "Versicherungsberatung für die Lebensmittel- und Brauereibranche",
+        "body": "In der Lebensmittel- und Brauereibranche sind Qualität, Kontinuität und eine zuverlässige Produktion unerlässlich. Ein Maschinenbruch, ein Brand, ein Produktproblem oder ein Schadensfall kann die Produktion lahmlegen und zugleich große finanzielle Folgen haben. Ein guter Versicherungsschutz hilft, sowohl Ihre Anlagen",
+        "body2": "und die Betriebskontinuität als auch Ihre Haftung abzusichern. Auch wenn ein Produkt zurückgerufen werden muss, ist es wichtig, dass Ihr Unternehmen auf die richtige Unterstützung zählen kann. So können Sie sich weiter auf eine sichere Produktion und das weitere Wachstum Ihres Unternehmens konzentrieren."
+      },
+      "blocks": {
+        "recall": {
+          "title": "Rückruf",
+          "body": "Einen Rückruf organisieren … Als Hersteller hoffen Sie, das nie tun zu müssen. Der Betriebsschaden reicht nämlich oft weit über die Kosten des Rückrufs selbst hinaus. Eine Rückrufversicherung schützt Sie vor allen möglichen Kosten, etwa Gewinnausfall, Imagekampagnen und mehr.",
+          "toggles": {
+            "possibleCover": {
+              "label": "Möglicher Schutz",
+              "body": "Von den Kosten für das Zurückholen und Ersetzen von Produkten bis zur Kommunikation rund um den Rückruf: Die Rückrufpolice kann breit gefasst zusammengestellt werden."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Die Kosten für das Zurückholen, Ersetzen oder Vernichten eines fehlerhaften Produkts, das ein Risiko für den Nutzer darstellt."
+            }
+          }
+        },
+        "machineBreakdown": {
+          "title": "Maschinenbruch",
+          "body": "Menschliches Versagen ist oft die Ursache für Maschinenausfälle. Bis zu 40 % der defekten Verbrennungsmotoren und sogar 80 % der kaputten Druckmaschinen sind auf menschliches Versagen zurückzuführen. Kleine Versäumnisse können erhebliche finanzielle Folgen für Ihr Unternehmen haben, weshalb ein Maschinenbruchschutz gewiss kein überflüssiger Luxus ist!",
+          "toggles": {
+            "protectMachinePark": {
+              "label": "Schutz Ihres Maschinenparks",
+              "body": "Ihre Maschinen bleiben vor plötzlichem Ausfall geschützt, sodass Sie kostspielige Stillstände vermeiden und Ihre Produktion im Zeitplan halten."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Reparatur oder Ersatz nach einem Ausfall, der zum Beispiel durch Bedienungsfehler, einen Kurzschluss oder einen mechanischen Defekt verursacht wurde."
+            },
+            "policyExtensions": {
+              "label": "Mögliche Erweiterungen Ihrer Police",
+              "body": "Erweitern Sie den Schutz optional, zum Beispiel auf Folgeschäden, gemietete Geräte oder zusätzliche Maschinen."
+            }
+          }
+        },
+        "businessDamage": {
+          "title": "Betriebsunterbrechung",
+          "body": "Nach einem Brand oder einem anderen schweren Schadensfall können Sie sich für den Sachschaden auf Ihre Feuerpolice verlassen. Aber was ist mit dem finanziellen Verlust, etwa dem entgangenen Gewinn? Der Betriebsunterbrechungsschutz fängt die Verluste während des Zeitraums auf, in dem Ihre Tätigkeit stillsteht oder durch den Schaden beeinträchtigt ist. Mit anderen Worten: Er ist ein sicherer Anker in schwierigen Zeiten.",
+          "toggles": {
+            "economicRecovery": {
+              "label": "Unterstützung bei der wirtschaftlichen Erholung",
+              "body": "Die Police überbrückt den Zeitraum, in dem Ihre Tätigkeit stillsteht, und hilft Ihrem Unternehmen finanziell wieder auf die Beine, bis der normale Betrieb wiederhergestellt ist."
+            },
+            "compensationFormulas": {
+              "label": "Mögliche Entschädigungsformeln?",
+              "body": "Je nach Ihrer Situation wählen Sie eine Entschädigung auf Basis des Bruttogewinns, der Fixkosten oder eines im Voraus vereinbarten Betrags."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Betriebs- und Produkthaftpflicht",
+          "body": "Die Betriebshaftpflicht wird manchmal als die 'Familienversicherung' für die Geschäftswelt betrachtet. Diese Police deckt alle Schäden an Dritten ab, die innerhalb oder außerhalb des Unternehmens verursacht werden.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Absicherung von Schäden an Dritten",
+              "body": "Personen- oder Sachschäden, die Sie oder Ihre Mitarbeiter Dritten während des Betriebs Ihres Unternehmens zufügen, werden erstattet."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Schäden an Dritten, sowohl innerhalb als auch außerhalb des Unternehmens, die während oder nach der Lieferung Ihrer Produkte oder Dienstleistungen verursacht werden."
+            },
+            "extensions": {
+              "label": "Mögliche Erweiterungen",
+              "body": "Erweitern Sie den Schutz optional, zum Beispiel auf anvertraute Güter oder Schäden, die erst nach der Lieferung zutage treten."
+            }
+          }
+        },
+        "fire": {
+          "title": "Feuerversicherung",
+          "body": "Ein hochwertiger Feuerschutz ist ein wesentlicher Bestandteil des Versicherungspakets jedes Unternehmens. Die Police deckt die Sachschäden ab, die unter anderem durch Feuer, Sturm, Wasser und Blitzschlag an Gebäuden entstehen, sodass Sie schnell mit dem Wiederaufbau beginnen können.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Entschädigung für Sachschäden",
+              "body": "Der Sachschaden an Ihrem Gebäude und Inventar wird erstattet, sodass Sie schnell mit dem Wiederaufbau beginnen können."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Schäden an Gebäuden durch unter anderem Feuer, Sturm, Wasser und Blitzschlag, zusammen mit dem vorhandenen Inventar."
+            }
+          }
+        }
+      }
+    },
+    "energy": {
+      "intro": {
+        "heading": "Versicherungsberatung für den Energiesektor",
+        "body": "Der Energiesektor ist stark von technischen Anlagen und einem kontinuierlichen Betrieb abhängig. Ein Maschinenbruch, eine technische Störung oder ein Umweltschaden kann die Produktion oder Dienstleistung unterbrechen und große finanzielle Folgen für Ihr Unternehmen haben. Ein guter Versicherungsschutz hilft, sowohl Ihre Anlagen",
+        "body2": "als auch die Kontinuität Ihres Unternehmens zu sichern und die Auswirkungen unerwarteter Vorfälle zu begrenzen. So können Sie weiterhin auf die nötige Sicherheit zählen, um Ihre Tätigkeiten sicher, effizient und ohne unnötige Unterbrechungen fortzuführen – auch wenn sich unerwartet ein Vorfall ereignet."
+      },
+      "blocks": {
+        "environmentalLiability": {
+          "title": "Umwelthaftpflichtversicherung",
+          "body": "Selbst wenn Ihr Unternehmen nicht selbst umweltschädliche Stoffe herstellt, können Sie unwissentlich Umweltschäden verursachen – denken Sie an ein kontaminiertes Betriebsgelände. Eine Standardversicherung tritt für solche Schäden in der Regel nicht ein. Dieser spezielle Umweltschutz schon.",
+          "toggles": {
+            "againstClaims": {
+              "label": "Gegen Ansprüche wegen Umweltschäden",
+              "body": "Die Police tritt ein, wenn Sie für Umweltschäden haftbar gemacht werden, selbst wenn Sie sie unwissentlich verursacht haben."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Unter anderem die Sanierung eines kontaminierten Geländes, Schäden an Boden oder Wasser sowie die daraus entstehenden Ansprüche Dritter."
+            }
+          }
+        },
+        "machineBreakdown": {
+          "title": "Maschinenbruch",
+          "body": "Menschliches Versagen ist oft die Ursache für Maschinenausfälle. Bis zu 40 % der defekten Verbrennungsmotoren und sogar 80 % der kaputten Druckmaschinen sind auf menschliches Versagen zurückzuführen. Kleine Versäumnisse können erhebliche finanzielle Folgen für Ihr Unternehmen haben, weshalb ein Maschinenbruchschutz gewiss kein überflüssiger Luxus ist!",
+          "toggles": {
+            "protectMachinePark": {
+              "label": "Schutz Ihres Maschinenparks",
+              "body": "Ihre Maschinen bleiben vor plötzlichem Ausfall geschützt, sodass Sie kostspielige Stillstände vermeiden und Ihre Produktion im Zeitplan halten."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Reparatur oder Ersatz nach einem Ausfall, der zum Beispiel durch Bedienungsfehler, einen Kurzschluss oder einen mechanischen Defekt verursacht wurde."
+            },
+            "policyExtensions": {
+              "label": "Mögliche Erweiterungen Ihrer Police",
+              "body": "Erweitern Sie den Schutz optional, zum Beispiel auf Folgeschäden, gemietete Geräte oder zusätzliche Maschinen."
+            }
+          }
+        },
+        "businessDamage": {
+          "title": "Betriebsunterbrechung",
+          "body": "Nach einem Brand oder einem anderen schweren Schadensfall können Sie sich für den Sachschaden auf Ihre Feuerpolice verlassen. Aber was ist mit dem finanziellen Verlust, etwa dem entgangenen Gewinn? Der Betriebsunterbrechungsschutz fängt die Verluste während des Zeitraums auf, in dem Ihre Tätigkeit stillsteht oder durch den Schaden beeinträchtigt ist. Mit anderen Worten: Er ist ein sicherer Anker in schwierigen Zeiten.",
+          "toggles": {
+            "economicRecovery": {
+              "label": "Unterstützung bei der wirtschaftlichen Erholung",
+              "body": "Die Police überbrückt den Zeitraum, in dem Ihre Tätigkeit stillsteht, und hilft Ihrem Unternehmen finanziell wieder auf die Beine, bis der normale Betrieb wiederhergestellt ist."
+            },
+            "compensationFormulas": {
+              "label": "Mögliche Entschädigungsformeln?",
+              "body": "Je nach Ihrer Situation wählen Sie eine Entschädigung auf Basis des Bruttogewinns, der Fixkosten oder eines im Voraus vereinbarten Betrags."
+            }
+          }
+        }
+      }
+    },
+    "financial": {
+      "intro": {
+        "heading": "Versicherungsberatung für den Finanzsektor",
+        "body": "Im Finanzsektor stehen Vertrauen, Expertise und eine korrekte Dienstleistung im Mittelpunkt. Ein Berufsfehler, ein Haftungsanspruch, ein Cybervorfall oder ein Streit mit einem Kunden kann jedoch große finanzielle Folgen und Reputationsschäden für Ihr Unternehmen nach sich ziehen. Ein starker Versicherungsschutz hilft, sowohl Ihre",
+        "body2": "Organisation als auch deren Geschäftsführer und Mitarbeiter vor den Risiken zu schützen, die mit ihrer Verantwortung einhergehen. So können Sie mit Zuversicht weiterarbeiten und Ihren Kunden die professionelle Dienstleistung bieten, die sie erwarten – auch wenn unerwartet etwas schiefgeht."
+      },
+      "blocks": {
+        "professionalLiability": {
+          "title": "Berufshaftpflicht",
+          "body": "Diese Police ist speziell für die freien und intellektuellen Berufe gemacht. Sie tritt ein, wenn Ärzte, Anwälte, Reisebüros und Ähnliche unbeabsichtigt durch einen beruflichen oder vertraglichen Fehler Schaden verursachen. In vielen Fällen ist sie außerdem verpflichtend.",
+          "toggles": {
+            "professionsCover": {
+              "label": "Schutz für die freien Berufe",
+              "body": "Speziell für die freien und intellektuellen Berufe wie Ärzte, Anwälte oder Reisebüros entwickelt."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Unbeabsichtigte Schäden, die Sie durch einen beruflichen Fehler oder einen vertraglichen Fehler in der Ausübung Ihres Berufs verursachen."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Betriebs- und Produkthaftpflicht",
+          "body": "Die Betriebshaftpflicht wird manchmal als die 'Familienversicherung' für die Geschäftswelt betrachtet. Diese Police deckt alle Schäden an Dritten ab, die innerhalb oder außerhalb des Unternehmens verursacht werden.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Absicherung von Schäden an Dritten",
+              "body": "Personen- oder Sachschäden, die Sie oder Ihre Mitarbeiter Dritten während des Betriebs Ihres Unternehmens zufügen, werden erstattet."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Schäden an Dritten, sowohl innerhalb als auch außerhalb des Unternehmens, die während oder nach der Lieferung Ihrer Produkte oder Dienstleistungen verursacht werden."
+            },
+            "extensions": {
+              "label": "Mögliche Erweiterungen",
+              "body": "Erweitern Sie den Schutz optional, zum Beispiel auf anvertraute Güter oder Schäden, die erst nach der Lieferung zutage treten."
+            }
+          }
+        },
+        "directorsLiability": {
+          "title": "Organhaftung",
+          "body": "Als Geschäftsführer oder Entscheidungsträger möchten Sie, dass Ihr Unternehmen korrekt und effizient läuft. Doch ein Fehler kann schnell passieren, mit möglicher persönlicher Haftung als Folge. Die Organhaftpflichtversicherung schützt Sie und trägt dazu bei, Ihr Privatvermögen zu bewahren.",
+          "toggles": {
+            "personalAssets": {
+              "label": "Privatvermögen geschützt",
+              "body": "Im Falle eines Managementfehlers ist Ihr Privatvermögen geschützt, sodass Sie die persönliche Haftung nicht in Schwierigkeiten bringt."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Die persönliche Haftung von Geschäftsführern und Entscheidungsträgern für Fehler bei der Ausübung ihres Mandats."
+            }
+          }
+        },
+        "cyber": {
+          "title": "Cyberversicherung",
+          "body": "In unserer digitalen Gesellschaft werden Cyberangriffe auf Unternehmen leider immer häufiger, auch bei kleinen Betrieben. Die Folgen sind nicht zu unterschätzen: Die Produktion kommt zum Stillstand, es wird Lösegeld gefordert, die Zuverlässigkeit leidet … Die Cyberversicherung bietet Unterstützung an mehreren Fronten und hilft Ihrem Unternehmen, wieder auf die Beine zu kommen.",
+          "toggles": {
+            "assistanceProtection": {
+              "label": "Unterstützung und finanzieller Schutz",
+              "body": "Im Falle eines Cybervorfalls steht ein Team bereit, um Sie technisch zu unterstützen, und die finanziellen Folgen wie Betriebsunterbrechung oder Lösegeld werden aufgefangen."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Die Folgen eines Cyberangriffs oder Datenlecks, von der Wiederherstellung Ihrer Systeme und der Haftung bis hin zur Betriebsunterbrechung durch Stillstand."
+            }
+          }
+        }
+      }
+    },
+    "realEstate": {
+      "intro": {
+        "heading": "Versicherungsberatung für die Immobilienbranche",
+        "body": "In der Immobilienbranche können Schäden, Baurisiken und Haftungsfragen große Auswirkungen auf Projekte und Investitionen haben. Ein Brand, Schäden auf der Baustelle oder ein Mangel, der erst nach der Übergabe zutage tritt, kann zu erheblichen Kosten und Verzögerungen führen.",
+        "body2": "Ein guter Versicherungsschutz hilft, Ihre Immobilien, Projekte und Verantwortlichkeiten in den verschiedenen Phasen abzusichern. So können Sie mit Zuversicht investieren, entwickeln und verwalten und sind zugleich auf unerwartete Ereignisse vorbereitet."
+      },
+      "blocks": {
+        "fire": {
+          "title": "Feuerversicherung",
+          "body": "Ein hochwertiger Feuerschutz ist ein wesentlicher Bestandteil des Versicherungspakets jedes Unternehmens. Die Police deckt die Sachschäden ab, die unter anderem durch Feuer, Sturm, Wasser und Blitzschlag an Gebäuden entstehen, sodass Sie schnell mit dem Wiederaufbau beginnen können.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Entschädigung für Sachschäden",
+              "body": "Der Sachschaden an Ihrem Gebäude und Inventar wird erstattet, sodass Sie schnell mit dem Wiederaufbau beginnen können."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Schäden an Gebäuden durch unter anderem Feuer, Sturm, Wasser und Blitzschlag, zusammen mit dem vorhandenen Inventar."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Betriebs- und Produkthaftpflicht",
+          "body": "Die Betriebshaftpflicht wird manchmal als die 'Familienversicherung' für die Geschäftswelt betrachtet. Diese Police deckt alle Schäden an Dritten ab, die innerhalb oder außerhalb des Unternehmens verursacht werden.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Absicherung von Schäden an Dritten",
+              "body": "Personen- oder Sachschäden, die Sie oder Ihre Mitarbeiter Dritten während des Betriebs Ihres Unternehmens zufügen, werden erstattet."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Schäden an Dritten, sowohl innerhalb als auch außerhalb des Unternehmens, die während oder nach der Lieferung Ihrer Produkte oder Dienstleistungen verursacht werden."
+            },
+            "extensions": {
+              "label": "Mögliche Erweiterungen",
+              "body": "Erweitern Sie den Schutz optional, zum Beispiel auf anvertraute Güter oder Schäden, die erst nach der Lieferung zutage treten."
+            }
+          }
+        },
+        "abr": {
+          "title": "Bauwesenversicherung (ABR)",
+          "body": "Planen Sie, einen komplett neuen Komplex für Ihr Unternehmen zu bauen? Dann ist eine ABR-Police eine kluge Idee. Anders als eine gewöhnliche Feuerpolice deckt diese Versicherung jedes Risiko innerhalb eines Bauprojekts ab – denken Sie an Schäden auf der Baustelle oder an Materialien.",
+          "toggles": {
+            "peaceOfMind": {
+              "label": "Bauen mit Seelenruhe",
+              "body": "Vom ersten Spatenstich bis zur Übergabe können Sie beruhigt sein: Die ABR-Police fängt unerwartete Schäden während der gesamten Dauer Ihres Bauprojekts auf."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Unter anderem Sachschäden am im Bau befindlichen Gebäude, Schäden an Baumaterialien auf der Baustelle und die Haftung jeder beteiligten Partei während der Arbeiten."
+            }
+          }
+        },
+        "tenYearLiability": {
+          "title": "Zehnjährige Haftung",
+          "body": "Architekt, Bauunternehmer oder anderer Dienstleister im Bausektor? Für Sie ist dies eine verpflichtende Versicherung, die nur Vorteile bringt. Ihr Unternehmen ist vor hohen Kosten geschützt, sollten schwere strukturelle Schäden oder ein anderer Baumangel auftreten.",
+          "toggles": {
+            "seriousDefects": {
+              "label": "Eine Police für schwere Mängel",
+              "body": "Die zehnjährige Haftung (BW6) deckt schwere Mängel ab, die die Stabilität oder Festigkeit des Gebäudes gefährden, bis zu zehn Jahre nach der Übergabe."
+            },
+            "coveredProjects": {
+              "label": "Welche Projekte sind abgedeckt?",
+              "body": "Die gesetzliche Versicherungspflicht gilt für den Wohnungsbau, bei dem die Beteiligung eines Architekten verpflichtend ist; andere Projekte können ebenfalls einbezogen werden."
+            }
+          }
+        }
+      }
+    },
+    "services": {
+      "intro": {
+        "heading": "Versicherungsberatung für Dienstleistungsunternehmen",
+        "body": "Dienstleistungsunternehmen sind stark von ihren Mitarbeitern, ihrer Expertise und dem Vertrauen ihrer Kunden abhängig. Ein Berufsfehler, ein Haftungsanspruch, ein Cybervorfall oder ein Arbeitsunfall kann den täglichen Betrieb stören und unerwartete finanzielle Folgen haben. Ein guter Versicherungsschutz hilft,",
+        "body2": "Ihr Unternehmen, Ihre Mitarbeiter und Ihre Verantwortlichkeiten gegen die Risiken abzusichern, die mit Ihrer Tätigkeit einhergehen. So können Sie sich weiter auf Ihre Kunden und Ihre Dienstleistungen konzentrieren – mit der nötigen Sicherheit, wenn unerwartet etwas schiefgeht."
+      },
+      "blocks": {
+        "professionalLiability": {
+          "title": "Berufshaftpflicht",
+          "body": "Diese Police ist speziell für die freien und intellektuellen Berufe gemacht. Sie tritt ein, wenn Ärzte, Anwälte, Reisebüros und Ähnliche unbeabsichtigt durch einen beruflichen oder vertraglichen Fehler Schaden verursachen. In vielen Fällen ist sie außerdem verpflichtend.",
+          "toggles": {
+            "professionsCover": {
+              "label": "Schutz für die freien Berufe",
+              "body": "Speziell für die freien und intellektuellen Berufe wie Ärzte, Anwälte oder Reisebüros entwickelt."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Unbeabsichtigte Schäden, die Sie durch einen beruflichen Fehler oder einen vertraglichen Fehler in der Ausübung Ihres Berufs verursachen."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Betriebs- und Produkthaftpflicht",
+          "body": "Die Betriebshaftpflicht wird manchmal als die 'Familienversicherung' für die Geschäftswelt betrachtet. Diese Police deckt alle Schäden an Dritten ab, die innerhalb oder außerhalb des Unternehmens verursacht werden.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Absicherung von Schäden an Dritten",
+              "body": "Personen- oder Sachschäden, die Sie oder Ihre Mitarbeiter Dritten während des Betriebs Ihres Unternehmens zufügen, werden erstattet."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Schäden an Dritten, sowohl innerhalb als auch außerhalb des Unternehmens, die während oder nach der Lieferung Ihrer Produkte oder Dienstleistungen verursacht werden."
+            },
+            "extensions": {
+              "label": "Mögliche Erweiterungen",
+              "body": "Erweitern Sie den Schutz optional, zum Beispiel auf anvertraute Güter oder Schäden, die erst nach der Lieferung zutage treten."
+            }
+          }
+        },
+        "cyber": {
+          "title": "Cyberversicherung",
+          "body": "In unserer digitalen Gesellschaft werden Cyberangriffe auf Unternehmen leider immer häufiger, auch bei kleinen Betrieben. Die Folgen sind nicht zu unterschätzen: Die Produktion kommt zum Stillstand, es wird Lösegeld gefordert, die Zuverlässigkeit leidet … Die Cyberversicherung bietet Unterstützung an mehreren Fronten und hilft Ihrem Unternehmen, wieder auf die Beine zu kommen.",
+          "toggles": {
+            "assistanceProtection": {
+              "label": "Unterstützung und finanzieller Schutz",
+              "body": "Im Falle eines Cybervorfalls steht ein Team bereit, um Sie technisch zu unterstützen, und die finanziellen Folgen wie Betriebsunterbrechung oder Lösegeld werden aufgefangen."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Die Folgen eines Cyberangriffs oder Datenlecks, von der Wiederherstellung Ihrer Systeme und der Haftung bis hin zur Betriebsunterbrechung durch Stillstand."
+            }
+          }
+        },
+        "workplaceAccidents": {
+          "title": "Arbeitsunfälle",
+          "body": "Sobald Sie auch nur einen Mitarbeiter beschäftigen, ist eine Arbeitsunfallversicherung in Belgien gesetzlich vorgeschrieben. Die Versicherung tritt bei einem Unfall in mehreren Bereichen ein. Sie lässt sich um zahlreiche zusätzliche Deckungen erweitern, sodass der Schutz zu 100 % auf Ihre Geschäftstätigkeit und Ihre Mitarbeiter abgestimmt ist.",
+          "toggles": {
+            "peaceOfMind": {
+              "label": "Ihre Sicherheit bei Arbeitsunfällen",
+              "body": "Lohnausfall, medizinische Kosten und dauerhafte Arbeitsunfähigkeit Ihrer Mitarbeiter werden von der Police aufgefangen."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Unfälle am Arbeitsplatz und auf dem Weg zur und von der Arbeit, mit Erstattung von medizinischen Kosten und Lohnausfall."
+            },
+            "extensions": {
+              "label": "Erweiterbar mit Extras",
+              "body": "Der Schutz kann erweitert werden, zum Beispiel auf das Privatleben, höhere Lohngrenzen oder Unfälle bei Reisen ins Ausland."
+            }
+          }
+        }
+      }
+    },
+    "selfEmployed": {
+      "intro": {
+        "heading": "Versicherungsberatung für Selbstständige",
+        "body": "Als Selbstständiger tragen Sie täglich Verantwortung für Ihre Kunden, Ihre Tätigkeit und Ihr Unternehmen. Ein Unfall, ein Schadensfall, ein Haftungsanspruch oder eine vorübergehende Unterbrechung Ihrer Tätigkeit kann daher große Auswirkungen auf Ihr Einkommen und Ihre Geschäftsführung haben. Ein guter Versicherungsschutz",
+        "body2": "hilft, Ihr Unternehmen und Ihre persönliche Haftung vor unerwarteten Risiken und finanziellen Folgen zu schützen. So können Sie mit Zuversicht unternehmerisch tätig sein, Ihren Kunden weiterhin den nötigen Service bieten und sich auf das weitere Wachstum Ihres Betriebs konzentrieren."
+      },
+      "blocks": {
+        "professionalLiability": {
+          "title": "Berufshaftpflicht",
+          "body": "Diese Police ist speziell für die freien und intellektuellen Berufe gemacht. Sie tritt ein, wenn Ärzte, Anwälte, Reisebüros und Ähnliche unbeabsichtigt durch einen beruflichen oder vertraglichen Fehler Schaden verursachen. In vielen Fällen ist sie außerdem verpflichtend.",
+          "toggles": {
+            "professionsCover": {
+              "label": "Schutz für die freien Berufe",
+              "body": "Speziell für die freien und intellektuellen Berufe wie Ärzte, Anwälte oder Reisebüros entwickelt."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Unbeabsichtigte Schäden, die Sie durch einen beruflichen Fehler oder einen vertraglichen Fehler in der Ausübung Ihres Berufs verursachen."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Betriebs- und Produkthaftpflicht",
+          "body": "Die Betriebshaftpflicht wird manchmal als die 'Familienversicherung' für die Geschäftswelt betrachtet. Diese Police deckt alle Schäden an Dritten ab, die innerhalb oder außerhalb des Unternehmens verursacht werden.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Absicherung von Schäden an Dritten",
+              "body": "Personen- oder Sachschäden, die Sie oder Ihre Mitarbeiter Dritten während des Betriebs Ihres Unternehmens zufügen, werden erstattet."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Schäden an Dritten, sowohl innerhalb als auch außerhalb des Unternehmens, die während oder nach der Lieferung Ihrer Produkte oder Dienstleistungen verursacht werden."
+            },
+            "extensions": {
+              "label": "Mögliche Erweiterungen",
+              "body": "Erweitern Sie den Schutz optional, zum Beispiel auf anvertraute Güter oder Schäden, die erst nach der Lieferung zutage treten."
+            }
+          }
+        },
+        "cyber": {
+          "title": "Cyberversicherung",
+          "body": "In unserer digitalen Gesellschaft werden Cyberangriffe auf Unternehmen leider immer häufiger, auch bei kleinen Betrieben. Die Folgen sind nicht zu unterschätzen: Die Produktion kommt zum Stillstand, es wird Lösegeld gefordert, die Zuverlässigkeit leidet … Die Cyberversicherung bietet Unterstützung an mehreren Fronten und hilft Ihrem Unternehmen, wieder auf die Beine zu kommen.",
+          "toggles": {
+            "assistanceProtection": {
+              "label": "Unterstützung und finanzieller Schutz",
+              "body": "Im Falle eines Cybervorfalls steht ein Team bereit, um Sie technisch zu unterstützen, und die finanziellen Folgen wie Betriebsunterbrechung oder Lösegeld werden aufgefangen."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Die Folgen eines Cyberangriffs oder Datenlecks, von der Wiederherstellung Ihrer Systeme und der Haftung bis hin zur Betriebsunterbrechung durch Stillstand."
+            }
+          }
+        },
+        "workplaceAccidents": {
+          "title": "Arbeitsunfälle",
+          "body": "Sobald Sie auch nur einen Mitarbeiter beschäftigen, ist eine Arbeitsunfallversicherung in Belgien gesetzlich vorgeschrieben. Die Versicherung tritt bei einem Unfall in mehreren Bereichen ein. Sie lässt sich um zahlreiche zusätzliche Deckungen erweitern, sodass der Schutz zu 100 % auf Ihre Geschäftstätigkeit und Ihre Mitarbeiter abgestimmt ist.",
+          "toggles": {
+            "peaceOfMind": {
+              "label": "Ihre Sicherheit bei Arbeitsunfällen",
+              "body": "Lohnausfall, medizinische Kosten und dauerhafte Arbeitsunfähigkeit Ihrer Mitarbeiter werden von der Police aufgefangen."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Unfälle am Arbeitsplatz und auf dem Weg zur und von der Arbeit, mit Erstattung von medizinischen Kosten und Lohnausfall."
+            },
+            "extensions": {
+              "label": "Erweiterbar mit Extras",
+              "body": "Der Schutz kann erweitert werden, zum Beispiel auf das Privatleben, höhere Lohngrenzen oder Unfälle bei Reisen ins Ausland."
+            }
+          }
+        }
+      }
+    },
+    "nonprofit": {
+      "intro": {
+        "heading": "Versicherungsberatung für den Non-Profit-Sektor",
+        "body": "Non-Profit-Organisationen und Vereine setzen sich täglich für ihre Mitglieder, Ehrenamtlichen und gesellschaftlichen Ziele ein. Aktivitäten, Veranstaltungen und die Nutzung von Gebäuden oder Material bringen jedoch auch Risiken mit sich. Ein Zwischenfall oder Schadensfall kann zu",
+        "body2": "Haftungsansprüchen und unerwarteten finanziellen Folgen für Ihre Organisation führen. Ein passender Versicherungsschutz hilft, Ihren Verein und seine Verantwortlichen zu schützen, sodass Sie sich weiterhin mit Zuversicht für Ihre Arbeit und Ihre Ziele einsetzen können."
+      },
+      "blocks": {
+        "organiserLiability": {
+          "title": "Organisatorenhaftung",
+          "body": "Diese Haftpflichtversicherung ist speziell für diejenigen gemacht, die öffentliche Veranstaltungen organisieren. Sie kann von einem eintägigen Turnier, das innerhalb Ihres Unternehmens organisiert wird, bis hin zu Vereinen oder Organisationen reichen, die sich für ein ganzes Arbeitsjahr versichern möchten. Die Organisatorenhaftung tritt für alle Schäden ein, die während einer Veranstaltung durch Mitglieder, Freiwillige, Teilnehmer und andere entstehen.",
+          "toggles": {
+            "helpingHands": {
+              "label": "Schützt auch helfende Hände",
+              "body": "Nicht nur Ihre Organisation, sondern auch Mitglieder, Freiwillige und Teilnehmer sind für Schäden geschützt, die während der Veranstaltung entstehen."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Schäden an Dritten, die während Ihrer Veranstaltung entstehen und durch Mitglieder, Freiwillige oder Teilnehmer verursacht werden."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Betriebs- und Produkthaftpflicht",
+          "body": "Die Betriebshaftpflicht wird manchmal als die 'Familienversicherung' für die Geschäftswelt betrachtet. Diese Police deckt alle Schäden an Dritten ab, die innerhalb oder außerhalb des Unternehmens verursacht werden.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Absicherung von Schäden an Dritten",
+              "body": "Personen- oder Sachschäden, die Sie oder Ihre Mitarbeiter Dritten während des Betriebs Ihres Unternehmens zufügen, werden erstattet."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Schäden an Dritten, sowohl innerhalb als auch außerhalb des Unternehmens, die während oder nach der Lieferung Ihrer Produkte oder Dienstleistungen verursacht werden."
+            },
+            "extensions": {
+              "label": "Mögliche Erweiterungen",
+              "body": "Erweitern Sie den Schutz optional, zum Beispiel auf anvertraute Güter oder Schäden, die erst nach der Lieferung zutage treten."
+            }
+          }
+        },
+        "objectiveLiability": {
+          "title": "Objektive Haftung",
+          "body": "Wer einen öffentlich zugänglichen Ort betreibt, ist gesetzlich verpflichtet, eine Versicherung für objektive Haftung abzuschließen. Diese Police schützt die Besucher von Geschäften, Kaufhäusern, Einkaufszentren usw., wenn sie während ihres Aufenthalts durch Brand oder Explosion zu Schaden kommen.",
+          "toggles": {
+            "fireExplosionCover": {
+              "label": "Schutz bei Brand und Explosion",
+              "body": "Besucher, die durch einen Brand oder eine Explosion in Ihren Räumlichkeiten verletzt werden oder einen Schaden erleiden, werden entschädigt – unabhängig davon, ob Sie einen Fehler begangen haben."
+            },
+            "whatCovered": {
+              "label": "Was ist abgedeckt?",
+              "body": "Personen- und Sachschäden von Besuchern Ihrer öffentlich zugänglichen Räume, verursacht durch Brand oder Explosion."
+            }
+          }
+        }
+      }
+    }
+  },
+  "SectorStub": {
+    "contactCta": "Kontakt aufnehmen",
+    "intro": {
+      "heading": "Versicherungsberatung für diese Branche",
+      "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+      "body2": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+    },
+    "blocks": {
+      "one": {
+        "title": "Zugeschnitten auf Ihre Branche",
+        "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+      },
+      "two": {
+        "title": "Unsere Deckungen",
+        "body": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+      }
+    }
+  },
+  "Claim": {
+    "title": "Schadenmeldung",
+    "eyebrow": "Schnelle und korrekte Bearbeitung",
+    "intro": "Möchten Sie einen Schaden melden? Bei D'hondt Insurance sorgen wir für eine schnelle und korrekte Bearbeitung Ihrer Schadenmeldung. Füllen Sie das untenstehende Formular aus, und wir melden uns so schnell wie möglich mit einer passenden Beratung zu Ihrem Schadensfall bei Ihnen.",
+    "heroImage": "Berater und Kunde an einem Schreibtisch",
+    "phoneLabel": "Telefon",
+    "mailLabel": "E-Mail",
+    "form": {
+      "company": "Unternehmen",
+      "vat": "USt-IdNr.",
+      "street": "Straße & Nr.",
+      "postalCode": "Postleitzahl",
+      "city": "Ort",
+      "insuredLastName": "Nachname des Versicherungsnehmers",
+      "insuredFirstName": "Vorname des Versicherungsnehmers",
+      "email": "E-Mail-Adresse",
+      "phone": "Telefonnummer",
+      "message": "Ausführliche Beschreibung des Schadensfalls",
+      "attachments": "Anhänge hinzufügen (optional)",
+      "privacy": "Ich stimme der <link>Datenschutzerklärung</link> von D'hondt Insurance zu.",
+      "recaptcha": "Diese Website ist durch reCAPTCHA geschützt; es gelten die Datenschutzerklärung und die Nutzungsbedingungen von Google.",
+      "submit": "Schadenmeldung absenden"
+    },
+    "status": {
+      "submitting": "Wird gesendet …",
+      "successTitle": "Ihre Schadenmeldung ist bei uns eingegangen",
+      "successBody": "Wir prüfen Ihre Akte so schnell wie möglich und nehmen Kontakt mit Ihnen auf. Notieren Sie sich bitte Ihre Referenz, falls Sie uns anrufen.",
+      "successReference": "Referenz: {reference}",
+      "errorTitle": "Senden fehlgeschlagen",
+      "errorBody": "Ihre Schadenmeldung konnte nicht gesendet werden. Bitte versuchen Sie es erneut oder rufen Sie uns an unter +32 50 46 10 46.",
+      "retry": "Erneut versuchen"
+    }
+  },
+  "Newsletter": {
+    "title": "Abonnieren Sie unseren Newsletter",
+    "intro": "Bleiben Sie über neue Vorschriften, praktische Tipps und Neuigkeiten von D'hondt Insurance auf dem Laufenden. Sie können sich jederzeit wieder abmelden.",
+    "form": {
+      "email": "E-Mail-Adresse",
+      "privacy": "Ich stimme der <link>Datenschutzerklärung</link> von D'hondt Insurance zu.",
+      "recaptcha": "Diese Website ist durch reCAPTCHA geschützt; es gelten die Datenschutzerklärung und die Nutzungsbedingungen von Google.",
+      "submit": "Abonnieren"
+    },
+    "status": {
+      "submitting": "Wird gesendet …",
+      "pendingTitle": "Bestätigen Sie Ihr Abonnement",
+      "pendingBody": "Wir haben Ihnen eine E-Mail gesendet. Klicken Sie auf den Link in dieser E-Mail, um Ihr Abonnement zu bestätigen. Ohne diese Bestätigung nehmen wir Ihre Adresse nicht auf.",
+      "alreadyTitle": "Sie sind bereits angemeldet",
+      "alreadyBody": "Diese E-Mail-Adresse steht bereits auf unserer Liste. Sie müssen nichts weiter tun.",
+      "errorTitle": "Anmeldung fehlgeschlagen",
+      "errorBody": "Ihre Anmeldung konnte nicht verarbeitet werden. Bitte versuchen Sie es erneut oder rufen Sie uns an unter +32 50 46 10 46.",
+      "retry": "Erneut versuchen"
+    }
+  },
+  "Footer": {
+    "reach": "Neugierig, was wir für Sie tun können?",
+    "menu": "Menü",
+    "toolsHeading": "Unsere Tools",
+    "hours": "Öffnungszeiten",
+    "weekdays": "Mo – Fr",
+    "weekend": "Sa – So",
+    "closed": "geschlossen",
+    "support": "Beistand 24/7",
+    "newsletter": "Newsletter abonnieren"
+  },
+  "Contact": {
+    "title": "Kontakt",
+    "eyebrow": "Persönliche Beratung nötig?",
+    "intro": "Unser Team hört Ihnen jederzeit gerne zu — bei Ihren Bedürfnissen und Ihren Ambitionen. Nehmen Sie noch heute Kontakt auf, wir helfen Ihnen gerne!",
+    "heroImage": "Mitarbeiterin mit Headset am Telefon",
+    "phoneLabel": "Telefon",
+    "mailLabel": "E-Mail",
+    "form": {
+      "firstName": "Vorname",
+      "lastName": "Nachname",
+      "email": "E-Mail-Adresse",
+      "phone": "Telefonnummer",
+      "company": "Unternehmen",
+      "activity": "Haupttätigkeit",
+      "vat": "USt-IdNr.",
+      "street": "Straße & Nr.",
+      "postalCode": "Postleitzahl",
+      "city": "Ort",
+      "message": "Ihre Fragen, Anmerkungen, gewünschte Policen …",
+      "attachments": "Anhänge hinzufügen (optional)",
+      "privacy": "Ich stimme der <link>Datenschutzerklärung</link> von D'hondt Insurance zu.",
+      "recaptcha": "Diese Website ist durch reCAPTCHA geschützt; es gelten die Datenschutzerklärung und die Nutzungsbedingungen von Google.",
+      "submit": "Nachricht senden"
+    },
+    "status": {
+      "submitting": "Wird gesendet …",
+      "successTitle": "Vielen Dank für Ihre Nachricht",
+      "successBody": "Wir haben Ihre Nachricht erhalten und nehmen so schnell wie möglich Kontakt mit Ihnen auf.",
+      "successReference": "Referenz: {reference}",
+      "errorTitle": "Senden fehlgeschlagen",
+      "errorBody": "Ihre Nachricht konnte nicht gesendet werden. Bitte versuchen Sie es erneut oder rufen Sie uns an unter +32 50 46 10 46.",
+      "retry": "Erneut versuchen"
+    },
+    "offices": {
+      "eyebrow": "Unsere Büros",
+      "intro": "Bei D'hondt Insurance steht ein erfahrenes und engagiertes Führungsteam bereit, um Sie mit Fachwissen und Vertrauen bei Ihren Versicherungsentscheidungen zu begleiten.",
+      "brugge": "Brügge",
+      "moeskroen": "Mouscron",
+      "warsaw": "Warschau (Polen)"
+    }
+  },
+  "Jobs": {
+    "title": "Stellenangebote",
+    "eyebrow": "Auf der Suche nach einem neuen Job?",
+    "intro": "Bei D'hondt suchen wir engagierte Menschen: Kollegen, die gerne die Ärmel hochkrempeln, zusammenarbeiten und Qualität liefern. Ob Sie am Anfang Ihrer Laufbahn stehen oder erfahren sind – wenn Sie mithelfen möchten, den Unterschied zu machen, werden Sie sich bei uns wohlfühlen.",
+    "heroImage": "Unser Großraumbüro",
+    "listHeading": "Werden Sie Teil unseres Teams",
+    "sections": {
+      "description": "Stellenbeschreibung",
+      "tasks": "Aufgaben",
+      "profile": "Erforderliche Qualifikationen",
+      "offer": "Was wir bieten"
+    },
+    "apply": "Jetzt bewerben",
+    "applyAria": "Bewerben für {title}",
+    "employmentLabel": "Art der Beschäftigung",
+    "empty": "Derzeit gibt es keine offenen Stellen. Senden Sie uns gerne eine Initiativbewerbung.",
+    "vacancies": {
+      "account-manager-boar": {
+        "title": "Account Manager Sachversicherungen",
+        "location": "Sint-Andries (Brügge)",
+        "contract": "Vollzeit",
+        "intro": "Als Makler für Sachversicherungen (BOAR) sind Sie dafür verantwortlich, Kunden zu den besten Versicherungslösungen für ihren persönlichen oder geschäftlichen Bedarf zu beraten. Sie bauen proaktiv Beziehungen auf, analysieren ihre Risiken und Bedürfnisse und beraten sie zu den am besten geeigneten Lösungen im Sachversicherungssegment (BOAR).",
+        "tasks": [
+          "Sie ermitteln den Versicherungsbedarf der Kunden und bieten eine professionelle Beratung.",
+          "Sie verhandeln mit unserer Underwriting-Abteilung, um Policen bei verschiedenen Versicherern zu platzieren.",
+          "Sie pflegen die Kundenbeziehungen und bieten fortlaufende Unterstützung.",
+          "Sie unterstützen Kunden bei außergewöhnlichen Schadensfällen."
+        ],
+        "profile": [
+          "Ein Hochschul- oder Universitätsabschluss.",
+          "Erfahrung in der Versicherungsbranche ist ein Plus.",
+          "Ausgeprägte Kommunikationsfähigkeiten und Kundenorientierung.",
+          "Hervorragende Verhandlungsfähigkeiten und analytisches Denken.",
+          "Fließende Niederländischkenntnisse; Französisch und Englisch sind von Vorteil."
+        ],
+        "offer": [
+          "Ein wettbewerbsfähiges Gehaltspaket mit Boni und Zusatzleistungen.",
+          "Möglichkeiten zur beruflichen Weiterentwicklung und Schulung.",
+          "Ein dynamisches und unterstützendes Arbeitsumfeld."
+        ]
+      },
+      "claims-handler": {
+        "title": "Schadensachbearbeiter",
+        "location": "Brügge",
+        "contract": "Vollzeit – unbefristet",
+        "intro": "Als Schadensachbearbeiter sind Sie für die professionelle Verwaltung der Schadensakten der Ihnen zugewiesenen Kunden verantwortlich.",
+        "tasks": [
+          "Sie sind der bevorzugte Ansprechpartner für die Ihnen zugewiesenen Geschäftskunden.",
+          "Sie übernehmen die professionelle Verwaltung ihrer Versicherungsakten.",
+          "Sie begleiten die Akte von Beginn an und sorgen für eine korrekte Bearbeitung, speziell bei Schadensfällen.",
+          "Sie unterstützen den Account Manager bei seinen kommerziellen Kontakten mit dem Kunden."
+        ],
+        "profile": [
+          "Ein Bachelor-Abschluss in Finanz- und Versicherungswesen mit einigen Jahren Erfahrung oder Erfahrung in einer vergleichbaren Position.",
+          "Sie arbeiten organisiert, sorgfältig, selbstständig und lösungsorientiert.",
+          "Sie drücken sich in Französisch und Englisch fließend aus, sowohl mündlich als auch schriftlich.",
+          "Sie sind ein guter Kommunikator mit einer ausgeprägten Kunden- und Serviceorientierung."
+        ],
+        "offer": [
+          "Eine unbefristete Vollzeitstelle in einem dynamischen Unternehmen, das persönliche Entwicklung schätzt.",
+          "Ein marktübliches Gehalt, ergänzt durch Zusatzleistungen.",
+          "Eine Position mit Verantwortung und Autonomie.",
+          "Flexible Arbeitszeiten und die Möglichkeit, im Homeoffice zu arbeiten."
+        ]
+      },
+      "administrative-assistant": {
+        "title": "Verwaltungsassistent",
+        "location": "Sint-Andries (Brügge)",
+        "contract": "Vollzeit – unbefristet",
+        "intro": "D'hondt Insurance sucht für sein Büro in Brügge einen Verwaltungsassistenten – ein unabhängiger Versicherungsmakler, der auf Transport- und Bauversicherungen spezialisiert ist.",
+        "tasks": [
+          "Sie sind der bevorzugte Ansprechpartner für die Ihnen zugewiesenen Geschäftskunden.",
+          "Sie übernehmen die professionelle Verwaltung und Bearbeitung ihrer Versicherungsakten.",
+          "Sie begleiten die Akten von Beginn an.",
+          "Sie unterstützen den Account Manager bei seinen kommerziellen Kontakten."
+        ],
+        "profile": [
+          "Sie arbeiten organisiert, sorgfältig, selbstständig und lösungsorientiert.",
+          "Sie drücken sich in Niederländisch, Französisch und Englisch aus, sowohl mündlich als auch schriftlich.",
+          "Sie sind ein guter Kommunikator mit einer Kunden- und Serviceorientierung."
+        ],
+        "offer": [
+          "Eine unbefristete Vollzeitstelle in einem dynamischen Unternehmen.",
+          "Ein marktübliches Gehalt mit Zusatzleistungen.",
+          "Eine Position mit Verantwortung und Autonomie."
+        ]
+      },
+      "internal-sales": {
+        "title": "Innendienstmitarbeiter Vertrieb",
+        "location": "Brügge",
+        "contract": "Vollzeit – unbefristet",
+        "intro": "D'hondt Insurance sucht für sein Büro in Brügge einen Innendienstmitarbeiter im Vertrieb, der ein B2B-Kundenportfolio verwaltet und eine umfassende Versicherungsbetreuung bietet.",
+        "tasks": [
+          "Nach einer internen Schulung wird Ihnen Ihr eigenes Kundenportfolio (B2B) zugewiesen.",
+          "Sie bieten dem Kunden eine durchgängige Betreuung, Beratung und Service.",
+          "Sie erstellen Angebote und akquirieren neue Zielgruppen.",
+          "Sie halten die Kundenakten auf dem neuesten Stand und treiben das Cross-Selling innerhalb des bestehenden Portfolios voran.",
+          "Sie übernehmen die Kommunikation mit den Kunden per Telefon und E-Mail.",
+          "Gemeinsam mit Ihren Kollegen bieten Sie einen After-Sales-Service und streben eine optimale Kundenzufriedenheit an.",
+          "Sie unterstützen das kommerzielle Außendienstteam."
+        ],
+        "profile": [
+          "Ein Bachelor-Abschluss oder A2 mit einschlägiger kaufmännisch-administrativer Erfahrung.",
+          "Fließend in Niederländisch, Französisch und Englisch (mündlich und schriftlich); zusätzliche Sprachen sind ein Plus.",
+          "Sie arbeiten gerne im Team und haben ein Auge für Details.",
+          "Ausgeprägte administrative Fähigkeiten und ein hervorragender Kommunikator; Erfahrung im telefonischen Kontakt ist unerlässlich.",
+          "Beharrlich, diszipliniert, verantwortungsbewusst und durchsetzungsstark."
+        ],
+        "offer": [
+          "Eine unbefristete Vollzeitstelle in einem dynamischen Unternehmen, das persönliche Entwicklung schätzt.",
+          "Ein marktübliches Gehalt mit Zusatzleistungen.",
+          "Eine Position mit Verantwortung und Autonomie."
+        ]
+      },
+      "sme-portfolio-manager": {
+        "title": "Portfoliomanager KMU",
+        "location": "Brügge",
+        "contract": "Vollzeit – unbefristet",
+        "intro": "Als Portfoliomanager für KMU sind Sie für die professionelle Verwaltung der Versicherungsakten der Ihnen zugewiesenen Kunden verantwortlich.",
+        "tasks": [
+          "Sie sind der bevorzugte Ansprechpartner für die Ihnen zugewiesenen Kunden.",
+          "Sie übernehmen die professionelle Verwaltung ihrer Versicherungsakten.",
+          "Sie begleiten die Akte von Beginn an und sorgen für eine korrekte Bearbeitung bis zur Produktion.",
+          "Sie unterstützen den Account Manager bei seinen kommerziellen Kontakten."
+        ],
+        "profile": [
+          "Ein Bachelor-Abschluss in Finanz- und Versicherungswesen mit Erfahrung oder Erfahrung in der KMU-Welt.",
+          "Sie arbeiten organisiert, sorgfältig, selbstständig und lösungsorientiert.",
+          "Sie sprechen Französisch und Englisch fließend, sowohl mündlich als auch schriftlich.",
+          "Sie sind ein guter Kommunikator mit einer Kunden- und Serviceorientierung."
+        ],
+        "offer": [
+          "Eine unbefristete Vollzeitstelle in einem dynamischen Unternehmen.",
+          "Ein marktübliches Gehalt mit Zusatzleistungen.",
+          "Eine Position mit Verantwortung und Autonomie."
+        ]
+      },
+      "life-insurance-advisor": {
+        "title": "Berater Lebensversicherung",
+        "location": "Sint-Andries (Brügge)",
+        "contract": "Vollzeit",
+        "intro": "D'hondt Insurance baut seine Lebensversicherungsdienstleistungen aus und sucht einen motivierten Versicherungsberater zur Betreuung sowohl privater als auch geschäftlicher Kunden.",
+        "tasks": [
+          "Sie bauen Ihr eigenes Kundenportfolio im Segment der Lebensversicherung auf und verwalten es.",
+          "Sie analysieren die Bedürfnisse der Kunden in Bezug auf Rentenaufbau, Todesfallabsicherung, langfristiges Sparen, IPT, VAPZ und mehr.",
+          "Sie erstellen personalisierte Vorschläge in Zusammenarbeit mit unseren Partnern.",
+          "Sie helfen mit, die strategische Entwicklung der Lebensversicherungsdienstleistungen bei D'hondt Insurance zu gestalten.",
+          "Sie bauen Kundenbeziehungen auf, die auf Vertrauen und langfristiger Zusammenarbeit beruhen."
+        ],
+        "profile": [
+          "Erfahrung in der Versicherungsbranche, vorzugsweise im Bereich Leben und Investitionen.",
+          "Die erforderlichen FSMA-Zulassungen oder die Bereitschaft, sie zu erwerben.",
+          "Eine kommerzielle Denkweise und die Fähigkeit, selbstständig zu arbeiten.",
+          "Ausgeprägte professionelle Kommunikationsfähigkeiten, sowohl mündlich als auch schriftlich.",
+          "Ein Auge für Details und ein ausgeprägtes Verantwortungsbewusstsein.",
+          "Kundenorientiert mit einer langfristigen Perspektive."
+        ],
+        "offer": [
+          "Eine herausfordernde Position mit Autonomie und Raum zur Entfaltung.",
+          "Eine aktive Rolle beim Aufbau einer wichtigen Säule unseres Unternehmens.",
+          "Ein marktübliches Gehalt entsprechend Ihrer Erfahrung.",
+          "Unterstützung bei Schulungen und beruflicher Weiterentwicklung.",
+          "Ein kollegiales Teamumfeld und ein umfangreiches Paket an Zusatzleistungen.",
+          "Ein Firmenwagen."
+        ]
+      },
+      "internship": {
+        "title": "Praktikum",
+        "tag": "Für Studierende",
+        "meta": [
+          "Für Studierende",
+          "Beginn und Dauer: nach Absprache"
+        ],
+        "intro": "Möchten Sie während Ihres Studiums entdecken, wie ein Versicherungsmakler wirklich arbeitet? Bei D’hondt Insurance können Sie in verschiedenen Abteilungen mitarbeiten. So lernen Sie das Maklerhandwerk von innen kennen, arbeiten an echten Kundenakten und haben einen persönlichen Praktikumsbetreuer an Ihrer Seite.",
+        "headings": {
+          "description": "Über das Praktikum",
+          "tasks": "Mögliche Abteilungen",
+          "profile": "Für wen"
+        },
+        "apply": "Jetzt bewerben",
+        "tasks": [
+          "**Produktion:** Angebote und Policen für Unternehmen und Privatkunden erstellen.",
+          "**Schadenbearbeitung:** Schadensfälle mitbetreuen, von der Meldung bis zur Regulierung.",
+          "**Verwaltung:** Policen- und Kundenverwaltung zügig bearbeiten.",
+          "Etwas anderes im Sinn? Lassen Sie es uns wissen."
+        ],
+        "profile": [
+          "Sie absolvieren ein Bachelor- oder Kurzstudium: Finanz- und Versicherungswesen, Betriebswirtschaft, Office Management, Rechtspraxis, …",
+          "Sie sind lernbegierig, sorgfältig und kommunikativ."
+        ],
+        "offer": [
+          "Ein abwechslungsreiches Praktikum über mehrere Abteilungen hinweg.",
+          "Ausbildung am Arbeitsplatz, gemeinsam mit erfahrenen Kollegen.",
+          "Ein herzliches Arbeitsklima, in dem Sie schnell Teil des Teams werden."
+        ]
+      }
+    },
+    "spontaneous": {
+      "title": "Initiativbewerbung",
+      "body": "Keine Stelle, die ganz zu Ihnen passt? Senden Sie uns unverbindlich Ihren Lebenslauf und Ihr Anschreiben und lassen Sie uns wissen, in welchem Bereich Sie arbeiten möchten. Wir melden uns dann zeitnah bei Ihnen, um die Möglichkeiten zu besprechen.",
+      "cta": "Initiativ bewerben"
+    },
+    "application": {
+      "title": "Bewerben",
+      "intro": "Sie möchten sich bei D'hondt Insurance bewerben? Ob auf eine offene Stelle oder initiativ: Füllen Sie das Formular aus, und wir nehmen so schnell wie möglich Kontakt mit Ihnen auf.",
+      "close": "Schließen",
+      "phoneLabel": "Telefon",
+      "mailLabel": "E-Mail",
+      "form": {
+        "firstName": "Vorname",
+        "lastName": "Nachname",
+        "email": "E-Mail-Adresse",
+        "phone": "Telefonnummer",
+        "vacancy": "Auf welche Stelle bewerben Sie sich?",
+        "spontaneous": "Initiativbewerbung",
+        "availableFrom": "Verfügbar ab",
+        "street": "Straße & Nr.",
+        "postalCode": "Postleitzahl",
+        "city": "Ort",
+        "diploma": "Höchster Abschluss",
+        "motivation": "Beschreiben Sie hier Ihre Motivation.",
+        "cv": "Lebenslauf hochladen",
+        "cvNote": "PDF oder Word, max. 4 MB.",
+        "privacy": "Ich stimme der Verarbeitung meiner Daten im Rahmen dieses Formulars zu, wie in der <link>Datenschutzerklärung</link> beschrieben.",
+        "recaptcha": "Diese Website ist durch reCAPTCHA geschützt; es gelten die Datenschutzerklärung und die Nutzungsbedingungen von Google.",
+        "submit": "Bewerbung absenden",
+        "cvTooLarge": "Diese Datei ist zu groß (max. 4 MB).",
+        "cvWrongType": "Bitte wählen Sie eine PDF- oder Word-Datei.",
+        "cvRemove": "Entfernen"
+      },
+      "status": {
+        "submitting": "Wird gesendet …",
+        "successTitle": "Ihre Bewerbung ist bei uns eingegangen",
+        "successBody": "Vielen Dank für Ihr Interesse. Wir prüfen Ihre Bewerbung und nehmen so schnell wie möglich Kontakt mit Ihnen auf.",
+        "successReference": "Referenz: {reference}",
+        "errorTitle": "Senden fehlgeschlagen",
+        "errorBody": "Ihre Bewerbung konnte nicht gesendet werden. Bitte versuchen Sie es erneut oder schreiben Sie uns an hr@dhondt-insurance.com.",
+        "retry": "Erneut versuchen"
+      }
+    },
+    "why": {
+      "title": "Warum D’hondt?",
+      "items": [
+        {
+          "title": "Kurze Wege",
+          "body": "Keine langen Umwege: Ihre Fragen und Ideen kommen schnell an, und Entscheidungen fallen nah bei den Menschen selbst."
+        },
+        {
+          "title": "Im Beruf wachsen",
+          "body": "Sie besuchen Schulungen und lernen jeden Tag von Kollegen mit langjähriger Erfahrung. So bauen Sie Schritt für Schritt Ihre eigene Expertise auf."
+        },
+        {
+          "title": "Ein enges Team",
+          "body": "Gemeinsam anpacken und gemeinsam Erfolge feiern. Kollegen helfen einander gern, auch an hektischen Tagen."
+        },
+        {
+          "title": "Nach vorne schauen",
+          "body": "Wir verbinden persönliche Beratung mit smarter Technologie, unter anderem im Flottenmanagement und in der Schadenprävention. Sie gestalten das Büro von morgen mit."
+        },
+        {
+          "title": "Ein persönlicher Ansatz",
+          "body": "Bei D’hondt Insurance steht der Mensch im Mittelpunkt, auf beiden Seiten des Schreibtischs. Unsere Kunden erhalten maßgeschneiderte Beratung von jemandem, der sie kennt. Und als Kollege erhalten Sie dieselbe Aufmerksamkeit: eine offene Tür, ein offenes Ohr und Raum zum Wachsen."
+        }
+      ]
+    }
+  },
+  "News": {
+    "title": "Aktuelles",
+    "eyebrow": "Bleiben Sie auf dem Laufenden",
+    "intro": "Wir halten Sie über die neuesten Updates bei D'hondt Insurance, Entwicklungen in der Versicherungswelt und neue Policen auf dem Laufenden.",
+    "heroImage": "Ein Kunde wird an der Rezeption von D'hondt Insurance betreut",
+    "readMore": "Mehr lesen",
+    "backToNews": "Zurück zu den Nachrichten",
+    "searchLabel": "Nachrichten durchsuchen",
+    "filterAll": "Alle Artikel",
+    "noResults": "Keine Artikel entsprechen Ihrer Suche.",
+    "empty": "Es gibt noch keine Nachrichtenartikel. Schauen Sie bald wieder vorbei.",
+    "categories": {
+      "insights": "Einblicke",
+      "news-updates": "Neuigkeiten & Updates",
+      "tips-advice": "Tipps & Ratschläge"
+    },
+    "articles": {}
+  },
+  "Cookies": {
+    "title": "Cookies auf dieser Website",
+    "body": "Wir verwenden notwendige Cookies, damit die Website funktioniert. Andere Cookies setzen wir nur mit Ihrer Einwilligung. Mehr dazu in unserer <link>Cookie-Richtlinie</link>.",
+    "acceptAll": "Alle akzeptieren",
+    "rejectAll": "Alle ablehnen",
+    "preferences": "Einstellungen anpassen",
+    "saveChoice": "Auswahl speichern",
+    "categories": {
+      "necessary": {
+        "label": "Notwendig",
+        "description": "Erforderlich, damit die Website funktioniert. Diese Cookies können nicht deaktiviert werden."
+      },
+      "analytics": {
+        "label": "Statistiken",
+        "description": "Helfen uns zu verstehen, wie Besucher die Website nutzen."
+      },
+      "marketing": {
+        "label": "Marketing",
+        "description": "Werden verwendet, um Werbung relevanter zu gestalten."
+      }
+    }
+  },
+  "Legal": {
+    "contact": "Fragen zu dieser Seite? Schreiben Sie uns an info@dhondt-insurance.com oder rufen Sie +32 50 46 10 46 an.",
+    "placeholderNotice": "Diese Seite ist noch nicht endgültig. Der Rechtstext wird von D'hondt Insurance geliefert; die Struktur unten steht fest.",
+    "dutchOnlyNotice": "Dieses Dokument ist nur auf Niederländisch verfügbar. Die niederländische Fassung unten ist der rechtsverbindliche Text.",
+    "privacy": {
+      "title": "Datenschutzerklärung",
+      "lead": "Wie D'hondt Insurance Ihre personenbezogenen Daten verarbeitet, warum und welche Rechte Sie dabei haben."
+    },
+    "cookies": {
+      "title": "Cookie-Richtlinie",
+      "lead": "Welche Cookies diese Website verwendet und wie Sie Ihre Auswahl ändern."
+    },
+    "mifid": {
+      "title": "AssurMiFID-Verhaltensregeln",
+      "lead": "Gesetzlich vorgeschriebene Informationen über unsere Dienstleistungen als Versicherungsmakler."
+    },
+    "disclaimer": {
+      "title": "Haftungsausschluss",
+      "lead": "Die Bedingungen, unter denen Sie diese Website nutzen."
+    }
+  }
+}

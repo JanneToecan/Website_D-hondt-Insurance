@@ -1,0 +1,41 @@
+name: Deploy
+
+# Runs Combell's Node.js pipeline after a merge into `master`. `master` is
+# protected, so a push here is always a merged pull request whose build already
+# passed CI — this only tells Combell to pull and deploy it.
+#
+# The pipeline trigger is created in Combell (Node.js instance → pipeline
+# triggers) and its URL + secret are stored as repository secrets. See
+# docs/hosting-combell.md.
+on:
+  push:
+    branches: [master]
+  # Redeploy by hand (e.g. after changing an environment variable in Combell).
+  workflow_dispatch:
+
+# One deploy at a time, and never cancel one halfway: a second merge queues.
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  trigger:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Trigger Combell pipeline
+        env:
+          TRIGGER_URL: ${{ secrets.COMBELL_TRIGGER_URL }}
+          TRIGGER_SECRET: ${{ secrets.COMBELL_TRIGGER_SECRET }}
+        run: |
+          if [ -z "$TRIGGER_URL" ] || [ -z "$TRIGGER_SECRET" ]; then
+            echo "COMBELL_TRIGGER_URL / COMBELL_TRIGGER_SECRET are not set" >&2
+            exit 1
+          fi
+          # jq builds the body so the secret is never interpolated into JSON by hand.
+          jq -n --arg secret "$TRIGGER_SECRET" '{secret: $secret, ref: "master"}' |
+            curl -sS --fail-with-body -X POST "$TRIGGER_URL" \
+              --header "Content-Type: application/json; charset=utf-8" \
+              --data @-

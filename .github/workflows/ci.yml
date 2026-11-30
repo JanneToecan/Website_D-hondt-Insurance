@@ -1,0 +1,60 @@
+name: CI
+
+# Combell's pipeline has no preview deploys and no rollback, so a broken
+# `master` is found in production. This gates it: same build, same serve.
+#
+# Only on pull requests into `master`. `master` is protected, so a merged PR is
+# the only way in and it was already built here; pushes to `dev` are not
+# deployed anywhere and do not need their own run.
+on:
+  pull_request:
+    branches: [master]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+
+      # Version comes from `packageManager` in the root package.json.
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .node-version
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - run: pnpm lint
+
+      # Through npm on purpose: this is the exact script Combell runs, including
+      # its own install. NODE_ENV=production proves devDependencies still land.
+      - name: Build (as Combell does)
+        run: npm run build
+        env:
+          NODE_ENV: production
+
+      - name: Serve and request a page
+        run: |
+          npm run serve &
+          for i in $(seq 1 30); do
+            if curl -fsS -o /dev/null "http://localhost:$PORT/nl/business"; then
+              echo "served on \$PORT=$PORT"
+              exit 0
+            fi
+            sleep 1
+          done
+          echo "site did not answer on port $PORT" >&2
+          exit 1
+        env:
+          NODE_ENV: production
+          PORT: 4123

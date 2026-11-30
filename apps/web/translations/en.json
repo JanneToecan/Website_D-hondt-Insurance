@@ -1,0 +1,2931 @@
+{
+  "Nav": {
+    "business": "Business",
+    "personal": "Private",
+    "sectors": "Sectors",
+    "insurances": "Solutions",
+    "personalInsurances": "Personal insurances",
+    "tools": "Digital tools",
+    "contact": "Contact",
+    "about": "About us",
+    "jobs": "Jobs",
+    "news": "News",
+    "claim": "Report a claim",
+    "approach": "Our approach",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "Home": {
+    "tagline": "We protect <em>your future</em>",
+    "introLead": "At D'hondt Insurance everything revolves around security and peace of mind, tailored to your life and business.",
+    "intro": "What sets us apart is the combination of deep expertise, digital efficiency and a personal approach. Whether you are an entrepreneur, self-employed or a private individual: we make complex insurance clear and practical.",
+    "intro2": "Thanks to years of experience and strong sector knowledge, we combine advice with smart digitalisation. That way our clients gain speed, overview and clarity.",
+    "intro3": "With D'hondt Insurance you choose considered advice and the right cover — no surprises, maximum certainty.",
+    "heroImage": {
+      "business": "D'hondt Insurance team",
+      "personal": "Family on the move"
+    },
+    "why": {
+      "eyebrow": "Why D'hondt Insurance",
+      "body": "We are the insurer for every SME. Haulier, construction firm or joiner? We speak your language — literally and figuratively. With us there are no middlemen or complicated constructions, just straight-to-the-point, transparent advice.",
+      "cta": "Our approach",
+      "image": "Our office in Bruges"
+    },
+    "pillars": {
+      "entrepreneurs": {
+        "title": "Entrepreneurs",
+        "body": "The insurance partner par excellence for every SME, small or large."
+      },
+      "international": {
+        "title": "Across borders",
+        "body": "We offer solutions across Europe."
+      },
+      "transport": {
+        "title": "Transport",
+        "body": "Specialist in transport insurance and digitalisation."
+      }
+    },
+    "personal": {
+      "eyebrow": "Our personal insurance",
+      "intro": "We are there for you at home too. Discover our insurance for you, your family and your belongings.",
+      "prev": "Previous insurance",
+      "next": "Next insurance"
+    },
+    "promo": {
+      "claim": {
+        "title": "Suffered damage?",
+        "subtitle": "Report it quickly and easily online",
+        "cta": "Report a claim"
+      },
+      "contact": {
+        "title": "Have a question or need advice?",
+        "subtitle": "We're here for you",
+        "cta": "Contact us"
+      }
+    },
+    "insurances": {
+      "eyebrow": "Our insurance",
+      "more": "Learn more",
+      "advice": {
+        "title": "Tailored advice",
+        "body": "Not sure which insurance you need? Our specialists are happy to help.",
+        "cta": "Contact us"
+      },
+      "eyebrowAll": "All our insurance for businesses",
+      "eyebrowPersonal": "Our personal insurance"
+    },
+    "jobs": {
+      "title": "Jobs – come work at D'hondt Insurance!",
+      "body": "At D'hondt Insurance we build security every day for our clients – and for our team. We are a warm, family-run organisation where people come first.\n\nAre you ready for a challenging career in the insurance world, in an environment where trust, humanity and expertise go hand in hand? Then we'd like to meet you.\n\nDiscover our vacancies and become part of the D'hondt story.",
+      "cta": "View all jobs",
+      "imageLeft": "Colleagues at work",
+      "imageRight": "Our team"
+    },
+    "news": {
+      "eyebrow": "News",
+      "heading": "Stay up to date",
+      "body": "We keep you up to date on all the latest news at D'hondt Insurance, developments in insurance, new policies in our range and much more!",
+      "more": "Read more"
+    }
+  },
+  "Insurances": {
+    "liability": {
+      "label": "Liability",
+      "teaser": "From operational to professional liability: protection when you are held responsible."
+    },
+    "goods": {
+      "label": "Property",
+      "teaser": "Insure your buildings, machinery and stock against fire, theft and more."
+    },
+    "construction": {
+      "label": "Construction risks",
+      "teaser": "Cover sites, equipment and liability throughout the entire building process."
+    },
+    "vehicles": {
+      "label": "Vehicles",
+      "teaser": "From a single van to a full fleet: tailored cover out on the road."
+    },
+    "transport": {
+      "label": "Transport",
+      "teaser": "Protect goods in transit and your transport operations worldwide."
+    },
+    "marine": {
+      "label": "Marine",
+      "teaser": "Specialised cover for inland shipping, cargo and maritime risks."
+    },
+    "workAccidents": {
+      "label": "Work accidents",
+      "teaser": "Legally required protection for your employees at and outside work."
+    },
+    "digitalRisks": {
+      "label": "Digital risks",
+      "teaser": "Cyber cover against data breaches, hacking and digital damage."
+    },
+    "events": {
+      "label": "Events",
+      "teaser": "Insure your event against cancellation, liability and damage."
+    },
+    "bicycle": {
+      "label": "Bicycle",
+      "teaser": "From company bikes to bike leasing: covered against damage and theft."
+    },
+    "sport": {
+      "label": "Sport",
+      "teaser": "Cover for clubs, athletes and sporting events."
+    },
+    "fire": {
+      "label": "Fire",
+      "teaser": "Protect your home and contents against fire, storm and water damage."
+    },
+    "car": {
+      "label": "Car",
+      "teaser": "From third-party to fully comprehensive: the right car insurance for every driver."
+    },
+    "family": {
+      "label": "Family liability",
+      "teaser": "Covers damage you or your family accidentally cause to others."
+    },
+    "sportEvent": {
+      "label": "Sport & event",
+      "teaser": "Covered while playing sport and at events."
+    },
+    "art": {
+      "label": "Art",
+      "teaser": "Protect your artworks and collection against theft, fire and damage."
+    },
+    "pleasureBoats": {
+      "label": "Pleasure craft",
+      "teaser": "Your boat insured on the water, in winter storage and in transit."
+    },
+    "legalAid": {
+      "label": "Legal aid",
+      "teaser": "Stand firm in a dispute without the costs holding you back."
+    },
+    "hospitalisation": {
+      "label": "Hospitalisation",
+      "teaser": "Your hospital costs covered, so you can focus on getting better."
+    },
+    "pensionDeath": {
+      "label": "Pension & death",
+      "teaser": "Build up your pension and protect the people you leave behind."
+    }
+  },
+  "PersonalInsurance": {
+    "others": {
+      "heading": "Our other personal insurances",
+      "intro": "At D’hondt Insurance, personal advice and tailored insurance come first. That way you can be sure of a solution that fits your situation perfectly."
+    },
+    "fire": {
+      "heading": "Your home and contents well protected",
+      "body": "Your home is more than just a building. That is why good fire insurance matters: it protects you against the financial consequences of unexpected damage.",
+      "body2": "At D’hondt Insurance we look together at the protection that suits your home, your belongings and your personal situation, so your fire insurance covers what matters to you.",
+      "sections": {
+        "risks": {
+          "title": "More than fire alone",
+          "lead": "Besides fire, other risks can come into play. Good fire insurance protects your home against a wide range of unexpected damage.",
+          "items": {
+            "fire": {
+              "title": "Fire",
+              "body": "Damage from fire, smoke and soot."
+            },
+            "water": {
+              "title": "Water damage",
+              "body": "For example from a burst pipe."
+            },
+            "storm": {
+              "title": "Storm and hail",
+              "body": "Damage to the roof, façade, windows or solar panels."
+            },
+            "glass": {
+              "title": "Glass breakage",
+              "body": "Windows, doors and other glass surfaces."
+            },
+            "flood": {
+              "title": "Flooding"
+            },
+            "electrical": {
+              "title": "Electrical appliances",
+              "body": "Damage from a short circuit or power surge."
+            }
+          }
+        },
+        "buildingContents": {
+          "title": "The building and everything in it",
+          "lead": "Fire insurance protects both your home itself and its contents. Together we work out which amounts and cover suit your situation.",
+          "items": {
+            "building": {
+              "title": "Your home",
+              "body": "Everything fixed to the home: walls, roof and floors, windows and doors, the fitted kitchen and bathroom, heating and electrics."
+            },
+            "contents": {
+              "title": "Your contents",
+              "body": "Everything you would take with you when moving: furniture and decoration, clothes and personal belongings, electronics and household appliances."
+            }
+          }
+        }
+      },
+      "extras": "Depending on your situation, cover for <b>theft</b>, <b>legal aid</b> or <b>indirect damage</b> may also be worth considering.",
+      "special": {
+        "lead": "Special situations can call for extra protection too. We look together at what applies to you.",
+        "question": "Do you have a <mark>swimming pool</mark> or a <mark>garden</mark> with a <mark>shed</mark>, a <mark>holiday home</mark>, <mark>children in student housing</mark>, or are you planning a <mark>building or renovation project</mark>?"
+      },
+      "cta": "Looking for tailored fire insurance?"
+    },
+    "car": {
+      "heading": "On the road without worries, with tailored car insurance",
+      "body": "Good car insurance protects you against the financial consequences of an accident or damage to your car. At D’hondt Insurance we look together at the cover that suits your car, how you use it and your personal situation. Just bought a new car, driving a second-hand one or using your car every day? Then your insurance should match your specific situation.",
+      "body2": "At D’hondt Insurance we help you weigh up the options and put together car insurance that meets your needs. Driving a classic? We also tailor a policy to your vintage car.",
+      "sections": {
+        "build": {
+          "title": "Build up your car insurance",
+          "tiers": {
+            "basic": {
+              "eyebrow": "The basics",
+              "title": "Motor liability insurance",
+              "body": "Compulsory for every car. Covers the damage you cause to others with your car."
+            },
+            "extend": {
+              "eyebrow": "Extend",
+              "title": "Extra cover",
+              "body": "Extend the basic cover to your needs, for example with:",
+              "list": {
+                "legalAid": "Legal aid",
+                "driver": "Driver insurance",
+                "glass": "Glass breakage",
+                "theft": "Theft"
+              }
+            },
+            "full": {
+              "eyebrow": "Fully protected",
+              "title": "Omnium",
+              "body": "Broader cover can also be worthwhile when you damage your own car.",
+              "options": {
+                "mini": {
+                  "title": "Mini omnium",
+                  "body": "Protection against fire, theft and natural forces, among others."
+                },
+                "full": {
+                  "title": "Full omnium",
+                  "body": "Damage to your own car after an accident is covered too."
+                }
+              }
+            }
+          }
+        },
+        "oldtimer": {
+          "title": "Your classic deserves its own insurance",
+          "lead": "A vintage car is more than a means of transport. It is often a passion, an investment or a piece of family history. Ordinary car insurance takes little account of that, so we put together a tailored policy for your classic.",
+          "button": "Request a quote for your classic",
+          "items": {
+            "agreedValue": {
+              "title": "Agreed value",
+              "body": "After damage or theft, your car is compensated at a value we set together beforehand, not at its current market value."
+            },
+            "usage": {
+              "title": "Tailored to your use",
+              "body": "Do you mostly drive at weekends, to meets or rallies? Your policy takes that limited use into account."
+            },
+            "omnium": {
+              "title": "Omnium for your classic",
+              "body": "Protection against fire, theft, natural forces and damage, even while your car is parked."
+            }
+          }
+        }
+      },
+      "cta": "Looking for tailored car insurance?"
+    },
+    "art": {
+      "heading": "Your art collection deserves tailored protection",
+      "body": "A work of art is often valuable not only financially but also personally or emotionally. A standard insurance policy therefore does not always offer the protection it needs.",
+      "body2": "With art insurance you can protect your collection against a range of risks. At D’hondt Insurance we look together at the risks that are relevant to your collection.",
+      "sections": {
+        "risks": {
+          "title": "What is covered?",
+          "lead": "Depending on your situation, the insurance can cover these risks, among others.",
+          "items": {
+            "theft": {
+              "title": "Theft",
+              "body": "Theft or attempted theft of your artworks or collection."
+            },
+            "damage": {
+              "title": "Damage",
+              "body": "Accidental damage, for example from a fall or while hanging a piece."
+            },
+            "fire": {
+              "title": "Fire",
+              "body": "Damage to your artworks from fire, smoke and soot."
+            },
+            "loss": {
+              "title": "Loss",
+              "body": "When an artwork goes missing, for example during a move."
+            },
+            "water": {
+              "title": "Water damage",
+              "body": "Damage from a leak, a burst pipe or a flood."
+            }
+          }
+        },
+        "locations": {
+          "title": "At home, in transit or on display",
+          "lead": "Where your art is kept helps determine the protection it needs. Adapted cover can also be important during transport, a move or an exhibition.",
+          "items": {
+            "home": {
+              "title": "At home",
+              "body": "How your works are stored helps determine the cover you need."
+            },
+            "transit": {
+              "title": "In transit",
+              "body": "A work of art runs extra risk during transport or a move."
+            },
+            "exhibited": {
+              "title": "On display",
+              "body": "Suitable cover stays important when your work is exhibited."
+            }
+          }
+        }
+      },
+      "cta": "Looking for tailored art insurance?"
+    },
+    "family": {
+      "heading": "Well protected in everyday life",
+      "body": "Accidents happen. Family liability insurance protects you against the financial consequences when you or a member of your household accidentally causes damage to others.",
+      "body2": "At D’hondt Insurance we look together at the protection that suits you and your family, so your family liability insurance fits your personal situation.",
+      "sections": {
+        "insured": {
+          "title": "Who is insured?",
+          "lead": "Family liability insurance protects not just you, but the whole household.",
+          "items": {
+            "partner": {
+              "title": "You and your partner",
+              "body": "The policyholder and whoever lives with them."
+            },
+            "pets": {
+              "title": "Your pets",
+              "body": "Damage caused by your dog, cat or other pet."
+            },
+            "children": {
+              "title": "Your children",
+              "body": "Also while they are in student housing or staying elsewhere for a while."
+            },
+            "help": {
+              "title": "Babysitters and domestic help",
+              "body": "When they cause damage in your private life."
+            },
+            "household": {
+              "title": "Everyone living with you",
+              "body": "Everyone who lives under the same roof."
+            }
+          }
+        },
+        "examples": {
+          "title": "Accidents happen",
+          "lead": "Family liability insurance steps in when you or a member of your household accidentally causes damage to someone else in everyday life, for example while cycling, playing sport or playing, but also an accident at someone’s home or damage caused by your pet.",
+          "items": {
+            "onTheRoad": {
+              "title": "On the road",
+              "body": "You accidentally cycle into a parked car, or your child knocks over a passer-by."
+            },
+            "sport": {
+              "title": "During sport and play",
+              "body": "A football goes through the neighbours’ window."
+            },
+            "pet": {
+              "title": "With your pet",
+              "body": "Your dog runs into the street and causes an accident."
+            }
+          }
+        }
+      },
+      "extras": "Besides the damage itself, additional costs can come into play. Think of <b>legal aid</b> or cover for <b>specific risks</b>.",
+      "special": {
+        "lead": "Special situations can call for extra protection too. We look together at what applies to you.",
+        "question": "Are your <mark>children</mark> moving into <mark>student housing</mark>, do you have a <mark>second home</mark>, <mark>pets</mark> or <mark>activities</mark> with a higher risk of damage?"
+      },
+      "cta": "Looking for tailored family liability insurance?"
+    },
+    "pleasureBoats": {
+      "heading": "Your pleasure boat well protected",
+      "body": "Your pleasure boat stands for freedom, relaxation and good times on the water. That is why good insurance matters: it protects you against the financial consequences of unexpected damage or accidents.",
+      "body2": "At D’hondt Insurance we look together at the protection that suits your boat and the way you sail, so your insurance covers what matters to you.",
+      "sections": {
+        "risks": {
+          "title": "What is covered?",
+          "lead": "Besides damage to the boat, other risks can come into play.",
+          "items": {
+            "theft": {
+              "title": "Theft",
+              "body": "Of the boat itself, the engine or parts."
+            },
+            "fire": {
+              "title": "Fire",
+              "body": "Fire damage on board or in the harbour."
+            },
+            "storm": {
+              "title": "Storm",
+              "body": "Damage from wind, waves or severe weather."
+            },
+            "vandalism": {
+              "title": "Vandalism",
+              "body": "Deliberate damage by third parties, also ashore."
+            },
+            "transport": {
+              "title": "Transport",
+              "body": "Damage while your boat is transported by road."
+            },
+            "collision": {
+              "title": "Collision",
+              "body": "A collision with another boat, the quay or an object."
+            }
+          }
+        },
+        "onBoard": {
+          "title": "Well protected on board too",
+          "lead": "Depending on your situation, additional cover may be worth considering, for example for the people on board, the equipment on board or assistance on the water.",
+          "items": {
+            "occupants": {
+              "title": "People on board",
+              "body": "Protection for the people on board in an accident."
+            },
+            "equipment": {
+              "title": "Equipment on board",
+              "body": "Navigation equipment, sails, life-saving gear and other equipment."
+            },
+            "assistance": {
+              "title": "Assistance on the water",
+              "body": "Help when you break down or run into trouble along the way."
+            }
+          }
+        }
+      },
+      "extras": "The right cover depends on the <b>type of boat</b>, how it is <b>used</b> and what it is <b>worth</b>.",
+      "special": {
+        "lead": "Special situations can call for extra protection too. We look together at what applies to you.",
+        "question": "Is your boat in <mark>winter storage</mark>, in for <mark>maintenance or repair</mark>, or do you sail in <mark>domestic or foreign waters</mark>?"
+      },
+      "cta": "Looking for insurance for your pleasure boat?"
+    },
+    "shared": {
+      "contact": "Contact us",
+      "ctaBody": "Our experts are happy to help.",
+      "extrasTitle": "Additional cover",
+      "specialTitle": "Special situations",
+      "specialButton": "Discuss your situation",
+      "option": "Option {number}",
+      "badges": {
+        "help": "We can help",
+        "required": "Compulsory"
+      }
+    },
+    "sportEvent": {
+      "heading": "Sporty and carefree",
+      "body": "Whether you play sport yourself, support a club or organise an event, something can always go wrong. An injury, damaged equipment or an accident involving a visitor quickly has financial consequences.",
+      "body2": "At D’hondt Insurance we look together at the cover that suits your activity, so you can focus fully on the sport or the event.",
+      "sections": {
+        "risks": {
+          "title": "What is covered?",
+          "lead": "Depending on your situation, the insurance can cover these risks, among others.",
+          "items": {
+            "accidents": {
+              "title": "Personal accidents",
+              "body": "Medical costs and compensation after an accident while playing sport."
+            },
+            "cancellation": {
+              "title": "Cancellation",
+              "body": "The costs when an event cannot go ahead."
+            },
+            "liability": {
+              "title": "Civil liability",
+              "body": "Damage you cause to others as an athlete or organiser."
+            },
+            "rentedEquipment": {
+              "title": "Rented equipment",
+              "body": "Damage to tents, stages or infrastructure you rent."
+            },
+            "sportsEquipment": {
+              "title": "Sports equipment",
+              "body": "Theft of or damage to your bike, skis, golf clubs or other gear."
+            }
+          }
+        },
+        "roles": {
+          "title": "For those who play and those who organise",
+          "lead": "An athlete has different needs from an organiser, so we tailor the insurance to your role and your activity.",
+          "items": {
+            "athlete": {
+              "title": "As an athlete",
+              "body": "Protection after an accident in training or competition, and for your sports equipment."
+            },
+            "organiser": {
+              "title": "As an organiser",
+              "body": "Your liability towards participants and visitors, and damage to rented equipment."
+            },
+            "cancellation": {
+              "title": "On cancellation",
+              "body": "When your event unexpectedly cannot go ahead, for example because of bad weather."
+            }
+          }
+        }
+      },
+      "cta": "Looking for tailored sports insurance?"
+    },
+    "legalAid": {
+      "heading": "Standing firm in a dispute",
+      "body": "A disagreement with the neighbours, a dispute with your employer or a contractor who does not keep to the agreement: a conflict sometimes goes further than you would like. Standing up for your rights can quickly become expensive.",
+      "body2": "Legal aid insurance covers those costs, so you can defend your position without the bill holding you back. At D’hondt Insurance we find the formula that suits your situation together.",
+      "sections": {
+        "disputes": {
+          "title": "Which disputes?",
+          "lead": "Depending on your policy, legal aid can step in for many situations in everyday life.",
+          "items": {
+            "work": {
+              "title": "Work",
+              "body": "A conflict with your employer about your contract, pay or dismissal."
+            },
+            "housing": {
+              "title": "Housing",
+              "body": "A dispute with your landlord, the neighbours or a contractor."
+            },
+            "traffic": {
+              "title": "Traffic",
+              "body": "After an accident, or when you are prosecuted for a traffic offence."
+            },
+            "purchases": {
+              "title": "Purchases",
+              "body": "A webshop or seller that does not deliver what was promised."
+            },
+            "tax": {
+              "title": "Tax",
+              "body": "An audit or disagreement with the tax authorities."
+            }
+          }
+        },
+        "reimbursed": {
+          "title": "What is covered?",
+          "lead": "From a first attempt at mediation to a court case: the insurance pays the costs needed to defend your rights.\n\nThe damage itself and any fines are not included. A minimum amount in dispute often applies too.",
+          "items": {
+            "lawyer": {
+              "title": "Your lawyer",
+              "body": "The fees of the lawyer who defends your interests. Many policies let you choose them yourself."
+            },
+            "experts": {
+              "title": "Experts and advisers",
+              "body": "An expert, accountant or tax adviser who helps build your case."
+            },
+            "procedure": {
+              "title": "Legal costs",
+              "body": "Court costs, bailiff’s fees and other costs of the proceedings."
+            }
+          }
+        },
+        "linked": {
+          "title": "Linked or separate?",
+          "lead": "Legal aid comes in two forms. Which suits you best depends on what you want to insure.",
+          "items": {
+            "addOn": {
+              "title": "As an add-on to another policy",
+              "body": "You add legal aid to your car, fire or family liability insurance. Simple and affordable, but the cover only applies to disputes related to that policy, such as a disagreement after a road accident."
+            },
+            "standalone": {
+              "title": "As a separate policy",
+              "body": "You add legal aid to your car, fire or family liability insurance. Simple and affordable, but the cover only applies to disputes related to that policy, such as a disagreement after a road accident."
+            }
+          }
+        }
+      },
+      "cta": "Looking for tailored legal aid insurance?"
+    },
+    "hospitalisation": {
+      "heading": "Cared for without worries",
+      "body": "A hospital stay usually comes unexpectedly. On top of the care itself, the bill can add up quickly, especially with a private room or doctors’ fee supplements. Hospitalisation insurance covers those costs, so you can concentrate on your recovery.",
+      "body2": "At D’hondt Insurance we look together at the formula that suits you and your family, whether you want individual cover or already have group insurance through your employer.",
+      "sections": {
+        "reimbursed": {
+          "title": "What is reimbursed?",
+          "lead": "Depending on the formula you choose, your hospitalisation insurance can reimburse these costs, among others.",
+          "items": {
+            "stay": {
+              "title": "Hospital stay",
+              "body": "The cost of your room and stay during an admission."
+            },
+            "dayCare": {
+              "title": "Day hospitalisation",
+              "body": "Including a procedure without an overnight stay."
+            },
+            "fees": {
+              "title": "Fee supplements",
+              "body": "The supplements doctors and specialists may charge."
+            },
+            "seriousIllness": {
+              "title": "Serious illnesses",
+              "body": "Treatment for a serious illness, even without admission."
+            },
+            "beforeAfter": {
+              "title": "Before and after admission",
+              "body": "Tests, consultations and treatment around your admission."
+            },
+            "medication": {
+              "title": "Medication and supplies",
+              "body": "Medicines, prostheses and medical supplies during your admission."
+            }
+          }
+        },
+        "formula": {
+          "title": "A formula that suits you",
+          "lead": "The room you choose helps determine how high the bill gets. In a private room, doctors may charge fee supplements. Your policy sets which room and which costs are covered.",
+          "items": {
+            "individual": {
+              "title": "Individual policy",
+              "body": "For you and your family, independent of your employer."
+            },
+            "employer": {
+              "title": "Through your employer",
+              "body": "Group insurance, optionally extended to your partner and children."
+            },
+            "afterCareer": {
+              "title": "After your career",
+              "body": "With individual continuation, you stay insured after you retire."
+            }
+          }
+        }
+      },
+      "cta": "Looking for tailored hospitalisation insurance?"
+    },
+    "pensionDeath": {
+      "heading": "Building tomorrow today",
+      "body": "For most people, the state pension is not enough to keep the same standard of living after their career. Building up extra in good time gives you more financial breathing space later.",
+      "body2": "Just as important is what happens when you are no longer there. With the right life cover, you do not leave your partner and children with financial worries. At D’hondt Insurance we look at both with you.",
+      "sections": {
+        "pillars": {
+          "title": "Your pension rests on four pillars",
+          "lead": "Besides the state pension, there are three ways to build up more yourself. We can help you with the second and third pillars.",
+          "items": {
+            "statutory": {
+              "title": "State pension",
+              "body": "The government pension. How much you receive depends on your career, your income and your status as an employee, civil servant or self-employed person."
+            },
+            "workplace": {
+              "title": "Supplementary pension through work",
+              "body": "For employees, often group insurance through the employer. The self-employed can build up a VAPZ, company directors an individual pension commitment (IPT)."
+            },
+            "savings": {
+              "title": "Pension savings and long-term savings",
+              "body": "For everyone, whatever your status. You build up your own savings and, under certain conditions, enjoy a tax benefit."
+            },
+            "free": {
+              "title": "Free saving and investing",
+              "body": "Everything else you save or invest, without a specific tax benefit."
+            }
+          }
+        },
+        "death": {
+          "title": "Provide for those you leave behind",
+          "lead": "A death is hard enough emotionally. Life insurance makes sure your family does not get into financial difficulty, for example to keep paying off the home or to let the children finish their studies.",
+          "items": {
+            "term": {
+              "title": "Term life insurance",
+              "body": "You choose the term yourself. If you die within that period, your beneficiaries receive the agreed amount."
+            },
+            "mortgage": {
+              "title": "Mortgage protection insurance",
+              "body": "Pays off all or part of your mortgage when you die. If you borrow with two, you choose how much is insured per partner."
+            },
+            "funeral": {
+              "title": "Funeral insurance",
+              "body": "Covers the cost of the funeral, so your loved ones do not have to pay for it themselves."
+            }
+          }
+        }
+      },
+      "extras": "You can <b>combine</b> pension savings and long-term savings. Under certain conditions, both come with a <b>tax benefit</b>.",
+      "special": {
+        "lead": "Every status has its own options to supplement your pension and protect your family. We are happy to set them out for you.",
+        "question": "Are you an <mark>employee</mark>, <mark>self-employed</mark> or a <mark>company director</mark>, or are you planning to buy <mark>a home</mark> soon?"
+      },
+      "cta": "Curious how you can secure your future?"
+    }
+  },
+  "InsuranceDetail": {
+    "heading": "Tailored insurance",
+    "contact": "Contact us",
+    "liability": {
+      "intro": "One moment of inattention, a machine that breaks down or a delivery that does not go to plan: in any business, something can go wrong. If a client, supplier or passer-by suffers damage as a result, your company is held responsible.",
+      "tabsHeading": "Our liability insurances",
+      "heroHeading": "Standing strong against a claim",
+      "intro2": "Liability insurance takes care of those claims, both during your activities and after your product or service has been delivered. We map your risks thoroughly, choose the insurer that suits you best and adjust your policy when your business changes."
+    },
+    "goods": {
+      "intro": "A fire in the warehouse, a machine that breaks down or a storm that damages the roof: one incident can bring your business to a standstill for weeks. And it is not just the damage itself, but also the revenue you lose.",
+      "blocks": {
+        "art": {
+          "title": "Art insurance",
+          "body": "A lifelike painting, a beautiful sculpture or an entire collection … you want your valuable and exclusive works of art properly insured. From private collections to museum pieces, we always arrange art insurance tailored to you.",
+          "toggles": {
+            "secureArt": {
+              "label": "Keep your art safe",
+              "body": "Your artworks stay protected against theft, fire, water damage and damage, whether they hang in your business, sit in storage or are on loan to an exhibition."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Material damage to and loss of the insured artworks, including during transport or a move, compensated on the basis of the value agreed in advance."
+            }
+          }
+        }
+      },
+      "tabsHeading": "Protecting your equipment",
+      "heroHeading": "Your business, well protected",
+      "intro2": "With targeted protection of your assets, you cover the risks to your buildings, fittings, stock and machinery and secure the continuity of your business. We map your risks and put together an insurance package that fits your company."
+    },
+    "construction": {
+      "intro": "Construction projects are becoming ever more complex, and the financial consequences of damage can be considerable. From unforeseen damage during the works to liabilities afterwards: good protection is essential to safeguard your investment and the progress of your project.",
+      "tabsHeading": "Our construction insurances"
+    },
+    "vehicles": {
+      "intro": "Vehicles are indispensable to your day-to-day operations. An accident, damage or a technical fault can cause high costs and disrupt your activities. With the right insurance you limit the financial impact of unexpected situations.",
+      "blocks": {
+        "carLiability": {
+          "title": "Motor liability",
+          "body": "From dents to bodily injury, good car insurance covers all damage to third parties. Basic motor liability insurance is compulsory, but by extending it with extra cover you can protect your vehicles better.",
+          "toggles": {
+            "completeCover": {
+              "label": "Complete car insurance",
+              "body": "Compulsory motor liability is the basis, topped up with the cover that suits your fleet and how you use it."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Bodily injury and material damage you cause to third parties with your vehicle, in Belgium and abroad."
+            },
+            "extensions": {
+              "label": "Possible extensions",
+              "body": "Optionally extend the cover with, for example, legal aid, driver cover, glass breakage or roadside assistance."
+            }
+          }
+        },
+        "carOmnium": {
+          "title": "Comprehensive vehicle cover",
+          "body": "A new or nearly new car calls for comprehensive insurance. This policy covers every kind of damage, so the car keeps looking as good as on day one. From a chip in the windscreen to hail damage or a mirror clipped by an unknown driver … with comprehensive cover you can always count on a good outcome.",
+          "toggles": {
+            "tailoredOmnium": {
+              "label": "Tailored comprehensive cover",
+              "body": "Choose partial or full comprehensive cover, matched to the value and age of your vehicle."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Damage to your own vehicle from accidents, fire, theft, glass breakage, natural hazards and vandalism, among others."
+            }
+          }
+        },
+        "truckLiability": {
+          "title": "Truck/tractor liability",
+          "body": "Liability insurance for trucks and tractor units is compulsory. It covers all bodily injury and material damage to third parties for which your driver is held responsible.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Covering third-party damage",
+              "body": "The policy pays for the damage your driver causes with the truck or tractor unit to other road users and their property."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Bodily injury and material damage to third parties, including damage caused by the coupled semi-trailer or trailer."
+            }
+          }
+        },
+        "truckOmnium": {
+          "title": "Truck/tractor comprehensive cover",
+          "body": "Comprehensive insurance is extremely useful for commercial vehicles. It includes a number of specific covers, such as damage caused by the load. And of course it does what comprehensive cover should do: cover damage to your own vehicle.",
+          "toggles": {
+            "transportSector": {
+              "label": "Tailored to the transport sector",
+              "body": "The cover reflects the specific risks of commercial haulage, such as damage from shifting or falling loads."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Damage to your own truck or tractor unit from accidents, fire, theft, natural hazards or the load itself."
+            }
+          }
+        },
+        "busLiability": {
+          "title": "Bus liability",
+          "body": "Liability insurance is compulsory for every bus. It also includes the compulsory strict liability for paid passenger transport, so all damage to third parties inside the bus or caused by it is covered. Not an easy policy given the high risk, but here too we are glad to be your insurance partner.",
+          "toggles": {
+            "legallyRequired": {
+              "label": "Legally required?",
+              "body": "Yes. Every bus needs liability insurance, and paid passenger transport also carries strict liability towards passengers."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Bodily injury and material damage to passengers and to third parties outside the bus, caused by the bus."
+            }
+          }
+        },
+        "busOmnium": {
+          "title": "Bus comprehensive cover",
+          "body": "A new bus is a serious investment, so comprehensive insurance is certainly advisable. A coach is ideally on the road as much as possible, and all those kilometres bring risks. Glass damage is common because of the large windows, for example. It is one of the many costs comprehensive bus cover pays for.",
+          "toggles": {
+            "coachOmnium": {
+              "label": "Comprehensive cover for coaches",
+              "body": "Comprehensive cover tailored to coaches and buses, matched to the vehicle’s value and the distance it covers."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Damage to your own bus from accidents, glass breakage, fire, theft and natural hazards, among others."
+            }
+          }
+        },
+        "transportMachineBreakdown": {
+          "title": "Machinery breakdown in transit",
+          "body": "Good insurance is crucial when transporting work equipment. If expensive furniture lifts, cranes and the like are damaged in transit, machinery breakdown insurance steps in. The policy applies to all machines that can be coupled to a truck or tractor unit.",
+          "toggles": {
+            "machinesInTransit": {
+              "label": "Transporting machines with peace of mind",
+              "body": "Your coupled machines stay insured during loading, transport and unloading."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Repair or replacement of machines damaged in transit, such as furniture lifts and cranes."
+            }
+          }
+        }
+      },
+      "tabsHeading": "Our vehicle insurances"
+    },
+    "transport": {
+      "intro": "Transporting goods comes with risks, from damage or loss to unexpected delays. With the right transport insurance you protect your goods and your business against the financial consequences and bring more certainty to your logistics operations.",
+      "tabsHeading": "Our transport insurances"
+    },
+    "marine": {
+      "intro": "Maritime activities involve a wide range of risks, from damage to vessels to loss of or damage to goods. With the right insurance you protect your vessel, cargo and other maritime interests, both at sea and on inland waterways.",
+      "blocks": {
+        "pleasureBoats": {
+          "title": "Pleasure craft",
+          "body": "If you are passionate about your pleasure craft, you want to enjoy it without worries. Should problems arise, good tailored insurance is not only reassuring but a necessity. At D’hondt Insurance Marine we are glad to offer such insurance for pleasure craft such as sailing boats, jet skis, charter policies and more…",
+          "toggles": {
+            "possibleCover": {
+              "label": "Possible cover",
+              "body": "From hull and liability to theft, equipment on board and assistance on the water."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Damage to your vessel and damage you cause to third parties with it, on the water, in port and during winter storage."
+            }
+          }
+        }
+      },
+      "tabsHeading": "Our marine insurances"
+    },
+    "workAccidents": {
+      "intro": "An accident at work can have a major impact on your employees and your business. Good insurance offers financial protection when an employee has an accident at work or on the way to and from work, and helps you meet your legal obligations.",
+      "tabsHeading": "Protection against workplace accidents"
+    },
+    "digitalRisks": {
+      "intro": "At D’hondt Insurance we help you protect your business against digital risks. We tailor the cover to your activities and arrange the right protection against cyberattacks, data breaches and other digital incidents.",
+      "tabsHeading": "Protection against digital risks"
+    },
+    "events": {
+      "intro": "At D’hondt Insurance we arrange the right protection for your event, from preparation to wrap-up. We take the risks of your event into account, so you can organise it with peace of mind.",
+      "tabsHeading": "Our event insurances"
+    },
+    "bicycle": {
+      "intro": "A bike is often a valuable investment and deserves the right protection. At D’hondt Insurance we arrange insurance that suits your bike and how you use it, with protection against theft and damage among others. So you can ride carefree, with extra security on the way.",
+      "blocks": {
+        "bicycle": {
+          "title": "Bicycle insurance",
+          "body": "Buying a racing bike, cargo bike or e-bike is quickly a serious investment. Have you thought about insuring your bike(s)? Bicycle insurance covers theft and various kinds of material damage. And thanks to roadside assistance, every insured cyclist can get on their bike with peace of mind!",
+          "toggles": {
+            "carefreeCycling": {
+              "label": "Cycling without worries",
+              "body": "With roadside assistance you always get home or to your destination, even with a flat tyre or an empty battery."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Theft of the bike and material damage from an accident, vandalism or a fall, for regular bikes, e-bikes and cargo bikes."
+            }
+          }
+        }
+      },
+      "tabsHeading": "Our bicycle insurance"
+    },
+    "sport": {
+      "intro": "An injury or accident can affect not only your sport, but also your income and plans for the future. We arrange personal accident insurance that protects you against the financial consequences of an unexpected break in your sporting career.",
+      "blocks": {
+        "personalAccident": {
+          "title": "Personal accident insurance for athletes",
+          "body": "Personal accident insurance provides income security for professional footballers and athletes. If an injury or illness keeps you from your professional sport for a while, this accident insurance makes up for the lost income. It also pays out if your career ends early as a result.",
+          "toggles": {
+            "incomeGuarantee": {
+              "label": "Income guarantee for professionals",
+              "body": "During a period of incapacity caused by injury or illness, you receive a benefit that makes up for your lost income."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Temporary and permanent incapacity for work, and a lump sum if your sporting career ends early."
+            }
+          }
+        }
+      },
+      "tabsHeading": "Our sports insurances"
+    },
+    "breadcrumbRoot": "Insurances",
+    "questions": "Any questions? <link>Contact us</link> for more info."
+  },
+  "InsurancesPage": {
+    "title": "Insurance",
+    "subtitle": "Safely and well insured on the road",
+    "intro": "Our offering ranges from liability insurance to fully comprehensive cover, and from coach insurance to art insurance. Thanks to this broad range of solutions, we always put together an insurance package that fits your needs perfectly.",
+    "imageLeft": "Client and adviser in a production environment",
+    "imageRight": "Site visit with safety gear",
+    "transport": {
+      "title": "Transport Insurance Package",
+      "body": "Safely and well insured on the road with the most complete & secure insurance package for a haulier. Discover the Transport Insurance Package from D'hondt Insurance.",
+      "cta": "Learn more",
+      "image": "Truck on the motorway"
+    },
+    "personal": {
+      "title": "Personal insurance",
+      "subtitle": "Well insured, at home and on the road",
+      "intro": "From your home and car to your family, your free time and later your pension: we find the cover that suits you for every risk. Clear advice, no small print.",
+      "imageLeft": "Family cycling together in the mountains",
+      "imageRight": "Hands around a model house"
+    }
+  },
+  "Approach": {
+    "title": "Our approach",
+    "subtitle": "Moving forward together",
+    "intro": "Your concerns are our concerns. A correct risk analysis is the foundation of a reliable insurance package. We are happy to visit you to assess your business situation and put together a tailored proposal. That is how we make a real difference in practice.",
+    "heroImage": "Adviser talking with a client",
+    "methodEyebrow": "How we work",
+    "methodIntro": "As an international player, we go all in for a personal approach. We always work out tailored policies so that your company, transport or construction business is insured as it should be. Branches in several countries or a small SME with ambition? We insure it for you — we always give it our very best.",
+    "methodImage": "Our office in Bruges",
+    "steps": {
+      "one": {
+        "title": "Exploratory conversation",
+        "body": "In a first conversation we get to know you and your business better. What is your core business? Where do potential risks lie? What do you definitely want covered? The answers to these questions give us a more complete picture as the basis for the insurance proposal."
+      },
+      "two": {
+        "title": "Active policies",
+        "body": "If you already have a number of policies running, we check whether they cover all the risks discussed. We expose any gaps and look at how best to fill them."
+      },
+      "three": {
+        "title": "The ideal solution",
+        "body": "Based on all the information gathered, we propose a tailored insurance package. We combine different policies so that everything you consider important is well insured. You can be sure of complete cover fully tuned to your business."
+      }
+    }
+  },
+  "About": {
+    "title": "About us",
+    "eyebrow": "Who we are",
+    "intro": "We are the insurer of every SME. Haulier, construction firm or professional athlete? We speak your language – literally and figuratively. No middlemen or complicated constructions here, just to-the-point, transparent advice.",
+    "heroImage": "Our team in front of a container handler at the terminal",
+    "story": {
+      "title": "An international story",
+      "body": "More than 20 years ago we followed one of our clients to Poland. That international presence has only grown stronger over the past 5 years. We insist on guaranteeing your business the same service abroad as in Belgium. We always work directly with foreign insurers. Our people, our service! No hassle with networks or bringing in local brokers.\n\nIn our most strategic countries (Poland, Germany) we have our own offices. In Spain and France we are currently setting up our own offices. This thorough internationalisation means that at D'hondt Insurance we speak more than 13 different languages.",
+      "image": "Colleagues at work in our Bruges office"
+    },
+    "figures": {
+      "title": "A few figures",
+      "employees": "Employees in our company",
+      "languages": "Different languages",
+      "offices": "Offices"
+    },
+    "leadership": {
+      "title": "Meet our management",
+      "intro": "At D'hondt Insurance an experienced and committed management team is ready to guide you through your insurance choices with knowledge and confidence.",
+      "groupImage": "The management team of D'hondt Insurance",
+      "roles": {
+        "directorChair": "Director / Chair of the Board",
+        "director": "Director",
+        "ceo": "CEO",
+        "coo": "COO"
+      }
+    },
+    "digital": {
+      "title": "Digitalisation as an asset",
+      "body": "We go far beyond the classic broker. Through our in-depth specialisation in transport, we noticed a number of recurring pain points in the sector.\n\nFrom those needs and our expertise we developed various online tools that make fleet management across different countries easier. Think of Mobility, Mobiss and our partner Toecan. For other sectors too we invest in digitalisation, for example with the mybroker.be tool where our clients can consult their policies digitally.",
+      "cta": "View our digital tools",
+      "image": "A colleague at work during a client meeting"
+    },
+    "sports": {
+      "title": "Sport as a common bond",
+      "body": "We insist on building a personal bond with our clients. Sport plays an important role in that. For years now D'hondt Insurance has been the in-house broker of a number of football clubs. That allows us to invite a few clients to every home match for one of our enjoyable business formulas.\n\nWe also support a number of local initiatives and are active in the automotive world.",
+      "image": "The Jan Breydel stadium in Bruges",
+      "partners": "Clubs we support"
+    }
+  },
+  "Tools": {
+    "title": "Tools",
+    "eyebrow": "All our digital tools in one place",
+    "intro": "At D'hondt Insurance we are committed to digitalisation. Drawing on our own expertise in the transport sector, we developed tools such as Mobility and Mobiss. We are also a partner of Toecan, a company specialising in road-safety solutions.",
+    "heroImage": "Colleagues looking at a digital tool together on a laptop",
+    "more": "Learn more",
+    "videosEyebrow": "Our tools in action",
+    "videos": {
+      "mobility": "How Mobility works",
+      "mobiss": "How Mobiss works"
+    },
+    "items": {
+      "mobility": "As a specialist in the construction and transport sectors, D'hondt Insurance developed a tool that lets you manage your fleet quickly and efficiently. Get a complete overview of your fleet and cut down on administrative hassle. Already a client? Then we make Mobility available to you automatically.",
+      "mobiss": "This D'hondt Insurance tool is your helping hand on the road. View your certificate of insurance anytime, anywhere and download it straight from the tool. Had an accident? No problem — report the claim directly to your broker.",
+      "building": "This D'hondt Insurance tool supports you in managing your buildings and properties. You get a clear overview of your insured premises, can track claims, and consult all relevant documents in one central place.",
+      "toecan": "Toecan focuses mainly on developing systems and procedures that, through continuous training, contribute to improved road safety and a reduction in the number of accidents.",
+      "klantenzone": "Through MyBroker you can consult your insurance file at any time. View all your policies, claims and contracts in one place. The platform is well secured and also lets you communicate directly with your broker."
+    },
+    "personal": {
+      "intro": "As a private client, too, you have everything at hand digitally with D'hondt Insurance. With Mobiss your proof of insurance is always in your pocket and you report a claim straight away. In the Client zone you check your policies and files whenever it suits you."
+    }
+  },
+  "Sectors": {
+    "services": "Services",
+    "waste": "Environment & Recycling",
+    "media": "Media & Entertainment",
+    "it": "IT & Technology",
+    "construction": "Construction",
+    "financial": "Financial institutions",
+    "nonprofit": "Non-profit",
+    "realEstate": "Real estate",
+    "hospitality": "Hospitality",
+    "logistics": "Logistics & transport",
+    "production": "Production",
+    "food": "Food & Brewing",
+    "energy": "Energy",
+    "marine": "Marine",
+    "retail": "Retail",
+    "selfEmployed": "Self-employed"
+  },
+  "SectorDetail": {
+    "contactCta": "Get in touch",
+    "media": {
+      "intro": {
+        "heading": "Insurance advice for the media and entertainment sector",
+        "body": "Media and event companies often work with tight schedules, valuable equipment and events involving many parties. A cancellation, damage to electronic equipment or an incident during an event can quickly have major financial consequences.",
+        "body2": "That is why it is important to protect both your organisation and the event itself against unexpected situations. From liability as an organiser to cancellation and damage to equipment: that way you can focus on creating and organising strong productions and events."
+      },
+      "blocks": {
+        "event": {
+          "title": "Event insurance",
+          "body": "Want to go all in for a flawless organisation of your event? Then event insurance should not be missing. This policy protects you when the event has to be postponed or cancelled due to unforeseen circumstances.",
+          "toggles": {
+            "financialConsequences": {
+              "label": "Financial consequences covered",
+              "body": "Does your event have to be postponed or cancelled due to unforeseen circumstances? The policy absorbs the financial consequences of that."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "The postponement or cancellation of your event due to unforeseen circumstances, such as bad weather or force majeure."
+            }
+          }
+        },
+        "cancellation": {
+          "title": "Event cancellation insurance",
+          "body": "Cancelling an event… As an organiser you hope you will never have to, but it is better to protect yourself against it. Event cancellation insurance steps in for the financial consequences of a cancellation. Think of non-recoverable organisation costs, budgeted profits, and more.",
+          "toggles": {
+            "cancelWithoutWorries": {
+              "label": "Cancel without financial worries",
+              "body": "If you do have to cancel an event, the costs already incurred are absorbed so you are not left out of pocket."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Non-recoverable organisation costs and budgeted profits that are lost when your event is cancelled."
+            }
+          }
+        },
+        "organiserLiability": {
+          "title": "Organiser's liability",
+          "body": "This liability insurance is made especially for those who organise public events. It can range from a one-day tournament organised within your business to associations or organisations that want to insure themselves for a full working year. Organiser's liability steps in for all damage incurred during an event by members, volunteers, participants, and more.",
+          "toggles": {
+            "helpingHands": {
+              "label": "Also protects helping hands",
+              "body": "Not only your organisation, but also members, volunteers and participants are protected for damage that arises during the event."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Damage to third parties incurred during your event, caused by members, volunteers or participants."
+            }
+          }
+        },
+        "electronics": {
+          "title": "All-risk electronics",
+          "body": "All-risk electronics cover is a must-have for businesses where machines, computers and other electrical installations play a major role. Both in the business and on the go: this insurance steps in for unforeseeable physical damage and (attempted) theft.",
+          "toggles": {
+            "electronicsSecured": {
+              "label": "Electronics secured",
+              "body": "Your cameras, computers and other electronics stay insured, both on location and on the move."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Unforeseeable physical damage to your electronics and (attempted) theft, wherever the damage occurs."
+            },
+            "additionalCover": {
+              "label": "Additional cover",
+              "body": "Besides the basic cover, additional guarantees can be provided for specific devices or situations."
+            }
+          }
+        }
+      }
+    },
+    "waste": {
+      "intro": {
+        "heading": "Insurance advice for environmental and recycling businesses",
+        "body": "Environmental and recycling companies operate in a sector where operational, technical and environmental risks are closely intertwined. Damage to installations, environmental pollution or an incident while carrying out your activities can have major financial consequences. Good insurance cover",
+        "body2": "helps your company absorb these risks and safeguard the continuity of your operations. Liabilities of your company or its directors can also play an important role. That way you can keep doing business with confidence in a sector that is constantly on the move."
+      },
+      "blocks": {
+        "environmentalLiability": {
+          "title": "Environmental liability insurance",
+          "body": "Even when your business does not produce polluting substances itself, you can unknowingly cause environmental damage — think of a contaminated business site. Standard insurance usually does not step in for these claims. This special environmental cover does.",
+          "toggles": {
+            "againstClaims": {
+              "label": "Against claims over environmental damage",
+              "body": "The policy steps in when you are held liable for environmental damage, even when you caused it unknowingly."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Among other things, the clean-up of a contaminated site, damage to soil or water, and the third-party claims that arise from it."
+            }
+          }
+        },
+        "businessDamage": {
+          "title": "Business interruption",
+          "body": "Is your activity at a standstill after a fire or another serious loss? You can rely on your fire policy for the material damage, but the lost profit during the standstill remains. Business interruption cover absorbs those financial losses, so your business can bridge the difficult period.",
+          "toggles": {
+            "economicRecovery": {
+              "label": "Support during economic recovery",
+              "body": "The policy bridges the period your activity is at a standstill and helps your business back on its feet financially, until normal operations are restored."
+            },
+            "compensationFormulas": {
+              "label": "Possible compensation formulas?",
+              "body": "Depending on your situation, you choose compensation based on gross profit, fixed costs or a pre-agreed amount."
+            }
+          }
+        },
+        "machineBreakdown": {
+          "title": "Machinery breakdown",
+          "body": "Machines and installations are indispensable in an environmental or recycling business. When a machine suddenly fails through an operating error, a short circuit or a mechanical defect, your activity can grind to a halt. Machinery breakdown cover protects your machinery and your business against the financial impact.",
+          "toggles": {
+            "protectMachinePark": {
+              "label": "Protecting your machinery",
+              "body": "Your machines and installations stay protected against sudden failure, so you avoid costly downtime and keep your activity on schedule."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Repair or replacement after a breakdown caused by, for example, an operating error, a short circuit or a mechanical defect."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Operating & post-delivery liability",
+          "body": "Operating liability is sometimes seen as the 'family' insurance for the business world. This policy covers all damage to third parties caused inside or outside the business.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Insuring damage to third parties",
+              "body": "Bodily or material damage that you or your staff cause to third parties during the operation of your business is compensated."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Damage to third parties, both inside and outside the business, caused during or after the delivery of your products or services."
+            },
+            "extensions": {
+              "label": "Possible extensions",
+              "body": "Optionally extend the cover, for example to entrusted goods or damage that only comes to light after delivery."
+            }
+          }
+        },
+        "directorsLiability": {
+          "title": "Directors' liability",
+          "body": "As a director or decision-maker, you want your company to run correctly and efficiently. Yet a mistake can happen quickly, with possible personal liability as a result. Directors' liability insurance protects you and helps keep your private assets safe.",
+          "toggles": {
+            "personalAssets": {
+              "label": "Personal assets protected",
+              "body": "In the event of a management error, your private assets are protected, so personal liability does not put you in trouble."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "The personal liability of directors and decision-makers for errors in the exercise of their mandate."
+            }
+          }
+        }
+      }
+    },
+    "it": {
+      "intro": {
+        "heading": "Insurance advice for IT and tech businesses",
+        "body": "IT and tech companies depend heavily on digital systems, electronic equipment and a reliable business environment. A cyber incident, damage to electronic devices or a fire can seriously disrupt day-to-day operations and cause unexpected costs. With a well-considered",
+        "body2": "insurance solution you protect your company against the risks that come with your activities. Your business stays protected against both digital and material damage, and you can count on certainty when things go wrong, so you can stay focused on your work."
+      },
+      "blocks": {
+        "cyber": {
+          "title": "Cyber insurance",
+          "body": "In our digital society, cyberattacks on businesses are unfortunately becoming ever more common, including at small companies. The consequences should not be underestimated: production grinds to a halt, ransom is demanded, reliability takes a hit… Cyber insurance offers support on several fronts and helps your business get back on its feet.",
+          "toggles": {
+            "assistanceProtection": {
+              "label": "Assistance & financial protection",
+              "body": "In the event of a cyber incident, a team is ready to support you technically and the financial consequences, such as business interruption or ransom, are absorbed."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "The consequences of a cyberattack or data breach, from restoring your systems and liability to business interruption from downtime."
+            }
+          }
+        },
+        "electronics": {
+          "title": "All-risk electronics",
+          "body": "A must-have for businesses where machines, computers and other electrical installations play a major role. Both in the business and on the go: this insurance steps in for unforeseeable physical damage and (attempted) theft.",
+          "toggles": {
+            "machinesSecured": {
+              "label": "Machines & electronics secured",
+              "body": "Your machines, computers and electronic installations stay insured, both at the office and on the move."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Unforeseeable physical damage to your electronics and (attempted) theft, wherever the damage occurs."
+            },
+            "additionalCover": {
+              "label": "Additional cover",
+              "body": "Besides the basic cover, additional guarantees can be provided for specific devices or situations."
+            },
+            "policyExtensions": {
+              "label": "Possible extensions to your policy",
+              "body": "Optionally extend the cover, for example to rented equipment, data recovery or consequential loss."
+            }
+          }
+        },
+        "fire": {
+          "title": "Fire insurance",
+          "body": "Quality fire cover is an essential part of any business's insurance package. The policy covers the material damage caused to buildings by, among other things, fire, storm, water and lightning, so you can start rebuilding quickly.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Compensation for material damage",
+              "body": "The material damage to your building and contents is compensated, so you can start rebuilding quickly."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Damage to buildings from, among other things, fire, storm, water and lightning, together with the contents present."
+            }
+          }
+        }
+      }
+    },
+    "marine": {
+      "intro": {
+        "heading": "Insurance advice for the maritime sector",
+        "body": "The maritime sector carries specific risks, both on the water and while loading, unloading and transporting goods. Damage to vessels, loss of or damage to cargo and unexpected incidents can have a major impact on your operations and your company. With a well-considered",
+        "body2": "insurance solution you protect your business against the risks inherent to the maritime sector. That way you can count on certainty and support for your inland shipping, cargo and other maritime activities, and your company stays protected when the unexpected happens."
+      },
+      "blocks": {
+        "inlandShipping": {
+          "title": "Inland shipping",
+          "body": "As a skipper, your working vessel is essential to your business. A misjudgement, engine damage, propeller fouling or damage to the wheelhouse can seriously disrupt your operations and income. With suitable cover through D'hondt Insurance Marine you protect yourself against material damage, liability, legal assistance and optional cover such as loss of time and a car on board.",
+          "toggles": {
+            "possibleCover": {
+              "label": "Possible cover",
+              "body": "From material damage and liability to legal assistance and optional cover such as loss of time or a car on board — the policy is tailored to your vessel."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Damage to your working vessel caused by, for example, a misjudgement, engine damage, propeller fouling or damage to the wheelhouse."
+            }
+          }
+        },
+        "cargo": {
+          "title": "Cargo",
+          "body": "Problems can always arise when transporting goods. Goods can be damaged, lost, stolen or delivered late. In these cases the carrier is often only partly liable or not liable at all. That is why it is important to take out proper cargo cover, and we are happy to help you with that.",
+          "toggles": {
+            "possibleCover": {
+              "label": "Possible cover",
+              "body": "Cargo cover protects your goods during transport against damage, loss, theft and late delivery."
+            },
+            "specificExtensions": {
+              "label": "Specific extensions",
+              "body": "For special cargo or routes, additional guarantees can be added to your cargo policy."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Damage to, loss or theft of the transported goods, even when the carrier is only partly liable or not liable at all."
+            }
+          }
+        },
+        "otherMaritime": {
+          "title": "Other maritime insurance",
+          "body": "For cover of other risks within the maritime world you can always turn to D'hondt Insurance Marine. You may run risks as a ship repairer, fitter or supplier of ship parts. Or offshore supply and support vessels, ports and terminals can be insured against every possible risk.",
+          "toggles": {
+            "possibleCover": {
+              "label": "Possible cover",
+              "body": "From ship repairers and suppliers of ship parts to offshore vessels, ports and terminals — together we look at which cover you need."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "The wide range of risks you run within the maritime world, tailored to your specific activity."
+            }
+          }
+        }
+      }
+    },
+    "production": {
+      "intro": {
+        "heading": "Insurance advice for manufacturing businesses",
+        "body": "Manufacturers depend heavily on the smooth running of machines, installations and processes. A technical failure, machinery breakdown or a problem with a delivered product can bring production to a halt and cause unexpected costs. With a well-considered insurance solution you protect your",
+        "body2": "company against the financial consequences of such events. That way not only your production capacity stays protected, but also the continuity of your business when things go wrong. From downtime and repair costs to the consequences of a product recall: you are not on your own."
+      },
+      "blocks": {
+        "businessDamage": {
+          "title": "Business interruption",
+          "body": "After a fire or another serious loss you can rely on your fire policy for the material damage. But what about financial loss, such as lost profit? Business interruption cover absorbs the losses during the period your activity is at a standstill or hampered by the damage. In other words, it is a solid anchor in difficult times.",
+          "toggles": {
+            "economicRecovery": {
+              "label": "Support during economic recovery",
+              "body": "The policy bridges the period your activity is at a standstill and helps your business back on its feet financially, until normal operations are restored."
+            },
+            "compensationFormulas": {
+              "label": "Possible compensation formulas?",
+              "body": "Depending on your situation, you choose compensation based on gross profit, fixed costs or a pre-agreed amount."
+            }
+          }
+        },
+        "machineBreakdown": {
+          "title": "Machinery breakdown",
+          "body": "Human error is often at the root of machine failures. As much as 40% of faulty combustion engines and even 80% of broken printing presses are down to human error. Small oversights can have major financial consequences for your business, so machinery breakdown cover is certainly no superfluous luxury!",
+          "toggles": {
+            "protectMachinePark": {
+              "label": "Protecting your machinery",
+              "body": "Your machines stay protected against sudden failure, so you avoid costly downtime and keep your production on schedule."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Repair or replacement after a breakdown caused by, for example, operating errors, a short circuit or a mechanical defect."
+            },
+            "policyExtensions": {
+              "label": "Possible extensions to your policy",
+              "body": "Optionally extend the cover to, for example, consequential loss, rented equipment or additional machines."
+            }
+          }
+        },
+        "recall": {
+          "title": "Recall",
+          "body": "Do you have to take a product off the market because it poses a risk to the user? A recall often comes with high costs, from retrieving and replacing products to reputational damage. Recall insurance absorbs these costs, so a recall does not put your business in trouble.",
+          "toggles": {
+            "possibleCover": {
+              "label": "Possible cover",
+              "body": "From the cost of recalling and replacing products to the communication around the recall: the recall policy can be put together broadly."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "The costs of recalling, replacing or destroying a defective product that poses a risk to the user."
+            }
+          }
+        }
+      }
+    },
+    "logistics": {
+      "intro": {
+        "heading": "Insurance advice for transport and logistics businesses",
+        "body": "Transport and logistics bring a wide range of risks every day. Damage to vehicles, loss of or damage to goods, accidents and liability issues can have a major financial impact on your company. With a well-considered insurance solution you protect your",
+        "body2": "operations against the risks that come with your sector. That way you can count on certainty and support when things go wrong, and the continuity of your company is safeguarded. Because being well insured is not only about absorbing damage, but also about continuing to do business with confidence."
+      },
+      "blocks": {
+        "cmr": {
+          "title": "CMR",
+          "body": "Do you transport goods at home and/or abroad as a haulage business? Then CMR cover is a must. This policy steps in when damage, loss or theft occurs during the period you are responsible for the goods.",
+          "toggles": {
+            "anyTransport": {
+              "label": "Tailored to every kind of transport",
+              "body": "National or international, small or large volumes: the CMR policy is tailored to the type of transport you carry out."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Damage, loss or theft of the transported goods during the period you are responsible for them as the carrier."
+            },
+            "extraCover": {
+              "label": "Extra cover in our CMR policy",
+              "body": "Additional guarantees such as cover during loading and unloading, temporary storage or special goods can be added to your policy."
+            }
+          }
+        },
+        "tca": {
+          "title": "TCA: trailer / container liability",
+          "body": "Trailer and container liability cover, TCA for short, is worthwhile when you regularly rent or borrow containers, trailers, semi-trailers and the like. This insurance steps in for damage to or loss of such rented equipment.",
+          "toggles": {
+            "rentedContainers": {
+              "label": "Rented containers",
+              "body": "The TCA policy steps in for containers, trailers and semi-trailers that you rent or borrow and are liable for."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Damage to or loss of the rented or borrowed equipment during the period it is in your care."
+            }
+          }
+        },
+        "lpp": {
+          "title": "LPP: logistics protection policy",
+          "body": "As a carrier, not keen on the administrative hassle of several separate liability policies? With LPP you have one clear and complete insurance solution in hand. From contractual to professional liability, everything is covered!",
+          "toggles": {
+            "completeSolution": {
+              "label": "A complete insurance solution",
+              "body": "One clear policy bundles your contractual and professional liability, so you don't have to juggle separate insurances."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "The liabilities a carrier runs during their operations, from contractual errors to damage to third parties."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Operating & post-delivery liability",
+          "body": "Operating liability is sometimes seen as the 'family' insurance for the business world. This policy covers all damage to third parties caused inside or outside the business.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Insuring damage to third parties",
+              "body": "Bodily or material damage that you or your staff cause to third parties during the operation of your business is compensated."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Damage to third parties, both inside and outside the business, caused during or after the delivery of your products or services."
+            },
+            "extensions": {
+              "label": "Possible extensions",
+              "body": "Optionally extend the cover, for example to entrusted goods or damage that only comes to light after delivery."
+            }
+          }
+        },
+        "professionalLiability": {
+          "title": "Professional liability",
+          "body": "This policy is made especially for the liberal and intellectual professions. It steps in when doctors, lawyers, travel agencies and the like unintentionally cause damage through a professional or contractual error. It is also compulsory in many cases.",
+          "toggles": {
+            "professionsCover": {
+              "label": "Cover for the liberal professions",
+              "body": "Developed especially for the liberal and intellectual professions such as doctors, lawyers or travel agencies."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Unintentional damage you cause through a professional error or a contractual error in the course of your profession."
+            }
+          }
+        },
+        "fire": {
+          "title": "Fire insurance",
+          "body": "To cover damage to your business premises and contents caused by fire, explosion or other insured perils. Quality fire cover is an essential part of any business's insurance package.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Compensation for material damage",
+              "body": "The material damage to your business premises and contents is compensated, so you can resume your operations quickly."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Damage from fire, explosion, storm, water and related perils to your building and the contents present."
+            }
+          }
+        }
+      }
+    },
+    "construction": {
+      "intro": {
+        "heading": "Insurance advice for the construction sector",
+        "body": "Unexpected damage or construction defects can weigh heavily, on both clients and building professionals. With cover against construction risks you choose certainty and peace of mind: your project and your business stay protected against costs that would otherwise have a major impact.",
+        "body2": "Our specialists know the construction sector inside out. Together with you they map the risks your projects run and put together a policy tailored precisely to them — from small renovations to large new-build projects. That way nothing is left to chance."
+      },
+      "blocks": {
+        "abr": {
+          "title": "All construction site risks (ABR)",
+          "body": "Planning to build an entirely new complex for your business? Then an ABR policy is a smart idea. Unlike an ordinary fire policy, this insurance covers every risk within a construction project — think of damage on the site or to materials.",
+          "toggles": {
+            "peaceOfMind": {
+              "label": "Build with peace of mind",
+              "body": "From the first spade in the ground to handover you can rest easy: the ABR policy absorbs unexpected damage throughout the entire duration of your construction project."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Among other things, material damage to the building under construction, damage to building materials on site, and the liability of every party involved during the works."
+            }
+          }
+        },
+        "tenYearLiability": {
+          "title": "Ten-year liability",
+          "body": "Architect, contractor or other service provider in the construction sector? For you this is a compulsory insurance that brings nothing but advantages. Your business is protected against high costs should serious structural damage or another construction defect arise.",
+          "toggles": {
+            "seriousDefects": {
+              "label": "A policy for serious defects",
+              "body": "Ten-year liability covers serious defects that jeopardise the stability or soundness of the building, for up to ten years after handover."
+            },
+            "coveredProjects": {
+              "label": "Which projects are covered?",
+              "body": "The legal insurance requirement applies to residential construction where the involvement of an architect is compulsory; other projects can be included as well."
+            }
+          }
+        },
+        "fire": {
+          "title": "Fire insurance",
+          "body": "During the works, fire, storm, water ingress or lightning can cause considerable damage to buildings under construction. With specialised fire cover for construction projects you are protected against this material damage, so rebuilding can resume quickly and without heavy financial consequences.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Compensation for material damage",
+              "body": "Material damage to the building under construction is compensated, so you can start rebuilding without bearing the full cost yourself."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Damage from fire, storm, hail, water and lightning to the structure and the materials present on site during the works."
+            }
+          }
+        },
+        "machineBreakdown": {
+          "title": "Machinery breakdown",
+          "body": "Cranes, excavators, compressors and other site equipment can fail through human error or unforeseen incidents. Machinery breakdown insurance protects your construction equipment and your business against the financial impact, so your site is quickly operational again.",
+          "toggles": {
+            "peaceOfMind": {
+              "label": "Build with peace of mind",
+              "body": "Your machinery stays protected, even during sudden failures: you avoid costly downtime and keep your schedule on track."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Repair or replacement after a breakdown caused by, for example, operating errors, short circuits or mechanical defects in your site equipment."
+            },
+            "extensions": {
+              "label": "Possible extensions",
+              "body": "Optionally extend the cover to rented equipment, additional machines or consequential loss from downtime on your site."
+            }
+          }
+        }
+      }
+    },
+    "hospitality": {
+      "intro": {
+        "heading": "Insurance advice for the hospitality sector",
+        "body": "In hospitality, everything revolves around service, hospitality and smooth day-to-day operations. A fire, damage to the premises, an accident at work or a liability claim can however bring your business to an unexpected standstill and cause high costs.",
+        "body2": "Good insurance cover helps safeguard the continuity of your business and limit the financial consequences. That way you can stay focused on your guests, your staff and growing your business."
+      },
+      "blocks": {
+        "fire": {
+          "title": "Fire insurance",
+          "body": "Quality fire cover is an essential part of any business's insurance package. The policy covers the material damage caused to buildings by, among other things, fire, storm, water and lightning, so you can start rebuilding quickly.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Compensation for material damage",
+              "body": "The material damage to your building and contents is compensated, so you can start rebuilding quickly."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Damage to buildings from, among other things, fire, storm, water and lightning, together with the contents present."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Operating & post-delivery liability",
+          "body": "Operating liability is sometimes seen as the 'family' insurance for the business world. This policy covers all damage to third parties caused inside or outside the business.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Insuring damage to third parties",
+              "body": "Bodily or material damage that you or your staff cause to third parties during the operation of your business is compensated."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Damage to third parties, both inside and outside the business, caused during or after the delivery of your products or services."
+            },
+            "extensions": {
+              "label": "Possible extensions",
+              "body": "Optionally extend the cover, for example to entrusted goods or damage that only comes to light after delivery."
+            }
+          }
+        },
+        "businessDamage": {
+          "title": "Business interruption",
+          "body": "After a fire or another serious loss you can rely on your fire policy for the material damage. But what about financial loss, such as lost profit? Business interruption cover absorbs the losses during the period your activity is at a standstill or hampered by the damage. In other words, it is a solid anchor in difficult times.",
+          "toggles": {
+            "economicRecovery": {
+              "label": "Support during economic recovery",
+              "body": "The policy bridges the period your activity is at a standstill and helps your business back on its feet financially, until normal operations are restored."
+            },
+            "compensationFormulas": {
+              "label": "Possible compensation formulas?",
+              "body": "Depending on your situation, you choose compensation based on gross profit, fixed costs or a pre-agreed amount."
+            }
+          }
+        },
+        "workplaceAccidents": {
+          "title": "Workplace accidents",
+          "body": "As soon as you employ a single member of staff, workplace accident insurance is a legal requirement in Belgium. The policy steps in on several fronts when an accident happens, and can be extended with a range of additional covers so it matches your activities and your people exactly.",
+          "toggles": {
+            "peaceOfMind": {
+              "label": "Your certainty in a workplace accident",
+              "body": "Lost wages, medical costs and permanent incapacity of your staff are covered by the policy."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Accidents at work and on the commute to and from it, with medical costs and lost wages reimbursed."
+            },
+            "extensions": {
+              "label": "Extendable with extras",
+              "body": "Cover can be widened, for example to private life, higher salary ceilings, or accidents while travelling abroad."
+            }
+          }
+        }
+      }
+    },
+    "retail": {
+      "intro": {
+        "heading": "Insurance advice for the retail sector",
+        "body": "In retail, customers, products and smooth store operations are central. A fire, damage to customers or third parties, a cyber incident or a problem with a delivered product can hit your business unexpectedly and disrupt day-to-day operations. Appropriate insurance cover helps limit the financial",
+        "body2": "consequences of such situations and get your business back up and running as quickly as possible. From protecting your store and staff to covering liability and digital risks: that way you can stay focused on your customers and daily operations, with the certainty you need."
+      },
+      "blocks": {
+        "fire": {
+          "title": "Fire insurance",
+          "body": "Quality fire cover is an essential part of any business's insurance package. The policy covers the material damage caused to buildings by, among other things, fire, storm, water and lightning, so you can start rebuilding quickly.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Compensation for material damage",
+              "body": "The material damage to your building and contents is compensated, so you can start rebuilding quickly."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Damage to buildings from, among other things, fire, storm, water and lightning, together with the contents present."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Operating & post-delivery liability",
+          "body": "Operating liability is sometimes seen as the 'family' insurance for the business world. This policy covers all damage to third parties caused inside or outside the business.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Insuring damage to third parties",
+              "body": "Bodily or material damage that you or your staff cause to third parties during the operation of your business is compensated."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Damage to third parties, both inside and outside the business, caused during or after the delivery of your products or services."
+            },
+            "extensions": {
+              "label": "Possible extensions",
+              "body": "Optionally extend the cover, for example to entrusted goods or damage that only comes to light after delivery."
+            }
+          }
+        },
+        "objectiveLiability": {
+          "title": "Objective liability",
+          "body": "Anyone operating a place open to the public is legally required to take out objective liability insurance. The policy protects visitors to shops, department stores and shopping centres if they fall victim to fire or explosion while on the premises.",
+          "toggles": {
+            "fireExplosionCover": {
+              "label": "Cover for fire and explosion",
+              "body": "Visitors injured or suffering damage from a fire or explosion on your premises are compensated, regardless of whether you were at fault."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Bodily injury and material damage to visitors of your publicly accessible space, caused by fire or explosion."
+            }
+          }
+        },
+        "cyber": {
+          "title": "Cyber insurance",
+          "body": "In our digital society, cyberattacks on businesses are unfortunately becoming ever more common, including at small companies. The consequences should not be underestimated: production grinds to a halt, ransom is demanded, reliability takes a hit… Cyber insurance offers support on several fronts and helps your business get back on its feet.",
+          "toggles": {
+            "assistanceProtection": {
+              "label": "Assistance & financial protection",
+              "body": "In the event of a cyber incident, a team is ready to support you technically and the financial consequences, such as business interruption or ransom, are absorbed."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "The consequences of a cyberattack or data breach, from restoring your systems and liability to business interruption from downtime."
+            }
+          }
+        }
+      }
+    },
+    "food": {
+      "intro": {
+        "heading": "Insurance advice for the food and brewing sector",
+        "body": "In the food and brewing sector, quality, continuity and reliable production are essential. A machinery breakdown, fire, product issue or claim can bring production to a halt and have major financial consequences at the same time. Good insurance cover helps protect your installations",
+        "body2": "and business continuity as well as your liability. And when a product has to be recalled, it matters that your company can count on the right support. That way you can stay focused on safe production and the further growth of your business."
+      },
+      "blocks": {
+        "recall": {
+          "title": "Recall",
+          "body": "Organising a recall … as a producer you hope you never have to. The business damage often reaches far beyond the cost of the recall itself. A recall policy protects you against every possible cost, from lost profit to image campaigns and more.",
+          "toggles": {
+            "possibleCover": {
+              "label": "Possible cover",
+              "body": "From the cost of recalling and replacing products to the communication around the recall: the recall policy can be put together broadly."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "The costs of recalling, replacing or destroying a defective product that poses a risk to the user."
+            }
+          }
+        },
+        "machineBreakdown": {
+          "title": "Machinery breakdown",
+          "body": "Human error is often at the root of machine failures. As much as 40% of faulty combustion engines and even 80% of broken printing presses are down to human error. Small oversights can have major financial consequences for your business, so machinery breakdown cover is certainly no superfluous luxury!",
+          "toggles": {
+            "protectMachinePark": {
+              "label": "Protecting your machinery",
+              "body": "Your machines stay protected against sudden failure, so you avoid costly downtime and keep your production on schedule."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Repair or replacement after a breakdown caused by, for example, operating errors, a short circuit or a mechanical defect."
+            },
+            "policyExtensions": {
+              "label": "Possible extensions to your policy",
+              "body": "Optionally extend the cover to, for example, consequential loss, rented equipment or additional machines."
+            }
+          }
+        },
+        "businessDamage": {
+          "title": "Business interruption",
+          "body": "After a fire or another serious loss you can rely on your fire policy for the material damage. But what about financial loss, such as lost profit? Business interruption cover absorbs the losses during the period your activity is at a standstill or hampered by the damage. In other words, it is a solid anchor in difficult times.",
+          "toggles": {
+            "economicRecovery": {
+              "label": "Support during economic recovery",
+              "body": "The policy bridges the period your activity is at a standstill and helps your business back on its feet financially, until normal operations are restored."
+            },
+            "compensationFormulas": {
+              "label": "Possible compensation formulas?",
+              "body": "Depending on your situation, you choose compensation based on gross profit, fixed costs or a pre-agreed amount."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Operating & post-delivery liability",
+          "body": "Operating liability is sometimes seen as the 'family' insurance for the business world. This policy covers all damage to third parties caused inside or outside the business.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Insuring damage to third parties",
+              "body": "Bodily or material damage that you or your staff cause to third parties during the operation of your business is compensated."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Damage to third parties, both inside and outside the business, caused during or after the delivery of your products or services."
+            },
+            "extensions": {
+              "label": "Possible extensions",
+              "body": "Optionally extend the cover, for example to entrusted goods or damage that only comes to light after delivery."
+            }
+          }
+        },
+        "fire": {
+          "title": "Fire insurance",
+          "body": "Quality fire cover is an essential part of any business's insurance package. The policy covers the material damage caused to buildings by, among other things, fire, storm, water and lightning, so you can start rebuilding quickly.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Compensation for material damage",
+              "body": "The material damage to your building and contents is compensated, so you can start rebuilding quickly."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Damage to buildings from, among other things, fire, storm, water and lightning, together with the contents present."
+            }
+          }
+        }
+      }
+    },
+    "energy": {
+      "intro": {
+        "heading": "Insurance advice for the energy sector",
+        "body": "The energy sector depends heavily on technical installations and continuous operation. A machinery breakdown, technical failure or environmental damage can interrupt production or services and have major financial consequences for your company. Good insurance cover helps safeguard both your installations",
+        "body2": "and the continuity of your company, and limits the impact of unexpected incidents. That way you can keep counting on the certainty you need to run your operations safely, efficiently and without unnecessary interruptions, even when an incident strikes unexpectedly."
+      },
+      "blocks": {
+        "environmentalLiability": {
+          "title": "Environmental liability insurance",
+          "body": "Even when your business does not produce polluting substances itself, you can unknowingly cause environmental damage — think of a contaminated business site. Standard insurance usually does not step in for these claims. This special environmental cover does.",
+          "toggles": {
+            "againstClaims": {
+              "label": "Against claims over environmental damage",
+              "body": "The policy steps in when you are held liable for environmental damage, even when you caused it unknowingly."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Among other things, the clean-up of a contaminated site, damage to soil or water, and the third-party claims that arise from it."
+            }
+          }
+        },
+        "machineBreakdown": {
+          "title": "Machinery breakdown",
+          "body": "Human error is often at the root of machine failures. As much as 40% of faulty combustion engines and even 80% of broken printing presses are down to human error. Small oversights can have major financial consequences for your business, so machinery breakdown cover is certainly no superfluous luxury!",
+          "toggles": {
+            "protectMachinePark": {
+              "label": "Protecting your machinery",
+              "body": "Your machines stay protected against sudden failure, so you avoid costly downtime and keep your production on schedule."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Repair or replacement after a breakdown caused by, for example, operating errors, a short circuit or a mechanical defect."
+            },
+            "policyExtensions": {
+              "label": "Possible extensions to your policy",
+              "body": "Optionally extend the cover to, for example, consequential loss, rented equipment or additional machines."
+            }
+          }
+        },
+        "businessDamage": {
+          "title": "Business interruption",
+          "body": "After a fire or another serious loss you can rely on your fire policy for the material damage. But what about financial loss, such as lost profit? Business interruption cover absorbs the losses during the period your activity is at a standstill or hampered by the damage. In other words, it is a solid anchor in difficult times.",
+          "toggles": {
+            "economicRecovery": {
+              "label": "Support during economic recovery",
+              "body": "The policy bridges the period your activity is at a standstill and helps your business back on its feet financially, until normal operations are restored."
+            },
+            "compensationFormulas": {
+              "label": "Possible compensation formulas?",
+              "body": "Depending on your situation, you choose compensation based on gross profit, fixed costs or a pre-agreed amount."
+            }
+          }
+        }
+      }
+    },
+    "financial": {
+      "intro": {
+        "heading": "Insurance advice for the financial sector",
+        "body": "In the financial sector, trust, expertise and sound service are central. A professional error, liability claim, cyber incident or dispute with a client can however have serious financial and reputational consequences for your company. Strong insurance cover helps protect both your",
+        "body2": "organisation and its directors and employees against the risks that come with their responsibilities. That way you can keep working with confidence and give your clients the professional service they expect, even when things go wrong."
+      },
+      "blocks": {
+        "professionalLiability": {
+          "title": "Professional liability",
+          "body": "This policy is made especially for the liberal and intellectual professions. It steps in when doctors, lawyers, travel agencies and the like unintentionally cause damage through a professional or contractual error. It is also compulsory in many cases.",
+          "toggles": {
+            "professionsCover": {
+              "label": "Cover for the liberal professions",
+              "body": "Developed especially for the liberal and intellectual professions such as doctors, lawyers or travel agencies."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Unintentional damage you cause through a professional error or a contractual error in the course of your profession."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Operating & post-delivery liability",
+          "body": "Operating liability is sometimes seen as the 'family' insurance for the business world. This policy covers all damage to third parties caused inside or outside the business.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Insuring damage to third parties",
+              "body": "Bodily or material damage that you or your staff cause to third parties during the operation of your business is compensated."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Damage to third parties, both inside and outside the business, caused during or after the delivery of your products or services."
+            },
+            "extensions": {
+              "label": "Possible extensions",
+              "body": "Optionally extend the cover, for example to entrusted goods or damage that only comes to light after delivery."
+            }
+          }
+        },
+        "directorsLiability": {
+          "title": "Directors' liability",
+          "body": "As a director or decision-maker, you want your company to run correctly and efficiently. Yet a mistake can happen quickly, with possible personal liability as a result. Directors' liability insurance protects you and helps keep your private assets safe.",
+          "toggles": {
+            "personalAssets": {
+              "label": "Personal assets protected",
+              "body": "In the event of a management error, your private assets are protected, so personal liability does not put you in trouble."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "The personal liability of directors and decision-makers for errors in the exercise of their mandate."
+            }
+          }
+        },
+        "cyber": {
+          "title": "Cyber insurance",
+          "body": "In our digital society, cyberattacks on businesses are unfortunately becoming ever more common, including at small companies. The consequences should not be underestimated: production grinds to a halt, ransom is demanded, reliability takes a hit… Cyber insurance offers support on several fronts and helps your business get back on its feet.",
+          "toggles": {
+            "assistanceProtection": {
+              "label": "Assistance & financial protection",
+              "body": "In the event of a cyber incident, a team is ready to support you technically and the financial consequences, such as business interruption or ransom, are absorbed."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "The consequences of a cyberattack or data breach, from restoring your systems and liability to business interruption from downtime."
+            }
+          }
+        }
+      }
+    },
+    "realEstate": {
+      "intro": {
+        "heading": "Insurance advice for the real estate sector",
+        "body": "In the real estate sector, damage, construction risks and liabilities can have a major impact on projects and investments. A fire, damage on the building site or a defect that only appears after handover can lead to considerable costs and delays.",
+        "body2": "Good insurance cover helps protect your property, projects and responsibilities throughout the different phases. That way you can invest, develop and manage with confidence, while being prepared for unexpected events."
+      },
+      "blocks": {
+        "fire": {
+          "title": "Fire insurance",
+          "body": "Quality fire cover is an essential part of any business's insurance package. The policy covers the material damage caused to buildings by, among other things, fire, storm, water and lightning, so you can start rebuilding quickly.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Compensation for material damage",
+              "body": "The material damage to your building and contents is compensated, so you can start rebuilding quickly."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Damage to buildings from, among other things, fire, storm, water and lightning, together with the contents present."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Operating & post-delivery liability",
+          "body": "Operating liability is sometimes seen as the 'family' insurance for the business world. This policy covers all damage to third parties caused inside or outside the business.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Insuring damage to third parties",
+              "body": "Bodily or material damage that you or your staff cause to third parties during the operation of your business is compensated."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Damage to third parties, both inside and outside the business, caused during or after the delivery of your products or services."
+            },
+            "extensions": {
+              "label": "Possible extensions",
+              "body": "Optionally extend the cover, for example to entrusted goods or damage that only comes to light after delivery."
+            }
+          }
+        },
+        "abr": {
+          "title": "All construction site risks (ABR)",
+          "body": "Planning to build an entirely new complex for your business? Then an ABR policy is a smart idea. Unlike an ordinary fire policy, this insurance covers every risk within a construction project — think of damage on the site or to materials.",
+          "toggles": {
+            "peaceOfMind": {
+              "label": "Build with peace of mind",
+              "body": "From the first spade in the ground to handover you can rest easy: the ABR policy absorbs unexpected damage throughout the entire duration of your construction project."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Among other things, material damage to the building under construction, damage to building materials on site, and the liability of every party involved during the works."
+            }
+          }
+        },
+        "tenYearLiability": {
+          "title": "Ten-year liability",
+          "body": "Architect, contractor or other service provider in the construction sector? For you this is a compulsory insurance that brings nothing but advantages. Your business is protected against high costs should serious structural damage or another construction defect arise.",
+          "toggles": {
+            "seriousDefects": {
+              "label": "A policy for serious defects",
+              "body": "Ten-year liability covers serious defects that jeopardise the stability or soundness of the building, for up to ten years after handover."
+            },
+            "coveredProjects": {
+              "label": "Which projects are covered?",
+              "body": "The legal insurance requirement applies to residential construction where the involvement of an architect is compulsory; other projects can be included as well."
+            }
+          }
+        }
+      }
+    },
+    "services": {
+      "intro": {
+        "heading": "Insurance advice for service companies",
+        "body": "Service companies depend heavily on their employees, expertise and the trust of their clients. A professional error, liability claim, cyber incident or workplace accident can disrupt day-to-day operations and have unexpected financial consequences. Good insurance cover helps",
+        "body2": "protect your company, employees and responsibilities against the risks that come with your activities. That way you can stay focused on your clients and services, with the certainty you need when things go wrong."
+      },
+      "blocks": {
+        "professionalLiability": {
+          "title": "Professional liability",
+          "body": "This policy is made especially for the liberal and intellectual professions. It steps in when doctors, lawyers, travel agencies and the like unintentionally cause damage through a professional or contractual error. It is also compulsory in many cases.",
+          "toggles": {
+            "professionsCover": {
+              "label": "Cover for the liberal professions",
+              "body": "Developed especially for the liberal and intellectual professions such as doctors, lawyers or travel agencies."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Unintentional damage you cause through a professional error or a contractual error in the course of your profession."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Operating & post-delivery liability",
+          "body": "Operating liability is sometimes seen as the 'family' insurance for the business world. This policy covers all damage to third parties caused inside or outside the business.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Insuring damage to third parties",
+              "body": "Bodily or material damage that you or your staff cause to third parties during the operation of your business is compensated."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Damage to third parties, both inside and outside the business, caused during or after the delivery of your products or services."
+            },
+            "extensions": {
+              "label": "Possible extensions",
+              "body": "Optionally extend the cover, for example to entrusted goods or damage that only comes to light after delivery."
+            }
+          }
+        },
+        "cyber": {
+          "title": "Cyber insurance",
+          "body": "In our digital society, cyberattacks on businesses are unfortunately becoming ever more common, including at small companies. The consequences should not be underestimated: production grinds to a halt, ransom is demanded, reliability takes a hit… Cyber insurance offers support on several fronts and helps your business get back on its feet.",
+          "toggles": {
+            "assistanceProtection": {
+              "label": "Assistance & financial protection",
+              "body": "In the event of a cyber incident, a team is ready to support you technically and the financial consequences, such as business interruption or ransom, are absorbed."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "The consequences of a cyberattack or data breach, from restoring your systems and liability to business interruption from downtime."
+            }
+          }
+        },
+        "workplaceAccidents": {
+          "title": "Workplace accidents",
+          "body": "As soon as you employ a single member of staff, workplace accident insurance is a legal requirement in Belgium. The policy steps in on several fronts when an accident happens, and can be extended with a range of additional covers so it matches your activities and your people exactly.",
+          "toggles": {
+            "peaceOfMind": {
+              "label": "Your certainty in a workplace accident",
+              "body": "Lost wages, medical costs and permanent incapacity of your staff are covered by the policy."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Accidents at work and on the commute to and from it, with medical costs and lost wages reimbursed."
+            },
+            "extensions": {
+              "label": "Extendable with extras",
+              "body": "Cover can be widened, for example to private life, higher salary ceilings, or accidents while travelling abroad."
+            }
+          }
+        }
+      }
+    },
+    "selfEmployed": {
+      "intro": {
+        "heading": "Insurance advice for the self-employed",
+        "body": "As a self-employed professional you carry responsibility for your clients, activities and business every day. An accident, a claim for damages, a liability claim or a temporary interruption of your activities can therefore have a major impact on your income and operations. Good insurance cover",
+        "body2": "helps protect your business and your personal responsibility against unexpected risks and financial consequences. That way you can do business with confidence, keep offering your clients the service they need and focus on growing your business."
+      },
+      "blocks": {
+        "professionalLiability": {
+          "title": "Professional liability",
+          "body": "This policy is made especially for the liberal and intellectual professions. It steps in when doctors, lawyers, travel agencies and the like unintentionally cause damage through a professional or contractual error. It is also compulsory in many cases.",
+          "toggles": {
+            "professionsCover": {
+              "label": "Cover for the liberal professions",
+              "body": "Developed especially for the liberal and intellectual professions such as doctors, lawyers or travel agencies."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Unintentional damage you cause through a professional error or a contractual error in the course of your profession."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Operating & post-delivery liability",
+          "body": "Operating liability is sometimes seen as the 'family' insurance for the business world. This policy covers all damage to third parties caused inside or outside the business.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Insuring damage to third parties",
+              "body": "Bodily or material damage that you or your staff cause to third parties during the operation of your business is compensated."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Damage to third parties, both inside and outside the business, caused during or after the delivery of your products or services."
+            },
+            "extensions": {
+              "label": "Possible extensions",
+              "body": "Optionally extend the cover, for example to entrusted goods or damage that only comes to light after delivery."
+            }
+          }
+        },
+        "cyber": {
+          "title": "Cyber insurance",
+          "body": "In our digital society, cyberattacks on businesses are unfortunately becoming ever more common, including at small companies. The consequences should not be underestimated: production grinds to a halt, ransom is demanded, reliability takes a hit… Cyber insurance offers support on several fronts and helps your business get back on its feet.",
+          "toggles": {
+            "assistanceProtection": {
+              "label": "Assistance & financial protection",
+              "body": "In the event of a cyber incident, a team is ready to support you technically and the financial consequences, such as business interruption or ransom, are absorbed."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "The consequences of a cyberattack or data breach, from restoring your systems and liability to business interruption from downtime."
+            }
+          }
+        },
+        "workplaceAccidents": {
+          "title": "Workplace accidents",
+          "body": "As soon as you employ a single member of staff, workplace accident insurance is a legal requirement in Belgium. The policy steps in on several fronts when an accident happens, and can be extended with a range of additional covers so it matches your activities and your people exactly.",
+          "toggles": {
+            "peaceOfMind": {
+              "label": "Your certainty in a workplace accident",
+              "body": "Lost wages, medical costs and permanent incapacity of your staff are covered by the policy."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Accidents at work and on the commute to and from it, with medical costs and lost wages reimbursed."
+            },
+            "extensions": {
+              "label": "Extendable with extras",
+              "body": "Cover can be widened, for example to private life, higher salary ceilings, or accidents while travelling abroad."
+            }
+          }
+        }
+      }
+    },
+    "nonprofit": {
+      "intro": {
+        "heading": "Insurance advice for the non-profit sector",
+        "body": "Non-profit organisations and associations work every day for their members, volunteers and social goals. Activities, events and the use of buildings or equipment do however also bring risks. An incident or claim can lead to",
+        "body2": "liability claims and unexpected financial consequences for your organisation. Appropriate insurance cover helps protect your association and the people responsible for it, so you can keep committing yourself with confidence to your work and goals."
+      },
+      "blocks": {
+        "organiserLiability": {
+          "title": "Organiser's liability",
+          "body": "This liability insurance is made especially for those who organise public events. It can range from a one-day tournament organised within your business to associations or organisations that want to insure themselves for a full working year. Organiser's liability steps in for all damage incurred during an event by members, volunteers, participants, and more.",
+          "toggles": {
+            "helpingHands": {
+              "label": "Also protects helping hands",
+              "body": "Not only your organisation, but also members, volunteers and participants are protected for damage that arises during the event."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Damage to third parties incurred during your event, caused by members, volunteers or participants."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Operating & post-delivery liability",
+          "body": "Operating liability is sometimes seen as the 'family' insurance for the business world. This policy covers all damage to third parties caused inside or outside the business.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Insuring damage to third parties",
+              "body": "Bodily or material damage that you or your staff cause to third parties during the operation of your business is compensated."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Damage to third parties, both inside and outside the business, caused during or after the delivery of your products or services."
+            },
+            "extensions": {
+              "label": "Possible extensions",
+              "body": "Optionally extend the cover, for example to entrusted goods or damage that only comes to light after delivery."
+            }
+          }
+        },
+        "objectiveLiability": {
+          "title": "Objective liability",
+          "body": "Anyone operating a place open to the public is legally required to take out objective liability insurance. The policy protects visitors to shops, department stores and shopping centres if they fall victim to fire or explosion while on the premises.",
+          "toggles": {
+            "fireExplosionCover": {
+              "label": "Cover for fire and explosion",
+              "body": "Visitors injured or suffering damage from a fire or explosion on your premises are compensated, regardless of whether you were at fault."
+            },
+            "whatCovered": {
+              "label": "What is covered?",
+              "body": "Bodily injury and material damage to visitors of your publicly accessible space, caused by fire or explosion."
+            }
+          }
+        }
+      }
+    }
+  },
+  "SectorStub": {
+    "contactCta": "Contact us",
+    "intro": {
+      "heading": "Insurance advice for this sector",
+      "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+      "body2": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+    },
+    "blocks": {
+      "one": {
+        "title": "Tailored to your sector",
+        "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+      },
+      "two": {
+        "title": "Our cover",
+        "body": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+      }
+    }
+  },
+  "Claim": {
+    "title": "Report a claim",
+    "eyebrow": "Fast, accurate follow-up",
+    "intro": "Would you like to file a claim? At D'hondt Insurance we ensure fast and accurate follow-up of your claim. Fill in the form below and we'll get back to you as soon as possible with tailored advice regarding your claim.",
+    "heroImage": "Adviser and client at a desk",
+    "phoneLabel": "Phone",
+    "mailLabel": "Mail",
+    "form": {
+      "company": "Company",
+      "vat": "VAT number",
+      "street": "Street & no.",
+      "postalCode": "Postal code",
+      "city": "City",
+      "insuredLastName": "Last name",
+      "insuredFirstName": "First name",
+      "email": "Email address",
+      "phone": "Phone number",
+      "message": "Detailed description of the incident",
+      "attachments": "Add attachments (optional)",
+      "privacy": "I agree to the <link>privacy policy</link> of D'hondt Insurance.",
+      "recaptcha": "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+      "submit": "Submit claim",
+      "mainActivity": "Main activity",
+      "attachmentsNote": "Up to 5 files, 10 MB in total (PDF, photo, Word, Excel).",
+      "attachmentsTooMany": "You can add up to {max} files.",
+      "attachmentsTooLarge": "The attachments are too large together (max. 10 MB).",
+      "attachmentsWrongType": "Choose a PDF, photo, Word or Excel file.",
+      "attachmentsRemove": "Remove"
+    },
+    "status": {
+      "submitting": "Sending...",
+      "successTitle": "Your claim has been received",
+      "successBody": "We will review your file as soon as possible and get in touch. Please note your reference in case you call us.",
+      "successReference": "Reference: {reference}",
+      "errorTitle": "Sending failed",
+      "errorBody": "Your claim could not be sent. Please try again, or call us on +32 50 46 10 46.",
+      "retry": "Try again"
+    }
+  },
+  "Newsletter": {
+    "title": "Subscribe to our newsletter",
+    "intro": "Stay up to date with new regulations, practical tips and news from D'hondt Insurance. You can unsubscribe again at any time.",
+    "form": {
+      "email": "Email address",
+      "privacy": "I agree to the <link>privacy policy</link> of D'hondt Insurance.",
+      "recaptcha": "This site is protected by reCAPTCHA; Google's Privacy Policy and Terms of Service apply.",
+      "submit": "Subscribe"
+    },
+    "status": {
+      "submitting": "Sending...",
+      "pendingTitle": "Confirm your subscription",
+      "pendingBody": "We have sent you an email. Click the link in it to confirm your subscription. Without that confirmation we will not add your address.",
+      "alreadyTitle": "You are already subscribed",
+      "alreadyBody": "This email address is already on our list. There is nothing you need to do.",
+      "errorTitle": "Subscription failed",
+      "errorBody": "Your subscription could not be processed. Please try again, or call us on +32 50 46 10 46.",
+      "retry": "Try again"
+    }
+  },
+  "Footer": {
+    "reach": "Curious what we can do for you?",
+    "menu": "Menu",
+    "toolsHeading": "Our tools",
+    "hours": "Office hours",
+    "weekdays": "Mon – Fri",
+    "weekend": "Sat – Sun",
+    "closed": "closed",
+    "support": "24/7 assistance",
+    "newsletter": "Subscribe to our newsletter",
+    "mailUs": "Mail us",
+    "callUs": "Call us"
+  },
+  "Contact": {
+    "title": "Contact",
+    "eyebrow": "Need personal advice?",
+    "intro": "Our team is always ready to listen to your needs and ambitions. Get in touch today — we're happy to help!",
+    "heroImage": "Employee with a headset on the phone",
+    "phoneLabel": "Phone",
+    "mailLabel": "Mail",
+    "form": {
+      "firstName": "First name",
+      "lastName": "Last name",
+      "email": "Email address",
+      "phone": "Phone number",
+      "company": "Company",
+      "activity": "Main activity",
+      "vat": "VAT number",
+      "street": "Street & no.",
+      "postalCode": "Postal code",
+      "city": "City",
+      "message": "Your questions, remarks, desired policies …",
+      "attachments": "Add attachments (optional)",
+      "attachmentsNote": "Up to 5 files, 10 MB in total (PDF, photo, Word, Excel).",
+      "attachmentsTooMany": "You can add up to {max} files.",
+      "attachmentsTooLarge": "The attachments are too large together (max. 10 MB).",
+      "attachmentsWrongType": "Choose a PDF, photo, Word or Excel file.",
+      "attachmentsRemove": "Remove",
+      "privacy": "I agree to the <link>privacy policy</link> of D'hondt Insurance.",
+      "recaptcha": "This site is protected by reCAPTCHA; Google's Privacy Policy and Terms of Service apply.",
+      "submit": "Send message"
+    },
+    "status": {
+      "submitting": "Sending...",
+      "successTitle": "Thank you for your message",
+      "successBody": "We have received your message and will get in touch as soon as possible.",
+      "successReference": "Reference: {reference}",
+      "errorTitle": "Sending failed",
+      "errorBody": "Your message could not be sent. Please try again, or call us on +32 50 46 10 46.",
+      "retry": "Try again"
+    },
+    "offices": {
+      "eyebrow": "Our offices",
+      "intro": "At D'hondt Insurance, an experienced and dedicated management team is ready to guide you with knowledge and trust in your insurance choices.",
+      "brugge": "Bruges",
+      "moeskroen": "Mouscron",
+      "warsaw": "Warsaw (Poland)",
+      "mapLabel": "Map of Belgium and Poland showing our offices in Bruges, Mouscron and Warsaw",
+      "visitWebsite": "Visit website",
+      "viewOnMap": "View on map"
+    }
+  },
+  "Jobs": {
+    "title": "Jobs",
+    "eyebrow": "Looking for a new job?",
+    "intro": "At D'hondt we look for driven people: colleagues who like to roll up their sleeves, work together and deliver quality. Whether you're starting out or experienced — if you want to help make the difference, you'll feel right at home.",
+    "heroImage": "Our open-plan office",
+    "listHeading": "Join our team",
+    "sections": {
+      "description": "Job description",
+      "tasks": "Responsibilities",
+      "profile": "Required qualifications",
+      "offer": "What we offer"
+    },
+    "apply": "Apply now",
+    "applyAria": "Apply for {title}",
+    "employmentLabel": "Employment type",
+    "empty": "There are currently no open positions. Feel free to send us a spontaneous application.",
+    "vacancies": {
+      "account-manager-boar": {
+        "title": "Account Manager Non-Life Insurance",
+        "location": "Sint-Andries (Bruges)",
+        "contract": "Full-time",
+        "intro": "As a non-life (BOAR) insurance broker, you are responsible for advising clients on the best insurance solutions for their personal or business needs. You proactively build relationships, analyse their risks and needs, and advise them on the most suitable solutions within the non-life (BOAR) segment.",
+        "tasks": [
+          "You assess clients' insurance needs and provide professional advice.",
+          "You negotiate with our underwriting department to place policies with various insurers.",
+          "You manage client relationships and provide ongoing support.",
+          "You assist clients with exceptional claims."
+        ],
+        "profile": [
+          "A higher-education or university degree.",
+          "Experience in the insurance sector is a plus.",
+          "Strong communication skills and a customer focus.",
+          "Excellent negotiation skills and analytical thinking.",
+          "Fluent in Dutch; French and English are an advantage."
+        ],
+        "offer": [
+          "A competitive salary package with bonuses and fringe benefits.",
+          "Opportunities for professional development and training.",
+          "A dynamic and supportive working environment."
+        ]
+      },
+      "claims-handler": {
+        "title": "Claims Handler",
+        "location": "Bruges",
+        "contract": "Full-time — permanent",
+        "intro": "As a claims handler, you are responsible for the professional management of your assigned clients' claims files.",
+        "tasks": [
+          "You are the privileged point of contact for your assigned business clients.",
+          "You handle the professional management of their insurance files.",
+          "You follow the file from its start and ensure correct processing, specifically for claims.",
+          "You support the account manager in their commercial contacts with the client."
+        ],
+        "profile": [
+          "A bachelor's degree in finance and insurance with a few years' experience, or experience in a similar role.",
+          "You work in an organised, accurate, independent and problem-solving way.",
+          "You express yourself fluently in French and English, both spoken and written.",
+          "You are a good communicator with a pronounced client and service focus."
+        ],
+        "offer": [
+          "A permanent full-time position in a dynamic company that values personal development.",
+          "A market-rate salary supplemented with fringe benefits.",
+          "A role with responsibility and autonomy.",
+          "Flexible working hours and the option to work from home."
+        ]
+      },
+      "administrative-assistant": {
+        "title": "Administrative Assistant",
+        "location": "Sint-Andries (Bruges)",
+        "contract": "Full-time — permanent",
+        "intro": "D'hondt Insurance is looking for an administrative assistant for its Bruges office — an independent insurance broker specialised in transport and construction insurance.",
+        "tasks": [
+          "You are the privileged point of contact for your assigned business clients.",
+          "You handle the professional management and processing of their insurance files.",
+          "You follow up files from their start.",
+          "You support the account manager in their commercial contacts."
+        ],
+        "profile": [
+          "You work in an organised, accurate, independent and problem-solving way.",
+          "You express yourself in Dutch, French and English, both spoken and written.",
+          "You are a good communicator with a client and service focus."
+        ],
+        "offer": [
+          "A permanent full-time position in a dynamic company.",
+          "A market-rate salary with fringe benefits.",
+          "A role with responsibility and autonomy."
+        ]
+      },
+      "internal-sales": {
+        "title": "Internal Sales Representative",
+        "location": "Bruges",
+        "contract": "Full-time — permanent",
+        "intro": "D'hondt Insurance is looking for an internal sales representative for its Bruges office to manage a B2B client portfolio and provide comprehensive insurance support.",
+        "tasks": [
+          "After internal training, you are assigned your own client portfolio (B2B).",
+          "You provide the client with end-to-end support, advice and service.",
+          "You draw up quotes and prospect for new target groups.",
+          "You keep the client records up to date and drive cross-selling within the existing portfolio.",
+          "You handle communication with clients by phone and email.",
+          "Together with your colleagues, you provide after-sales service and aim for optimal client satisfaction.",
+          "You support the commercial field team."
+        ],
+        "profile": [
+          "A bachelor's degree or A2 with relevant commercial-administrative experience.",
+          "Fluent in Dutch, French and English (spoken and written); additional languages are a plus.",
+          "You enjoy working in a team and have an eye for detail.",
+          "Strong administrative skills and an excellent communicator; experience with telephone contact is essential.",
+          "Persistent, disciplined, responsible and assertive."
+        ],
+        "offer": [
+          "A permanent full-time position in a dynamic company that values personal development.",
+          "A market-rate salary with fringe benefits.",
+          "A role with responsibility and autonomy."
+        ]
+      },
+      "sme-portfolio-manager": {
+        "title": "SME Portfolio Manager",
+        "location": "Bruges",
+        "contract": "Full-time — permanent",
+        "intro": "As an SME portfolio manager, you are responsible for the professional management of your assigned clients' insurance files.",
+        "tasks": [
+          "You are the privileged point of contact for your assigned clients.",
+          "You handle the professional management of their insurance files.",
+          "You follow the file from its start and ensure correct processing towards production.",
+          "You support the account manager in their commercial contacts."
+        ],
+        "profile": [
+          "A bachelor's degree in finance and insurance with experience, or experience in the SME world.",
+          "You work in an organised, accurate, independent and problem-solving way.",
+          "You speak French and English fluently, both spoken and written.",
+          "You are a good communicator with a client and service focus."
+        ],
+        "offer": [
+          "A permanent full-time position in a dynamic company.",
+          "A market-rate salary with fringe benefits.",
+          "A role with responsibility and autonomy."
+        ]
+      },
+      "life-insurance-advisor": {
+        "title": "Life Insurance Advisor",
+        "location": "Sint-Andries (Bruges)",
+        "contract": "Full-time",
+        "intro": "D'hondt Insurance is expanding its life insurance services and is looking for a motivated insurance advisor to support both private and business clients.",
+        "tasks": [
+          "You build and manage your own client portfolio within the life insurance segment.",
+          "You analyse clients' needs regarding pension build-up, death cover, long-term saving, IPT, VAPZ, and more.",
+          "You draw up personalised proposals in collaboration with our partners.",
+          "You help shape the strategic development of life services at D'hondt Insurance.",
+          "You build client relationships based on trust and long-term cooperation."
+        ],
+        "profile": [
+          "Experience in the insurance sector, preferably in life and investments.",
+          "The required FSMA credentials, or the willingness to obtain them.",
+          "A commercial mindset and the ability to work independently.",
+          "Strong professional communication skills, both spoken and written.",
+          "An eye for detail and a strong sense of responsibility.",
+          "Client-focused with a long-term perspective."
+        ],
+        "offer": [
+          "A challenging role with autonomy and room to grow.",
+          "An active part in building a key pillar of our company.",
+          "A market-rate salary in line with your experience.",
+          "Support for training and professional development.",
+          "A collaborative team environment and an extensive package of fringe benefits.",
+          "A company car."
+        ]
+      },
+      "internship": {
+        "title": "Internship",
+        "tag": "For students",
+        "meta": [
+          "For students",
+          "Start and duration: by agreement"
+        ],
+        "intro": "Want to discover how an insurance broker really works during your studies? At D’hondt Insurance you can work in several departments. You learn the broker’s trade from the inside, work on real client files and have a personal internship mentor at your side.",
+        "headings": {
+          "description": "About the internship",
+          "tasks": "Possible departments",
+          "profile": "Who it is for"
+        },
+        "apply": "Apply now",
+        "tasks": [
+          "**Production:** preparing quotes and policies for businesses and private clients.",
+          "**Claims handling:** helping to follow up claims, from notification to settlement.",
+          "**Administration:** processing policy and client administration smoothly.",
+          "Something else in mind? Let us know."
+        ],
+        "profile": [
+          "You are studying for a bachelor or associate degree: finance and insurance, business management, office management, legal practice, …",
+          "You are eager to learn, accurate and communicative."
+        ],
+        "offer": [
+          "A varied internship across several departments.",
+          "On-the-job training alongside experienced colleagues.",
+          "A warm working atmosphere where you quickly become part of the team."
+        ]
+      }
+    },
+    "spontaneous": {
+      "title": "Speculative application",
+      "body": "No vacancy that quite fits you? Send us your CV and covering letter without obligation, and let us know which direction you would like to work in. We will get in touch soon to discuss the possibilities.",
+      "cta": "Apply speculatively"
+    },
+    "application": {
+      "title": "Apply",
+      "intro": "Applying to D’hondt Insurance? Whether it is for an open vacancy or a speculative application: fill in the form and we will get in touch as soon as possible.",
+      "close": "Close",
+      "phoneLabel": "Phone",
+      "mailLabel": "Mail",
+      "form": {
+        "firstName": "First name",
+        "lastName": "Last name",
+        "email": "Email address",
+        "phone": "Phone number",
+        "vacancy": "Which vacancy are you applying for?",
+        "spontaneous": "Speculative application",
+        "availableFrom": "Available from",
+        "street": "Street & number",
+        "postalCode": "Postcode",
+        "city": "Town",
+        "diploma": "Highest qualification",
+        "motivation": "Write your motivation here.",
+        "cv": "Attach CV",
+        "cvNote": "PDF or Word, max. 4 MB.",
+        "privacy": "I agree to my details being processed for the purpose of this form, as described in the <link>privacy policy</link>.",
+        "recaptcha": "This site is protected by reCAPTCHA; Google's Privacy Policy and Terms of Service apply.",
+        "submit": "Submit application",
+        "cvTooLarge": "That file is too large (max. 4 MB).",
+        "cvWrongType": "Please choose a PDF or Word file.",
+        "cvRemove": "Remove"
+      },
+      "status": {
+        "submitting": "Sending...",
+        "successTitle": "Your application has been received",
+        "successBody": "Thank you for your interest. We will review your application and get in touch as soon as possible.",
+        "successReference": "Reference: {reference}",
+        "errorTitle": "Sending failed",
+        "errorBody": "Your application could not be sent. Please try again, or email us at hr@dhondt-insurance.com.",
+        "retry": "Try again"
+      }
+    },
+    "why": {
+      "title": "Why D’hondt?",
+      "items": [
+        {
+          "title": "Short lines",
+          "body": "No long detours: your questions and ideas quickly reach the right person, and decisions are made close to the people involved."
+        },
+        {
+          "title": "Grow in your field",
+          "body": "You take training courses and learn every day from colleagues with years of experience. Step by step, you build your own expertise."
+        },
+        {
+          "title": "A close-knit team",
+          "body": "We roll up our sleeves together and celebrate successes together. Colleagues are happy to help each other, even on busy days."
+        },
+        {
+          "title": "Looking ahead",
+          "body": "We combine personal advice with smart technology, including in fleet management and loss prevention. You help build the office of tomorrow."
+        },
+        {
+          "title": "A personal approach",
+          "body": "At D’hondt Insurance, people come first, on both sides of the desk. Our clients get tailored advice from someone who knows them. And as a colleague you get the same attention: an open door, a listening ear and room to grow."
+        }
+      ]
+    }
+  },
+  "News": {
+    "title": "News",
+    "eyebrow": "Stay up to date",
+    "intro": "We keep you informed of the latest updates at D'hondt Insurance, developments in the insurance world and new policies.",
+    "heroImage": "A client being helped at the D'hondt Insurance reception",
+    "readMore": "Read more",
+    "backToNews": "Back to news",
+    "searchLabel": "Search news",
+    "filterAll": "All articles",
+    "noResults": "No articles match your search.",
+    "empty": "There are no news articles yet. Do check back soon.",
+    "categories": {
+      "insights": "Insights",
+      "news-updates": "News & updates",
+      "tips-advice": "Tips & advice"
+    },
+    "articles": {
+      "sellers-interest-cargo-insurance": {
+        "title": "Seller’s interest: are you financially protected when shipping goods?",
+        "excerpt": "Seller’s interest is a term from transport and insurance law. It is an additional cover on a cargo insurance policy that protects the seller’s financial risk if goods are damaged or lost during transport.",
+        "body": [
+          "## What is it?",
+          "Seller’s interest is a term from transport law and insurance law. It is an additional cover on a cargo insurance policy that protects the seller’s financial risk if goods are damaged or lost during transport.",
+          "## Why is it needed?",
+          "In international trade (often governed by Incoterms), the transport risk sometimes passes to the buyer at a very early stage, for example as soon as the goods leave the seller’s factory. The buyer is then responsible for insuring the transport.",
+          "However, a problem can arise for the seller if:",
+          "• The goods are damaged or lost in transit.",
+          "• The buyer has not yet paid the invoice (in full).",
+          "• The buyer then refuses to pay or does not accept the documents because the goods are broken, or because the buyer goes bankrupt.",
+          "Because the risk officially already lay with the buyer, the seller in principle cannot claim under a standard transport insurance policy. However, the seller still has an economic interest: if the buyer does not pay, the seller wants to get the (damaged) goods back or be able to claim the loss somewhere.",
+          "## What does Seller’s Interest cover do?",
+          "With a Seller’s Interest clause, which is often included in the General Conditions of an open cover policy, insurance can step in when payment is not made and the transport insurance of the defaulting party provides no cover, or that party refuses to cooperate. This cover is usually taken out by the interested party: whoever is best placed to do so.",
+          "The cover thus provides a financial safety net when a covered transport loss or damage means that the outstanding part of the sale price cannot be recovered.",
+          "## An important nuance",
+          "Seller’s Interest (Seller’s Interest / Contingency) applies to shipments where the risk of loss or damage has already passed contractually to another party.",
+          "Moreover, this cover only applies to annual policies that work with an advance premium and adjustment, and not to declaration policies.",
+          "Do you have questions about seller’s interest or would you like to know whether this cover applies within your transport insurance? Feel free to contact your broker for personal advice."
+        ]
+      },
+      "vehicle-inspection-rules-flanders": {
+        "title": "Vehicle inspection in Flanders is being relaxed: what does it mean for you?",
+        "excerpt": "The Flemish Government has amended the rules on the technical inspection of vehicles. The inspection remains in place and remains important for road safety, but on several points the rules are becoming simpler and less strict.",
+        "body": [
+          "## What is it?",
+          "The Flemish Government has amended the rules on the periodic technical inspection of vehicles. The inspection remains in place and remains important for road safety, but the rules are becoming simpler and less strict than today on several points.",
+          "In concrete terms, this means that many vehicles will have to go for inspection less often, that you no longer need to present proof of insurance at the inspection, and that you get more time to have your car repaired in the event of a serious defect. The compulsory second-hand inspection when selling a car will also disappear in many cases.",
+          "The change is part of the principle of “no gold-plating”: until now, Flanders imposed stricter rules than Europe requires in several areas. With this reform, Flemish rules align more closely with the European directive, which should reduce the pressure on inspection centres and improve the service to citizens.",
+          "## When does it take effect?",
+          "The Flemish Government gave final approval to the new rules on 10 July 2026. The reform takes effect in two phases:",
+          "• From 1 September 2026, most changes take effect: the new inspection frequencies, the abolition of proof of insurance at the inspection and the longer repair period for a serious defect.",
+          "• From 1 January 2027, the compulsory second-hand inspection when selling a vehicle in Flanders disappears (except for imported vehicles, see below).",
+          "For light commercial vehicles, the new rule is also being introduced in phases depending on the age of the vehicle: from 1 September 2026 for vehicles up to 4 years old, from 1 September 2027 for vehicles up to 8 years old, and from 1 September 2028 for vehicles older than 8 years.",
+          "## What exactly is changing?",
+          "There is a clear difference between what changes from 1 September 2026 and what is added from 1 January 2027:",
+          "• From 1 September 2026: Passenger cars must now be inspected every 2 years, regardless of the car’s age. The exception for older cars (every year) disappears. Light commercial vehicles, trailers, agricultural and forestry vehicles and circus or fairground vehicles also go from every year to every 2 years. Driving-school cars, taxis, ambulances, buses and coaches must now come in annually instead of every 3 or 6 months. Having a tow bar inspected separately or bringing proof of insurance is no longer necessary. In the event of a serious defect you get 2 months to repair it instead of 15 days, and for a minor administrative error you will now simply receive a normal inspection certificate.",
+          "• From 1 January 2027: When selling a car or motorcycle in Flanders, the compulsory second-hand inspection disappears. For vehicles imported from abroad, the inspection remains compulsory, to protect the buyer and the vehicle. Having a vehicle inspected before selling it, for example to reassure a buyer, is still possible, but on a voluntary basis.",
+          "## Who does this affect?",
+          "Virtually every car owner in Flanders will be affected: the new two-yearly inspection for all passenger cars concerns the largest group of vehicles on the road. Anyone who drives a light commercial vehicle, trailer, taxi, driving-school car or bus will also notice the difference, as will anyone buying or selling a second-hand car from 2027 onwards.",
+          "Do you have questions about what these changes mean for your situation? Feel free to contact your broker for personal advice."
+        ]
+      },
+      "right-to-be-forgotten-insurance": {
+        "title": "The right to be forgotten in Belgium (illness & insurance)",
+        "excerpt": "The right to be forgotten aims to help people who have had a serious illness, such as cancer or a chronic condition, gain easier access to certain types of insurance.",
+        "body": [
+          "## What is it?",
+          "The right to be forgotten aims to help people who have had a serious illness, such as cancer or a chronic condition, gain easier access to certain types of insurance. It is a statutory scheme that prohibits insurers from permanently using past health problems as a reason to refuse someone or to charge a higher premium.",
+          "The statutory scheme provides that, under certain conditions, insurers may no longer take a past illness into account when assessing an insurance application. This concerns not only cancer, but also other chronic diseases such as HIV, hepatitis, cystic fibrosis, etc.",
+          "People who benefit from this right not only pay less for their insurance, they can also no longer be refused.",
+          "## When was it introduced?",
+          "The right to be forgotten has existed since 2019 for outstanding balance insurance (mortgage protection): people with a chronic condition or former cancer patients found it very difficult to take out such insurance or had to pay a high premium, but since 2019 insurers may no longer take into account medical conditions whose treatment has been successfully completed when assessing the risk.",
+          "Since 2022, the right to be forgotten has also applied when taking out guaranteed income insurance.",
+          "## How does the scheme work today?",
+          "There is an important difference between cancer and chronic diseases:",
+          "• Cancer: the duty of disclosure lapses when someone has been cured for at least five years without relapse during that period. For certain cancers, even shorter periods apply.",
+          "• Chronic diseases: here the duty of disclosure remains. However, the insurer may not freely determine the impact of the condition, but must adhere to a statutory reference grid setting out the maximum additional premiums and conditions.",
+          "Since 1 June 2026, former cancer patients who meet the legal conditions also no longer need to mention their past cancer in an insurance application.",
+          "## What has changed since 1 June 2026?",
+          "The Act of 20 January 2025 further extended the right to be forgotten. This Act amends the Insurance Act of 4 April 2014 and entered into force on 1 June 2026.",
+          "The extension offers three important benefits:",
+          "## 1. No more duty of disclosure for certain former cancer patients",
+          "Anyone who has not relapsed five years after the end of treatment no longer needs to mention their cancer in an insurance application. This offers the strongest guarantee that the insurer will no longer take this past condition into account. In addition, under a Royal Decree, certain cancers and chronic diseases can be ‘forgotten’ sooner. For example, a period of one year applies to certain breast and skin cancers, and three years to certain thyroid cancers.",
+          "## 2. Extension to travel cancellation insurance",
+          "Since 1 June 2026, the right to be forgotten also applies to travel cancellation insurance. Insurers can no longer use a past illness as an argument to refuse to pay out when the insured can show that his or her state of health was stable at the time the trip was booked.",
+          "## 3. Duty of information for insurers",
+          "Insurers are now obliged to inform prospective policyholders about the right to be forgotten. Disputes can be submitted to the Monitoring Office, which consists of an equal number of representatives of the insurance sector, patient organisations and consumers. The Office’s intervention is free of charge.",
+          "Do you have questions about the right to be forgotten or its impact on your insurance? The brokers at D’hondt Insurance are happy to help with personal advice and guide you in finding an insurance solution that fits your situation perfectly. After all, these new rules offer extra protection and opportunities for people with a medical history."
+        ]
+      },
+      "holiday-home-abroad": {
+        "title": "Insure your property abroad with peace of mind",
+        "excerpt": "A second home in Spain, a holiday home in France, a rental property in Portugal or an investment property held through your company: more and more Belgians own property abroad.",
+        "body": [
+          "A second home in Spain, a holiday home in France, a rental property in Portugal or an investment property held through your company: more and more Belgians own property abroad. Although these properties offer interesting opportunities, they also come with specific risks and obligations.",
+          "Many owners assume that their Belgian insurance solutions automatically provide protection abroad. In practice, however, it is rarely that simple. Insuring property abroad calls for a different approach, taking into account local legislation, specific risks and the way the property is used.",
+          "## Why is property abroad insured differently?",
+          "Every country has its own insurance market, regulations and liability rules.",
+          "Risks also differ considerably from region to region. Think of forest fires in southern Europe, earthquakes in certain areas, stricter safety requirements or different rules on liability towards third parties.",
+          "Anyone who owns property abroad would therefore do well to have the insurance structure thoroughly analysed. A standard policy does not always provide the protection needed.",
+          "## Which risks are often underestimated?",
+          "A home abroad is often left empty for long periods. This increases the risk of theft, vandalism or damage that is only discovered late.",
+          "If the property is let, there are further points to watch, such as liability towards tenants, damage caused by third parties or periods without occupancy. Claims handling also often works differently than in Belgium. Local procedures, language differences and different regulations can make a claim more complex than expected.",
+          "## What can insurance for property abroad include?",
+          "Possible covers include:",
+          "• Fire and explosion damage",
+          "• Storm damage and natural disasters",
+          "• Water damage",
+          "• Theft and vandalism",
+          "• Owner’s civil liability",
+          "• Legal assistance",
+          "• Loss of rent",
+          "• Additional covers for vacancy or letting",
+          "Because the content of the cover can vary greatly between countries and insurers, it is important to compare the terms carefully.",
+          "Don’t forget your vehicle abroad either.",
+          "Many owners of property abroad also have a car there. Here too, different insurance rules and administrative obligations often apply than in Belgium.",
+          "Properly insuring both your property and your vehicle therefore often calls for a tailored approach, suited to your situation and the country where the risks are located.",
+          "Questions? We are happy to help.",
+          "D’hondt Insurance guides private individuals, entrepreneurs and investors in properly insuring property and vehicles abroad. Thanks to our expertise and our network of partners, we help you find a solution that fits your situation and optimally protects your investment.",
+          "Do you have a second home, holiday home, rental property or vehicle abroad? Contact D’hondt Insurance for tailored advice."
+        ]
+      },
+      "self-employed-on-the-road": {
+        "title": "Own-goods-in-transit insurance: is your equipment properly protected on the road?",
+        "excerpt": "For many self-employed people and entrepreneurs, the van is more than just a means of transport. It is often a workshop on wheels, full of tools, machines, materials or merchandise.",
+        "body": [
+          "For many self-employed people and entrepreneurs, the van is more than just a means of transport. It is often a workshop on wheels, full of tools, machines, materials or merchandise.",
+          "But what if those goods are damaged, stolen or lost on the road? Many entrepreneurs think their car insurance covers this. In practice, it usually does not. That is why there is a specific type of insurance: own goods in transit.",
+          "In this article we explain in simple terms exactly what this insurance is, what it covers and why it can be important for your business.",
+          "## What is own-goods-in-transit insurance?",
+          "Own-goods-in-transit insurance protects the value of the goods or materials you transport yourself for professional purposes. So it is not about the vehicle itself, but about its contents.",
+          "Think, for example, of:",
+          "• tools",
+          "• machines",
+          "• professional work equipment",
+          "• merchandise",
+          "As soon as these goods leave your fixed location and are on the road, they are exposed to additional risks. This insurance protects you against financial loss if something happens during that transport.",
+          "## Which risks are covered?",
+          "Depending on the chosen formula, this insurance can pay out for damage or loss caused by unexpected events during transport. The cover may apply, among other things, to:",
+          "• damage from a road accident",
+          "• fire",
+          "• theft",
+          "• vandalism",
+          "• damage during loading and unloading",
+          "Cover usually starts from the moment the goods are loaded and continues during the journey. In many cases, protection also continues during short stops, such as refuelling or a visit to a customer.",
+          "## What is not covered?",
+          "As with any insurance, there are exclusions.",
+          "Damage due to normal wear and tear or ageing, for example, is usually not covered. Damage caused by poor packaging or an inherent defect in the material itself is also often excluded.",
+          "In addition, intentional damage and gross negligence are in principle not insured. That is why it is important to tailor your policy carefully to your activities.",
+          "## How does it differ from car insurance?",
+          "Classic car insurance covers damage to third parties and, depending on the formula, damage to the vehicle itself. The contents of your vehicle are usually not insured.",
+          "This means that damage to or loss of your tools, merchandise or work equipment is often at your own expense.",
+          "Own-goods-in-transit insurance fills that gap and specifically protects the goods you transport.",
+          "## How is compensation determined?",
+          "This insurance works with a sum insured per vehicle or per transport. That amount must match the actual value of your goods. If the value is underestimated, you run the risk of underinsurance.",
+          "In the event of a claim, compensation is calculated on the basis of the value of the goods at the time of the incident, possibly with depreciation.",
+          "## Who is this insurance for?",
+          "This insurance is particularly interesting for self-employed people and businesses that regularly transport professional materials or goods. Think of contractors, installers, technicians, traders and other professionals for whom their equipment is essential to be able to work. Damage or loss on the road can then have a direct impact on the continuity of their activities.",
+          "## Time to review your insurance?",
+          "Do you regularly transport materials, tools or goods for your professional activities? Then it is wise to check whether you are properly insured for this.",
+          "## Are you unsure, or would you like to know which solution best suits your situation?",
+          "Feel free to contact D’hondt Insurance. We are happy to look at your situation together and give clear advice tailored to your activities and your risks."
+        ]
+      },
+      "insurance-tax-increase-july-2026": {
+        "title": "Important change: insurance tax rises from 1 July 2026",
+        "excerpt": "From 1 July 2026, the tax on certain insurance policies in Belgium changes. In this article we explain step by step what is changing and what it means for you in practice.",
+        "body": [
+          "From 1 July 2026, something changes in the taxes on certain insurance policies in Belgium. That may sound complicated, but it is actually quite simple. In this article we explain step by step what is changing and what it means for you in practice.",
+          "## What are insurance taxes?",
+          "When you take out insurance (for example for your car, your home or family liability), you pay a premium. That premium consists of two parts:",
+          "• an amount for the insurance itself",
+          "• and a tax for the government → this is what we call the insurance tax",
+          "Comparable to the VAT you pay on a purchase in a shop.",
+          "## What changes from 1 July 2026?",
+          "The federal government has decided to increase the insurance tax on non-life insurance.",
+          "In concrete terms:",
+          "• The tax rises from 9.25% to 9.60%",
+          "• This change takes effect on 1 July 2026",
+          "This is a government decision. Insurers have no influence over it.",
+          "## Which policies are affected?",
+          "The increase applies to most standard property and casualty insurance, such as:",
+          "• car insurance",
+          "• fire insurance (home)",
+          "• family liability insurance",
+          "• and other non-life insurance",
+          "Important: not all insurance falls under this (such as some life insurance), but most everyday insurance does.",
+          "## What does this mean for you in practice?",
+          "For most people, the impact remains limited.",
+          "You can expect the following:",
+          "• your premium will become slightly more expensive",
+          "• this happens from the first renewal date after 1 July 2026",
+          "• the increase is due solely to the tax, not to the insurance itself",
+          "Good to know:",
+          "• your guarantees and covers remain exactly the same",
+          "• your contract does not change",
+          "So it is not a change in substance, merely a tax adjustment.",
+          "## How big is the increase in the insurance tax?",
+          "Because the difference in tax is relatively small (0.35%), the impact is usually limited to a few euros a year, depending on your premium.",
+          "A good moment to review your insurance.",
+          "Although the increase itself is small, this is an ideal moment to stop and take a look at your insurance.",
+          "Ask yourself, for example:",
+          "• Do my policies still match my current situation?",
+          "• Am I paying too much?",
+          "• Do I perhaps have duplicate or missing cover?",
+          "Questions? We are happy to help.",
+          "## Are you unsure, or would you simply like us to check that everything is still in order?",
+          "Feel free to contact us. We are happy to look at your situation together and give you clear advice – with no obligation."
+        ]
+      },
+      "retention-is-the-new-recruitment": {
+        "title": "Retention is the new recruitment",
+        "excerpt": "In a tight labour market, it is no longer just hiring that makes the difference, but also retaining talent.",
+        "body": [
+          "In a tight labour market, it is no longer just hiring that makes the difference, but also retaining talent. Figures from SD Worx show that average seniority in Belgium keeps falling: on average, employees stay with the same employer for less than eight years. Retention has thus become a crucial challenge for every organisation.",
+          "## 1. Total remuneration as a strategic lever",
+          "Where gross salary used to come first, employees today look at the entire remuneration package. Elements such as a company car, bike lease, extra days off or a cafeteria plan are gaining importance. The latter in particular gives employees more autonomy: they choose for themselves which benefits are most valuable to them. That strengthens not only satisfaction, but also the sense of recognition.",
+          "## 2. Security and care: a quiet binding force",
+          "Security creates trust. Group insurance, hospitalisation insurance and income protection are fringe benefits whose impact on retention is often underestimated. They give employees financial peace of mind in the event of illness, accident or retirement. Not infrequently, these guarantees prove decisive when an employee is torn between staying and leaving.",
+          "## 3. Flexibility tailored to people and business",
+          "A modern retention policy is tailor-made. What a young starter needs differs from what an employee with a family, or someone at the end of their career, is looking for. By building flexibility into the remuneration package – through modular insurance plans or flexible budgets – there is room for personal preferences within a collective framework.",
+          "Retaining staff today calls for a strategic approach – not only from HR, but also with input from experts in remuneration, well-being and insurance. Those who invest in lasting engagement invest in the future of their organisation.",
+          "Article from Sterck Magazine, October 2025."
+        ]
+      },
+      "vapz-contribution-changes-2026": {
+        "title": "VAPZ contributions change from 2026: what does it mean for you?",
+        "excerpt": "From 2026, important changes take effect for the Free Supplementary Pension for the Self-Employed (VAPZ). These adjustments are good news for many entrepreneurs: they create more opportunities to build up a pension in a tax-efficient way.",
+        "body": [
+          "From 2026, important changes will take effect for the Free Supplementary Pension for the Self-Employed (VAPZ). These adjustments are good news for many entrepreneurs: they create more opportunities to build up a pension in a tax-efficient way.",
+          "## What exactly is changing?",
+          "• Higher contributions possible: The maximum premium you can pay into a classic VAPZ rises from 8.17% to 8.50% of your reference income. The social VAPZ is also being increased. That means more tax benefit and a higher supplementary pension.",
+          "• Also for secondary self-employment: Whereas the VAPZ is currently mainly accessible to those self-employed as their main occupation, from 2026 it will be extended to people who are self-employed alongside another job. An important step towards equal treatment.",
+          "• Better protection for self-employed women: After giving birth, female entrepreneurs will be exempt from social security contributions for two quarters instead of one.",
+          "## A simpler, clearer system",
+          "The government plans to harmonise the various pension schemes, such as the VAPZ, POZ and IPT. Less complexity, more transparency.",
+          "## Why this matters to you",
+          "These changes can bring you direct benefits: a higher tax deduction, better social protection and more pension accrual. But exactly what this means depends heavily on your personal situation.",
+          "That is why it is important to look now at how best to prepare and which choices offer the most advantage.",
+          "## Your next step",
+          "Would you like to know how much extra you can contribute from 2026? Or are you self-employed alongside another job and would you finally like to make use of the VAPZ too?",
+          "Contact your broker D’hondt Insurance. Together with you, we will look at what these reforms mean in practice and how you can get the most out of them."
+        ]
+      },
+      "machinery-breakdown-insurance": {
+        "title": "Machinery breakdown insurance: essential protection for your business",
+        "excerpt": "For many companies that depend on technical installations and machinery, a sudden machinery breakdown can lead to significant financial losses. With machinery breakdown insurance, you are covered against the unexpected costs of defective machines and business equipment.",
+        "body": [
+          "For many companies that depend on technical installations and machinery, a sudden machinery breakdown can lead to significant financial losses. At D’hondt Insurance we understand how important it is to protect your business. With machinery breakdown insurance, you are covered against the unexpected costs of defective machines and business equipment.",
+          "## What is machinery breakdown insurance?",
+          "Machinery breakdown insurance is a specialised policy that protects your business equipment – both fixed and mobile machinery – against sudden and unforeseeable damage. This insurance applies exclusively to professional use, not to private use.",
+          "By insuring your machines, you limit the financial consequences of a technical problem and keep better control over the continuity of your operations.",
+          "## What does machinery breakdown insurance cover?",
+          "Our machinery breakdown insurance works on an “all risks except” basis, which means that virtually all risks are covered unless they are explicitly excluded. This gives your business broad and reliable protection.",
+          "Key covers include:",
+          "• Glass breakage of machines or screens.",
+          "• Theft or attempted theft of machines.",
+          "• Fire damage to your equipment.",
+          "• Damage to parts that need regular replacement, provided there is other damage as well.",
+          "• Costs of dismantling, moving or reassembling machines for maintenance or repair.",
+          "• Transport of mobile equipment over land, including loading and unloading.",
+          "• Reimbursement of clean-up, disposal and transport costs.",
+          "• Cover for replacement equipment temporarily supplied by third parties.",
+          "For repairable damage, compensation is based on the repair invoice without depreciation, so you enjoy full protection.",
+          "## Where are you covered?",
+          "The standard cover of our machinery breakdown insurance applies in Belgium and neighbouring countries. If your business operates internationally, extended cover for other regions can be requested.",
+          "Would you like to know how machinery breakdown insurance can protect your business against unexpected costs? Contact your adviser at D’hondt Insurance today for expert advice and a tailor-made solution.",
+          "## Why choose D’hondt Insurance?",
+          "At D’hondt Insurance we combine expertise with personal service. We help you choose the right insurance to suit your business needs. Machinery breakdown insurance prevents unexpected breakdowns from eroding your profitability and gives you peace of mind."
+        ]
+      },
+      "why-invest-in-employee-benefits": {
+        "title": "Why your company should invest in employee benefits",
+        "excerpt": "Improving employee well-being, job satisfaction and engagement is one of the top priorities for HR teams today. Within the context of employer branding and talent development, various strategies are possible – including setting up and running a well-thought-out employee benefits programme.",
+        "body": [
+          "Improving employee well-being, job satisfaction and engagement is one of the top priorities for HR teams today. Within the context of employer branding and talent development, various strategies are possible – including setting up and running a well-thought-out employee benefits programme.",
+          "## What are employee benefits?",
+          "Employee benefits are additional compensation and perks that employees receive on top of their salary. Their aim is to improve staff well-being and satisfaction. These benefits can be required by law – such as maternity and paternity leave – or extras such as pension schemes, health insurance, paid leave, learning opportunities and training.",
+          "## Why are employee benefits important?",
+          "Employee benefits play a crucial role in increasing employee satisfaction and well-being. They contribute to higher productivity and are a powerful tool for attracting and retaining talent. They also strengthen an organisation’s competitive advantage and reduce the costs associated with staff turnover and new hires.",
+          "These benefits show that your organisation cares about the well-being and future of its people, and so help improve the overall employee experience.",
+          "## What types of benefits are there?",
+          "The exact make-up of employee benefits differs from country to country, depending on the applicable legislation. If you operate internationally, it is important to check which rules apply in each country. Below is a non-exhaustive list of some options:",
+          "• Hospitalisation insurance",
+          "• Outpatient care plan",
+          "• Dental care",
+          "• Occupational insurance: extensions of cover for accidents or injuries at work (or in private life).",
+          "• Pension savings: supplementary pension provision through the employer, optionally supplemented with extras such as death cover, premium waiver, top-up of benefits during temporary incapacity…",
+          "• Cafeteria plan: you offer a range of options in one package and the employee chooses which fringe benefit the budget goes to.",
+          "In addition, there are many other options that are entirely independent of the insurance sector, such as meal vouchers, bike leasing…",
+          "## The impact of employee benefits on organisations",
+          "Employee benefits offer advantages not only for employees, but for the organisation as a whole. They contribute to a positive company image and a more attractive working environment. There are also financial advantages:",
+          "• Lower tax base: some benefits, such as medical or dental insurance, are tax-efficient, resulting in a lower taxable base.",
+          "• Exemption from/reduction of social security contributions: certain benefits – such as meal vouchers or pension savings – are exempt from income tax up to a statutory maximum.",
+          "• Greater efficiency with the same budget: employees enjoy a higher net benefit without this leading to higher wage costs for the employer.",
+          "## How do you set up an effective benefits programme?",
+          "Now that you know why employee benefits are valuable, it is time to set up your own programme. A well-developed plan starts with a clear strategy:",
+          "• Set the budget: Be transparent about the total amount available and what can be spent per employee. This defines the feasible options.",
+          "• Research your staff’s needs: In the modern workplace, several generations often work side by side, each with their own preferences. Older employees more often prefer financial security, while younger colleagues attach more importance to flexibility or training opportunities.",
+          "• Draw up a list of benefits: Choose whether to offer one uniform plan or several tailored plans. An individual offer better matches specific needs, even if it is somewhat more complex to manage.",
+          "• Communicate the plan clearly: Employees need to know which benefits are available. Use internal communication channels and mention it during recruitment as well.",
+          "• Measure the results: Evaluate the impact of your programme on engagement, loyalty, retention and satisfaction. This data helps you adjust and further optimise the plan.",
+          "## Conclusion",
+          "Employee benefits are an essential part of attracting, retaining and motivating talent within an organisation. By investing in the well-being and development of their people, companies can not only increase job satisfaction and productivity, but also strengthen their competitive advantage. Setting up a well-thought-out employee benefits programme contributes to a positive working environment and a stronger company culture.",
+          "## Interested?",
+          "Contact louic.matthijs@dhondt-insurance.com for more information."
+        ]
+      }
+    },
+    "contactCta": "Contact us",
+    "pagination": "Pagination",
+    "previous": "Previous",
+    "next": "Next",
+    "page": "Page {page}"
+  },
+  "Cookies": {
+    "title": "Cookies on this website",
+    "body": "We use necessary cookies to make the website work. Other cookies are only placed with your consent. Read more in our <link>cookie policy</link>.",
+    "acceptAll": "Accept all",
+    "rejectAll": "Reject all",
+    "preferences": "Set preferences",
+    "saveChoice": "Save choice",
+    "categories": {
+      "necessary": {
+        "label": "Necessary",
+        "description": "Required to make the website work. These cannot be switched off."
+      },
+      "analytics": {
+        "label": "Statistics",
+        "description": "Help us understand how visitors use the website."
+      },
+      "marketing": {
+        "label": "Marketing",
+        "description": "Used to make advertising more relevant."
+      }
+    }
+  },
+  "Legal": {
+    "contact": "Questions about this page? Email us at info@dhondt-insurance.com or call +32 50 46 10 46.",
+    "placeholderNotice": "This page is not final yet. The legal text will be provided by D'hondt Insurance; the structure below is fixed.",
+    "dutchOnlyNotice": "This document is only available in Dutch. The Dutch version below is the legally binding text.",
+    "privacy": {
+      "title": "Privacy statement",
+      "lead": "How D'hondt Insurance processes your personal data, why, and what rights you have."
+    },
+    "cookies": {
+      "title": "Cookie policy",
+      "lead": "Which cookies this website uses and how to change your choice."
+    },
+    "mifid": {
+      "title": "AssurMiFID rules of conduct",
+      "lead": "Legally required information about our services as an insurance broker."
+    },
+    "disclaimer": {
+      "title": "Disclaimer",
+      "lead": "The terms under which you use this website."
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "dhondt-website",
+  "version": "0.0.0",
+  "private": true,
+  "packageManager": "pnpm@11.10.0",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "pnpm --filter web dev",
+    "dev:3001": "pnpm --filter web dev --port 3001",
+    "build": "npx --yes pnpm@11.10.0 install --frozen-lockfile --prod=false && npx --yes pnpm@11.10.0 --filter web build",
+    "start": "pnpm --filter web start",
+    "serve": "node apps/web/node_modules/next/dist/bin/next start apps/web",
+    "lint": "pnpm -r lint"
+  }
+}

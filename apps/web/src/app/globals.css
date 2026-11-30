@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand palette — sampled directly from Janne's wireframes.
+     Refine with the designer's exact Figma tokens when available. */
+  --color-brand-navy: #0e1446; /* primary: headings, buttons, footer */
+  --color-brand-navy-dark: #0a0e33; /* deeper navy for hovers */
+  --color-brand-navy-soft: #1c2560; /* lighter navy hover */
+  --color-brand-blue: #315794; /* primary-button hover / selected state */
+  --color-brand-sky: #c3e4f7; /* sky-blue section band (news, sector menu) */
+  --color-brand-sky-soft: #e6f3fb; /* pale cell tint (insurance grid) */
+  --color-brand-sky-strong: #c3e4f7; /* alias of the band tone */
+  --color-brand-steel: #7f99bc; /* step numbers + their rules (Aanpak), from Figma */
+  --color-brand-ink: #2a3350; /* body text on light */
+  --color-brand-slate: #3a4a75; /* jobs body copy — lighter/bluer than ink, per wireframe (provisional) */
+  --color-brand-muted: #5b6472; /* secondary text */
+  --color-brand-line: #dbe3ee; /* hairline borders */
+
+  /* Fonts — Poppins (the brand typeface), loaded via next/font in the layout.
+     Geist Mono is kept for the rare monospace need. */
+  --font-sans: var(--font-poppins);
+  --font-sans-italic: var(--font-poppins-italic);
+  --font-mono: var(--font-geist-mono);
+
+  /* Body copy. The wireframes are drawn on a 1512px board, where the designer
+     specced paragraphs at 12px. But everything around them — columns, photos,
+     gutters — is sized in fr/%, so on a wider screen the layout grows while a
+     fixed 12px does not, and the type reads smaller than it did on the board.
+     Hence a fluid size rather than a fixed one:
+
+         0.7937vw == 12px exactly at the 1512px design width
+
+     Below 1512px it holds at the 12px floor, matching the board. Above it the
+     text grows with the layout, capping at 17px (~2140px viewport) so it can't
+     run away on an ultrawide monitor. Declaring it in Tailwind's `--text-*`
+     namespace is what generates the `text-body` utility. */
+  --text-body: clamp(0.75rem, 0.7937vw, 1.0625rem);
+  --text-body--line-height: 1.5;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: var(--color-brand-ink);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+/**
+ * The white fade at the bottom of a PageHero photo.
+ *
+ * A plain two-stop `to top, white, transparent` doesn't work here. It only
+ * reaches pure white on its very last pixel, so the photo's bottom edge meets
+ * the page's white as a faint but visible seam; and its abrupt change in slope
+ * leaves a Mach band where the ramp begins. So: hold solid white across the
+ * bottom of the band to bury the photo edge, then ease the alpha out with
+ * enough stops that neither end has a corner.
+ */
+.hero-scrim {
+  --scrim: 255 255 255;
+  background-image: linear-gradient(
+    to top,
+    rgb(var(--scrim)) 0%,
+    rgb(var(--scrim)) 14%,
+    rgb(var(--scrim) / 0.95) 26%,
+    rgb(var(--scrim) / 0.85) 38%,
+    rgb(var(--scrim) / 0.68) 50%,
+    rgb(var(--scrim) / 0.47) 62%,
+    rgb(var(--scrim) / 0.27) 74%,
+    rgb(var(--scrim) / 0.12) 85%,
+    rgb(var(--scrim) / 0.04) 93%,
+    rgb(var(--scrim) / 0) 100%
+  );
+}
+
+/* The same fade into the sky band, for heroes that sit on one (the personal
+   insurance pages). Channels of `--color-brand-sky` (#c3e4f7). */
+.hero-scrim-sky {
+  --scrim: 195 228 247;
+}
+

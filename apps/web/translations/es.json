@@ -1,0 +1,1828 @@
+{
+  "Nav": {
+    "business": "Empresas",
+    "personal": "Particular",
+    "sectors": "Sectores",
+    "insurances": "Soluciones",
+    "tools": "Herramientas digitales",
+    "contact": "Contacto",
+    "about": "Sobre nosotros",
+    "jobs": "Empleo",
+    "news": "Noticias",
+    "claim": "Declarar siniestro",
+    "approach": "Nuestro enfoque",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú"
+  },
+  "Home": {
+    "tagline": "We protect <em>your future</em>",
+    "introLead": "En D'hondt Insurance todo gira en torno a la seguridad y la tranquilidad, a la medida de su vida y su empresa.",
+    "intro": "Lo que nos distingue es la combinación de una experiencia profunda, la eficiencia digital y un enfoque personal. Ya sea empresario, autónomo o particular: hacemos que los seguros complejos sean claros y prácticos.",
+    "intro2": "Gracias a años de experiencia y a un sólido conocimiento del sector, combinamos el asesoramiento con una digitalización inteligente. Así, nuestros clientes ganan en rapidez, visión de conjunto y claridad.",
+    "intro3": "En D'hondt Insurance opta por un asesoramiento meditado y una cobertura correcta — sin sorpresas, con la máxima seguridad.",
+    "heroImage": {
+      "business": "Equipo de D'hondt Insurance",
+      "personal": "Familia en marcha"
+    },
+    "why": {
+      "eyebrow": "Por qué D'hondt Insurance",
+      "body": "Somos la aseguradora de toda pyme. ¿Transportista, empresa de construcción o carpintero? Hablamos su idioma — literal y figuradamente. Con nosotros no hay intermediarios ni construcciones complicadas, sino siempre un asesoramiento claro y transparente.",
+      "cta": "Nuestro enfoque",
+      "image": "Nuestra oficina en Brujas"
+    },
+    "pillars": {
+      "entrepreneurs": {
+        "title": "Empresarios",
+        "body": "El socio asegurador por excelencia de toda pyme, grande o pequeña."
+      },
+      "international": {
+        "title": "Más allá de las fronteras",
+        "body": "Ofrecemos soluciones en el extranjero."
+      },
+      "transport": {
+        "title": "Transporte y digitalización",
+        "body": "Especialista en seguros de transporte y digitalización."
+      }
+    },
+    "personal": {
+      "eyebrow": "Nuestros seguros personales",
+      "intro": "También estamos a su lado en el ámbito privado. Descubra nuestros seguros para usted, su familia y sus bienes.",
+      "prev": "Seguro anterior",
+      "next": "Seguro siguiente"
+    },
+    "promo": {
+      "claim": {
+        "title": "¿Ha sufrido un siniestro?",
+        "subtitle": "Comuníquelo rápida y fácilmente en línea",
+        "cta": "Declarar siniestro"
+      },
+      "contact": {
+        "title": "¿Tiene una pregunta o necesita asesoramiento?",
+        "subtitle": "Estamos a su disposición",
+        "cta": "Contáctenos"
+      }
+    },
+    "insurances": {
+      "eyebrow": "Nuestros seguros",
+      "more": "Más información",
+      "advice": {
+        "title": "Asesoramiento a medida",
+        "body": "¿No está seguro de qué seguro necesita? Nuestros especialistas estarán encantados de ayudarle.",
+        "cta": "Contáctenos"
+      }
+    },
+    "jobs": {
+      "title": "Empleo – ¡ven a trabajar en D'hondt Insurance!",
+      "body": "En D'hondt Insurance construimos cada día seguridad para nuestros clientes – y para nuestro equipo. Somos una organización cercana y familiar donde las personas son lo primero.\n\n¿Estás listo para una carrera apasionante en el mundo de los seguros, en un entorno donde la confianza, la humanidad y la experiencia van de la mano? Entonces queremos conocerte.\n\nDescubre nuestras ofertas de empleo y forma parte de la historia de D'hondt.",
+      "cta": "Ver todas las ofertas",
+      "imageLeft": "Compañeros trabajando",
+      "imageRight": "Nuestro equipo"
+    },
+    "news": {
+      "eyebrow": "Noticias",
+      "heading": "Manténgase al día",
+      "body": "Le mantenemos informado sobre las últimas novedades de D'hondt Insurance, la evolución de los seguros y las nuevas pólizas.",
+      "more": "Leer más"
+    }
+  },
+  "Insurances": {
+    "liability": {
+      "label": "Responsabilidad civil",
+      "teaser": "De la RC de explotación a la responsabilidad profesional: protección cuando se le considera responsable."
+    },
+    "goods": {
+      "label": "Patrimonio",
+      "teaser": "Asegure sus edificios, maquinaria y existencias contra incendio, robo y más."
+    },
+    "construction": {
+      "label": "Riesgos de construcción",
+      "teaser": "Cubra obras, material y responsabilidad durante todo el proceso de construcción."
+    },
+    "vehicles": {
+      "label": "Vehículos",
+      "teaser": "De la furgoneta a la flota completa: asegurado a medida en la carretera."
+    },
+    "transport": {
+      "label": "Transporte",
+      "teaser": "Proteja las mercancías en tránsito y sus actividades de transporte en todo el mundo."
+    },
+    "marine": {
+      "label": "Marine",
+      "teaser": "Coberturas especializadas para navegación interior, carga y riesgos marítimos."
+    },
+    "workAccidents": {
+      "label": "Accidentes laborales",
+      "teaser": "Protección legalmente obligatoria para sus empleados dentro y fuera del trabajo."
+    },
+    "digitalRisks": {
+      "label": "Riesgos digitales",
+      "teaser": "Cobertura cibernética contra fugas de datos, hackeos y daños digitales."
+    },
+    "events": {
+      "label": "Eventos",
+      "teaser": "Asegure su evento contra cancelación, responsabilidad y daños."
+    },
+    "bicycle": {
+      "label": "Bicicleta",
+      "teaser": "Desde bicicletas de empresa hasta renting de bicicletas: aseguradas contra daños y robo."
+    },
+    "sport": {
+      "label": "Deporte",
+      "teaser": "Coberturas para clubes, deportistas y eventos deportivos."
+    },
+    "fire": {
+      "label": "Incendio",
+      "teaser": "Proteja su vivienda y su contenido contra incendio, tormenta y daños por agua."
+    },
+    "car": {
+      "label": "Auto",
+      "teaser": "De la RC al todo riesgo: el seguro de coche adecuado para cada conductor."
+    },
+    "family": {
+      "label": "RC familiar",
+      "teaser": "Indemniza los daños que usted o su familia causen accidentalmente a terceros."
+    },
+    "sportEvent": {
+      "label": "Deporte y eventos",
+      "teaser": "Asegurado al practicar deporte y en eventos."
+    }
+  },
+  "InsurancesPage": {
+    "title": "Seguros",
+    "subtitle": "En la carretera, bien asegurado y con seguridad",
+    "intro": "Nuestra oferta abarca desde seguros de responsabilidad civil hasta coberturas a todo riesgo, y desde seguros de autocar hasta seguros de obras de arte. Gracias a esta amplia gama de soluciones, siempre elaboramos un paquete de seguros que se adapta perfectamente a sus necesidades.",
+    "imageLeft": "Cliente y asesor en un entorno de producción",
+    "imageRight": "Visita a obra con equipo de seguridad",
+    "transport": {
+      "title": "Transport Insurance Package",
+      "body": "En la carretera, bien asegurado y con seguridad, con el paquete de seguros más completo y seguro para un transportista. Descubra el Transport Insurance Package de D'hondt Insurance.",
+      "cta": "Más información",
+      "image": "Camión en la autopista"
+    }
+  },
+  "Approach": {
+    "title": "Nuestro enfoque",
+    "subtitle": "Avanzar juntos",
+    "intro": "Sus preocupaciones son nuestras preocupaciones. Un análisis de riesgos correcto es la base de un paquete de seguros fiable. Con gusto le visitamos para evaluar la situación de su empresa y elaborar juntos una propuesta a medida. Así es como marcamos realmente la diferencia en la práctica.",
+    "heroImage": "Asesor conversando con un cliente",
+    "methodEyebrow": "Cómo trabajamos",
+    "methodIntro": "Como actor internacional, apostamos plenamente por un enfoque personal. Siempre elaboramos pólizas a medida para que su empresa, de transporte o construcción, esté asegurada como debe ser. ¿Sedes en varios países o una pequeña pyme con ambición? Se lo aseguramos, siempre damos lo mejor de nosotros.",
+    "methodImage": "Nuestra oficina en Brujas",
+    "steps": {
+      "one": {
+        "title": "Conversación exploratoria",
+        "body": "En una primera conversación conocemos mejor a usted y a su empresa. ¿Cuál es su actividad principal? ¿Dónde se esconden los posibles riesgos? ¿Qué desea tener cubierto sin falta? Las respuestas a estas preguntas nos dan una imagen más completa como base para la propuesta de seguro."
+      },
+      "two": {
+        "title": "Pólizas activas",
+        "body": "Si ya tiene varios seguros en vigor, comprobamos si cubren todos los riesgos comentados. Ponemos al descubierto las posibles lagunas y estudiamos la mejor manera de cubrirlas."
+      },
+      "three": {
+        "title": "La solución ideal",
+        "body": "Sobre la base de toda la información obtenida, proponemos un paquete de seguros a medida. Combinamos diferentes pólizas para que todo lo que usted considera importante quede bien asegurado. Así puede estar seguro de una cobertura completa, totalmente adaptada a su empresa."
+      }
+    }
+  },
+  "About": {
+    "title": "Sobre nosotros",
+    "eyebrow": "Quiénes somos",
+    "intro": "Somos la aseguradora de toda pyme. ¿Transportista, empresa de construcción o deportista profesional? Hablamos su idioma, tanto literal como figuradamente. Aquí no hay intermediarios ni construcciones complicadas, solo asesoramiento directo y transparente.",
+    "story": {
+      "title": "Una historia internacional",
+      "body": "Hace más de 20 años seguimos a uno de nuestros clientes hasta Polonia. Esa presencia internacional no ha hecho más que reforzarse durante los últimos 5 años. Insistimos en garantizar a su empresa el mismo servicio en el extranjero que en Bélgica. Siempre trabajamos directamente con las aseguradoras extranjeras. ¡Nuestra gente, nuestro servicio! Sin complicaciones con redes ni con la intervención de corredores locales.\n\nEn nuestros países más estratégicos (Polonia, Alemania) contamos con oficinas propias. En España y Francia estamos abriendo actualmente nuestras propias oficinas. Esta profunda internacionalización hace que en D'hondt Insurance hablemos más de 13 idiomas diferentes."
+    },
+    "figures": {
+      "title": "Algunas cifras",
+      "employees": "Empleados en nuestra empresa",
+      "languages": "Idiomas diferentes"
+    },
+    "leadership": {
+      "title": "Conozca a nuestra dirección",
+      "intro": "En D'hondt Insurance un equipo directivo experimentado y comprometido está a su disposición para guiarle en sus decisiones de seguros con conocimiento y confianza.",
+      "groupImage": "El equipo directivo de D'hondt Insurance",
+      "roles": {
+        "directorChair": "Director / Presidente del Consejo",
+        "director": "Director",
+        "ceo": "CEO",
+        "coo": "COO"
+      }
+    },
+    "digital": {
+      "title": "La digitalización como valor añadido",
+      "body": "Vamos mucho más allá del corredor clásico. Gracias a nuestra profunda especialización en el transporte, detectamos una serie de puntos críticos recurrentes en el sector.\n\nA partir de esas necesidades y de nuestra experiencia, desarrollamos diversas herramientas en línea que facilitan la gestión de flotas en distintos países. Piense en Mobility, Mobiss y nuestro socio Toecan. También para otros sectores invertimos en digitalización, por ejemplo con la herramienta mybroker.be, donde nuestros clientes pueden consultar sus pólizas de forma digital.",
+      "cta": "Ver nuestras herramientas digitales",
+      "image": "Un compañero trabajando durante una reunión con un cliente"
+    },
+    "sports": {
+      "title": "El deporte como vínculo común",
+      "body": "Insistimos en construir un vínculo personal con nuestros clientes. El deporte desempeña un papel importante en ello. Desde hace años, D'hondt Insurance es el corredor de confianza de varios clubes de fútbol. Eso nos permite invitar a algunos clientes a cada partido en casa para disfrutar de una de nuestras agradables fórmulas de empresa.\n\nTambién apoyamos varias iniciativas locales y estamos presentes en el mundo del automóvil.",
+      "image": "El estadio Jan Breydel de Brujas",
+      "partners": "Clubes a los que apoyamos"
+    },
+    "heroImage": "Nuestro equipo delante de una carretilla portacontenedores en la terminal"
+  },
+  "Tools": {
+    "title": "Herramientas",
+    "eyebrow": "Todas nuestras herramientas digitales en un solo lugar",
+    "intro": "En D'hondt Insurance apostamos por la digitalización. Basándonos en nuestra propia experiencia en el sector del transporte, desarrollamos herramientas como Mobility y Mobiss. Además, somos socios de Toecan, una empresa especializada en soluciones de seguridad vial.",
+    "heroImage": "Compañeros consultando juntos una herramienta digital en un portátil",
+    "more": "Más información",
+    "videosEyebrow": "Nuestras herramientas en acción",
+    "videos": {
+      "mobility": "Cómo funciona Mobility",
+      "mobiss": "Cómo funciona Mobiss"
+    },
+    "items": {
+      "mobility": "Como especialista en los sectores de la construcción y el transporte, D'hondt Insurance desarrolló una herramienta que le permite gestionar su flota de forma rápida y eficiente. Obtenga una visión completa de su flota y reduzca las cargas administrativas. ¿Ya es cliente? Entonces le ponemos Mobility a su disposición de forma automática.",
+      "mobiss": "Esta herramienta de D'hondt Insurance es su mano derecha en la carretera. Consulte su certificado de seguro en cualquier momento y lugar y descárguelo directamente desde la herramienta. ¿Ha tenido un accidente? No hay problema: declare el siniestro directamente a su corredor.",
+      "building": "Esta herramienta de D'hondt Insurance le ayuda a gestionar sus edificios e inmuebles. Obtiene una visión clara de sus locales asegurados, puede hacer seguimiento de los siniestros y consultar todos los documentos pertinentes en un único lugar central.",
+      "toecan": "Toecan se centra principalmente en el desarrollo de sistemas y procedimientos que, mediante formación continua, contribuyen a mejorar la seguridad vial y a reducir el número de accidentes.",
+      "klantenzone": "A través de MyBroker puede consultar su expediente de seguros en cualquier momento. Vea todas sus pólizas, siniestros y contratos en un solo lugar. La plataforma está bien protegida y también le permite comunicarse directamente con su corredor."
+    }
+  },
+  "Sectors": {
+    "services": "Servicios",
+    "waste": "Medioambiente y Reciclaje",
+    "media": "Medios y Entretenimiento",
+    "it": "IT y Tecnología",
+    "construction": "Construcción",
+    "financial": "Instituciones financieras",
+    "nonprofit": "Sin ánimo de lucro",
+    "realEstate": "Inmobiliario",
+    "hospitality": "Hostelería",
+    "logistics": "Logística y transporte",
+    "production": "Producción",
+    "food": "Alimentación y Cervecería",
+    "energy": "Energía",
+    "marine": "Marine",
+    "retail": "Comercio minorista",
+    "selfEmployed": "Autónomos"
+  },
+  "SectorDetail": {
+    "contactCta": "Póngase en contacto",
+    "media": {
+      "intro": {
+        "heading": "Asesoramiento en seguros para el sector de los medios y el entretenimiento",
+        "body": "Las empresas de medios y eventos suelen trabajar con plazos ajustados, equipos valiosos y eventos en los que participan muchas partes. Una cancelación, daños en los equipos electrónicos o un incidente durante un evento pueden tener rápidamente graves consecuencias económicas.",
+        "body2": "Por eso es importante proteger bien tanto su organización como el propio evento frente a situaciones imprevistas. Desde la responsabilidad como organizador hasta la cancelación y los daños al material: así puede centrarse en crear y organizar producciones y eventos de calidad."
+      },
+      "blocks": {
+        "event": {
+          "title": "Seguro de eventos",
+          "body": "¿Quiere apostarlo todo por una organización impecable de su evento? Entonces no puede faltar un seguro de eventos. Esta póliza le protege cuando el evento debe aplazarse o cancelarse por circunstancias imprevistas.",
+          "toggles": {
+            "financialConsequences": {
+              "label": "Consecuencias económicas cubiertas",
+              "body": "¿Su evento debe aplazarse o cancelarse por circunstancias imprevistas? La póliza absorbe las consecuencias económicas de ello."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "El aplazamiento o la cancelación de su evento por circunstancias imprevistas, como el mal tiempo o la fuerza mayor."
+            }
+          }
+        },
+        "cancellation": {
+          "title": "Seguro de cancelación de eventos",
+          "body": "Cancelar un evento… Como organizador espera no tener que hacerlo nunca, pero es mejor protegerse frente a ello. El seguro de cancelación de eventos interviene ante las consecuencias económicas de una cancelación. Piense en gastos de organización no recuperables, beneficios presupuestados y más.",
+          "toggles": {
+            "cancelWithoutWorries": {
+              "label": "Cancele sin preocupaciones económicas",
+              "body": "Si finalmente debe cancelar un evento, se absorben los gastos ya realizados para que usted no salga perjudicado."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los gastos de organización no recuperables y los beneficios presupuestados que se pierden cuando su evento se cancela."
+            }
+          }
+        },
+        "organiserLiability": {
+          "title": "Responsabilidad del organizador",
+          "body": "Este seguro de responsabilidad está hecho especialmente para quienes organizan eventos públicos. Puede abarcar desde un torneo de un día organizado dentro de su empresa hasta asociaciones u organizaciones que quieren asegurarse durante todo un año de actividad. La responsabilidad del organizador interviene ante todos los daños ocasionados durante un evento por miembros, voluntarios, participantes y más.",
+          "toggles": {
+            "helpingHands": {
+              "label": "También protege a quienes echan una mano",
+              "body": "No solo su organización, sino también los miembros, voluntarios y participantes quedan protegidos frente a los daños que surjan durante el evento."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los daños a terceros ocasionados durante su evento, causados por miembros, voluntarios o participantes."
+            }
+          }
+        },
+        "electronics": {
+          "title": "Seguro a todo riesgo de equipos electrónicos",
+          "body": "La cobertura a todo riesgo de equipos electrónicos es imprescindible para las empresas en las que las máquinas, los ordenadores y otras instalaciones eléctricas desempeñan un papel importante. Tanto en la empresa como fuera de ella: este seguro interviene ante daños materiales imprevisibles y (tentativas de) robo.",
+          "toggles": {
+            "electronicsSecured": {
+              "label": "Equipos electrónicos asegurados",
+              "body": "Sus cámaras, ordenadores y demás equipos electrónicos permanecen asegurados, tanto en el lugar de trabajo como en desplazamiento."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los daños materiales imprevisibles a sus equipos electrónicos y las (tentativas de) robo, dondequiera que se produzca el daño."
+            },
+            "additionalCover": {
+              "label": "Cobertura adicional",
+              "body": "Además de la cobertura básica, pueden ofrecerse garantías adicionales para dispositivos o situaciones específicas."
+            }
+          }
+        }
+      }
+    },
+    "waste": {
+      "intro": {
+        "heading": "Asesoramiento en seguros para empresas del sector medioambiental y del reciclaje",
+        "body": "Las empresas medioambientales y de reciclaje operan en un sector en el que los riesgos operativos, técnicos y medioambientales están estrechamente relacionados. Los daños en las instalaciones, la contaminación ambiental o un incidente durante el desarrollo de sus actividades pueden tener graves consecuencias económicas. Una buena cobertura de seguros",
+        "body2": "ayuda a su empresa a absorber estos riesgos y a garantizar la continuidad de sus actividades. La responsabilidad de su empresa o de sus administradores también puede desempeñar un papel importante. Así puede seguir emprendiendo con confianza en un sector en constante evolución."
+      },
+      "blocks": {
+        "environmentalLiability": {
+          "title": "Seguro de responsabilidad medioambiental",
+          "body": "Aunque su empresa no produzca sustancias contaminantes por sí misma, puede causar daños medioambientales sin saberlo, piense en un terreno empresarial contaminado. Los seguros estándar normalmente no intervienen ante estos siniestros. Esta cobertura medioambiental especial sí lo hace.",
+          "toggles": {
+            "againstClaims": {
+              "label": "Frente a reclamaciones por daños medioambientales",
+              "body": "La póliza interviene cuando se le considera responsable de daños medioambientales, incluso cuando los causó sin saberlo."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Entre otras cosas, la limpieza de un terreno contaminado, los daños al suelo o al agua y las reclamaciones de terceros que se deriven de ello."
+            }
+          }
+        },
+        "businessDamage": {
+          "title": "Pérdida de explotación",
+          "body": "¿Su actividad está paralizada tras un incendio u otro siniestro grave? Puede contar con su póliza de incendios para los daños materiales, pero el beneficio perdido durante la paralización permanece. La cobertura de pérdida de explotación absorbe esas pérdidas económicas, de modo que su empresa pueda superar ese periodo difícil.",
+          "toggles": {
+            "economicRecovery": {
+              "label": "Apoyo durante la recuperación económica",
+              "body": "La póliza cubre el periodo en que su actividad está paralizada y ayuda a su empresa a recuperarse económicamente, hasta que se restablezca el funcionamiento normal."
+            },
+            "compensationFormulas": {
+              "label": "¿Posibles fórmulas de indemnización?",
+              "body": "Según su situación, elige una indemnización basada en el beneficio bruto, los costes fijos o un importe acordado de antemano."
+            }
+          }
+        },
+        "machineBreakdown": {
+          "title": "Avería de maquinaria",
+          "body": "Las máquinas y las instalaciones son imprescindibles en una empresa medioambiental o de reciclaje. Cuando una máquina falla de repente por un error de manejo, un cortocircuito o un defecto mecánico, su actividad puede paralizarse. La cobertura de avería de maquinaria protege su maquinaria y su empresa frente al impacto económico.",
+          "toggles": {
+            "protectMachinePark": {
+              "label": "Proteger su maquinaria",
+              "body": "Sus máquinas e instalaciones permanecen protegidas frente a averías repentinas, de modo que evita costosas paralizaciones y mantiene su actividad según lo previsto."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "La reparación o sustitución tras una avería causada, por ejemplo, por un error de manejo, un cortocircuito o un defecto mecánico."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Responsabilidad de explotación y posterior a la entrega",
+          "body": "La responsabilidad de explotación se considera a veces el seguro 'familiar' del mundo empresarial. Esta póliza cubre todos los daños a terceros causados dentro o fuera de la empresa.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Asegurar los daños a terceros",
+              "body": "Los daños corporales o materiales que usted o su personal causen a terceros durante la explotación de su empresa se indemnizan."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los daños a terceros, tanto dentro como fuera de la empresa, causados durante o después de la entrega de sus productos o servicios."
+            },
+            "extensions": {
+              "label": "Posibles ampliaciones",
+              "body": "Amplíe la cobertura de forma opcional, por ejemplo, a bienes confiados o a daños que solo salen a la luz después de la entrega."
+            }
+          }
+        },
+        "directorsLiability": {
+          "title": "Responsabilidad de administradores",
+          "body": "Como administrador o responsable de la toma de decisiones, quiere que su empresa funcione de forma correcta y eficiente. Sin embargo, un error puede producirse rápidamente, con una posible responsabilidad personal como consecuencia. El seguro de responsabilidad de administradores le protege y ayuda a mantener a salvo su patrimonio personal.",
+          "toggles": {
+            "personalAssets": {
+              "label": "Patrimonio personal protegido",
+              "body": "En caso de un error de gestión, su patrimonio personal queda protegido, de modo que la responsabilidad personal no le ponga en apuros."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "La responsabilidad personal de los administradores y responsables de la toma de decisiones por errores en el ejercicio de su cargo."
+            }
+          }
+        }
+      }
+    },
+    "it": {
+      "intro": {
+        "heading": "Asesoramiento en seguros para empresas de TI y tecnología",
+        "body": "Las empresas de TI y tecnología dependen en gran medida de los sistemas digitales, los equipos electrónicos y un entorno empresarial fiable. Un incidente cibernético, daños en los dispositivos electrónicos o un incendio pueden alterar gravemente el funcionamiento diario y generar costes inesperados. Con una solución de seguros bien pensada, protege su",
+        "body2": "empresa frente a los riesgos propios de sus actividades. Así su empresa permanece protegida frente a daños tanto digitales como materiales y puede contar con seguridad cuando algo sale mal inesperadamente, de modo que pueda seguir centrándose en sus actividades."
+      },
+      "blocks": {
+        "cyber": {
+          "title": "Ciberseguro",
+          "body": "En nuestra sociedad digital, los ciberataques a las empresas son, por desgracia, cada vez más frecuentes, también en las pequeñas empresas. Las consecuencias no deben subestimarse: la producción se paraliza, se exige un rescate, la fiabilidad se resiente… El ciberseguro ofrece apoyo en varios frentes y ayuda a su empresa a recuperarse.",
+          "toggles": {
+            "assistanceProtection": {
+              "label": "Asistencia y protección económica",
+              "body": "En caso de un incidente cibernético, un equipo está listo para prestarle apoyo técnico y se absorben las consecuencias económicas, como la pérdida de explotación o el rescate."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Las consecuencias de un ciberataque o una filtración de datos, desde la restauración de sus sistemas y la responsabilidad hasta la pérdida de explotación por la paralización."
+            }
+          }
+        },
+        "electronics": {
+          "title": "Seguro a todo riesgo de equipos electrónicos",
+          "body": "Imprescindible para las empresas en las que las máquinas, los ordenadores y otras instalaciones eléctricas desempeñan un papel importante. Tanto en la empresa como fuera de ella: este seguro interviene ante daños materiales imprevisibles y (tentativas de) robo.",
+          "toggles": {
+            "machinesSecured": {
+              "label": "Máquinas y equipos electrónicos asegurados",
+              "body": "Sus máquinas, ordenadores e instalaciones electrónicas permanecen asegurados, tanto en la oficina como en desplazamiento."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los daños materiales imprevisibles a sus equipos electrónicos y las (tentativas de) robo, dondequiera que se produzca el daño."
+            },
+            "additionalCover": {
+              "label": "Cobertura adicional",
+              "body": "Además de la cobertura básica, pueden ofrecerse garantías adicionales para dispositivos o situaciones específicas."
+            },
+            "policyExtensions": {
+              "label": "Posibles ampliaciones de su póliza",
+              "body": "Amplíe la cobertura de forma opcional, por ejemplo, a equipos alquilados, la recuperación de datos o las pérdidas consecuenciales."
+            }
+          }
+        },
+        "fire": {
+          "title": "Seguro de incendios",
+          "body": "Una cobertura de incendios de calidad es una parte esencial del paquete de seguros de cualquier empresa. La póliza cubre los daños materiales causados a los edificios por, entre otras cosas, incendio, tormenta, agua y rayo, de modo que pueda comenzar rápidamente la reconstrucción.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Indemnización por daños materiales",
+              "body": "Se indemnizan los daños materiales a su edificio y su contenido, de modo que pueda comenzar rápidamente la reconstrucción."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los daños a los edificios por, entre otras cosas, incendio, tormenta, agua y rayo, junto con el contenido presente."
+            }
+          }
+        }
+      }
+    },
+    "marine": {
+      "intro": {
+        "heading": "Asesoramiento en seguros para el sector marítimo",
+        "body": "El sector marítimo conlleva riesgos específicos, tanto en el agua como durante la carga, descarga y transporte de mercancías. Los daños en las embarcaciones, la pérdida o el deterioro de la carga y los incidentes imprevistos pueden tener un gran impacto en sus actividades y su empresa. Con una solución de seguros bien pensada, protege su",
+        "body2": "empresa frente a los riesgos propios del sector marítimo. Así puede contar con seguridad y apoyo para su navegación interior, su carga y otras actividades marítimas, y su empresa permanece protegida también ante acontecimientos imprevistos."
+      },
+      "blocks": {
+        "inlandShipping": {
+          "title": "Navegación interior",
+          "body": "Como patrón, su embarcación de trabajo es esencial para su empresa. Un error de apreciación, una avería en el motor, un enredo en la hélice o daños en la timonera pueden perturbar gravemente su actividad y sus ingresos. Con una cobertura adecuada a través de D'hondt Insurance Marine se protege frente a daños materiales, responsabilidad, asistencia jurídica y coberturas opcionales como la pérdida de tiempo y un coche a bordo.",
+          "toggles": {
+            "possibleCover": {
+              "label": "Posible cobertura",
+              "body": "Desde daños materiales y responsabilidad hasta asistencia jurídica y coberturas opcionales como la pérdida de tiempo o un coche a bordo: la póliza se adapta a su embarcación."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los daños a su embarcación de trabajo causados, por ejemplo, por un error de apreciación, una avería en el motor, un enredo en la hélice o daños en la timonera."
+            }
+          }
+        },
+        "cargo": {
+          "title": "Carga",
+          "body": "Siempre pueden surgir problemas al transportar mercancías. Las mercancías pueden dañarse, perderse, ser robadas o entregarse tarde. En estos casos, el transportista a menudo solo es parcialmente responsable o no lo es en absoluto. Por eso es importante contratar una buena cobertura de carga, y estaremos encantados de ayudarle con ello.",
+          "toggles": {
+            "possibleCover": {
+              "label": "Posible cobertura",
+              "body": "La cobertura de carga protege sus mercancías durante el transporte frente a daños, pérdida, robo y entrega tardía."
+            },
+            "specificExtensions": {
+              "label": "Ampliaciones específicas",
+              "body": "Para cargas o rutas especiales, pueden añadirse garantías adicionales a su póliza de carga."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los daños, la pérdida o el robo de las mercancías transportadas, incluso cuando el transportista solo es parcialmente responsable o no lo es en absoluto."
+            }
+          }
+        },
+        "otherMaritime": {
+          "title": "Otros seguros marítimos",
+          "body": "Para la cobertura de otros riesgos dentro del mundo marítimo siempre puede acudir a D'hondt Insurance Marine. Puede correr riesgos como reparador de buques, montador o proveedor de piezas de buques. O bien, buques de apoyo y suministro offshore, puertos y terminales pueden asegurarse frente a todos los riesgos posibles.",
+          "toggles": {
+            "possibleCover": {
+              "label": "Posible cobertura",
+              "body": "Desde reparadores de buques y proveedores de piezas de buques hasta buques offshore, puertos y terminales: juntos analizamos qué cobertura necesita."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "La amplia gama de riesgos que corre dentro del mundo marítimo, adaptada a su actividad específica."
+            }
+          }
+        }
+      }
+    },
+    "production": {
+      "intro": {
+        "heading": "Asesoramiento en seguros para empresas de fabricación",
+        "body": "Las empresas de fabricación dependen en gran medida del buen funcionamiento de sus máquinas, instalaciones y procesos. Una avería técnica, una rotura de maquinaria o un problema con un producto suministrado pueden paralizar la producción y generar costes inesperados. Con una solución de seguros bien pensada, protege su",
+        "body2": "empresa frente a las consecuencias económicas de este tipo de situaciones. Así no solo queda protegida su capacidad de producción, sino también la continuidad de su empresa cuando algo sale mal inesperadamente. Desde la paralización y los costes de reparación hasta las consecuencias de una retirada de productos: no está solo."
+      },
+      "blocks": {
+        "businessDamage": {
+          "title": "Pérdida de explotación",
+          "body": "Tras un incendio u otro siniestro grave, puede contar con su póliza de incendios para los daños materiales. Pero ¿qué ocurre con las pérdidas económicas, como el beneficio perdido? La cobertura de pérdida de explotación absorbe las pérdidas durante el periodo en que su actividad está paralizada o entorpecida por el daño. En otras palabras, es un ancla sólida en tiempos difíciles.",
+          "toggles": {
+            "economicRecovery": {
+              "label": "Apoyo durante la recuperación económica",
+              "body": "La póliza cubre el periodo en que su actividad está paralizada y ayuda a su empresa a recuperarse económicamente, hasta que se restablezca el funcionamiento normal."
+            },
+            "compensationFormulas": {
+              "label": "¿Posibles fórmulas de indemnización?",
+              "body": "Según su situación, elige una indemnización basada en el beneficio bruto, los costes fijos o un importe acordado de antemano."
+            }
+          }
+        },
+        "machineBreakdown": {
+          "title": "Avería de maquinaria",
+          "body": "El error humano suele estar en el origen de las averías de las máquinas. Hasta un 40 % de los motores de combustión defectuosos e incluso un 80 % de las máquinas de impresión averiadas se deben a un error humano. Pequeños descuidos pueden tener grandes consecuencias económicas para su empresa, por lo que la cobertura de avería de maquinaria no es en absoluto un lujo superfluo.",
+          "toggles": {
+            "protectMachinePark": {
+              "label": "Proteger su maquinaria",
+              "body": "Sus máquinas permanecen protegidas frente a averías repentinas, de modo que evita costosas paralizaciones y mantiene su producción según lo previsto."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "La reparación o sustitución tras una avería causada, por ejemplo, por errores de manejo, un cortocircuito o un defecto mecánico."
+            },
+            "policyExtensions": {
+              "label": "Posibles ampliaciones de su póliza",
+              "body": "Amplíe la cobertura de forma opcional a, por ejemplo, pérdidas consecuenciales, equipos alquilados o máquinas adicionales."
+            }
+          }
+        },
+        "recall": {
+          "title": "Retirada de productos",
+          "body": "¿Debe retirar un producto del mercado porque supone un riesgo para el usuario? Una retirada de productos suele conllevar costes elevados, desde la recuperación y sustitución de los productos hasta el daño reputacional. El seguro de retirada de productos absorbe estos costes, de modo que una retirada no ponga en apuros a su empresa.",
+          "toggles": {
+            "possibleCover": {
+              "label": "Posible cobertura",
+              "body": "Desde el coste de retirar y sustituir productos hasta la comunicación en torno a la retirada: la póliza de retirada de productos puede configurarse de forma amplia."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los costes de retirar, sustituir o destruir un producto defectuoso que supone un riesgo para el usuario."
+            }
+          }
+        }
+      }
+    },
+    "logistics": {
+      "intro": {
+        "heading": "Asesoramiento en seguros para empresas de transporte y logística",
+        "body": "El transporte y la logística conllevan cada día riesgos muy diversos. Los daños en los vehículos, la pérdida o el deterioro de mercancías, los accidentes y las cuestiones de responsabilidad pueden tener un gran impacto económico en su empresa. Con una solución de seguros bien pensada, protege sus",
+        "body2": "actividades frente a los riesgos propios de su sector. Así puede contar con seguridad y apoyo cuando algo sale mal inesperadamente, y la continuidad de su empresa queda garantizada. Porque estar bien asegurado no solo significa absorber daños, sino también seguir emprendiendo con confianza."
+      },
+      "blocks": {
+        "cmr": {
+          "title": "CMR",
+          "body": "¿Transporta mercancías en el país o en el extranjero como empresa de transporte? Entonces la cobertura CMR es imprescindible. Esta póliza interviene cuando se producen daños, pérdida o robo durante el periodo en que usted es responsable de las mercancías.",
+          "toggles": {
+            "anyTransport": {
+              "label": "Adaptada a cada tipo de transporte",
+              "body": "Nacional o internacional, volúmenes pequeños o grandes: la póliza CMR se adapta al tipo de transporte que usted realiza."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los daños, la pérdida o el robo de las mercancías transportadas durante el periodo en que usted es responsable de ellas como transportista."
+            },
+            "extraCover": {
+              "label": "Cobertura adicional en nuestra póliza CMR",
+              "body": "Pueden añadirse a su póliza garantías adicionales como la cobertura durante la carga y descarga, el almacenamiento temporal o las mercancías especiales."
+            }
+          }
+        },
+        "tca": {
+          "title": "TCA: responsabilidad por remolques / contenedores",
+          "body": "La cobertura de responsabilidad por remolques y contenedores, TCA para abreviar, resulta útil cuando alquila o toma prestados con regularidad contenedores, remolques, semirremolques y similares. Este seguro interviene ante los daños o la pérdida de dichos equipos alquilados.",
+          "toggles": {
+            "rentedContainers": {
+              "label": "Contenedores alquilados",
+              "body": "La póliza TCA interviene ante contenedores, remolques y semirremolques que usted alquila o toma prestados y de los que es responsable."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los daños o la pérdida del equipo alquilado o prestado durante el periodo en que está a su cargo."
+            }
+          }
+        },
+        "lpp": {
+          "title": "LPP: póliza de protección logística",
+          "body": "Como transportista, ¿no le entusiasman las complicaciones administrativas de varias pólizas de responsabilidad por separado? Con LPP dispone de una solución de seguro clara y completa. Desde la responsabilidad contractual hasta la profesional, ¡todo queda cubierto!",
+          "toggles": {
+            "completeSolution": {
+              "label": "Una solución de seguro completa",
+              "body": "Una única póliza clara reúne su responsabilidad contractual y profesional, de modo que no tenga que hacer malabares con seguros por separado."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Las responsabilidades que corre un transportista durante su actividad, desde errores contractuales hasta daños a terceros."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Responsabilidad de explotación y posterior a la entrega",
+          "body": "La responsabilidad de explotación se considera a veces el seguro 'familiar' del mundo empresarial. Esta póliza cubre todos los daños a terceros causados dentro o fuera de la empresa.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Asegurar los daños a terceros",
+              "body": "Los daños corporales o materiales que usted o su personal causen a terceros durante la explotación de su empresa se indemnizan."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los daños a terceros, tanto dentro como fuera de la empresa, causados durante o después de la entrega de sus productos o servicios."
+            },
+            "extensions": {
+              "label": "Posibles ampliaciones",
+              "body": "Amplíe la cobertura de forma opcional, por ejemplo, a bienes confiados o a daños que solo salen a la luz después de la entrega."
+            }
+          }
+        },
+        "professionalLiability": {
+          "title": "Responsabilidad profesional",
+          "body": "Esta póliza está hecha especialmente para las profesiones liberales e intelectuales. Interviene cuando médicos, abogados, agencias de viajes y similares causan daños de forma involuntaria por un error profesional o contractual. Además, en muchos casos es obligatoria.",
+          "toggles": {
+            "professionsCover": {
+              "label": "Cobertura para las profesiones liberales",
+              "body": "Desarrollada especialmente para las profesiones liberales e intelectuales, como médicos, abogados o agencias de viajes."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los daños involuntarios que usted cause por un error profesional o contractual en el ejercicio de su profesión."
+            }
+          }
+        },
+        "fire": {
+          "title": "Seguro de incendios",
+          "body": "Para cubrir los daños a sus instalaciones empresariales y su contenido causados por incendio, explosión u otros riesgos asegurados. Una cobertura de incendios de calidad es una parte esencial del paquete de seguros de cualquier empresa.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Indemnización por daños materiales",
+              "body": "Se indemnizan los daños materiales a sus instalaciones empresariales y su contenido, de modo que pueda reanudar rápidamente su actividad."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los daños por incendio, explosión, tormenta, agua y riesgos afines a su edificio y al contenido presente."
+            }
+          }
+        }
+      }
+    },
+    "construction": {
+      "intro": {
+        "heading": "Asesoramiento en seguros para el sector de la construcción",
+        "body": "Los daños inesperados o los defectos de construcción pueden pesar mucho, tanto sobre los clientes como sobre los profesionales de la construcción. Con una cobertura frente a los riesgos de la construcción elige seguridad y tranquilidad: su proyecto y su empresa permanecen protegidos frente a costes que, de lo contrario, tendrían un gran impacto.",
+        "body2": "Nuestros especialistas conocen a fondo el sector de la construcción. Junto a usted analizan los riesgos que corren sus proyectos y elaboran una póliza hecha exactamente a su medida, desde pequeñas reformas hasta grandes proyectos de obra nueva. Así no se deja nada al azar."
+      },
+      "blocks": {
+        "abr": {
+          "title": "Todo riesgo construcción (ABR)",
+          "body": "¿Tiene previsto construir un complejo completamente nuevo para su empresa? Entonces una póliza ABR es una idea inteligente. A diferencia de una póliza de incendios ordinaria, este seguro cubre todos los riesgos dentro de un proyecto de construcción, piense en los daños en la obra o en los materiales.",
+          "toggles": {
+            "peaceOfMind": {
+              "label": "Construya con tranquilidad",
+              "body": "Desde la primera palada en el suelo hasta la entrega puede estar tranquilo: la póliza ABR absorbe los daños inesperados durante toda la duración de su proyecto de construcción."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Entre otras cosas, los daños materiales al edificio en construcción, los daños a los materiales de construcción en la obra y la responsabilidad de cada parte implicada durante los trabajos."
+            }
+          }
+        },
+        "tenYearLiability": {
+          "title": "Responsabilidad decenal",
+          "body": "¿Arquitecto, contratista u otro prestador de servicios del sector de la construcción? Para usted este es un seguro obligatorio que solo aporta ventajas. Su empresa queda protegida frente a costes elevados en caso de que surjan daños estructurales graves u otro defecto de construcción.",
+          "toggles": {
+            "seriousDefects": {
+              "label": "Una póliza para defectos graves",
+              "body": "La responsabilidad decenal cubre los defectos graves que ponen en peligro la estabilidad o la solidez del edificio, durante un máximo de diez años después de la entrega."
+            },
+            "coveredProjects": {
+              "label": "¿Qué proyectos están cubiertos?",
+              "body": "La obligación legal de asegurarse se aplica a la construcción de viviendas en las que la intervención de un arquitecto es obligatoria; otros proyectos también pueden incluirse."
+            }
+          }
+        },
+        "fire": {
+          "title": "Seguro de incendios",
+          "body": "Durante los trabajos, el incendio, la tormenta, la entrada de agua o el rayo pueden causar daños considerables a los edificios en construcción. Con una cobertura de incendios especializada para proyectos de construcción queda protegido frente a estos daños materiales, de modo que la reconstrucción pueda reanudarse rápidamente y sin graves consecuencias económicas.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Indemnización por daños materiales",
+              "body": "Se indemnizan los daños materiales al edificio en construcción, de modo que pueda comenzar la reconstrucción sin asumir usted mismo todo el coste."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los daños por incendio, tormenta, granizo, agua y rayo a la estructura y a los materiales presentes en la obra durante los trabajos."
+            }
+          }
+        },
+        "machineBreakdown": {
+          "title": "Seguro de avería de maquinaria",
+          "body": "Las grúas, excavadoras, compresores y otros equipos de obra pueden fallar por error humano o incidentes imprevistos. El seguro de avería de maquinaria protege sus equipos de construcción y su empresa frente al impacto económico, de modo que su obra vuelva a estar operativa rápidamente.",
+          "toggles": {
+            "peaceOfMind": {
+              "label": "Construya con tranquilidad",
+              "body": "Su maquinaria permanece protegida, incluso durante averías repentinas: evita costosas paralizaciones y mantiene su calendario en marcha."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "La reparación o sustitución tras una avería causada, por ejemplo, por errores de manejo, cortocircuitos o defectos mecánicos en sus equipos de obra."
+            },
+            "extensions": {
+              "label": "Posibles ampliaciones",
+              "body": "Amplíe la cobertura de forma opcional a equipos alquilados, máquinas adicionales o pérdidas consecuenciales por la paralización de su obra."
+            }
+          }
+        }
+      }
+    },
+    "hospitality": {
+      "intro": {
+        "heading": "Asesoramiento en seguros para el sector de la hostelería",
+        "body": "En la hostelería todo gira en torno al servicio, la hospitalidad y un funcionamiento diario fluido. Sin embargo, un incendio, daños en el local, un accidente laboral o una reclamación de responsabilidad pueden paralizar su negocio de forma inesperada y generar costes elevados.",
+        "body2": "Una buena cobertura de seguros ayuda a garantizar la continuidad de su negocio y a limitar las consecuencias económicas. Así puede seguir centrándose en sus clientes, su personal y el crecimiento de su establecimiento."
+      },
+      "blocks": {
+        "fire": {
+          "title": "Seguro de incendios",
+          "body": "Una cobertura de incendios de calidad es una parte esencial del paquete de seguros de cualquier empresa. La póliza cubre los daños materiales causados a los edificios por, entre otras cosas, incendio, tormenta, agua y rayo, de modo que pueda comenzar rápidamente la reconstrucción.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Indemnización por daños materiales",
+              "body": "Se indemnizan los daños materiales a su edificio y su contenido, de modo que pueda comenzar rápidamente la reconstrucción."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los daños a los edificios por, entre otras cosas, incendio, tormenta, agua y rayo, junto con el contenido presente."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Responsabilidad de explotación y posterior a la entrega",
+          "body": "La responsabilidad de explotación se considera a veces el seguro 'familiar' del mundo empresarial. Esta póliza cubre todos los daños a terceros causados dentro o fuera de la empresa.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Asegurar los daños a terceros",
+              "body": "Los daños corporales o materiales que usted o su personal causen a terceros durante la explotación de su empresa se indemnizan."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los daños a terceros, tanto dentro como fuera de la empresa, causados durante o después de la entrega de sus productos o servicios."
+            },
+            "extensions": {
+              "label": "Posibles ampliaciones",
+              "body": "Amplíe la cobertura de forma opcional, por ejemplo, a bienes confiados o a daños que solo salen a la luz después de la entrega."
+            }
+          }
+        },
+        "businessDamage": {
+          "title": "Pérdida de explotación",
+          "body": "Tras un incendio u otro siniestro grave, puede contar con su póliza de incendios para los daños materiales. Pero ¿qué ocurre con las pérdidas económicas, como el beneficio perdido? La cobertura de pérdida de explotación absorbe las pérdidas durante el periodo en que su actividad está paralizada o entorpecida por el daño. En otras palabras, es un ancla sólida en tiempos difíciles.",
+          "toggles": {
+            "economicRecovery": {
+              "label": "Apoyo durante la recuperación económica",
+              "body": "La póliza cubre el periodo en que su actividad está paralizada y ayuda a su empresa a recuperarse económicamente, hasta que se restablezca el funcionamiento normal."
+            },
+            "compensationFormulas": {
+              "label": "¿Posibles fórmulas de indemnización?",
+              "body": "Según su situación, elige una indemnización basada en el beneficio bruto, los costes fijos o un importe acordado de antemano."
+            }
+          }
+        },
+        "workplaceAccidents": {
+          "title": "Accidentes laborales",
+          "body": "Desde el momento en que tiene un solo empleado en plantilla, el seguro de accidentes laborales es obligatorio por ley en Bélgica. El seguro interviene en varios frentes cuando se produce un accidente. Además, puede ampliarse con numerosas coberturas adicionales para que su contenido se adapte al 100 % a las actividades de su empresa y a sus empleados.",
+          "toggles": {
+            "peaceOfMind": {
+              "label": "Su seguridad ante accidentes laborales",
+              "body": "La póliza cubre la pérdida de salario, los gastos médicos y la incapacidad permanente de sus empleados."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los accidentes en el lugar de trabajo y en el trayecto de ida y vuelta al trabajo, con indemnización de los gastos médicos y la pérdida de salario."
+            },
+            "extensions": {
+              "label": "Ampliable con extras",
+              "body": "La cobertura puede ampliarse, por ejemplo, a la vida privada, a límites salariales más altos o a los accidentes durante desplazamientos al extranjero."
+            }
+          }
+        }
+      }
+    },
+    "retail": {
+      "intro": {
+        "heading": "Asesoramiento en seguros para el sector del comercio minorista",
+        "body": "En el comercio minorista, los clientes, los productos y el buen funcionamiento de la tienda ocupan un lugar central. Un incendio, daños a clientes o terceros, un incidente cibernético o un problema con un producto suministrado pueden afectar a su negocio de forma inesperada y alterar el funcionamiento diario. Una cobertura de seguros adecuada ayuda a limitar las consecuencias",
+        "body2": "económicas de este tipo de situaciones y a retomar su actividad lo antes posible. Desde la protección de su tienda y sus empleados hasta la cobertura de la responsabilidad y los riesgos digitales: así puede seguir centrándose en sus clientes y en el funcionamiento diario, con la seguridad necesaria."
+      },
+      "blocks": {
+        "fire": {
+          "title": "Seguro de incendios",
+          "body": "Una cobertura de incendios de calidad es una parte esencial del paquete de seguros de cualquier empresa. La póliza cubre los daños materiales causados a los edificios por, entre otras cosas, incendio, tormenta, agua y rayo, de modo que pueda comenzar rápidamente la reconstrucción.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Indemnización por daños materiales",
+              "body": "Se indemnizan los daños materiales a su edificio y su contenido, de modo que pueda comenzar rápidamente la reconstrucción."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los daños a los edificios por, entre otras cosas, incendio, tormenta, agua y rayo, junto con el contenido presente."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Responsabilidad de explotación y posterior a la entrega",
+          "body": "La responsabilidad de explotación se considera a veces el seguro 'familiar' del mundo empresarial. Esta póliza cubre todos los daños a terceros causados dentro o fuera de la empresa.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Asegurar los daños a terceros",
+              "body": "Los daños corporales o materiales que usted o su personal causen a terceros durante la explotación de su empresa se indemnizan."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los daños a terceros, tanto dentro como fuera de la empresa, causados durante o después de la entrega de sus productos o servicios."
+            },
+            "extensions": {
+              "label": "Posibles ampliaciones",
+              "body": "Amplíe la cobertura de forma opcional, por ejemplo, a bienes confiados o a daños que solo salen a la luz después de la entrega."
+            }
+          }
+        },
+        "objectiveLiability": {
+          "title": "Responsabilidad civil objetiva",
+          "body": "Quien explota un lugar accesible al público está obligado por ley a contratar un seguro de responsabilidad civil objetiva. Esta póliza protege a los visitantes de tiendas, grandes almacenes, centros comerciales… cuando, durante su estancia, son víctimas de siniestros causados por incendio o explosión.",
+          "toggles": {
+            "fireExplosionCover": {
+              "label": "Garantía en caso de incendio y explosión",
+              "body": "Los visitantes que resulten heridos o sufran daños por un incendio o una explosión en su establecimiento son indemnizados, tanto si usted cometió un error como si no."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los daños corporales y materiales sufridos por los visitantes de su espacio accesible al público, causados por incendio o explosión."
+            }
+          }
+        },
+        "cyber": {
+          "title": "Ciberseguro",
+          "body": "En nuestra sociedad digital, los ciberataques a las empresas son, por desgracia, cada vez más frecuentes, también en las pequeñas empresas. Las consecuencias no deben subestimarse: la producción se paraliza, se exige un rescate, la fiabilidad se resiente… El ciberseguro ofrece apoyo en varios frentes y ayuda a su empresa a recuperarse.",
+          "toggles": {
+            "assistanceProtection": {
+              "label": "Asistencia y protección económica",
+              "body": "En caso de un incidente cibernético, un equipo está listo para prestarle apoyo técnico y se absorben las consecuencias económicas, como la pérdida de explotación o el rescate."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Las consecuencias de un ciberataque o una filtración de datos, desde la restauración de sus sistemas y la responsabilidad hasta la pérdida de explotación por la paralización."
+            }
+          }
+        }
+      }
+    },
+    "food": {
+      "intro": {
+        "heading": "Asesoramiento en seguros para el sector de la alimentación y la cervecería",
+        "body": "En el sector de la alimentación y la cervecería, la calidad, la continuidad y una producción fiable son esenciales. Una rotura de maquinaria, un incendio, un problema con un producto o un siniestro pueden paralizar la producción y, al mismo tiempo, tener graves consecuencias económicas. Una buena cobertura de seguros ayuda a proteger tanto sus instalaciones",
+        "body2": "y la continuidad de su empresa como su responsabilidad. También cuando hay que retirar un producto del mercado, es importante que su empresa pueda contar con el apoyo adecuado. Así puede seguir centrándose en una producción segura y en el crecimiento de su empresa."
+      },
+      "blocks": {
+        "recall": {
+          "title": "Retirada de productos",
+          "body": "Organizar una retirada de productos… Como productor, espera no tener que hacerlo nunca. Y es que la pérdida de explotación suele ir mucho más allá de los costes de la propia retirada. Un seguro de retirada de productos le protege frente a cualquier coste posible, como la pérdida de beneficios, las campañas de imagen y mucho más.",
+          "toggles": {
+            "possibleCover": {
+              "label": "Posible cobertura",
+              "body": "Desde el coste de retirar y sustituir productos hasta la comunicación en torno a la retirada: la póliza de retirada de productos puede configurarse de forma amplia."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los costes de retirar, sustituir o destruir un producto defectuoso que supone un riesgo para el usuario."
+            }
+          }
+        },
+        "machineBreakdown": {
+          "title": "Avería de maquinaria",
+          "body": "El error humano suele estar en el origen de las averías de las máquinas. Hasta un 40 % de los motores de combustión defectuosos e incluso un 80 % de las máquinas de impresión averiadas se deben a un error humano. Pequeños descuidos pueden tener grandes consecuencias económicas para su empresa, por lo que la cobertura de avería de maquinaria no es en absoluto un lujo superfluo.",
+          "toggles": {
+            "protectMachinePark": {
+              "label": "Proteger su maquinaria",
+              "body": "Sus máquinas permanecen protegidas frente a averías repentinas, de modo que evita costosas paralizaciones y mantiene su producción según lo previsto."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "La reparación o sustitución tras una avería causada, por ejemplo, por errores de manejo, un cortocircuito o un defecto mecánico."
+            },
+            "policyExtensions": {
+              "label": "Posibles ampliaciones de su póliza",
+              "body": "Amplíe la cobertura de forma opcional a, por ejemplo, pérdidas consecuenciales, equipos alquilados o máquinas adicionales."
+            }
+          }
+        },
+        "businessDamage": {
+          "title": "Pérdida de explotación",
+          "body": "Tras un incendio u otro siniestro grave, puede contar con su póliza de incendios para los daños materiales. Pero ¿qué ocurre con las pérdidas económicas, como el beneficio perdido? La cobertura de pérdida de explotación absorbe las pérdidas durante el periodo en que su actividad está paralizada o entorpecida por el daño. En otras palabras, es un ancla sólida en tiempos difíciles.",
+          "toggles": {
+            "economicRecovery": {
+              "label": "Apoyo durante la recuperación económica",
+              "body": "La póliza cubre el periodo en que su actividad está paralizada y ayuda a su empresa a recuperarse económicamente, hasta que se restablezca el funcionamiento normal."
+            },
+            "compensationFormulas": {
+              "label": "¿Posibles fórmulas de indemnización?",
+              "body": "Según su situación, elige una indemnización basada en el beneficio bruto, los costes fijos o un importe acordado de antemano."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Responsabilidad de explotación y posterior a la entrega",
+          "body": "La responsabilidad de explotación se considera a veces el seguro 'familiar' del mundo empresarial. Esta póliza cubre todos los daños a terceros causados dentro o fuera de la empresa.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Asegurar los daños a terceros",
+              "body": "Los daños corporales o materiales que usted o su personal causen a terceros durante la explotación de su empresa se indemnizan."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los daños a terceros, tanto dentro como fuera de la empresa, causados durante o después de la entrega de sus productos o servicios."
+            },
+            "extensions": {
+              "label": "Posibles ampliaciones",
+              "body": "Amplíe la cobertura de forma opcional, por ejemplo, a bienes confiados o a daños que solo salen a la luz después de la entrega."
+            }
+          }
+        },
+        "fire": {
+          "title": "Seguro de incendios",
+          "body": "Una cobertura de incendios de calidad es una parte esencial del paquete de seguros de cualquier empresa. La póliza cubre los daños materiales causados a los edificios por, entre otras cosas, incendio, tormenta, agua y rayo, de modo que pueda comenzar rápidamente la reconstrucción.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Indemnización por daños materiales",
+              "body": "Se indemnizan los daños materiales a su edificio y su contenido, de modo que pueda comenzar rápidamente la reconstrucción."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los daños a los edificios por, entre otras cosas, incendio, tormenta, agua y rayo, junto con el contenido presente."
+            }
+          }
+        }
+      }
+    },
+    "energy": {
+      "intro": {
+        "heading": "Asesoramiento en seguros para el sector energético",
+        "body": "El sector energético depende en gran medida de las instalaciones técnicas y de un funcionamiento continuo. Una rotura de maquinaria, una avería técnica o un daño medioambiental pueden interrumpir la producción o la prestación de servicios y tener graves consecuencias económicas para su empresa. Una buena cobertura de seguros ayuda a garantizar tanto sus instalaciones",
+        "body2": "como la continuidad de su empresa, y a limitar el impacto de los incidentes imprevistos. Así puede seguir contando con la seguridad necesaria para continuar sus actividades de forma segura, eficiente y sin interrupciones innecesarias, incluso cuando se produce un incidente inesperado."
+      },
+      "blocks": {
+        "environmentalLiability": {
+          "title": "Seguro de responsabilidad medioambiental",
+          "body": "Aunque su empresa no produzca sustancias contaminantes por sí misma, puede causar daños medioambientales sin saberlo, piense en un terreno empresarial contaminado. Los seguros estándar normalmente no intervienen ante estos siniestros. Esta cobertura medioambiental especial sí lo hace.",
+          "toggles": {
+            "againstClaims": {
+              "label": "Frente a reclamaciones por daños medioambientales",
+              "body": "La póliza interviene cuando se le considera responsable de daños medioambientales, incluso cuando los causó sin saberlo."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Entre otras cosas, la limpieza de un terreno contaminado, los daños al suelo o al agua y las reclamaciones de terceros que se deriven de ello."
+            }
+          }
+        },
+        "machineBreakdown": {
+          "title": "Avería de maquinaria",
+          "body": "El error humano suele estar en el origen de las averías de las máquinas. Hasta un 40 % de los motores de combustión defectuosos e incluso un 80 % de las máquinas de impresión averiadas se deben a un error humano. Pequeños descuidos pueden tener grandes consecuencias económicas para su empresa, por lo que la cobertura de avería de maquinaria no es en absoluto un lujo superfluo.",
+          "toggles": {
+            "protectMachinePark": {
+              "label": "Proteger su maquinaria",
+              "body": "Sus máquinas permanecen protegidas frente a averías repentinas, de modo que evita costosas paralizaciones y mantiene su producción según lo previsto."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "La reparación o sustitución tras una avería causada, por ejemplo, por errores de manejo, un cortocircuito o un defecto mecánico."
+            },
+            "policyExtensions": {
+              "label": "Posibles ampliaciones de su póliza",
+              "body": "Amplíe la cobertura de forma opcional a, por ejemplo, pérdidas consecuenciales, equipos alquilados o máquinas adicionales."
+            }
+          }
+        },
+        "businessDamage": {
+          "title": "Pérdida de explotación",
+          "body": "Tras un incendio u otro siniestro grave, puede contar con su póliza de incendios para los daños materiales. Pero ¿qué ocurre con las pérdidas económicas, como el beneficio perdido? La cobertura de pérdida de explotación absorbe las pérdidas durante el periodo en que su actividad está paralizada o entorpecida por el daño. En otras palabras, es un ancla sólida en tiempos difíciles.",
+          "toggles": {
+            "economicRecovery": {
+              "label": "Apoyo durante la recuperación económica",
+              "body": "La póliza cubre el periodo en que su actividad está paralizada y ayuda a su empresa a recuperarse económicamente, hasta que se restablezca el funcionamiento normal."
+            },
+            "compensationFormulas": {
+              "label": "¿Posibles fórmulas de indemnización?",
+              "body": "Según su situación, elige una indemnización basada en el beneficio bruto, los costes fijos o un importe acordado de antemano."
+            }
+          }
+        }
+      }
+    },
+    "financial": {
+      "intro": {
+        "heading": "Asesoramiento en seguros para el sector financiero",
+        "body": "En el sector financiero, la confianza, la experiencia y un servicio correcto ocupan un lugar central. Sin embargo, un error profesional, una reclamación de responsabilidad, un incidente cibernético o un litigio con un cliente pueden tener graves consecuencias económicas y reputacionales para su empresa. Una sólida cobertura de seguros ayuda a proteger tanto a su",
+        "body2": "organización como a sus administradores y empleados frente a los riesgos que conllevan sus responsabilidades. Así puede seguir trabajando con confianza y ofrecer a sus clientes el servicio profesional que esperan, incluso cuando algo sale mal inesperadamente."
+      },
+      "blocks": {
+        "professionalLiability": {
+          "title": "Responsabilidad profesional",
+          "body": "Esta póliza está hecha especialmente para las profesiones liberales e intelectuales. Interviene cuando médicos, abogados, agencias de viajes y similares causan daños de forma involuntaria por un error profesional o contractual. Además, en muchos casos es obligatoria.",
+          "toggles": {
+            "professionsCover": {
+              "label": "Cobertura para las profesiones liberales",
+              "body": "Desarrollada especialmente para las profesiones liberales e intelectuales, como médicos, abogados o agencias de viajes."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los daños involuntarios que usted cause por un error profesional o contractual en el ejercicio de su profesión."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Responsabilidad de explotación y posterior a la entrega",
+          "body": "La responsabilidad de explotación se considera a veces el seguro 'familiar' del mundo empresarial. Esta póliza cubre todos los daños a terceros causados dentro o fuera de la empresa.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Asegurar los daños a terceros",
+              "body": "Los daños corporales o materiales que usted o su personal causen a terceros durante la explotación de su empresa se indemnizan."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los daños a terceros, tanto dentro como fuera de la empresa, causados durante o después de la entrega de sus productos o servicios."
+            },
+            "extensions": {
+              "label": "Posibles ampliaciones",
+              "body": "Amplíe la cobertura de forma opcional, por ejemplo, a bienes confiados o a daños que solo salen a la luz después de la entrega."
+            }
+          }
+        },
+        "directorsLiability": {
+          "title": "Responsabilidad de administradores",
+          "body": "Como administrador o responsable de la toma de decisiones, quiere que su empresa funcione de forma correcta y eficiente. Sin embargo, un error puede producirse rápidamente, con una posible responsabilidad personal como consecuencia. El seguro de responsabilidad de administradores le protege y ayuda a mantener a salvo su patrimonio personal.",
+          "toggles": {
+            "personalAssets": {
+              "label": "Patrimonio personal protegido",
+              "body": "En caso de un error de gestión, su patrimonio personal queda protegido, de modo que la responsabilidad personal no le ponga en apuros."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "La responsabilidad personal de los administradores y responsables de la toma de decisiones por errores en el ejercicio de su cargo."
+            }
+          }
+        },
+        "cyber": {
+          "title": "Ciberseguro",
+          "body": "En nuestra sociedad digital, los ciberataques a las empresas son, por desgracia, cada vez más frecuentes, también en las pequeñas empresas. Las consecuencias no deben subestimarse: la producción se paraliza, se exige un rescate, la fiabilidad se resiente… El ciberseguro ofrece apoyo en varios frentes y ayuda a su empresa a recuperarse.",
+          "toggles": {
+            "assistanceProtection": {
+              "label": "Asistencia y protección económica",
+              "body": "En caso de un incidente cibernético, un equipo está listo para prestarle apoyo técnico y se absorben las consecuencias económicas, como la pérdida de explotación o el rescate."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Las consecuencias de un ciberataque o una filtración de datos, desde la restauración de sus sistemas y la responsabilidad hasta la pérdida de explotación por la paralización."
+            }
+          }
+        }
+      }
+    },
+    "realEstate": {
+      "intro": {
+        "heading": "Asesoramiento en seguros para el sector inmobiliario",
+        "body": "En el sector inmobiliario, los daños, los riesgos de construcción y las responsabilidades pueden tener un gran impacto en los proyectos y las inversiones. Un incendio, daños en la obra o un defecto que solo se manifiesta después de la entrega pueden generar costes y retrasos considerables.",
+        "body2": "Una buena cobertura de seguros ayuda a proteger sus inmuebles, proyectos y responsabilidades a lo largo de las distintas fases. Así puede invertir, promover y gestionar con confianza, estando preparado para los imprevistos."
+      },
+      "blocks": {
+        "fire": {
+          "title": "Seguro de incendios",
+          "body": "Una cobertura de incendios de calidad es una parte esencial del paquete de seguros de cualquier empresa. La póliza cubre los daños materiales causados a los edificios por, entre otras cosas, incendio, tormenta, agua y rayo, de modo que pueda comenzar rápidamente la reconstrucción.",
+          "toggles": {
+            "materialDamage": {
+              "label": "Indemnización por daños materiales",
+              "body": "Se indemnizan los daños materiales a su edificio y su contenido, de modo que pueda comenzar rápidamente la reconstrucción."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los daños a los edificios por, entre otras cosas, incendio, tormenta, agua y rayo, junto con el contenido presente."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Responsabilidad de explotación y posterior a la entrega",
+          "body": "La responsabilidad de explotación se considera a veces el seguro 'familiar' del mundo empresarial. Esta póliza cubre todos los daños a terceros causados dentro o fuera de la empresa.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Asegurar los daños a terceros",
+              "body": "Los daños corporales o materiales que usted o su personal causen a terceros durante la explotación de su empresa se indemnizan."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los daños a terceros, tanto dentro como fuera de la empresa, causados durante o después de la entrega de sus productos o servicios."
+            },
+            "extensions": {
+              "label": "Posibles ampliaciones",
+              "body": "Amplíe la cobertura de forma opcional, por ejemplo, a bienes confiados o a daños que solo salen a la luz después de la entrega."
+            }
+          }
+        },
+        "abr": {
+          "title": "Todo riesgo construcción (ABR)",
+          "body": "¿Tiene previsto construir un complejo completamente nuevo para su empresa? Entonces una póliza ABR es una idea inteligente. A diferencia de una póliza de incendios ordinaria, este seguro cubre todos los riesgos dentro de un proyecto de construcción, piense en los daños en la obra o en los materiales.",
+          "toggles": {
+            "peaceOfMind": {
+              "label": "Construya con tranquilidad",
+              "body": "Desde la primera palada en el suelo hasta la entrega puede estar tranquilo: la póliza ABR absorbe los daños inesperados durante toda la duración de su proyecto de construcción."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Entre otras cosas, los daños materiales al edificio en construcción, los daños a los materiales de construcción en la obra y la responsabilidad de cada parte implicada durante los trabajos."
+            }
+          }
+        },
+        "tenYearLiability": {
+          "title": "Responsabilidad decenal",
+          "body": "¿Arquitecto, contratista u otro prestador de servicios del sector de la construcción? Para usted este es un seguro obligatorio que solo aporta ventajas. Su empresa queda protegida frente a costes elevados en caso de que surjan daños estructurales graves u otro defecto de construcción.",
+          "toggles": {
+            "seriousDefects": {
+              "label": "Una póliza para defectos graves",
+              "body": "La responsabilidad decenal cubre los defectos graves que ponen en peligro la estabilidad o la solidez del edificio, durante un máximo de diez años después de la entrega."
+            },
+            "coveredProjects": {
+              "label": "¿Qué proyectos están cubiertos?",
+              "body": "La obligación legal de asegurarse se aplica a la construcción de viviendas en las que la intervención de un arquitecto es obligatoria; otros proyectos también pueden incluirse."
+            }
+          }
+        }
+      }
+    },
+    "services": {
+      "intro": {
+        "heading": "Asesoramiento en seguros para empresas de servicios",
+        "body": "Las empresas de servicios dependen en gran medida de sus empleados, su experiencia y la confianza de sus clientes. Un error profesional, una reclamación de responsabilidad, un incidente cibernético o un accidente laboral pueden alterar el funcionamiento diario y tener consecuencias económicas inesperadas. Una buena cobertura de seguros ayuda a",
+        "body2": "cubrir su empresa, sus empleados y sus responsabilidades frente a los riesgos propios de sus actividades. Así puede seguir centrándose en sus clientes y sus servicios, con la seguridad necesaria cuando algo sale mal inesperadamente."
+      },
+      "blocks": {
+        "professionalLiability": {
+          "title": "Responsabilidad profesional",
+          "body": "Esta póliza está hecha especialmente para las profesiones liberales e intelectuales. Interviene cuando médicos, abogados, agencias de viajes y similares causan daños de forma involuntaria por un error profesional o contractual. Además, en muchos casos es obligatoria.",
+          "toggles": {
+            "professionsCover": {
+              "label": "Cobertura para las profesiones liberales",
+              "body": "Desarrollada especialmente para las profesiones liberales e intelectuales, como médicos, abogados o agencias de viajes."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los daños involuntarios que usted cause por un error profesional o contractual en el ejercicio de su profesión."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Responsabilidad de explotación y posterior a la entrega",
+          "body": "La responsabilidad de explotación se considera a veces el seguro 'familiar' del mundo empresarial. Esta póliza cubre todos los daños a terceros causados dentro o fuera de la empresa.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Asegurar los daños a terceros",
+              "body": "Los daños corporales o materiales que usted o su personal causen a terceros durante la explotación de su empresa se indemnizan."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los daños a terceros, tanto dentro como fuera de la empresa, causados durante o después de la entrega de sus productos o servicios."
+            },
+            "extensions": {
+              "label": "Posibles ampliaciones",
+              "body": "Amplíe la cobertura de forma opcional, por ejemplo, a bienes confiados o a daños que solo salen a la luz después de la entrega."
+            }
+          }
+        },
+        "cyber": {
+          "title": "Ciberseguro",
+          "body": "En nuestra sociedad digital, los ciberataques a las empresas son, por desgracia, cada vez más frecuentes, también en las pequeñas empresas. Las consecuencias no deben subestimarse: la producción se paraliza, se exige un rescate, la fiabilidad se resiente… El ciberseguro ofrece apoyo en varios frentes y ayuda a su empresa a recuperarse.",
+          "toggles": {
+            "assistanceProtection": {
+              "label": "Asistencia y protección económica",
+              "body": "En caso de un incidente cibernético, un equipo está listo para prestarle apoyo técnico y se absorben las consecuencias económicas, como la pérdida de explotación o el rescate."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Las consecuencias de un ciberataque o una filtración de datos, desde la restauración de sus sistemas y la responsabilidad hasta la pérdida de explotación por la paralización."
+            }
+          }
+        },
+        "workplaceAccidents": {
+          "title": "Accidentes laborales",
+          "body": "Desde el momento en que tiene un solo empleado en plantilla, el seguro de accidentes laborales es obligatorio por ley en Bélgica. El seguro interviene en varios frentes cuando se produce un accidente. Además, puede ampliarse con numerosas coberturas adicionales para que su contenido se adapte al 100 % a las actividades de su empresa y a sus empleados.",
+          "toggles": {
+            "peaceOfMind": {
+              "label": "Su seguridad ante accidentes laborales",
+              "body": "La póliza cubre la pérdida de salario, los gastos médicos y la incapacidad permanente de sus empleados."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los accidentes en el lugar de trabajo y en el trayecto de ida y vuelta al trabajo, con indemnización de los gastos médicos y la pérdida de salario."
+            },
+            "extensions": {
+              "label": "Ampliable con extras",
+              "body": "La cobertura puede ampliarse, por ejemplo, a la vida privada, a límites salariales más altos o a los accidentes durante desplazamientos al extranjero."
+            }
+          }
+        }
+      }
+    },
+    "selfEmployed": {
+      "intro": {
+        "heading": "Asesoramiento en seguros para autónomos",
+        "body": "Como autónomo, asume cada día la responsabilidad de sus clientes, sus actividades y su empresa. Por eso, un accidente, un siniestro, una reclamación de responsabilidad o una interrupción temporal de sus actividades pueden tener un gran impacto en sus ingresos y en la gestión de su negocio. Una buena cobertura de seguros",
+        "body2": "ayuda a proteger su empresa y su responsabilidad personal frente a riesgos imprevistos y sus consecuencias económicas. Así puede emprender con confianza, seguir ofreciendo a sus clientes el servicio necesario y centrarse en el crecimiento de su negocio."
+      },
+      "blocks": {
+        "professionalLiability": {
+          "title": "Responsabilidad profesional",
+          "body": "Esta póliza está hecha especialmente para las profesiones liberales e intelectuales. Interviene cuando médicos, abogados, agencias de viajes y similares causan daños de forma involuntaria por un error profesional o contractual. Además, en muchos casos es obligatoria.",
+          "toggles": {
+            "professionsCover": {
+              "label": "Cobertura para las profesiones liberales",
+              "body": "Desarrollada especialmente para las profesiones liberales e intelectuales, como médicos, abogados o agencias de viajes."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los daños involuntarios que usted cause por un error profesional o contractual en el ejercicio de su profesión."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Responsabilidad de explotación y posterior a la entrega",
+          "body": "La responsabilidad de explotación se considera a veces el seguro 'familiar' del mundo empresarial. Esta póliza cubre todos los daños a terceros causados dentro o fuera de la empresa.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Asegurar los daños a terceros",
+              "body": "Los daños corporales o materiales que usted o su personal causen a terceros durante la explotación de su empresa se indemnizan."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los daños a terceros, tanto dentro como fuera de la empresa, causados durante o después de la entrega de sus productos o servicios."
+            },
+            "extensions": {
+              "label": "Posibles ampliaciones",
+              "body": "Amplíe la cobertura de forma opcional, por ejemplo, a bienes confiados o a daños que solo salen a la luz después de la entrega."
+            }
+          }
+        },
+        "cyber": {
+          "title": "Ciberseguro",
+          "body": "En nuestra sociedad digital, los ciberataques a las empresas son, por desgracia, cada vez más frecuentes, también en las pequeñas empresas. Las consecuencias no deben subestimarse: la producción se paraliza, se exige un rescate, la fiabilidad se resiente… El ciberseguro ofrece apoyo en varios frentes y ayuda a su empresa a recuperarse.",
+          "toggles": {
+            "assistanceProtection": {
+              "label": "Asistencia y protección económica",
+              "body": "En caso de un incidente cibernético, un equipo está listo para prestarle apoyo técnico y se absorben las consecuencias económicas, como la pérdida de explotación o el rescate."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Las consecuencias de un ciberataque o una filtración de datos, desde la restauración de sus sistemas y la responsabilidad hasta la pérdida de explotación por la paralización."
+            }
+          }
+        },
+        "workplaceAccidents": {
+          "title": "Accidentes laborales",
+          "body": "Desde el momento en que tiene un solo empleado en plantilla, el seguro de accidentes laborales es obligatorio por ley en Bélgica. El seguro interviene en varios frentes cuando se produce un accidente. Además, puede ampliarse con numerosas coberturas adicionales para que su contenido se adapte al 100 % a las actividades de su empresa y a sus empleados.",
+          "toggles": {
+            "peaceOfMind": {
+              "label": "Su seguridad ante accidentes laborales",
+              "body": "La póliza cubre la pérdida de salario, los gastos médicos y la incapacidad permanente de sus empleados."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los accidentes en el lugar de trabajo y en el trayecto de ida y vuelta al trabajo, con indemnización de los gastos médicos y la pérdida de salario."
+            },
+            "extensions": {
+              "label": "Ampliable con extras",
+              "body": "La cobertura puede ampliarse, por ejemplo, a la vida privada, a límites salariales más altos o a los accidentes durante desplazamientos al extranjero."
+            }
+          }
+        }
+      }
+    },
+    "nonprofit": {
+      "intro": {
+        "heading": "Asesoramiento en seguros para el sector sin ánimo de lucro",
+        "body": "Las organizaciones sin ánimo de lucro y las asociaciones se esfuerzan cada día por sus miembros, sus voluntarios y sus fines sociales. Sin embargo, las actividades, los eventos y el uso de edificios o materiales también conllevan riesgos. Un incidente o un siniestro puede dar lugar a",
+        "body2": "reclamaciones de responsabilidad y a consecuencias económicas inesperadas para su organización. Una cobertura de seguros adecuada ayuda a proteger su asociación y a sus responsables, para que pueda seguir dedicándose con confianza a su labor y sus objetivos."
+      },
+      "blocks": {
+        "organiserLiability": {
+          "title": "Responsabilidad del organizador",
+          "body": "Este seguro de responsabilidad está hecho especialmente para quienes organizan eventos públicos. Puede abarcar desde un torneo de un día organizado dentro de su empresa hasta asociaciones u organizaciones que quieren asegurarse durante todo un año de actividad. La responsabilidad del organizador interviene ante todos los daños ocasionados durante un evento por miembros, voluntarios, participantes y más.",
+          "toggles": {
+            "helpingHands": {
+              "label": "También protege a quienes echan una mano",
+              "body": "No solo su organización, sino también los miembros, voluntarios y participantes quedan protegidos frente a los daños que surjan durante el evento."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los daños a terceros ocasionados durante su evento, causados por miembros, voluntarios o participantes."
+            }
+          }
+        },
+        "operatingLiability": {
+          "title": "Responsabilidad de explotación y posterior a la entrega",
+          "body": "La responsabilidad de explotación se considera a veces el seguro 'familiar' del mundo empresarial. Esta póliza cubre todos los daños a terceros causados dentro o fuera de la empresa.",
+          "toggles": {
+            "thirdPartyDamage": {
+              "label": "Asegurar los daños a terceros",
+              "body": "Los daños corporales o materiales que usted o su personal causen a terceros durante la explotación de su empresa se indemnizan."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los daños a terceros, tanto dentro como fuera de la empresa, causados durante o después de la entrega de sus productos o servicios."
+            },
+            "extensions": {
+              "label": "Posibles ampliaciones",
+              "body": "Amplíe la cobertura de forma opcional, por ejemplo, a bienes confiados o a daños que solo salen a la luz después de la entrega."
+            }
+          }
+        },
+        "objectiveLiability": {
+          "title": "Responsabilidad civil objetiva",
+          "body": "Quien explota un lugar accesible al público está obligado por ley a contratar un seguro de responsabilidad civil objetiva. Esta póliza protege a los visitantes de tiendas, grandes almacenes, centros comerciales… cuando, durante su estancia, son víctimas de siniestros causados por incendio o explosión.",
+          "toggles": {
+            "fireExplosionCover": {
+              "label": "Garantía en caso de incendio y explosión",
+              "body": "Los visitantes que resulten heridos o sufran daños por un incendio o una explosión en su establecimiento son indemnizados, tanto si usted cometió un error como si no."
+            },
+            "whatCovered": {
+              "label": "¿Qué está cubierto?",
+              "body": "Los daños corporales y materiales sufridos por los visitantes de su espacio accesible al público, causados por incendio o explosión."
+            }
+          }
+        }
+      }
+    }
+  },
+  "SectorStub": {
+    "contactCta": "Contáctenos",
+    "intro": {
+      "heading": "Asesoramiento en seguros para este sector",
+      "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+      "body2": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+    },
+    "blocks": {
+      "one": {
+        "title": "A la medida de su sector",
+        "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+      },
+      "two": {
+        "title": "Nuestras coberturas",
+        "body": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+      }
+    }
+  },
+  "Claim": {
+    "title": "Declaración de siniestro",
+    "eyebrow": "Un seguimiento rápido y correcto",
+    "intro": "¿Desea declarar un siniestro? En D'hondt Insurance nos encargamos de un seguimiento rápido y correcto de su declaración. Rellene el formulario siguiente y nos pondremos en contacto con usted lo antes posible con el asesoramiento adecuado sobre su siniestro.",
+    "heroImage": "Asesor y cliente en un escritorio",
+    "phoneLabel": "Teléfono",
+    "mailLabel": "Correo",
+    "form": {
+      "company": "Empresa",
+      "vat": "Número de IVA",
+      "street": "Calle y n.º",
+      "postalCode": "Código postal",
+      "city": "Localidad",
+      "insuredLastName": "Apellido del tomador del seguro",
+      "insuredFirstName": "Nombre del tomador del seguro",
+      "email": "Correo electrónico",
+      "phone": "Número de teléfono",
+      "message": "Descripción detallada del siniestro",
+      "attachments": "Añadir archivos adjuntos (opcional)",
+      "privacy": "Acepto la <link>política de privacidad</link> de D'hondt Insurance.",
+      "recaptcha": "Este sitio está protegido por reCAPTCHA; se aplican la Política de Privacidad y las Condiciones del Servicio de Google.",
+      "submit": "Enviar declaración de siniestro"
+    },
+    "status": {
+      "submitting": "Enviando...",
+      "successTitle": "Hemos recibido su declaración de siniestro",
+      "successBody": "Revisaremos su expediente lo antes posible y nos pondremos en contacto con usted. Anote su referencia por si nos llama.",
+      "successReference": "Referencia: {reference}",
+      "errorTitle": "No se ha podido enviar",
+      "errorBody": "No se ha podido enviar su declaración de siniestro. Inténtelo de nuevo o llámenos al +32 50 46 10 46.",
+      "retry": "Volver a intentarlo"
+    }
+  },
+  "Newsletter": {
+    "title": "Suscríbase a nuestro boletín",
+    "intro": "Manténgase al día de la nueva normativa, consejos prácticos y las novedades de D'hondt Insurance. Puede darse de baja en cualquier momento.",
+    "form": {
+      "email": "Correo electrónico",
+      "privacy": "Acepto la <link>política de privacidad</link> de D'hondt Insurance.",
+      "recaptcha": "Este sitio está protegido por reCAPTCHA; se aplican la Política de Privacidad y las Condiciones del Servicio de Google.",
+      "submit": "Suscribirse"
+    },
+    "status": {
+      "submitting": "Enviando...",
+      "pendingTitle": "Confirme su suscripción",
+      "pendingBody": "Le hemos enviado un correo electrónico. Haga clic en el enlace de ese correo para confirmar su suscripción. Sin esa confirmación, no añadiremos su dirección.",
+      "alreadyTitle": "Ya está suscrito",
+      "alreadyBody": "Esta dirección de correo electrónico ya figura en nuestra lista. No tiene que hacer nada.",
+      "errorTitle": "No se ha podido completar la suscripción",
+      "errorBody": "No se ha podido procesar su suscripción. Inténtelo de nuevo o llámenos al +32 50 46 10 46.",
+      "retry": "Volver a intentarlo"
+    }
+  },
+  "Footer": {
+    "reach": "¿Quiere saber qué podemos hacer por usted?",
+    "menu": "Menú",
+    "toolsHeading": "Nuestras herramientas",
+    "hours": "Horario de oficina",
+    "weekdays": "Lun – Vie",
+    "weekend": "Sáb – Dom",
+    "closed": "cerrado",
+    "support": "Asistencia 24/7",
+    "newsletter": "Suscríbase a nuestro boletín"
+  },
+  "Contact": {
+    "title": "Contacto",
+    "eyebrow": "¿Necesita asesoramiento personalizado?",
+    "intro": "Nuestro equipo siempre está dispuesto a escuchar sus necesidades y ambiciones. Póngase en contacto hoy mismo, ¡estaremos encantados de ayudarle!",
+    "heroImage": "Empleada con auriculares al teléfono",
+    "phoneLabel": "Teléfono",
+    "mailLabel": "Correo",
+    "form": {
+      "firstName": "Nombre",
+      "lastName": "Apellido",
+      "email": "Correo electrónico",
+      "phone": "Número de teléfono",
+      "company": "Empresa",
+      "activity": "Actividad principal",
+      "vat": "Número de IVA",
+      "street": "Calle y n.º",
+      "postalCode": "Código postal",
+      "city": "Localidad",
+      "message": "Sus preguntas, comentarios, pólizas deseadas …",
+      "attachments": "Añadir archivos adjuntos (opcional)",
+      "privacy": "Acepto la <link>política de privacidad</link> de D'hondt Insurance.",
+      "recaptcha": "Este sitio está protegido por reCAPTCHA; se aplican la Política de Privacidad y las Condiciones del Servicio de Google.",
+      "submit": "Enviar mensaje"
+    },
+    "status": {
+      "submitting": "Enviando...",
+      "successTitle": "Gracias por su mensaje",
+      "successBody": "Hemos recibido su mensaje y nos pondremos en contacto con usted lo antes posible.",
+      "successReference": "Referencia: {reference}",
+      "errorTitle": "No se ha podido enviar",
+      "errorBody": "No se ha podido enviar su mensaje. Inténtelo de nuevo o llámenos al +32 50 46 10 46.",
+      "retry": "Volver a intentarlo"
+    },
+    "offices": {
+      "eyebrow": "Nuestras oficinas",
+      "intro": "En D'hondt Insurance, un equipo directivo experimentado y comprometido está listo para guiarle con conocimiento y confianza en sus decisiones de seguro.",
+      "brugge": "Brujas",
+      "moeskroen": "Mouscron",
+      "warsaw": "Varsovia (Polonia)"
+    }
+  },
+  "Jobs": {
+    "title": "Empleo",
+    "eyebrow": "¿Busca un nuevo trabajo?",
+    "intro": "En D'hondt buscamos personas motivadas: compañeros a quienes les gusta arremangarse, trabajar en equipo y ofrecer calidad. Tanto si está empezando como si tiene experiencia, si quiere ayudar a marcar la diferencia, se sentirá como en casa.",
+    "heroImage": "Nuestra oficina diáfana",
+    "listHeading": "Únase a nuestro equipo",
+    "sections": {
+      "description": "Descripción del puesto",
+      "tasks": "Responsabilidades",
+      "profile": "Requisitos exigidos",
+      "offer": "Lo que ofrecemos"
+    },
+    "apply": "Inscríbase ahora",
+    "applyAria": "Inscríbase para {title}",
+    "employmentLabel": "Tipo de contrato",
+    "empty": "Actualmente no hay puestos vacantes. No dude en enviarnos una candidatura espontánea.",
+    "vacancies": {
+      "account-manager-boar": {
+        "title": "Account Manager de Seguros No Vida",
+        "location": "Sint-Andries (Brujas)",
+        "contract": "Jornada completa",
+        "intro": "Como corredor de seguros no vida (BOAR), es responsable de asesorar a los clientes sobre las mejores soluciones de seguro para sus necesidades personales o empresariales. Construye relaciones de forma proactiva, analiza sus riesgos y necesidades y les asesora sobre las soluciones más adecuadas dentro del segmento no vida (BOAR).",
+        "tasks": [
+          "Evalúa las necesidades de seguro de los clientes y ofrece asesoramiento profesional.",
+          "Negocia con nuestro departamento de suscripción para colocar las pólizas con diversas aseguradoras.",
+          "Gestiona las relaciones con los clientes y les ofrece apoyo continuo.",
+          "Asiste a los clientes en siniestros excepcionales."
+        ],
+        "profile": [
+          "Un título de educación superior o universitaria.",
+          "La experiencia en el sector de los seguros es una ventaja.",
+          "Sólidas dotes de comunicación y orientación al cliente.",
+          "Excelentes dotes de negociación y pensamiento analítico.",
+          "Dominio del neerlandés; el francés y el inglés son una ventaja."
+        ],
+        "offer": [
+          "Un paquete salarial competitivo con bonificaciones y prestaciones adicionales.",
+          "Oportunidades de desarrollo profesional y formación.",
+          "Un entorno de trabajo dinámico y de apoyo."
+        ]
+      },
+      "claims-handler": {
+        "title": "Gestor de Siniestros",
+        "location": "Brujas",
+        "contract": "Jornada completa — indefinido",
+        "intro": "Como gestor de siniestros, es responsable de la gestión profesional de los expedientes de siniestros de los clientes que tiene asignados.",
+        "tasks": [
+          "Es el punto de contacto privilegiado para los clientes empresariales que tiene asignados.",
+          "Se encarga de la gestión profesional de sus expedientes de seguros.",
+          "Realiza el seguimiento del expediente desde su inicio y garantiza un tratamiento correcto, en particular en el caso de los siniestros.",
+          "Apoya al account manager en sus contactos comerciales con el cliente."
+        ],
+        "profile": [
+          "Un título de grado en finanzas y seguros con algunos años de experiencia, o experiencia en un puesto similar.",
+          "Trabaja de forma organizada, precisa, autónoma y resolutiva.",
+          "Se expresa con fluidez en francés e inglés, tanto de forma oral como escrita.",
+          "Es un buen comunicador con una marcada orientación al cliente y al servicio."
+        ],
+        "offer": [
+          "Un puesto indefinido a jornada completa en una empresa dinámica que valora el desarrollo personal.",
+          "Un salario acorde con el mercado complementado con prestaciones adicionales.",
+          "Un puesto con responsabilidad y autonomía.",
+          "Horario de trabajo flexible y la posibilidad de teletrabajar."
+        ]
+      },
+      "administrative-assistant": {
+        "title": "Asistente Administrativo",
+        "location": "Sint-Andries (Brujas)",
+        "contract": "Jornada completa — indefinido",
+        "intro": "D'hondt Insurance busca un asistente administrativo para su oficina de Brujas, un corredor de seguros independiente especializado en seguros de transporte y construcción.",
+        "tasks": [
+          "Es el punto de contacto privilegiado para los clientes empresariales que tiene asignados.",
+          "Se encarga de la gestión y el tratamiento profesional de sus expedientes de seguros.",
+          "Realiza el seguimiento de los expedientes desde su inicio.",
+          "Apoya al account manager en sus contactos comerciales."
+        ],
+        "profile": [
+          "Trabaja de forma organizada, precisa, autónoma y resolutiva.",
+          "Se expresa en neerlandés, francés e inglés, tanto de forma oral como escrita.",
+          "Es un buen comunicador con orientación al cliente y al servicio."
+        ],
+        "offer": [
+          "Un puesto indefinido a jornada completa en una empresa dinámica.",
+          "Un salario acorde con el mercado con prestaciones adicionales.",
+          "Un puesto con responsabilidad y autonomía."
+        ]
+      },
+      "internal-sales": {
+        "title": "Comercial Interno",
+        "location": "Brujas",
+        "contract": "Jornada completa — indefinido",
+        "intro": "D'hondt Insurance busca un comercial interno para su oficina de Brujas que gestione una cartera de clientes B2B y ofrezca un apoyo integral en materia de seguros.",
+        "tasks": [
+          "Tras una formación interna, se le asigna su propia cartera de clientes (B2B).",
+          "Ofrece al cliente un apoyo, asesoramiento y servicio integrales.",
+          "Elabora presupuestos y prospecta nuevos grupos objetivo.",
+          "Mantiene actualizados los registros de los clientes e impulsa la venta cruzada dentro de la cartera existente.",
+          "Se encarga de la comunicación con los clientes por teléfono y correo electrónico.",
+          "Junto con sus compañeros, ofrece un servicio posventa y busca la satisfacción óptima del cliente.",
+          "Apoya al equipo comercial de campo."
+        ],
+        "profile": [
+          "Un título de grado o A2 con experiencia comercial-administrativa pertinente.",
+          "Dominio del neerlandés, el francés y el inglés (oral y escrito); otros idiomas son una ventaja.",
+          "Le gusta trabajar en equipo y tiene atención al detalle.",
+          "Sólidas dotes administrativas y excelente comunicador; la experiencia en el contacto telefónico es esencial.",
+          "Perseverante, disciplinado, responsable y asertivo."
+        ],
+        "offer": [
+          "Un puesto indefinido a jornada completa en una empresa dinámica que valora el desarrollo personal.",
+          "Un salario acorde con el mercado con prestaciones adicionales.",
+          "Un puesto con responsabilidad y autonomía."
+        ]
+      },
+      "sme-portfolio-manager": {
+        "title": "Gestor de Cartera de Pymes",
+        "location": "Brujas",
+        "contract": "Jornada completa — indefinido",
+        "intro": "Como gestor de cartera de pymes, es responsable de la gestión profesional de los expedientes de seguros de los clientes que tiene asignados.",
+        "tasks": [
+          "Es el punto de contacto privilegiado para los clientes que tiene asignados.",
+          "Se encarga de la gestión profesional de sus expedientes de seguros.",
+          "Realiza el seguimiento del expediente desde su inicio y garantiza un tratamiento correcto de cara a la producción.",
+          "Apoya al account manager en sus contactos comerciales."
+        ],
+        "profile": [
+          "Un título de grado en finanzas y seguros con experiencia, o experiencia en el mundo de las pymes.",
+          "Trabaja de forma organizada, precisa, autónoma y resolutiva.",
+          "Habla francés e inglés con fluidez, tanto de forma oral como escrita.",
+          "Es un buen comunicador con orientación al cliente y al servicio."
+        ],
+        "offer": [
+          "Un puesto indefinido a jornada completa en una empresa dinámica.",
+          "Un salario acorde con el mercado con prestaciones adicionales.",
+          "Un puesto con responsabilidad y autonomía."
+        ]
+      },
+      "life-insurance-advisor": {
+        "title": "Asesor de Seguros de Vida",
+        "location": "Sint-Andries (Brujas)",
+        "contract": "Jornada completa",
+        "intro": "D'hondt Insurance amplía sus servicios de seguros de vida y busca un asesor de seguros motivado para atender tanto a clientes particulares como empresariales.",
+        "tasks": [
+          "Construye y gestiona su propia cartera de clientes dentro del segmento de los seguros de vida.",
+          "Analiza las necesidades de los clientes en materia de constitución de una pensión, cobertura por fallecimiento, ahorro a largo plazo, IPT, VAPZ y más.",
+          "Elabora propuestas personalizadas en colaboración con nuestros socios.",
+          "Contribuye a definir el desarrollo estratégico de los servicios de vida en D'hondt Insurance.",
+          "Construye relaciones con los clientes basadas en la confianza y la cooperación a largo plazo."
+        ],
+        "profile": [
+          "Experiencia en el sector de los seguros, preferiblemente en vida e inversiones.",
+          "Las credenciales FSMA exigidas, o la disposición a obtenerlas.",
+          "Una mentalidad comercial y la capacidad de trabajar de forma autónoma.",
+          "Sólidas dotes de comunicación profesional, tanto de forma oral como escrita.",
+          "Atención al detalle y un fuerte sentido de la responsabilidad.",
+          "Orientación al cliente con una perspectiva a largo plazo."
+        ],
+        "offer": [
+          "Un puesto estimulante con autonomía y margen para crecer.",
+          "Una participación activa en la construcción de un pilar clave de nuestra empresa.",
+          "Un salario acorde con el mercado y con su experiencia.",
+          "Apoyo para la formación y el desarrollo profesional.",
+          "Un entorno de equipo colaborativo y un amplio paquete de prestaciones adicionales.",
+          "Un coche de empresa."
+        ]
+      },
+      "internship": {
+        "title": "Prácticas",
+        "tag": "Para estudiantes",
+        "meta": [
+          "Para estudiantes",
+          "Inicio y duración: a convenir"
+        ],
+        "intro": "¿Quiere descubrir durante sus estudios cómo trabaja realmente un corredor de seguros? En D’hondt Insurance puede incorporarse a distintos departamentos. Así conocerá el oficio de corredor desde dentro, trabajará en expedientes reales de clientes y contará con un tutor de prácticas personal.",
+        "headings": {
+          "description": "Sobre las prácticas",
+          "tasks": "Departamentos posibles",
+          "profile": "Para quién"
+        },
+        "apply": "Presente su candidatura",
+        "tasks": [
+          "**Producción:** elaborar ofertas y pólizas para empresas y particulares.",
+          "**Gestión de siniestros:** hacer el seguimiento de expedientes de siniestros, desde la declaración hasta la indemnización.",
+          "**Administración:** tramitar con agilidad la administración de pólizas y clientes.",
+          "¿Tiene otra cosa en mente? Háganoslo saber."
+        ],
+        "profile": [
+          "Cursa un grado o un ciclo formativo superior: finanzas y seguros, administración de empresas, office management, derecho, …",
+          "Tiene ganas de aprender, es meticuloso y comunicativo."
+        ],
+        "offer": [
+          "Unas prácticas variadas en varios departamentos.",
+          "Formación en el puesto de trabajo, junto a compañeros con experiencia.",
+          "Un ambiente de trabajo cálido en el que enseguida formará parte del equipo."
+        ]
+      }
+    },
+    "spontaneous": {
+      "title": "Candidatura espontánea",
+      "body": "¿Ninguna vacante encaja del todo con usted? Envíenos sin compromiso su CV y su carta de motivación, y cuéntenos en qué ámbito le gustaría trabajar. Nos pondremos en contacto con usted en breve para hablar de las posibilidades.",
+      "cta": "Envíe su candidatura espontánea"
+    },
+    "application": {
+      "title": "Candidatura",
+      "intro": "¿Quiere trabajar en D'hondt Insurance? Tanto si es para una vacante abierta como para una candidatura espontánea: rellene el formulario y nos pondremos en contacto con usted lo antes posible.",
+      "close": "Cerrar",
+      "phoneLabel": "Teléfono",
+      "mailLabel": "Correo",
+      "form": {
+        "firstName": "Nombre",
+        "lastName": "Apellido",
+        "email": "Correo electrónico",
+        "phone": "Número de teléfono",
+        "vacancy": "¿A qué vacante se presenta?",
+        "spontaneous": "Candidatura espontánea",
+        "availableFrom": "Disponible a partir de",
+        "street": "Calle y n.º",
+        "postalCode": "Código postal",
+        "city": "Localidad",
+        "diploma": "Titulación más alta obtenida",
+        "motivation": "Escriba aquí su motivación.",
+        "cv": "Adjuntar CV",
+        "cvNote": "PDF o Word, máx. 4 MB.",
+        "privacy": "Acepto el tratamiento de mis datos para los fines de este formulario, tal como se describe en la <link>política de privacidad</link>.",
+        "recaptcha": "Este sitio está protegido por reCAPTCHA; se aplican la Política de Privacidad y las Condiciones del Servicio de Google.",
+        "submit": "Enviar candidatura",
+        "cvTooLarge": "Este archivo es demasiado grande (máx. 4 MB).",
+        "cvWrongType": "Elija un archivo PDF o Word.",
+        "cvRemove": "Eliminar"
+      },
+      "status": {
+        "submitting": "Enviando...",
+        "successTitle": "Hemos recibido su candidatura",
+        "successBody": "Gracias por su interés. Revisaremos su candidatura y nos pondremos en contacto con usted lo antes posible.",
+        "successReference": "Referencia: {reference}",
+        "errorTitle": "No se ha podido enviar",
+        "errorBody": "No se ha podido enviar su candidatura. Inténtelo de nuevo o escríbanos a hr@dhondt-insurance.com.",
+        "retry": "Volver a intentarlo"
+      }
+    },
+    "why": {
+      "title": "¿Por qué D’hondt?",
+      "items": [
+        {
+          "title": "Comunicación directa",
+          "body": "Sin largos rodeos: sus preguntas e ideas llegan rápido a quien corresponde, y las decisiones se toman cerca de las propias personas."
+        },
+        {
+          "title": "Crecer en su profesión",
+          "body": "Recibe formación y aprende cada día de compañeros con años de experiencia. Así construye paso a paso su propia especialización."
+        },
+        {
+          "title": "Un equipo unido",
+          "body": "Nos arremangamos juntos y celebramos juntos los éxitos. Los compañeros se ayudan con gusto, también en los días de más trabajo."
+        },
+        {
+          "title": "Mirar hacia delante",
+          "body": "Combinamos el asesoramiento personal con tecnología inteligente, entre otros en la gestión de flotas y la prevención de siniestros. Usted contribuye a la oficina del mañana."
+        },
+        {
+          "title": "Un enfoque personal",
+          "body": "En D’hondt Insurance las personas son lo primero, a ambos lados de la mesa. Nuestros clientes reciben asesoramiento a medida de alguien que los conoce. Y como compañero recibe la misma atención: una puerta abierta, alguien que escucha y espacio para crecer."
+        }
+      ]
+    }
+  },
+  "News": {
+    "title": "Noticias",
+    "eyebrow": "Manténgase al día",
+    "intro": "Le mantenemos informado de las últimas novedades en D'hondt Insurance, de la evolución del mundo de los seguros y de las nuevas pólizas.",
+    "heroImage": "Un cliente siendo atendido en la recepción de D'hondt Insurance",
+    "readMore": "Leer más",
+    "backToNews": "Volver a noticias",
+    "searchLabel": "Buscar noticias",
+    "filterAll": "Todos los artículos",
+    "noResults": "Ningún artículo coincide con su búsqueda.",
+    "empty": "Todavía no hay artículos de noticias. Vuelva a visitarnos pronto.",
+    "categories": {
+      "insights": "Análisis",
+      "news-updates": "Noticias y novedades",
+      "tips-advice": "Consejos y asesoramiento"
+    },
+    "articles": {}
+  },
+  "Cookies": {
+    "title": "Cookies en este sitio web",
+    "body": "Utilizamos cookies necesarias para que el sitio web funcione. Las demás cookies solo las instalamos con su consentimiento. Más información en nuestra <link>política de cookies</link>.",
+    "acceptAll": "Aceptar todas",
+    "rejectAll": "Rechazar todas",
+    "preferences": "Configurar preferencias",
+    "saveChoice": "Guardar selección",
+    "categories": {
+      "necessary": {
+        "label": "Necesarias",
+        "description": "Imprescindibles para que el sitio web funcione. No se pueden desactivar."
+      },
+      "analytics": {
+        "label": "Estadísticas",
+        "description": "Nos ayudan a entender cómo utilizan los visitantes el sitio web."
+      },
+      "marketing": {
+        "label": "Marketing",
+        "description": "Se utilizan para que la publicidad sea más relevante."
+      }
+    }
+  },
+  "Legal": {
+    "contact": "¿Tiene preguntas sobre esta página? Escríbanos a info@dhondt-insurance.com o llame al +32 50 46 10 46.",
+    "placeholderNotice": "Esta página aún no es definitiva. D'hondt Insurance facilitará el texto legal; la estructura siguiente ya está fijada.",
+    "dutchOnlyNotice": "Este documento solo está disponible en neerlandés. La versión en neerlandés que figura a continuación es el texto jurídicamente vinculante.",
+    "privacy": {
+      "title": "Declaración de privacidad",
+      "lead": "Cómo trata D'hondt Insurance sus datos personales, por qué y qué derechos tiene usted."
+    },
+    "cookies": {
+      "title": "Política de cookies",
+      "lead": "Qué cookies utiliza este sitio web y cómo cambiar su elección."
+    },
+    "mifid": {
+      "title": "Normas de conducta AssurMiFID",
+      "lead": "Información legalmente obligatoria sobre nuestros servicios como corredor de seguros."
+    },
+    "disclaimer": {
+      "title": "Aviso legal",
+      "lead": "Las condiciones en las que utiliza este sitio web."
+    }
+  }
+}
