@@ -5,6 +5,7 @@ import { useTranslations } from "next-intl";
 import { VACANCIES } from "@/config/jobs";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { BODY_TEXT } from "@/components/ui/typography";
+import { PILL } from "@/components/ui/ButtonLink";
 
 /** The three body lists every vacancy shares, in display order. */
 const SECTIONS = ["tasks", "profile", "offer"] as const;
@@ -187,7 +188,7 @@ export function JobsList({ onApply }: { onApply: (vacancyKey: string) => void })
                               type="button"
                               onClick={() => onApply(v.key)}
                               aria-label={t("applyAria", { title })}
-                              className="inline-flex items-center justify-center rounded-full bg-brand-navy px-7 py-3 text-sm font-semibold uppercase tracking-wide text-white transition-colors hover:bg-brand-blue"
+                              className={`${PILL} bg-brand-navy text-white hover:bg-brand-blue`}
                             >
                               {t.has(`vacancies.${v.key}.apply`)
                                 ? t(`vacancies.${v.key}.apply`)

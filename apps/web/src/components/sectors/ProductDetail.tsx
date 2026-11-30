@@ -291,7 +291,7 @@ function ProductCta({ productKey }: { productKey: string }) {
           {t(`${productKey}.cta.heading`)}
         </h2>
         <p className={`mx-auto mt-4 max-w-md ${BODY_TEXT} text-white/80`}>{body}</p>
-        <ButtonLink href="/contact" variant="light" className="mt-8 min-w-48">
+        <ButtonLink href="/contact" variant="light" className="mt-8">
           {t("ctaButton")}
         </ButtonLink>
       </div>

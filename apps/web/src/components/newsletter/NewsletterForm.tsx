@@ -9,6 +9,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { BODY_TEXT } from "@/components/ui/typography";
 import { subscribeToNewsletter } from "@/lib/api/submissions";
 import { useSubmission } from "@/lib/forms/useSubmission";
+import { PILL } from "@/components/ui/ButtonLink";
 
 const inputClass =
   "w-full border-0 border-b-2 border-brand-line bg-transparent py-2 text-sm text-brand-ink placeholder:text-brand-muted focus:border-brand-navy focus:outline-none";
@@ -96,7 +97,7 @@ export function NewsletterForm() {
             <button
               type="submit"
               disabled={isSubmitting}
-              className="mt-6 inline-flex items-center justify-center rounded-full bg-brand-navy px-6 py-2.5 text-sm font-semibold uppercase tracking-wide text-white transition-colors hover:bg-brand-navy-soft disabled:cursor-not-allowed disabled:opacity-60"
+              className={`${PILL} mt-6 bg-brand-navy text-white hover:bg-brand-navy-soft disabled:cursor-not-allowed disabled:opacity-60`}
             >
               {isSubmitting ? t("status.submitting") : t("form.submit")}
             </button>

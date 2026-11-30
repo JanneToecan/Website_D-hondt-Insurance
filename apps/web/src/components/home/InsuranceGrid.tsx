@@ -190,19 +190,14 @@ export function InsuranceGrid({
         // edge lands on the grid's right edge.
         // On a phone the pill drops under the title, which then has the full
         // width instead of breaking mid-word beside it.
-        <div className="flex flex-col items-start gap-4 sm:flex-row sm:justify-between sm:pr-[2.36rem] lg:pr-[2.43rem]">
+        <div className="flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:justify-between sm:pr-[2.36rem] lg:pr-[2.43rem]">
           {/* min-w-0 lets the title wrap instead of squeezing the pill. */}
           <SectionHeading className="min-w-0">
             {t(eyebrow ?? "eyebrow")}
           </SectionHeading>
-          {/* The pill is exactly as tall as the title's line box (text-xl/2xl
-              at leading-tight, i.e. 1.25 × 1.25rem / 1.5rem) and starts on the
-              same line, so it reads as part of the title row. */}
-          <ButtonLink
-            href={`/${audience}/insurances`}
-            size="text"
-            className="h-[1.5625rem] shrink-0 sm:h-[1.875rem]"
-          >
+          {/* Same size as every other pill (Janne, 2026-11-30); it used to be
+              squeezed to the title's line height. */}
+          <ButtonLink href={`/${audience}/insurances`} className="shrink-0">
             {t("more")}
           </ButtonLink>
         </div>

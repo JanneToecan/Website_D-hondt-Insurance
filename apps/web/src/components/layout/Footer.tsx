@@ -4,6 +4,7 @@ import { Link } from "@/i18n/navigation";
 import { DEFAULT_AUDIENCE } from "@/config/audiences";
 import { Container } from "@/components/ui/Container";
 import { Logo } from "@/components/ui/Logo";
+import { PILL } from "@/components/ui/ButtonLink";
 
 const MENU = [
   { key: "insurances", href: `/${DEFAULT_AUDIENCE}/insurances` },
@@ -161,7 +162,7 @@ export function Footer() {
           <div className="order-1 md:order-none md:col-start-2 md:row-start-1 md:justify-self-end">
             <Link
               href="/newsletter"
-              className="inline-flex items-center rounded-full bg-brand-sky px-5 py-2.5 text-sm font-semibold uppercase tracking-wide text-brand-navy transition-colors hover:bg-white"
+              className={`${PILL} bg-brand-sky text-brand-navy hover:bg-white`}
             >
               {t("newsletter")}
             </Link>

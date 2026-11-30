@@ -12,6 +12,7 @@ import { ContactChannels } from "@/components/forms/ContactChannels";
 import { submitContactMessage } from "@/lib/api/submissions";
 import { encodeFile } from "@/lib/forms/files";
 import { useSubmission } from "@/lib/forms/useSubmission";
+import { PILL } from "@/components/ui/ButtonLink";
 
 type FieldKey =
   | "firstName"
@@ -173,7 +174,7 @@ export function ContactForm() {
           <button
             type="submit"
             disabled={isSubmitting}
-            className="mt-6 inline-flex items-center justify-center rounded-full bg-brand-navy px-6 py-2.5 text-sm font-semibold uppercase tracking-wide text-white transition-colors hover:bg-brand-navy-soft disabled:cursor-not-allowed disabled:opacity-60"
+            className={`${PILL} mt-6 bg-brand-navy text-white hover:bg-brand-navy-soft disabled:cursor-not-allowed disabled:opacity-60`}
           >
             {isSubmitting ? t("status.submitting") : t("form.submit")}
           </button>

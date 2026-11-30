@@ -3,6 +3,7 @@
 import { useTranslations } from "next-intl";
 import { Container } from "@/components/ui/Container";
 import { BODY_TEXT } from "@/components/ui/typography";
+import { PILL } from "@/components/ui/ButtonLink";
 
 /**
  * The navy "spontaan solliciteren" band Janne added to the Jobs frame on
@@ -25,7 +26,7 @@ export function JobsSpontaneous({ onApply }: { onApply: () => void }) {
         <button
           type="button"
           onClick={onApply}
-          className="mt-10 inline-flex items-center justify-center rounded-full bg-white px-7 py-3 text-sm font-semibold uppercase tracking-wide text-brand-navy transition-colors hover:bg-brand-sky"
+          className={`${PILL} mt-10 bg-white text-brand-navy hover:bg-brand-sky`}
         >
           {t("cta")}
         </button>

@@ -488,7 +488,7 @@ function Cta({ heading, tone }: { heading: string; tone: "navy" | "sky" }) {
         <p className={`mx-auto mt-4 max-w-md ${BODY_TEXT} ${navy ? "text-white/80" : "text-brand-ink"}`}>
           {shared("ctaBody")}
         </p>
-        <ButtonLink href="/contact" variant={navy ? "light" : "primary"} className="mt-8 min-w-48">
+        <ButtonLink href="/contact" variant={navy ? "light" : "primary"} className="mt-8">
           {shared("contact")}
         </ButtonLink>
       </div>

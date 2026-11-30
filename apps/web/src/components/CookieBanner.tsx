@@ -14,6 +14,7 @@ import {
   writeConsent,
   type ConsentCategories,
 } from "@/lib/consent";
+import { PILL } from "@/components/ui/ButtonLink";
 
 /**
  * GDPR cookie consent. Mandatory for a Belgian site (see README), and it has to
@@ -78,14 +79,14 @@ export function CookieBanner() {
             <button
               type="button"
               onClick={() => decide(REJECT_ALL)}
-              className="rounded-full border border-brand-navy px-5 py-2 text-sm font-semibold uppercase tracking-wide text-brand-navy transition-colors hover:bg-brand-sky-soft"
+              className={`${PILL} ring-1 ring-inset ring-brand-navy text-brand-navy hover:bg-brand-sky-soft`}
             >
               {t("rejectAll")}
             </button>
             <button
               type="button"
               onClick={() => decide(ACCEPT_ALL)}
-              className="rounded-full bg-brand-navy px-5 py-2 text-sm font-semibold uppercase tracking-wide text-white transition-colors hover:bg-brand-navy-soft"
+              className={`${PILL} bg-brand-navy text-white hover:bg-brand-navy-soft`}
             >
               {t("acceptAll")}
             </button>
@@ -123,7 +124,7 @@ export function CookieBanner() {
             <button
               type="button"
               onClick={() => decide({ necessary: true, analytics, marketing })}
-              className="mt-4 rounded-full bg-brand-navy px-5 py-2 text-sm font-semibold uppercase tracking-wide text-white transition-colors hover:bg-brand-navy-soft"
+              className={`${PILL} mt-4 bg-brand-navy text-white hover:bg-brand-navy-soft`}
             >
               {t("saveChoice")}
             </button>
