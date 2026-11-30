@@ -86,16 +86,16 @@ function AdviceBand() {
         <h3 className="text-base font-semibold uppercase tracking-wide">{t("advice.title")}</h3>
         {/* Stacked, the description reads before the link, as in the tile;
             side by side it moves to its own column (below). */}
-        <p className={`mt-3 ${BODY_TEXT} text-white/80 lg:hidden`}>{t("advice.body")}</p>
+        <p className={`mt-3 ${BODY_TEXT} text-white/80 lg:hidden`}>{t("advice.personalBody")}</p>
         <Link
           href="/contact"
           className="mt-3 inline-block text-sm font-bold text-white underline underline-offset-4"
         >
-          {t("advice.cta")}
+          {t("advice.personalCta")}
         </Link>
       </div>
       <p className={`hidden ${BODY_TEXT} text-white/80 lg:col-span-2 lg:col-start-4 lg:block lg:justify-self-center lg:px-4`}>
-        {t("advice.body")}
+        {t("advice.personalBody")}
       </p>
     </div>
   );

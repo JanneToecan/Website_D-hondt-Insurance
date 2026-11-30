@@ -20,29 +20,30 @@
     "introLead": "Bij D'hondt Insurance draait alles om zekerheid en gemoedsrust, op maat van uw leven en onderneming.",
     "intro": "Wat ons onderscheidt, is de combinatie van diepgaande expertise, digitale efficiëntie en een persoonlijke aanpak. Of u nu ondernemer, zelfstandige of particulier bent: wij maken complexe verzekeringen helder en praktisch toepasbaar.",
     "intro2": "Dankzij jarenlange ervaring en sterke sectorkennis combineren we advies met slimme digitalisering. Zo winnen onze klanten aan snelheid, overzicht en duidelijkheid.",
-    "intro3": "Bij D'hondt Insurance kiest u voor doordacht advies en een correcte dekking — zonder verrassingen, met maximale zekerheid.",
+    "intro3": "Bij D'hondt Insurance kiest u voor doordacht advies en een correcte dekking - zonder verrassingen, met maximale zekerheid.",
     "heroImage": {
       "business": "Team D'hondt Insurance",
       "personal": "Gezin onderweg"
     },
     "why": {
       "eyebrow": "Waarom D'hondt Insurance",
-      "body": "Wij zijn de verzekeraar van elke kmo. Transporteur, bouwbedrijf of schrijnwerker? Wij spreken — letterlijk en figuurlijk — uw taal. Bij ons geen tussenschakels of moeilijke constructies, maar altijd to-the-point en transparant advies.",
+      "body": "Als onafhankelijke makelaar werken we voor u, niet voor één verzekeraar. Transporteur, bouwbedrijf of schrijnwerker? We kennen uw sector en spreken uw taal. U krijgt een vaste contactpersoon die uw dossier kent, helder advies zonder kleine lettertjes en iemand die naast u staat wanneer er schade is.",
       "cta": "Onze aanpak",
-      "image": "Ons kantoor in Brugge"
+      "image": "Ons kantoor in Brugge",
+      "personalBody": "Als onafhankelijke makelaar werken we voor u, niet voor één verzekeraar. We nemen de tijd om uw situatie te leren kennen, zoeken de dekking die bij u past en staan naast u wanneer er iets gebeurt. Geen kleine lettertjes, wel helder advies."
     },
     "pillars": {
       "entrepreneurs": {
         "title": "Ondernemers",
-        "body": "De verzekeringspartner bij uitstek van elke kmo, klein of groot."
+        "body": "Van zelfstandige tot groep: verzekeringen op maat van elke kmo, klein of groot."
       },
       "international": {
         "title": "Over de grenzen heen",
-        "body": "We bieden oplossingen aan over heel Europa."
+        "body": "Met eigen kantoren in het buitenland krijgt uw vestiging daar dezelfde service als in België."
       },
       "transport": {
-        "title": "Transport",
-        "body": "Specialist in transportverzekeringen en digitalisering."
+        "title": "Transport & bouw",
+        "body": "Onze specialisatie sinds 1993: vloot, CMR, werven en materieel."
       }
     },
     "personal": {
@@ -53,9 +54,9 @@
     },
     "promo": {
       "claim": {
-        "title": "Schade opgelopen?",
-        "subtitle": "Meld het snel en eenvoudig online",
-        "cta": "Schade aangeven"
+        "title": "Schade?",
+        "subtitle": "Wij nemen het over",
+        "cta": "Schade melden"
       },
       "contact": {
         "title": "Een vraag of advies nodig?",
@@ -68,15 +69,17 @@
       "more": "Meer info",
       "advice": {
         "title": "Advies op maat",
-        "body": "Niet zeker welke verzekering u nodig heeft? Onze specialisten helpen u graag verder.",
-        "cta": "Contacteer ons"
+        "body": "Twijfelt u welke verzekering u nodig heeft? Vertel ons wat u doet. Wij bekijken samen wat echt nodig is.",
+        "cta": "Vraag een gesprek aan",
+        "personalBody": "Twijfelt u welke verzekering u nodig heeft? Vertel ons uw situatie. Wij bekijken samen wat echt nodig is.",
+        "personalCta": "Contacteer ons"
       },
       "eyebrowAll": "Al onze verzekeringen voor ondernemers",
       "eyebrowPersonal": "Onze persoonlijke verzekeringen"
     },
     "jobs": {
-      "title": "Jobs – kom werken bij D'hondt Insurance!",
-      "body": "Bij D'hondt Insurance bouwen we elke dag aan zekerheid voor onze klanten – en voor ons team. We zijn een warme, familiale organisatie waar mensen centraal staan.\n\nBen jij klaar voor een uitdagende carrière in de verzekeringswereld, in een omgeving waar vertrouwen, menselijkheid en expertise hand in hand gaan? Dan willen we jou leren kennen.\n\nOntdek onze vacatures en word deel van het D'hondt-verhaal.",
+      "title": "Jobs - kom werken bij D'hondt Insurance!",
+      "body": "Bij D'hondt Insurance bouwen we elke dag aan zekerheid voor onze klanten - en voor ons team. We zijn een warme, familiale organisatie waar mensen centraal staan. Ben jij klaar voor een uitdagende carrière in de verzekeringswereld, in een omgeving waar vertrouwen, menselijkheid en expertise hand in hand gaan? Dan willen we jou leren kennen. Ontdek onze vacatures en word deel van het D'hondt-verhaal.",
       "cta": "Bekijk alle jobs",
       "imageLeft": "Collega's aan het werk",
       "imageRight": "Ons team"
@@ -86,52 +89,58 @@
       "heading": "Blijf op de hoogte",
       "body": "We houden u op de hoogte van alle laatste updates bij D'hondt Insurance, evoluties in verzekeringen, nieuwe polissen in ons aanbod en nog veel meer!",
       "more": "Lees meer"
+    },
+    "personalHero": {
+      "introLead": "D'hondt Insurance is een onafhankelijke verzekeringsmakelaar uit Brugge. Ook voor uw woning, uw wagen en uw gezin zoeken we de verzekering die echt bij u past.",
+      "intro": "We nemen de tijd om uw situatie te leren kennen: hoe u woont, wat u bezit en wat voor u belangrijk is. Daarna vergelijken we verschillende verzekeraars en leggen we helder uit wat wel en niet gedekt is.",
+      "intro2": "U krijgt een vast aanspreekpunt dat uw dossier kent. Een vraag, een wijziging of schade: één telefoon of mail volstaat, en wij regelen de rest met de verzekeraar.",
+      "intro3": "Uw verzekeringen in goede handen, uw zorgen uit handen."
     }
   },
   "Insurances": {
     "liability": {
       "label": "Aansprakelijkheid",
-      "teaser": "Van BA uitbating tot beroepsaansprakelijkheid: bescherming wanneer u aansprakelijk wordt gesteld."
+      "teaser": "Een fout is snel gemaakt. Wij zorgen dat de rekening niet bij u ligt."
     },
     "goods": {
       "label": "Patrimonium",
-      "teaser": "Verzeker uw gebouwen, machines en voorraad tegen brand, diefstal en meer."
+      "teaser": "Uw gebouwen, machines en voorraad beschermd, en uw omzet als uw zaak stilvalt."
     },
     "construction": {
       "label": "Bouwrisico's",
-      "teaser": "Dek werven, materieel en aansprakelijkheid gedurende het volledige bouwproces."
+      "teaser": "Uw werf verzekerd van de eerste steen tot tien jaar na de oplevering."
     },
     "vehicles": {
       "label": "Voertuigen",
-      "teaser": "Van bestelwagen tot volledige vloot: op maat verzekerd op de baan."
+      "teaser": "Eén wagen of een volledige vloot: verzekerd op maat, van bestelwagen tot autocar."
     },
     "transport": {
       "label": "Transport",
-      "teaser": "Bescherm goederen onderweg en uw transportactiviteiten wereldwijd."
+      "teaser": "CMR, trailers en logistieke aansprakelijkheid: de specialisatie van ons kantoor."
     },
     "marine": {
       "label": "Marine",
-      "teaser": "Gespecialiseerde dekkingen voor binnenvaart, cargo en maritieme risico's."
+      "teaser": "Binnenvaart, cargo en pleziervaart: op het water gelden andere regels."
     },
     "workAccidents": {
       "label": "Arbeidsongevallen",
-      "teaser": "Wettelijk verplichte bescherming voor uw medewerkers op en naast het werk."
+      "teaser": "Wettelijk verplicht voor uw personeel, op het werk en op weg van en naar het werk."
     },
     "digitalRisks": {
       "label": "Digitale risico's",
-      "teaser": "Cyberdekking tegen datalekken, hacking en digitale schade."
+      "teaser": "Bijstand en financiële bescherming bij een cyberaanval of datalek."
     },
     "events": {
       "label": "Evenementen",
-      "teaser": "Verzeker uw evenement tegen annulatie, aansprakelijkheid en schade."
+      "teaser": "Uw evenement verzekerd tegen annulatie, ongevallen en schade."
     },
     "bicycle": {
       "label": "Fiets",
-      "teaser": "Van bedrijfsfietsen tot fietsleasing: verzekerd tegen schade en diefstal."
+      "teaser": "Bedrijfsfietsen en fietsleasing verzekerd tegen diefstal en schade."
     },
     "sport": {
       "label": "Sport",
-      "teaser": "Dekkingen voor clubs, sporters en sportevenementen."
+      "teaser": "Inkomensbescherming voor sporters en dekkingen voor clubs en events."
     },
     "fire": {
       "label": "Brand",
@@ -721,12 +730,12 @@
           "body": "Een levensecht schilderij, een prachtig beeldhouwwerk of een complete collectie … u ziet uw waardevolle en exclusieve kunstvoorwerpen graag goed verzekerd. Van privécollecties tot museumstukken, wij zorgen steeds voor een kunstverzekering op maat.",
           "toggles": {
             "secureArt": {
-              "label": "Stel uw kunst veilig",
-              "body": "Uw kunstwerken blijven beschermd tegen diefstal, brand, waterschade en beschadiging, of ze nu in uw bedrijf hangen, in opslag staan of uitgeleend zijn voor een tentoonstelling."
+              "label": "Wat wordt gedekt?",
+              "body": "Diefstal, brand, waterschade, beschadiging en verlies van uw kunstwerken, of ze nu in uw bedrijf hangen, in opslag staan, vervoerd worden of uitgeleend zijn voor een tentoonstelling."
             },
             "whatCovered": {
-              "label": "Wat wordt gedekt?",
-              "body": "Materiële schade aan en verlies van de verzekerde kunstwerken, ook tijdens transport of een verhuis, vergoed op basis van de vooraf afgesproken waarde."
+              "label": "Goed om te weten",
+              "body": "Met een vooraf afgesproken waarde is er bij schade geen discussie over wat het werk waard was. Een recente schatting is daarom belangrijk."
             }
           }
         }
@@ -737,74 +746,75 @@
     },
     "construction": {
       "intro": "Bouwprojecten worden steeds complexer en de financiële gevolgen van schade kunnen aanzienlijk zijn. Van onvoorziene schade tijdens de werken tot aansprakelijkheden achteraf: een goede bescherming is essentieel om uw investering en de voortgang van uw project veilig te stellen.",
-      "tabsHeading": "Onze bouwverzekeringen"
+      "tabsHeading": "Onze bouwverzekeringen",
+      "heroHeading": "Uw werf verzekerd, van de eerste steen tot lang na de oplevering"
     },
     "vehicles": {
-      "intro": "Voertuigen zijn onmisbaar voor uw dagelijkse werking. Een ongeval, schade of technisch defect kan hoge kosten veroorzaken en uw activiteiten verstoren. Met de juiste verzekering beperkt u de financiële impact van onverwachte situaties.",
+      "intro": "Een bedrijfswagen is een werkinstrument. Staat hij stil of veroorzaakt hij schade, dan kost dat geld en tijd. We verzekeren één wagen of een volledige vloot, van personenwagen tot vrachtwagen en autocar, en volgen uw schadestatistiek mee op.",
       "blocks": {
         "carLiability": {
           "title": "BA voertuig",
-          "body": "Van blikschade tot lichamelijke letsels, een goede autoverzekering komt tussen bij alle schade aan derden. De basisverzekering Burgerlijke Aansprakelijkheid auto is verplicht, maar door ze uit te breiden met extra dekkingen kunt u uw voertuigen beter beschermen.",
+          "body": "De BA-autoverzekering is wettelijk verplicht voor elk voertuig op de openbare weg. Ze vergoedt de schade die u met uw voertuig aan anderen veroorzaakt, ook aan uw passagiers.",
           "toggles": {
             "completeCover": {
-              "label": "Een complete autoverzekering",
-              "body": "De verplichte BA auto vormt de basis, aangevuld met de dekkingen die bij uw wagenpark en gebruik passen."
+              "label": "Wat wordt gedekt?",
+              "body": "Lichamelijke en materiële schade die u met uw voertuig aan derden toebrengt, in België en in het buitenland."
             },
             "whatCovered": {
-              "label": "Wat wordt gedekt?",
-              "body": "Lichamelijke en materiële schade die u met uw voertuig aan derden toebrengt, zowel in België als in het buitenland."
+              "label": "Goed om te weten",
+              "body": "De schade aan uw eigen voertuig en het letsel van de bestuurder in fout vallen er niet onder. Daarvoor zijn er de omnium en de bestuurdersverzekering."
             },
             "extensions": {
               "label": "Mogelijke uitbreidingen",
-              "body": "Optioneel breidt u de dekking uit met bijvoorbeeld rechtsbijstand, bestuurdersverzekering, glasbreuk of pechbijstand."
+              "body": "Optioneel breidt u de dekking uit met rechtsbijstand, een bestuurdersverzekering, glasbreuk of pechbijstand."
             }
           }
         },
         "carOmnium": {
           "title": "Omnium voertuig",
-          "body": "Een (bijna) nieuwe auto vraagt om een omniumverzekering. Deze polis dekt alle mogelijke schade waardoor de wagen er even goed blijft uitzien als op de eerste dag. Van een sterretje in de voorruit over hagelschade tot een afgereden spiegel zonder veroorzaker … dankzij uw omniumverzekering bent u altijd zeker van een gunstige afloop.",
+          "body": "Voor nieuwe en recente voertuigen en leasewagens is een omnium aangewezen. U kiest tussen een kleine en een volledige omnium, afgestemd op de waarde en de leeftijd van uw voertuig.",
           "toggles": {
             "tailoredOmnium": {
-              "label": "Omniumverzekering op maat",
-              "body": "U kiest tussen een mini-omnium of een volledige omnium, afgestemd op de waarde en de leeftijd van uw voertuig."
+              "label": "Wat wordt gedekt?",
+              "body": "Kleine omnium: brand, diefstal, glasbreuk, natuurkrachten en aanrijding met dieren. Volledige omnium: daarbovenop schade aan uw eigen voertuig, ook als u in fout bent, en vandalisme."
             },
             "whatCovered": {
-              "label": "Wat wordt gedekt?",
-              "body": "Schade aan uw eigen voertuig door onder meer een ongeval, brand, diefstal, glasbreuk, natuurkrachten en vandalisme."
+              "label": "Goed om te weten",
+              "body": "Let op de vergoedingsregeling (afschrijving per maand) en de vrijstelling. We leggen u uit wanneer een omnium nog loont en passen ze aan als uw voertuig ouder wordt."
             }
           }
         },
         "truckLiability": {
           "title": "BA vrachtwagen/trekker",
-          "body": "De verzekering Burgerlijke Aansprakelijkheid voor vrachtwagens en trekkers is verplicht. Ze komt tussen bij alle lichamelijke en stoffelijke schade aan derden waarbij uw chauffeur verantwoordelijk gesteld wordt.",
+          "body": "De BA-verzekering voor vrachtwagens en trekkers is wettelijk verplicht. Ze vergoedt de schade die uw chauffeur met het voertuig aan anderen veroorzaakt, nationaal en internationaal.",
           "toggles": {
             "thirdPartyDamage": {
-              "label": "Schade aan derden dekken",
-              "body": "De polis vergoedt de schade die uw chauffeur met de vrachtwagen of trekker aan andere weggebruikers en hun eigendom toebrengt."
-            },
-            "whatCovered": {
               "label": "Wat wordt gedekt?",
               "body": "Lichamelijke en materiële schade aan derden, ook wanneer die veroorzaakt wordt door de aangekoppelde oplegger of aanhangwagen."
+            },
+            "whatCovered": {
+              "label": "Goed om te weten",
+              "body": "Uw premie hangt sterk af van uw schadestatistiek. We volgen die met u op en koppelen er preventie aan, zoals chauffeursopleidingen via onze partner Toecan."
             }
           }
         },
         "truckOmnium": {
           "title": "Omnium vrachtwagen/trekker",
-          "body": "Een omniumverzekering is voor bedrijfsvoertuigen uiterst nuttig. Er zijn namelijk een aantal specifieke dekkingen zoals schade door lading. Daarnaast doet de omnium uiteraard wat hij hoort te doen: eigen schade dekken.",
+          "body": "Voor bedrijfsvoertuigen is een omnium (casco) zeer nuttig. Naast de eigen schade dekt ze ook specifieke risico's van beroepsvervoer, zoals schade door verschuivende of vallende lading.",
           "toggles": {
             "transportSector": {
-              "label": "Op maat van de transportsector",
-              "body": "De dekking houdt rekening met de specifieke risico’s van beroepsvervoer, zoals schade door verschuivende of vallende lading."
+              "label": "Wat wordt gedekt?",
+              "body": "Schade aan uw eigen vrachtwagen, trekker of oplegger door een ongeval, brand, diefstal, natuurkrachten of de lading zelf."
             },
             "whatCovered": {
-              "label": "Wat wordt gedekt?",
-              "body": "Schade aan uw eigen vrachtwagen of trekker door een ongeval, brand, diefstal, natuurkrachten of de lading zelf."
+              "label": "Goed om te weten",
+              "body": "Laadkranen, kippers en andere opbouw verzekert u best apart via machinebreuk. Zo is ook de werking ervan gedekt."
             }
           }
         },
         "busLiability": {
           "title": "BA bus",
-          "body": "Voor elke bus is het wettelijk verplicht om een verzekering Burgerlijke Aansprakelijkheid af te sluiten. Daarin zit ook de verplichte objectieve aansprakelijkheid voor bezoldigd personenvervoer vervat. Alle schade aan derden in de bus of veroorzaakt door de bus wordt op die manier gedekt. Geen evidente verzekering door het hoge risicogehalte, maar ook hiervoor zijn wij graag uw verzekeringspartner.",
+          "body": "Voor elke bus en autocar is een BA-verzekering wettelijk verplicht, met daarbovenop de objectieve aansprakelijkheid voor bezoldigd personenvervoer. Zo zijn zowel uw passagiers als andere weggebruikers beschermd. Niet elke verzekeraar wil dit risico dekken; wij zoeken voor u de juiste partner.",
           "toggles": {
             "legallyRequired": {
               "label": "Wettelijk verplicht?",
@@ -845,11 +855,13 @@
           }
         }
       },
-      "tabsHeading": "Onze voertuigverzekeringen"
+      "tabsHeading": "Onze voertuigverzekeringen",
+      "heroHeading": "Eén wagen of honderd: uw vloot rijdt, wij regelen de rest"
     },
     "transport": {
-      "intro": "Goederen vervoeren brengt risico’s met zich mee, van schade of verlies tot onverwachte vertragingen. Met de juiste transportverzekeringen beschermt u uw goederen en onderneming tegen financiële gevolgen en zorgt u voor meer zekerheid in uw logistieke activiteiten.",
-      "tabsHeading": "Onze transportverzekeringen"
+      "intro": "Als vervoerder bent u aansprakelijk voor de goederen die u vervoert, voor de trailers die u huurt en voor de diensten die u aanbiedt. Wij verzekeren transport sinds 1993 en kennen de valkuilen in de voorwaarden.",
+      "tabsHeading": "Onze transportverzekeringen",
+      "heroHeading": "U rijdt, wij zorgen voor lading, materiaal en aansprakelijkheid"
     },
     "marine": {
       "intro": "Maritieme activiteiten brengen uiteenlopende risico’s met zich mee, van schade aan vaartuigen tot verlies of beschadiging van goederen. Met de juiste verzekeringen beschermt u uw vaartuig, lading en andere maritieme belangen, zowel op zee als op binnenwateren.",
@@ -869,39 +881,44 @@
           }
         }
       },
-      "tabsHeading": "Onze maritieme verzekeringen"
+      "tabsHeading": "Onze maritieme verzekeringen",
+      "heroHeading": "Op het water gelden andere regels. Wij kennen ze."
     },
     "workAccidents": {
       "intro": "Een arbeidsongeval kan een grote impact hebben op uw medewerkers en onderneming. Een goede verzekering biedt financiële bescherming wanneer een werknemer tijdens het werk of op weg van en naar het werk een ongeval krijgt, en helpt u te voldoen aan uw wettelijke verplichtingen.",
-      "tabsHeading": "Bescherming bij arbeidsongevallen"
+      "tabsHeading": "Bescherming bij arbeidsongevallen",
+      "heroHeading": "Uw mensen veilig aan het werk, en u in orde met de wet"
     },
     "digitalRisks": {
       "intro": "Bij D’hondt Insurance helpen we u om uw onderneming te beschermen tegen digitale risico’s. We stemmen de dekking af op uw activiteiten en zorgen voor een passende bescherming bij cyberaanvallen, datalekken en andere digitale incidenten.",
-      "tabsHeading": "Bescherming tegen digitale risico’s"
+      "tabsHeading": "Bescherming tegen digitale risico’s",
+      "heroHeading": "Gehackt? Binnen de eerste uren staat er een team klaar."
     },
     "events": {
       "intro": "Bij D’hondt Insurance zorgen we voor een passende bescherming van uw evenement, van de voorbereiding tot de afloop. We houden rekening met de risico’s die bij uw evenement komen kijken, zodat u met een gerust gevoel kunt organiseren.",
-      "tabsHeading": "Onze eventverzekeringen"
+      "tabsHeading": "Onze eventverzekeringen",
+      "heroHeading": "Uw evenement verzekerd, ook als het tegenzit"
     },
     "bicycle": {
       "intro": "Een fiets is vaak een waardevolle investering en verdient de juiste bescherming. Bij D’hondt Insurance zorgen we voor een verzekering die past bij uw fiets en gebruik, met bescherming tegen onder meer diefstal en schade. Zo kunt u zorgeloos de baan op, met extra zekerheid onderweg.",
       "blocks": {
         "bicycle": {
           "title": "Fietsverzekering",
-          "body": "De aankoop van een koersfiets, bakfiets of elektrische fiets betekent al snel een serieuze investering. Heeft u er al aan gedacht om die fiets(en) te laten verzekeren? Zo’n fietsverzekering komt tussen bij diefstal en diverse materiële schadegevallen. Dankzij de pechbijstand springt elke verzekerde fietser met een gerust gemoed op zijn stalen ros!",
+          "body": "Steeds meer werkgevers bieden een (elektrische) fiets aan. Een diefstal of val kost snel enkele duizenden euro's. Met één polis verzekert u een koersfiets, bakfiets of elektrische fiets, of uw volledige fietsvloot, tegen diefstal en schade, met pechbijstand onderweg.",
           "toggles": {
             "carefreeCycling": {
-              "label": "Fietsen zonder zorgen",
-              "body": "Met pechbijstand onderweg raakt u altijd thuis of op uw bestemming, ook met een lekke band of een lege batterij."
+              "label": "Wat wordt gedekt?",
+              "body": "Diefstal van de fiets en de batterij, materiële schade door een ongeval, val of vandalisme, en pechbijstand onderweg, ook bij een lekke band of een lege batterij."
             },
             "whatCovered": {
-              "label": "Wat wordt gedekt?",
-              "body": "Diefstal van de fiets en materiële schade door een ongeval, vandalisme of een val, voor gewone, elektrische en bakfietsen."
+              "label": "Goed om te weten",
+              "body": "Verzekeraars vragen meestal een erkend slot. Bij een fietsvloot geeft u in- en uitdiensttredingen eenvoudig aan ons door. Een speedpedelec moet bovendien een BA-verzekering hebben."
             }
           }
         }
       },
-      "tabsHeading": "Onze fietsverzekering"
+      "tabsHeading": "Onze fietsverzekering",
+      "heroHeading": "Bedrijfsfietsen zonder zorgen over diefstal of schade"
     },
     "sport": {
       "intro": "Een blessure of ongeval kan niet alleen uw sportactiviteiten, maar ook uw inkomen en toekomstplannen beïnvloeden. Wij zorgen voor een persoonlijke ongevallenverzekering die u beschermt tegen de financiële gevolgen van een onverwachte onderbreking van uw sportieve carrière.",
@@ -911,30 +928,31 @@
           "body": "Een persoonlijke ongevallenverzekering biedt inkomenszekerheid voor professionele voetballers en sporters. Stel dat u een tijdje uw beroepssport niet kunt beoefenen door een blessure of ziekte, dan vangt deze ongevallenverzekering het inkomensverlies op. Ook wanneer uw carrière hierdoor vroegtijdig wordt beëindigd, komt de persoonlijke ongevallenverzekering tussen.",
           "toggles": {
             "incomeGuarantee": {
-              "label": "Inkomensgarantie profsporters",
-              "body": "Tijdens een periode van arbeidsongeschiktheid door een blessure of ziekte ontvangt u een vergoeding die uw inkomensverlies opvangt."
+              "label": "Wat wordt gedekt?",
+              "body": "Tijdelijke en blijvende arbeidsongeschiktheid door een sportongeval of ziekte, met een vergoeding voor uw inkomensverlies, en een kapitaal wanneer uw carrière vroegtijdig eindigt."
             },
             "whatCovered": {
-              "label": "Wat wordt gedekt?",
-              "body": "Tijdelijke en blijvende arbeidsongeschiktheid, en een kapitaal wanneer uw sportieve carrière vroegtijdig eindigt."
+              "label": "Goed om te weten",
+              "body": "Vraag na welke sporten, competities en landen gedekt zijn, en of ook training en ziekte verzekerd zijn."
             }
           }
         }
       },
-      "tabsHeading": "Onze sportverzekeringen"
+      "tabsHeading": "Onze sportverzekeringen",
+      "heroHeading": "Een blessure mag uw inkomen niet stilleggen"
     },
     "breadcrumbRoot": "Verzekeringen",
     "questions": "Nog vragen? <link>Contacteer ons</link> voor meer info."
   },
   "InsurancesPage": {
     "title": "Verzekeringen",
-    "subtitle": "Veilig en goed verzekerd de baan op",
-    "intro": "Ons aanbod gaat van aansprakelijkheidsverzekeringen tot omniumdekkingen en van autocarverzekeringen tot kunstverzekeringen. Dankzij deze brede waaier aan oplossingen stellen we altijd een verzekeringspakket samen dat perfect aansluit bij uw behoeften.",
+    "subtitle": "Alles wat uw onderneming nodig heeft",
+    "intro": "Van aansprakelijkheid en brand tot vloot, transport en cyber: we stellen een verzekeringspakket samen dat past bij wat u doet. Als onafhankelijke makelaar vergelijken we verschillende verzekeraars en leggen we helder uit wat wel en niet gedekt is.",
     "imageLeft": "Klant en adviseur in een productieomgeving",
     "imageRight": "Werfbezoek met veiligheidsuitrusting",
     "transport": {
       "title": "Transport Insurance Package",
-      "body": "Veilig en goed verzekerd de baan op met het meest volledige & veilige verzekeringspakket voor een transporteur. Maak kennis met het Transport Insurance Package van D'hondt Insurance.",
+      "body": "Het Transport Insurance Package bundelt de verzekeringen die een transporteur nodig heeft in één overzichtelijk pakket, met één aanspreekpunt bij D'hondt Insurance. Maak kennis met het Transport Insurance Package.",
       "cta": "Meer info",
       "image": "Vrachtwagen op de snelweg"
     },
@@ -948,35 +966,35 @@
   },
   "Approach": {
     "title": "Aanpak",
-    "subtitle": "Samen vooruit",
-    "intro": "Uw zorgen zijn onze zorgen. Een correcte risicoanalyse is de basis van een betrouwbaar verzekeringspakket. We komen graag bij u langs om de bedrijfssituatie in te schatten en een voorstel op maat samen te stellen. Hiermee maken we in de praktijk echt het verschil.",
+    "subtitle": "Eerst luisteren, dan verzekeren",
+    "intro": "Uw zorgen zijn onze zorgen. Een correcte risicoanalyse is de basis van een betrouwbaar verzekeringspakket. Daarom komen we graag bij u langs, op kantoor of op de werkvloer, om te zien hoe uw bedrijf echt draait. Pas dan stellen we een voorstel op maat samen.",
     "heroImage": "Adviseur in gesprek met een klant",
-    "methodEyebrow": "Onze werkwijze",
-    "methodIntro": "Als internationale speler gaan we voluit voor een persoonlijke aanpak. We werken altijd polissen op maat uit zodat uw onderneming, transport- of bouwbedrijf verzekerd is zoals het moet. Vestigingen in verschillende landen of kleine kmo met ambitie? We verzekeren het u, wij zetten altijd ons beste beentje voor.",
+    "methodEyebrow": "Zo werken wij",
+    "methodIntro": "Na de ondertekening begint ons werk pas. We regelen wijzigingen en attesten, staan u bij als er schade is en bekijken elk jaar samen of uw verzekeringen nog passen bij uw bedrijf. Eén vaste contactpersoon kent uw dossier en is rechtstreeks bereikbaar.",
     "methodImage": "Ons kantoor in Brugge",
     "steps": {
       "one": {
-        "title": "Verkennend gesprek",
-        "body": "Tijdens een eerste gesprek leren we u en uw bedrijf beter kennen. Wat is uw corebusiness? Waar schuilen er eventuele risico's? Welke zaken wilt u zeker gedekt zien? De antwoorden op deze vragen geven ons een completer beeld als basis voor het verzekeringsvoorstel."
+        "title": "We leren u kennen",
+        "body": "In een eerste gesprek, op kantoor of bij u, vragen we wat u doet, waar het kan mislopen en wat u zeker verzekerd wilt zien. Die antwoorden zijn de basis van ons voorstel."
       },
       "two": {
-        "title": "Actieve polissen",
-        "body": "Wanneer u al een aantal verzekeringen lopen heeft, bekijken we of deze wel alle besproken risico's dekken. We leggen eventuele hiaten bloot en kijken hoe we deze het best opgevuld krijgen."
+        "title": "We lichten uw polissen door",
+        "body": "Heeft u al verzekeringen? We kijken of ze uw risico's echt dekken, waar u dubbel betaalt en waar gaten zitten."
       },
       "three": {
-        "title": "Meest ideale oplossing",
-        "body": "Op basis van alle verworven info, stellen we een verzekeringspakket op maat voor. We combineren verschillende polissen zodat alles wat u belangrijk vindt, goed is verzekerd. U kunt dus zeker zijn van een complete dekking volledig afgestemd op uw bedrijf."
+        "title": "U krijgt een voorstel op maat",
+        "body": "We vragen offertes op bij verschillende verzekeraars en leggen ze helder naast elkaar, met premie, dekking en vrijstelling. U beslist, wij leggen uit wat het verschil is. Daarna blijven we uw aanspreekpunt."
       }
     }
   },
   "About": {
     "title": "Over ons",
     "eyebrow": "Wie we zijn",
-    "intro": "Wij zijn de verzekeraar van elke kmo. Transporteur, bouwbedrijf of professionele sporter? Wij spreken – letterlijk en figuurlijk – uw taal. Bij ons geen tussenschakels of moeilijke constructies, maar altijd to-the-point en transparant advies.",
+    "intro": "Sinds 1993 begeleidt D'hondt Insurance vanuit Brugge transport- en bouwbedrijven. Vandaag staan we klaar voor ondernemers en hun gezin, in België en daarbuiten.Onze manier van werken is nooit veranderd: eerst luisteren, dan verzekeren. We willen weten hoe uw bedrijf draait, waar het kan mislopen en wat voor u echt belangrijk is. Pas dan gaan we op zoek naar de juiste oplossing.Als onafhankelijke makelaar staan we aan uw kant. We vergelijken verschillende verzekeraars, onderhandelen over premie en voorwaarden, en verdedigen uw belangen wanneer er schade is. Het papierwerk doen wij.",
     "heroImage": "Ons team voor een containerheftruck op de terminal",
     "story": {
       "title": "Internationaal verhaal",
-      "body": "Meer dan 20 jaar geleden volgden we één van onze klanten naar Polen. Die internationale werking is gedurende de laatste 5 jaar alleen maar versterkt. We staan erop om uw bedrijf in het buitenland dezelfde service te garanderen als in België. We werken altijd rechtstreeks met buitenlandse verzekeraars. Onze mensen, onze service! Geen gedoe met netwerken en het inschakelen van lokale makelaars.\n\nIn onze meest strategische landen (Polen, Duitsland) hebben we onze eigen kantoren. In Spanje en Frankrijk zijn we momenteel volop bezig met de oprichting van onze eigen kantoren. Deze doorgetrokken internationalisering zorgt ervoor dat we bij D'hondt Insurance meer dan 13 verschillende talen spreken.",
+      "body": "Ons internationale verhaal begon toen we een klant volgden naar Polen. Sindsdien gaan we mee met onze klanten over de grens. We hebben eigen kantoren in het buitenland en werken rechtstreeks met buitenlandse verzekeraars, zonder lokale tussenmakelaars. Zo krijgt uw vestiging in het buitenland dezelfde service en hetzelfde aanspreekpunt als in België. Samen spreekt ons team meer dan 13 talen.",
       "image": "Collega's aan het werk in ons kantoor in Brugge"
     },
     "figures": {
@@ -987,18 +1005,17 @@
     },
     "leadership": {
       "title": "Ontmoet onze directie",
-      "intro": "Bij D'hondt Insurance staat een ervaren en betrokken directieteam klaar om u met kennis en vertrouwen te begeleiden in uw verzekeringskeuzes.",
+      "intro": "Achter elke polis zit een collega die u bij naam kent. Onze directie stuurt een team van accountmanagers, dossierbeheerders en schadebeheerders dat dagelijks voor u klaarstaat.",
       "groupImage": "Het directieteam van D'hondt Insurance",
       "roles": {
         "directorChair": "Bestuurder / Voorzitter RvB",
         "director": "Bestuurder",
-        "ceo": "CEO",
-        "coo": "COO"
+        "ceo": "CEO"
       }
     },
     "digital": {
-      "title": "Digitalisering troef",
-      "body": "Wij gaan veel verder dan de klassieke makelaar. Door onze doorgedreven specialisatie in transport merkten we een aantal terugkerende pijnpunten in de sector op.\n\nVanuit die noden en onze expertise ontwikkelden we diverse online tools die het vlootbeheer over verschillende landen heen makkelijker maakt. Denk hierbij aan Mobility, Mobiss & onze partner Toecan. Ook voor andere sectoren zetten we in op digitalisering, bijvoorbeeld met de mybroker.be-tool waarop onze klanten hun polissen digitaal kunnen raadplegen.",
+      "title": "Minder papierwerk, meer overzicht",
+      "body": "Uit onze ervaring in transport ontwikkelden we eigen digitale tools. Met Mobility beheert u uw vloot online, met Mobiss heeft u uw verzekeringsbewijs altijd op zak en meldt u een ongeval meteen, en met Building volgt u uw gebouwen op. In de Klantenzone ziet u al uw polissen en schadedossiers op één plek. Samen met onze partner Toecan zetten we ook in op verkeersveiligheid en schadepreventie.",
       "cta": "Bekijk onze digitale tools",
       "image": "Een collega aan het werk tijdens een klantengesprek"
     },
@@ -1060,61 +1077,61 @@
       "blocks": {
         "event": {
           "title": "Eventverzekering",
-          "body": "Wenst u 100% te gaan voor een vlekkeloze organisatie van uw event? Dan mag een eventverzekering niet ontbreken. Deze polis beschermt u immers wanneer het evenement door onvoorziene omstandigheden moet worden uitgesteld of afgelast.",
+          "body": "De eventverzekering bundelt de risico's van uw evenement in één polis: schade aan eigen of gehuurd materiaal zoals geluid, licht en tenten, ongevallen van deelnemers en vrijwilligers, en desgewenst de annulatie.",
           "toggles": {
             "financialConsequences": {
-              "label": "Financiële gevolgen gedekt",
-              "body": "Moet uw evenement worden uitgesteld of afgelast door onvoorziene omstandigheden? De polis vangt de financiële gevolgen daarvan op."
+              "label": "Wat wordt gedekt?",
+              "body": "Diefstal en schade aan materiaal, ook gehuurd, en de medische kosten van deelnemers en vrijwilligers na een ongeval, volgens de gekozen waarborgen."
             },
             "whatCovered": {
-              "label": "Wat wordt gedekt?",
-              "body": "Het uitstel of de afgelasting van uw evenement door onvoorziene omstandigheden, zoals slecht weer of overmacht."
+              "label": "Goed om te weten",
+              "body": "Gehuurd materiaal moet u vaak zelf verzekeren. Kijk het huurcontract na of vraag het ons."
             }
           }
         },
         "cancellation": {
           "title": "Annulatieverzekering event",
-          "body": "Een evenement annuleren … Als organisator hoopt u dat u dit nooit zal moeten doen, maar toch kunt u zich er beter tegen beschermen. Een annulatieverzekering voor events komt tussen in de financiële gevolgen van de afgelasting. Denk hierbij aan niet-recupereerbare organisatiekosten, gebudgetteerde winsten, …",
+          "body": "Een evenement annuleren: als organisator hoopt u dat u dit nooit moet doen, maar u beschermt zich er beter tegen. Een annulatieverzekering komt tussen in de financiële gevolgen van de afgelasting.",
           "toggles": {
             "cancelWithoutWorries": {
-              "label": "Annuleren zonder financiële zorgen",
-              "body": "Als u een evenement toch moet annuleren, worden de reeds gemaakte kosten opgevangen zodat u er niet financieel voor opdraait."
+              "label": "Wat wordt gedekt?",
+              "body": "Niet-recupereerbare organisatiekosten en gebudgetteerde winst wanneer uw evenement niet kan doorgaan door bijvoorbeeld slecht weer, ziekte van een hoofdact of een beslissing van de overheid, volgens de gekozen waarborgen."
             },
             "whatCovered": {
-              "label": "Wat wordt gedekt?",
-              "body": "Niet-recupereerbare organisatiekosten en gebudgetteerde winsten die verloren gaan bij de afgelasting van uw evenement."
+              "label": "Goed om te weten",
+              "body": "Sluit ze zo vroeg mogelijk af: kort voor het evenement weigeren verzekeraars vaak nog het weerrisico."
             }
           }
         },
         "organiserLiability": {
           "title": "BA organisator",
-          "body": "Deze aansprakelijkheidsverzekering is er speciaal voor wie publieke evenementen organiseert. Dit kan gaan van een ééndagstornooi dat georganiseerd wordt binnen uw bedrijf tot verenigingen of organisaties die zich meteen voor een volledig werkingsjaar willen verzekeren. De BA organisator komt tussen bij alle schade opgelopen tijdens een evenement door leden, vrijwilligers, deelnemers, …",
+          "body": "Deze aansprakelijkheidsverzekering is er voor wie evenementen organiseert, van een ééndagstornooi binnen uw bedrijf tot verenigingen die zich voor een volledig werkingsjaar willen verzekeren.",
           "toggles": {
             "helpingHands": {
-              "label": "Beschermt ook helpende handen",
-              "body": "Niet alleen uw organisatie, maar ook leden, vrijwilligers en deelnemers zijn beschermd voor schade die tijdens het evenement ontstaat."
+              "label": "Wat wordt gedekt?",
+              "body": "Lichamelijke en materiële schade aan deelnemers, bezoekers en derden, veroorzaakt door uw organisatie, leden of vrijwilligers tijdens het evenement."
             },
             "whatCovered": {
-              "label": "Wat wordt gedekt?",
-              "body": "Schade aan derden opgelopen tijdens uw evenement, veroorzaakt door leden, vrijwilligers of deelnemers."
+              "label": "Goed om te weten",
+              "body": "Werkt u met vrijwilligers, dan moet u in veel gevallen hun burgerlijke aansprakelijkheid verzekeren (vrijwilligerswet). Ook voor één evenement regelen we een tijdelijke polis."
             }
           }
         },
         "electronics": {
           "title": "All risk elektronica",
-          "body": "De verzekering All Risk Elektronica is een must-have voor bedrijven waarin machines, computers en andere elektrische installaties een grote rol spelen. Zowel in het bedrijf als on the go: deze verzekering komt tussen bij onvoorzienbare stoffelijke schade en (poging tot) diefstal.",
+          "body": "Voor bedrijven waar computers, servers, kassasystemen of meettoestellen een grote rol spelen. Deze verzekering komt tussen bij onvoorziene materiële schade en diefstal, op kantoor en onderweg.",
           "toggles": {
             "electronicsSecured": {
-              "label": "Elektronica veilig gesteld",
-              "body": "Uw camera's, computers en andere elektronica blijven verzekerd, zowel op locatie als onderweg."
+              "label": "Wat wordt gedekt?",
+              "body": "Onvoorziene materiële schade aan uw elektronica, zoals een val, waterschade of overspanning, en (poging tot) diefstal, op locatie en onderweg."
             },
             "whatCovered": {
-              "label": "Wat wordt gedekt?",
-              "body": "Onvoorzienbare stoffelijke schade aan uw elektronica en (poging tot) diefstal, waar de schade zich ook voordoet."
+              "label": "Goed om te weten",
+              "body": "Verzekeraars vragen vaak een minimum aan beveiliging voor draagbare toestellen, bijvoorbeeld geen laptop onbewaakt in de wagen."
             },
             "additionalCover": {
-              "label": "Aanvullende dekking",
-              "body": "Naast de basisdekking kunnen bijkomende waarborgen worden voorzien voor specifieke toestellen of situaties."
+              "label": "Mogelijke uitbreidingen",
+              "body": "Naast de toestellen zelf kunnen ook de kosten voor het herstel van data en software en de huur van vervangtoestellen verzekerd worden."
             }
           }
         }
@@ -1248,15 +1265,15 @@
         },
         "fire": {
           "title": "Brandverzekering",
-          "body": "Een kwalitatieve brandverzekering is niet weg te denken uit het verzekeringspakket van een bedrijf. De polis dekt de materiële schade veroorzaakt aan gebouwen door o.a. brand, storm, water, bliksem, … zodat u snel met de heropbouw van start kunt gaan.",
+          "body": "De brandverzekering is de basis van elk bedrijfspakket, voor eigenaars én huurders van kantoren, magazijnen, ateliers en winkels. Ze dekt veel meer dan brand alleen, zodat u na schade snel kunt heropbouwen.",
           "toggles": {
             "materialDamage": {
-              "label": "Vergoeding voor materiële schade",
-              "body": "De materiële schade aan uw gebouw en inventaris wordt vergoed, zodat u de heropbouw snel kunt starten."
+              "label": "Wat wordt gedekt?",
+              "body": "Schade aan gebouw en inhoud (materieel, koopwaar en stock) door brand, ontploffing, bliksem, storm, hagel, waterschade, glasbreuk, elektrische schade en natuurrampen. Diefstal kan als uitbreiding."
             },
             "whatCovered": {
-              "label": "Wat wordt gedekt?",
-              "body": "Schade aan gebouwen door onder meer brand, storm, water en blikseminslag, samen met de aanwezige inventaris."
+              "label": "Goed om te weten",
+              "body": "Is het verzekerde bedrag te laag, dan krijgt u bij schade naar verhouding minder uitbetaald. Wij controleren of uw bedragen nog kloppen, ook na een verbouwing of investering."
             }
           }
         }
@@ -1275,11 +1292,11 @@
           "toggles": {
             "possibleCover": {
               "label": "Mogelijke dekkingen",
-              "body": "Van materiële schade en aansprakelijkheid tot rechtsbijstand en optionele dekkingen zoals tijdverlet of een auto aan boord — de polis wordt op uw vaartuig afgestemd."
+              "body": "Van materiële schade en aansprakelijkheid tot rechtsbijstand en optionele dekkingen zoals tijdverlet of een auto aan boord - de polis wordt op uw vaartuig afgestemd."
             },
             "whatCovered": {
               "label": "Wat wordt gedekt?",
-              "body": "Schade aan uw beroepsvaartuig door bijvoorbeeld een inschattingsfout, motorschade, schroefaanslag of schade aan de stuurhut."
+              "body": "Schade aan uw beroepsvaartuig door bijvoorbeeld een inschattingsfout, motorschade, schroefaanslag of schade aan de stuurhut, en uw aansprakelijkheid tegenover derden, zoals andere schepen, kades en sluizen."
             }
           }
         },
@@ -1293,7 +1310,7 @@
             },
             "specificExtensions": {
               "label": "Specifieke uitbreidingen",
-              "body": "Voor bijzondere ladingen of trajecten kunnen bijkomende waarborgen aan uw cargopolis worden toegevoegd."
+              "body": "Voor bijzondere ladingen of trajecten kunnen bijkomende waarborgen worden toegevoegd. Wie de goederen moet verzekeren, de koper of de verkoper, hangt af van de Incoterm in uw contract: we kijken het samen na."
             },
             "whatCovered": {
               "label": "Wat wordt gedekt?",
@@ -1307,7 +1324,7 @@
           "toggles": {
             "possibleCover": {
               "label": "Mogelijke dekkingen",
-              "body": "Van scheepsherstellers en leveranciers van scheepsonderdelen tot offshoreschepen, havens en terminals — samen bekijken we welke dekkingen u nodig heeft."
+              "body": "Van scheepsherstellers en leveranciers van scheepsonderdelen tot offshoreschepen, havens en terminals - samen bekijken we welke dekkingen u nodig heeft."
             },
             "whatCovered": {
               "label": "Wat wordt gedekt?",
@@ -1326,47 +1343,47 @@
       "blocks": {
         "businessDamage": {
           "title": "Bedrijfsschade",
-          "body": "Bij een brand of een ander ernstig schadegeval kunt u voor de materiële schade rekenen op uw brandverzekering. Maar wat ingeval van financiële schade, zoals winstverlies? Een verzekering bedrijfsschade vangt de verliezen op in de periode waarin uw activiteit stilligt of wordt bemoeilijkt door de schade. Het is met andere woorden een stevig houvast in moeilijke tijden.",
+          "body": "Na een brand of een ander ernstig schadegeval vergoedt uw brandverzekering de materiële schade. Maar intussen ligt uw bedrijf stil of draait het trager, en lopen uw kosten gewoon door. Een verzekering bedrijfsschade vangt dat verlies op, tot uw werking hersteld is.",
           "toggles": {
             "economicRecovery": {
-              "label": "Redding bij economisch herstel",
-              "body": "De polis overbrugt de periode waarin uw activiteit stilligt en helpt uw bedrijf er financieel weer bovenop, tot de normale werking is hersteld."
+              "label": "Wat wordt gedekt?",
+              "body": "Uw verloren brutowinst en de vaste kosten die doorlopen, zoals lonen, huur en afbetalingen, zolang uw bedrijf na een gedekte schade stilligt of trager draait. Vergoeding op basis van de brutowinst, de vaste kosten of een vooraf afgesproken bedrag."
             },
             "compensationFormulas": {
-              "label": "Mogelijke vergoedingsformules?",
-              "body": "Afhankelijk van uw situatie kiest u een vergoeding op basis van de brutowinst, de vaste kosten of een vooraf afgesproken bedrag."
+              "label": "Goed om te weten",
+              "body": "Kies een vergoedingsperiode die past bij de tijd die u echt nodig heeft om opnieuw op volle kracht te draaien. Een heropbouw duurt vaak langer dan verwacht."
             }
           }
         },
         "machineBreakdown": {
           "title": "Machinebreuk",
-          "body": "Menselijke fouten liggen vaak aan de basis voor het uitvallen van machines. Zo zijn 40% van defecte verbrandingsmotoren en zelfs 80% van kapotte drukpersen te wijten aan een menselijke fout. Kleine nalatigheden kunnen grote financiële gevolgen hebben voor uw bedrijf. Een verzekering machinebreuk is dus zeker geen overbodige luxe!",
+          "body": "Een bedieningsfout, kortsluiting of een mechanisch defect: een machine valt sneller uit dan u denkt, en stilstand kost geld. Voor productiebedrijven, bouwbedrijven met werfmachines en landbouwbedrijven.",
           "toggles": {
             "protectMachinePark": {
-              "label": "Uw machinepark beschermen",
-              "body": "Uw machines blijven beschermd tegen plotse uitval, zodat u dure stilstand vermijdt en uw productie op schema houdt."
+              "label": "Wat wordt gedekt?",
+              "body": "Herstelling of vervanging na plotse schade aan machines en installaties door een bedieningsfout, kortsluiting, val of mechanisch defect."
             },
             "whatCovered": {
-              "label": "Wat wordt gedekt?",
-              "body": "Herstelling of vervanging na machinebreuk door bijvoorbeeld bedieningsfouten, kortsluiting of een mechanisch defect."
+              "label": "Goed om te weten",
+              "body": "Slijtage, gebrek aan onderhoud en verbruiksonderdelen vallen er niet onder."
             },
             "policyExtensions": {
               "label": "Mogelijke uitbreidingen van uw polis",
-              "body": "Optioneel breidt u de dekking uit naar bijvoorbeeld gevolgschade, huurmateriaal of bijkomende toestellen."
+              "body": "Optioneel breidt u de dekking uit naar gevolgschade (uw omzetverlies tijdens de stilstand), gehuurd materieel of verplaatsbare werfmachines."
             }
           }
         },
         "recall": {
           "title": "Recall",
-          "body": "Moet u een product uit de markt halen omdat het een risico vormt voor de gebruiker? Een terugroepactie brengt vaak hoge kosten met zich mee, van het terughalen en vervangen van producten tot reputatieschade. Een recallverzekering vangt deze kosten op, zodat een recall uw bedrijf niet in de problemen brengt.",
+          "body": "Moet u een product uit de markt halen omdat het een risico vormt voor de gebruiker? Een terugroepactie kost snel veel geld, van het terughalen en vervangen van producten tot de communicatie en uw omzetverlies. Voor voedingsbedrijven, producenten en verdelers.",
           "toggles": {
             "possibleCover": {
-              "label": "Mogelijke dekkingen",
-              "body": "Van de kosten om producten terug te roepen en te vervangen tot de communicatie rond de terugroepactie: de recallpolis kan breed worden samengesteld."
+              "label": "Wat wordt gedekt?",
+              "body": "De kosten om een gebrekkig product terug te roepen, te vernietigen en te vervangen, de communicatie rond de terugroepactie en, naargelang de polis, uw omzetverlies."
             },
             "whatCovered": {
-              "label": "Wat wordt gedekt?",
-              "body": "De kosten verbonden aan het terugroepen, vervangen of vernietigen van een gebrekkig product dat een risico vormt voor de gebruiker."
+              "label": "Goed om te weten",
+              "body": "Een gewone BA na levering betaalt deze eigen kosten niet. Ze dekt enkel de schade aan derden."
             }
           }
         }
@@ -1381,15 +1398,15 @@
       "blocks": {
         "cmr": {
           "title": "CMR",
-          "body": "U vervoert als transportbedrijf goederen in binnen- en/of buitenland? Een CMR-verzekering is dan sowieso een must. Deze polis komt namelijk tussen wanneer er zich schade, verlies, diefstal, … voordoet tijdens de periode waarin u verantwoordelijk bent voor de goederen.",
+          "body": "Elke wegvervoerder voor rekening van derden heeft een CMR-verzekering nodig. Ze dekt uw aansprakelijkheid als vervoerder voor verlies, schade of vertraging van de goederen, nationaal en internationaal.",
           "toggles": {
             "anyTransport": {
-              "label": "Op maat van elk soort transport",
-              "body": "Nationaal of internationaal, klein of groot volume: de CMR-polis wordt afgestemd op het type transport dat u uitvoert."
+              "label": "Wat wordt gedekt?",
+              "body": "Uw aansprakelijkheid voor schade aan, verlies of diefstal van de vervoerde goederen en voor laattijdige levering, tijdens de periode dat u er als vervoerder verantwoordelijk voor bent."
             },
             "whatCovered": {
-              "label": "Wat wordt gedekt?",
-              "body": "Schade, verlies of diefstal van de vervoerde goederen tijdens de periode dat u er als vervoerder verantwoordelijk voor bent."
+              "label": "Goed om te weten",
+              "body": "De vergoeding is wettelijk beperkt tot 8,33 SDR per kilogram. Is de lading meer waard, dan heeft de eigenaar een aparte goederenverzekering nodig. Diefstal bij onbewaakt parkeren kan uitgesloten zijn: lees de voorwaarden."
             },
             "extraCover": {
               "label": "Extra dekkingen in onze CMR-polis",
@@ -1399,29 +1416,29 @@
         },
         "tca": {
           "title": "TCA: trailer / container aansprakelijkheid",
-          "body": "Een verzekering trailer-containeraansprakelijkheid, kortweg TCA, is interessant wanneer u regelmatig containers, trailers, aanhangwagens, … huurt of leent. Deze verzekering komt tussen bij schade of verlies van dergelijk gehuurd materiaal.",
+          "body": "Werkt u met trailers, opleggers of containers van klanten, verhuurders of rederijen? Dan bent u aansprakelijk voor schade aan dat materiaal zolang het onder uw bewaring is.",
           "toggles": {
             "rentedContainers": {
-              "label": "Gehuurde containers",
-              "body": "De TCA-polis komt tussen voor containers, trailers en aanhangwagens die u huurt of leent en waarvoor u aansprakelijk bent."
+              "label": "Wat wordt gedekt?",
+              "body": "Schade aan of verlies van gehuurde, geleende of uitgewisselde trailers, opleggers, aanhangwagens en containers tijdens de periode dat ze in uw beheer zijn."
             },
             "whatCovered": {
-              "label": "Wat wordt gedekt?",
-              "body": "Schade aan of verlies van het gehuurde of geleende materiaal tijdens de periode dat het in uw beheer is."
+              "label": "Goed om te weten",
+              "body": "Zonder TCA betaalt u schade aan gehuurd materiaal vaak zelf. Uw CMR-polis dekt enkel de lading, niet het materiaal."
             }
           }
         },
         "lpp": {
           "title": "LPP: logistieke protectiepolis",
-          "body": "Heeft u als transporteur geen zin in de administratieve rompslomp van verschillende aansprakelijkheidsverzekeringen? Met LPP heeft u één duidelijke én complete verzekeringsoplossing in handen. Van contractuele tot beroepsaansprakelijkheid, alles is gedekt!",
+          "body": "Doet u meer dan rijden alleen, zoals opslag, crossdocking of expeditie? Met de logistieke protectiepolis bundelt u al uw aansprakelijkheden als logistiek dienstverlener in één polis.",
           "toggles": {
             "completeSolution": {
-              "label": "Complete verzekeringsoplossing",
-              "body": "Eén overzichtelijke polis bundelt uw contractuele en beroepsaansprakelijkheid, zodat u niet met losse verzekeringen hoeft te jongleren."
+              "label": "Wat wordt gedekt?",
+              "body": "Uw aansprakelijkheid voor vervoer, expeditie, opslag, behandeling van goederen en bijkomende logistieke diensten, contractueel en tegenover derden."
             },
             "whatCovered": {
-              "label": "Wat wordt gedekt?",
-              "body": "De aansprakelijkheden die een transporteur loopt tijdens zijn activiteiten, van contractuele fouten tot schade aan derden."
+              "label": "Goed om te weten",
+              "body": "Eén polis voorkomt gaten tussen afzonderlijke verzekeringen en vereenvoudigt uw administratie. We stemmen ze af op uw algemene voorwaarden en die van uw klanten."
             }
           }
         },
@@ -1482,29 +1499,29 @@
       "blocks": {
         "abr": {
           "title": "Alle bouwplaats risico's (ABR)",
-          "body": "Plant u de bouw van een volledig nieuw complex voor uw bedrijf? Dan is een ABR-verzekering een goed idee! In tegenstelling tot de gewone brandverzekering, dekt deze verzekering alle risico's binnen een bouwproject. Denk hierbij aan schade op de werf of aan materialen.",
+          "body": "Bouwt of verbouwt u? Een ABR-verzekering dekt de risico's op de werf voor alle partijen samen: bouwheer, aannemers en onderaannemers. Ze gaat veel verder dan een gewone brandverzekering.",
           "toggles": {
             "peaceOfMind": {
-              "label": "Bouwen met een gerust gemoed",
-              "body": "Van de eerste spadesteek tot de oplevering bent u gerust: de ABR-polis vangt onverwachte schade tijdens de volledige duur van uw bouwproject op."
+              "label": "Wat wordt gedekt?",
+              "body": "Materiële schade aan het werk in uitvoering en de werfmaterialen door brand, storm, instorting, diefstal of vandalisme, en de aansprakelijkheid tegenover derden en buren tijdens de werken."
             },
             "whatCovered": {
-              "label": "Wat wordt gedekt?",
-              "body": "Onder meer materiële schade aan het bouwwerk in opbouw, schade aan bouwmaterialen op de werf en de aansprakelijkheid van alle betrokken partijen tijdens de werken."
+              "label": "Goed om te weten",
+              "body": "Burenhinder, dus schade aan buren ook zonder fout, kan meeverzekerd worden. Vraag dit na voor de werken starten. Voor aannemers bestaat ook een jaarpolis voor al hun werven."
             }
           }
         },
         "tenYearLiability": {
           "title": "Tienjarige aansprakelijkheid",
-          "body": "Architect, aannemer of andere dienstverlener in de bouwsector? Voor u is dit een verplichte verzekering die niets dan voordelen met zich meebrengt. Uw bedrijf wordt immers beschermd tegen hoge kosten mocht er ernstige bouwschade of een andere constructiefout opduiken.",
+          "body": "Architect, aannemer of andere dienstverlener in de bouw? U bent tot tien jaar na de aanvaarding aansprakelijk voor ernstige gebreken. Voor woningbouw is deze verzekering wettelijk verplicht.",
           "toggles": {
             "seriousDefects": {
-              "label": "Polis voor ernstige gebreken",
-              "body": "De tienjarige aansprakelijkheid dekt ernstige gebreken die de stabiliteit of stevigheid van het gebouw in gevaar brengen, tot tien jaar na de oplevering."
+              "label": "Wat wordt gedekt?",
+              "body": "Ernstige gebreken die de stabiliteit of soliditeit van het gebouw in gevaar brengen, tot tien jaar na de aanvaarding van de werken."
             },
             "coveredProjects": {
-              "label": "Welke projecten worden gedekt?",
-              "body": "De wettelijke verzekeringsplicht geldt voor woningbouw waarbij de tussenkomst van een architect verplicht is; ook andere projecten kunnen mee opgenomen worden."
+              "label": "Goed om te weten",
+              "body": "Verplicht voor woningbouw waarvoor een architect verplicht is (wet Peeters-Borsus, sinds 1 juli 2018). U bezorgt het attest aan de bouwheer voor de werken starten. Ook andere projecten kunnen verzekerd worden."
             }
           }
         },
@@ -1638,33 +1655,33 @@
         },
         "operatingLiability": {
           "title": "BA uitbating & BA na levering",
-          "body": "BA uitbating wordt wel eens aanzien als de 'familiale' verzekering voor de bedrijfswereld. Deze polis dekt immers alle schade aan derden die binnen of buiten het bedrijf is veroorzaakt.",
+          "body": "BA uitbating is de basisverzekering voor elke onderneming met klanten, bezoekers of werken bij derden. Ze vergoedt de schade die u, uw personeel of uw materieel aan anderen veroorzaakt. BA na levering dekt de schade die pas ontstaat nadat uw product geleverd of uw werk opgeleverd is.",
           "toggles": {
             "thirdPartyDamage": {
-              "label": "Schade aan derden verzekeren",
-              "body": "Lichamelijke of materiële schade die u of uw medewerkers aan derden veroorzaken tijdens de uitbating van uw bedrijf, wordt vergoed."
+              "label": "Wat wordt gedekt?",
+              "body": "Lichamelijke en materiële schade aan derden tijdens uw activiteiten, op uw eigen terrein of bij de klant, en schade die ontstaat na de levering van uw product of de oplevering van uw werk, bijvoorbeeld een lek na een installatie."
             },
             "whatCovered": {
-              "label": "Wat wordt gedekt?",
-              "body": "Schade aan derden, zowel binnen als buiten het bedrijf, veroorzaakt tijdens of na de levering van uw producten of diensten."
+              "label": "Goed om te weten",
+              "body": "Schade aan het werk zelf en aan goederen die u in bewaring heeft, is niet standaard gedekt. Ook de herstelling of vervanging van uw eigen product valt er niet onder. Bij export naar de VS of Canada gelden aparte voorwaarden."
             },
             "extensions": {
               "label": "Mogelijke uitbreidingen",
-              "body": "Optioneel breidt u de dekking uit, bijvoorbeeld naar toevertrouwde goederen of schade die pas na levering aan het licht komt."
+              "body": "Optioneel breidt u de dekking uit naar toevertrouwde goederen, burenhinder of hogere verzekerde bedragen, afgestemd op wat uw klanten en opdrachtgevers eisen."
             }
           }
         },
         "objectiveLiability": {
           "title": "Objectieve aansprakelijkheid",
-          "body": "Wie een voor het publiek toegankelijke plaats uitbaat, is wettelijk verplicht een verzekering objectieve aansprakelijkheid aan te gaan. Deze polis beschermt de bezoekers van winkels, warenhuizen, shoppingcentra, … als ze tijdens hun aanwezigheid slachtoffer worden van schadegevallen door brand of ontploffing.",
+          "body": "Wie een voor het publiek toegankelijke ruimte uitbaat, zoals een winkel, horecazaak, zaal of school, is wettelijk verplicht deze verzekering af te sluiten. Ze beschermt uw bezoekers bij brand of ontploffing, ook als u geen fout heeft begaan.",
           "toggles": {
             "fireExplosionCover": {
-              "label": "Waarborg bij brand en ontploffing",
-              "body": "Bezoekers die gewond raken of schade lijden door brand of ontploffing in uw zaak worden vergoed, ongeacht of u een fout maakte."
+              "label": "Wat wordt gedekt?",
+              "body": "Lichamelijke en materiële schade van bezoekers door brand of ontploffing in uw zaak, ongeacht of u een fout maakte."
             },
             "whatCovered": {
-              "label": "Wat wordt gedekt?",
-              "body": "Lichamelijke en materiële schade van bezoekers van uw publiek toegankelijke ruimte, veroorzaakt door brand of ontploffing."
+              "label": "Goed om te weten",
+              "body": "Wettelijk verplicht voor de inrichtingen die vermeld staan in de wet van 30 juli 1979. De minimale verzekerde bedragen liggen wettelijk vast."
             }
           }
         },
@@ -1780,15 +1797,15 @@
       "blocks": {
         "environmentalLiability": {
           "title": "Milieuaansprakelijkheidsverzekering",
-          "body": "Ook wanneer uw bedrijf zelf geen vervuilende stoffen produceert, kunt u onbewust toch milieuschade aanrichten. Denk bijvoorbeeld aan een verontreinigd bedrijfsterrein. Klassieke verzekeringen komen meestal niet tussen in deze claims. Deze speciale milieuverzekering doet dat wel.",
+          "body": "Ook als uw bedrijf zelf geen vervuilende stoffen produceert, kunt u milieuschade veroorzaken, bijvoorbeeld door een lekkende brandstoftank of een verontreinigd bedrijfsterrein. Voor bedrijven met opslag van brandstof of chemicaliën, productie, transport en afvalverwerking.",
           "toggles": {
             "againstClaims": {
-              "label": "Tegen claims over milieuschade",
-              "body": "De polis komt tussen wanneer u aansprakelijk wordt gesteld voor milieuschade, ook wanneer u die onbewust heeft veroorzaakt."
+              "label": "Wat wordt gedekt?",
+              "body": "De sanering van een verontreinigd terrein, schade aan bodem en water, en de claims van derden die daaruit voortvloeien, ook als de vervuiling geleidelijk ontstaat."
             },
             "whatCovered": {
-              "label": "Wat wordt gedekt?",
-              "body": "Onder meer de sanering van een verontreinigd terrein, schade aan bodem of water en de claims van derden die daaruit voortvloeien."
+              "label": "Goed om te weten",
+              "body": "Een gewone BA uitbating dekt enkel plotse en accidentele vervuiling. Geleidelijke vervuiling en de sanering van uw eigen terrein vallen erbuiten."
             }
           }
         },
@@ -1867,15 +1884,15 @@
         },
         "directorsLiability": {
           "title": "Bestuurdersaansprakelijkheid",
-          "body": "Als bestuurder of beslissingsnemer wilt u uw vennootschap correct en efficiënt laten draaien. Toch kan een fout snel gebeuren, met mogelijke persoonlijke aansprakelijkheid als gevolg. Een bestuurdersaansprakelijkheidsverzekering beschermt u en helpt uw privévermogen veilig te stellen.",
+          "body": "Als bestuurder of zaakvoerder bent u persoonlijk aansprakelijk voor fouten in uw beleid. Claims kunnen komen van aandeelhouders, schuldeisers, een curator of de overheid. Deze verzekering beschermt bestuurders van elke vennootschap of vzw, ook kleine en familiale.",
           "toggles": {
             "personalAssets": {
-              "label": "Persoonlijk patrimonium beschermd",
-              "body": "Bij een bestuursfout wordt uw privévermogen beschermd, zodat een persoonlijke aansprakelijkheid u niet in de problemen brengt."
+              "label": "Wat wordt gedekt?",
+              "body": "De persoonlijke aansprakelijkheid van bestuurders, zaakvoerders en feitelijke leiders voor fouten in hun mandaat, inclusief de kosten van hun verdediging."
             },
             "whatCovered": {
-              "label": "Wat wordt gedekt?",
-              "body": "De persoonlijke aansprakelijkheid van bestuurders en beslissingsnemers voor fouten in de uitoefening van hun mandaat."
+              "label": "Goed om te weten",
+              "body": "De wet beperkt de aansprakelijkheid van bestuurders in bedrag, maar niet voor elke fout, en de verdedigingskosten lopen snel op. Zonder polis staat uw privévermogen op het spel."
             }
           }
         },
@@ -1973,15 +1990,15 @@
       "blocks": {
         "professionalLiability": {
           "title": "Beroepsaansprakelijkheid",
-          "body": "Deze polis is er speciaal voor vrije en intellectuele beroepen. Ze komt tussen wanneer artsen, advocaten, reisagentschappen, … onopzettelijke schade veroorzaken door een beroepsfout of contractuele fout. Bovendien is deze verzekering in vele gevallen verplicht.",
+          "body": "Voor vrije en intellectuele beroepen: consultants, IT-bedrijven, architecten, boekhouders, ingenieurs, reisbureaus, ... De polis komt tussen wanneer een klant schade lijdt door een fout, vergetelheid of verkeerd advies in uw dienstverlening.",
           "toggles": {
             "professionsCover": {
-              "label": "Waarborg voor vrije beroepen",
-              "body": "Speciaal ontwikkeld voor vrije en intellectuele beroepen zoals artsen, advocaten of reisagentschappen."
+              "label": "Wat wordt gedekt?",
+              "body": "De schade die u een klant of derde toebrengt door een beroepsfout of contractuele fout, ook zuiver financiële schade, en de kosten van uw verdediging."
             },
             "whatCovered": {
-              "label": "Wat wordt gedekt?",
-              "body": "Onopzettelijke schade die u veroorzaakt door een beroepsfout of een contractuele fout in de uitoefening van uw beroep."
+              "label": "Goed om te weten",
+              "body": "Voor een aantal beroepen is deze verzekering wettelijk of deontologisch verplicht. Ook opdrachtgevers vragen steeds vaker een attest."
             }
           }
         },
@@ -2008,12 +2025,12 @@
           "body": "In onze digitale samenleving komen cyberaanvallen op bedrijven jammer genoeg steeds vaker voor, ook bij kleine bedrijven. De gevolgen zijn niet te onderschatten: de productie valt stil, er wordt losgeld geëist, betrouwbaarheid krijgt een deuk, … Een cyberverzekering biedt ondersteuning op verschillende vlakken en helpt uw bedrijf er weer bovenop te komen.",
           "toggles": {
             "assistanceProtection": {
-              "label": "Bijstand & financiële bescherming",
-              "body": "Bij een cyberincident staat een team klaar om u technisch bij te staan én worden de financiële gevolgen, zoals bedrijfsschade of losgeld, opgevangen."
+              "label": "Wat wordt gedekt?",
+              "body": "Bijstand van IT-, juridische en communicatie-experts bij een incident, het herstel van uw data en systemen, uw omzetverlies tijdens de stilstand en uw aansprakelijkheid tegenover klanten na een datalek."
             },
             "whatCovered": {
-              "label": "Wat wordt gedekt?",
-              "body": "De gevolgen van een cyberaanval of datalek, van het herstel van uw systemen en aansprakelijkheid tot bedrijfsschade door stilstand."
+              "label": "Goed om te weten",
+              "body": "Verzekeraars vragen minimale beveiliging, zoals back-ups en tweestapsverificatie. Fraude via valse facturen of gewijzigde rekeningnummers is vaak een uitbreiding die u apart moet aanvragen."
             }
           }
         },
@@ -2022,16 +2039,16 @@
           "body": "Van zodra u één personeelslid in dienst hebt, is een arbeidsongevallenverzekering wettelijk verplicht in België. De verzekering komt op verschillende vlakken tussen wanneer er zich een ongeval voordoet. Deze verzekering is uitbreidbaar met tal van extra dekkingen zodat de inhoud 100% afgestemd is op uw bedrijfsactiviteiten en medewerkers.",
           "toggles": {
             "peaceOfMind": {
-              "label": "Uw zekerheid bij arbeidsongevallen",
-              "body": "Loonverlies, medische kosten en blijvende arbeidsongeschiktheid van uw medewerkers worden opgevangen door de polis."
+              "label": "Wat wordt gedekt?",
+              "body": "Ongevallen tijdens het werk en op de weg van en naar het werk: medische kosten, 90% van het loon tijdens tijdelijke arbeidsongeschiktheid (tot een wettelijk plafond), een vergoeding bij blijvende invaliditeit en bij overlijden."
             },
             "whatCovered": {
-              "label": "Wat wordt gedekt?",
-              "body": "Ongevallen op de werkvloer en op de weg van en naar het werk, met vergoeding van medische kosten en loonverlies."
+              "label": "Goed om te weten",
+              "body": "De premie wordt berekend op de loonmassa; de eindafrekening na het jaar bepaalt wat u echt betaalt. Een ongeval geeft u binnen 8 dagen aan, wij helpen u daarbij. Zelfstandige zaakvoerders vallen niet onder de wettelijke verzekering."
             },
             "extensions": {
               "label": "Uitbreidbaar met extra’s",
-              "body": "De dekking kan worden uitgebreid, bijvoorbeeld naar privéleven, hogere loongrenzen of ongevallen tijdens verplaatsingen in het buitenland."
+              "body": "De dekking kan worden uitgebreid naar het privéleven (24 uur op 24), boven het wettelijke loonplafond of naar een ongevallenverzekering voor de zaakvoerder."
             }
           }
         }
@@ -2731,8 +2748,8 @@
   },
   "Claim": {
     "title": "Schade aangifte",
-    "eyebrow": "Snelle en correcte opvolging",
-    "intro": "Wilt u een schadeclaim indienen? Bij D'hondt Insurance zorgen we voor een snelle en correcte opvolging van uw schadeaangifte. Vul onderstaand formulier in en wij komen zo snel mogelijk bij u terug met passend advies omtrent uw claim.",
+    "eyebrow": "Schade? Wij nemen het over.",
+    "intro": "Meld uw schade hieronder. Wij bekijken meteen wat gedekt is, laten u weten wat u moet doen en volgen uw dossier op bij de verzekeraar, tot het geregeld is. Dringend? Bel ons op +32 50 46 10 46.",
     "heroImage": "Adviseur en klant aan een bureau",
     "phoneLabel": "Telefoon",
     "mailLabel": "Mail",
@@ -2793,10 +2810,10 @@
     "menu": "Menu",
     "toolsHeading": "Onze tools",
     "hours": "Openingsuren kantoor",
-    "weekdays": "Ma – Vrij",
-    "weekend": "Za – Zo",
+    "weekdays": "Ma - Vrij",
+    "weekend": "Za - Zo",
     "closed": "gesloten",
-    "support": "Bijstand 24/7",
+    "support": "Bijstand 24/7: zie het nummer op uw polis",
     "newsletter": "Schrijf u in op onze nieuwsbrief",
     "mailUs": "Mail ons",
     "callUs": "Bel ons"
@@ -2804,7 +2821,7 @@
   "Contact": {
     "title": "Contact",
     "eyebrow": "Persoonlijk advies nodig?",
-    "intro": "Ons team is steeds bereid om naar uw behoeften en uw ambities te luisteren. Neem vandaag nog contact op. We helpen graag!",
+    "intro": "Vertel ons kort wat u doet en wat u wilt verzekeren. Wij nemen snel contact met u op en plannen een vrijblijvend gesprek, op kantoor of bij u.",
     "heroImage": "Medewerker met headset aan de telefoon",
     "phoneLabel": "Telefoon",
     "mailLabel": "Mail",
@@ -2841,7 +2858,7 @@
     },
     "offices": {
       "eyebrow": "Onze kantoren",
-      "intro": "Bij D'hondt Insurance staat een ervaren en betrokken directieteam klaar om u met kennis en vertrouwen te begeleiden in uw verzekeringskeuzes.",
+      "intro": "Kom langs in een van onze kantoren, of laat ons bij u langskomen. Uw vaste contactpersoon is ook rechtstreeks bereikbaar.",
       "brugge": "Brugge",
       "moeskroen": "Moeskroen",
       "warsaw": "Warschau (Polen)",
@@ -2855,7 +2872,7 @@
     "eyebrow": "Op zoek naar een nieuwe job?",
     "intro": "Bij D'hondt zoeken we gedreven mensen: collega's die graag aanpakken, samenwerken en kwaliteit leveren. Of je nu starter bent of ervaren: wie mee het verschil wil maken, zit bij ons goed.",
     "heroImage": "Onze open kantooromgeving",
-    "listHeading": "Join our team",
+    "listHeading": "Word deel van ons team",
     "sections": {
       "description": "Functieomschrijving",
       "tasks": "Verantwoordelijkheden",
@@ -2894,7 +2911,7 @@
       "claims-handler": {
         "title": "Dossierbeheerder schade",
         "location": "Brugge",
-        "contract": "Voltijds — onbepaalde duur",
+        "contract": "Voltijds - onbepaalde duur",
         "intro": "Als dossierbeheerder schade sta je in voor het professioneel beheer van de schadedossiers van je toegewezen klanten.",
         "tasks": [
           "Je bent de bevoorrechte gesprekspartner van je toegewezen klanten uit de bedrijfswereld.",
@@ -2918,7 +2935,7 @@
       "administrative-assistant": {
         "title": "Administratief bediende",
         "location": "Sint-Andries (Brugge)",
-        "contract": "Voltijds — onbepaalde duur",
+        "contract": "Voltijds - onbepaalde duur",
         "intro": "D'hondt Insurance zoekt een administratief bediende voor haar kantoor in Brugge, een onafhankelijke verzekeringsmakelaar gespecialiseerd in transport- en bouwverzekeringen.",
         "tasks": [
           "Je bent de bevoorrechte gesprekspartner van je toegewezen klanten uit de bedrijfswereld.",
@@ -2940,7 +2957,7 @@
       "internal-sales": {
         "title": "Interne sales medewerker",
         "location": "Brugge",
-        "contract": "Voltijds — onbepaalde duur",
+        "contract": "Voltijds - onbepaalde duur",
         "intro": "D'hondt Insurance zoekt een interne sales medewerker voor haar kantoor in Brugge om een B2B-klantenportefeuille te beheren en uitgebreide verzekeringsondersteuning te bieden.",
         "tasks": [
           "Na een interne opleiding krijg je een eigen klantenportefeuille (B2B) toegewezen.",
@@ -2967,7 +2984,7 @@
       "sme-portfolio-manager": {
         "title": "Beheerder productie KMO",
         "location": "Brugge",
-        "contract": "Voltijds — onbepaalde duur",
+        "contract": "Voltijds - onbepaalde duur",
         "intro": "Als beheerder productie KMO sta je in voor het professioneel beheer van de verzekeringsdossiers van je toegewezen klanten.",
         "tasks": [
           "Je bent de bevoorrechte gesprekspartner van je toegewezen klanten.",
@@ -3322,7 +3339,7 @@
           "• Heb ik misschien dubbele of ontbrekende dekkingen?",
           "Vragen? Wij helpen u graag.",
           "## Twijfelt u of wilt u gewoon even laten nakijken of alles nog goed zit?",
-          "Neem gerust contact met ons op. We bekijken graag samen uw situatie en geven u helder advies – zonder verplichtingen."
+          "Neem gerust contact met ons op. We bekijken graag samen uw situatie en geven u helder advies - zonder verplichtingen."
         ]
       },
       "retention-is-the-new-recruitment": {
@@ -3452,7 +3469,7 @@
         },
         {
           "t": "p",
-          "v": "RPR : Gent, afdeling Brugge – BTW 0451 836 292"
+          "v": "RPR : Gent, afdeling Brugge - BTW 0451 836 292"
         },
         {
           "t": "p",
@@ -3836,7 +3853,7 @@
             },
             {
               "t": "li",
-              "v": "Sociale media – Facebook / Instagram"
+              "v": "Sociale media - Facebook / Instagram"
             },
             {
               "t": "p",
@@ -3852,7 +3869,7 @@
             },
             {
               "t": "li",
-              "v": "Sociale media – Linkedin"
+              "v": "Sociale media - Linkedin"
             },
             {
               "t": "p",
@@ -3868,7 +3885,7 @@
             },
             {
               "t": "li",
-              "v": "Marketing platform – Mailchimp"
+              "v": "Marketing platform - Mailchimp"
             },
             {
               "t": "p",
@@ -4045,7 +4062,7 @@
         },
         {
           "t": "p",
-          "v": "RPR : Gent, afdeling Brugge – BTW 0451 836 292"
+          "v": "RPR : Gent, afdeling Brugge - BTW 0451 836 292"
         },
         {
           "t": "p",
@@ -4392,7 +4409,7 @@
         },
         {
           "t": "p",
-          "v": "Klachten kunnen ook ingediend worden bij de Ombudsdienst Verzekeringen te 1000 Brussel, de Meeûssquare 35, tel. 02/547.58.71 – fax. 02/547.59.75 –  info@ombudsman.as  –  www.ombudsman.as"
+          "v": "Klachten kunnen ook ingediend worden bij de Ombudsdienst Verzekeringen te 1000 Brussel, de Meeûssquare 35, tel. 02/547.58.71 - fax. 02/547.59.75 - info@ombudsman.as - www.ombudsman.as"
         },
         {
           "t": "p",

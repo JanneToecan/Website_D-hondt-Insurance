@@ -28,7 +28,8 @@
       "eyebrow": "De ce D'hondt Insurance",
       "body": "Suntem asigurătorul fiecărui IMM. Transportator, firmă de construcții sau tâmplar? Vorbim limba dumneavoastră — la propriu și la figurat. La noi nu există intermediari sau construcții complicate, ci întotdeauna consultanță clară și transparentă.",
       "cta": "Abordarea noastră",
-      "image": "Biroul nostru din Bruges"
+      "image": "Biroul nostru din Bruges",
+      "personalBody": "Suntem asigurătorul fiecărui IMM. Transportator, firmă de construcții sau tâmplar? Vorbim limba dumneavoastră — la propriu și la figurat. La noi nu există intermediari sau construcții complicate, ci întotdeauna consultanță clară și transparentă."
     },
     "pillars": {
       "entrepreneurs": {
@@ -68,7 +69,9 @@
       "advice": {
         "title": "Consultanță personalizată",
         "body": "Nu sunteți sigur de ce asigurare aveți nevoie? Specialiștii noștri vă ajută cu plăcere.",
-        "cta": "Contactați-ne"
+        "cta": "Contactați-ne",
+        "personalBody": "Nu sunteți sigur de ce asigurare aveți nevoie? Specialiștii noștri vă ajută cu plăcere.",
+        "personalCta": "Contactați-ne"
       }
     },
     "jobs": {
@@ -83,6 +86,12 @@
       "heading": "Rămâneți la curent",
       "body": "Vă ținem la curent cu cele mai recente noutăți de la D'hondt Insurance, evoluțiile din domeniul asigurărilor și noile polițe.",
       "more": "Citește mai mult"
+    },
+    "personalHero": {
+      "introLead": "La D'hondt Insurance totul se învârte în jurul siguranței și liniștii, adaptat vieții și afacerii dumneavoastră.",
+      "intro": "Ceea ce ne diferențiază este combinația dintre expertiză aprofundată, eficiență digitală și o abordare personală. Fie că sunteți antreprenor, liber-profesionist sau persoană fizică: facem ca asigurările complexe să fie clare și practice.",
+      "intro2": "Datorită anilor de experiență și cunoașterii solide a domeniului, combinăm consultanța cu o digitalizare inteligentă. Astfel, clienții noștri câștigă în rapiditate, claritate și o imagine de ansamblu.",
+      "intro3": "La D'hondt Insurance alegeți consultanță bine gândită și o acoperire corectă — fără surprize, cu siguranță maximă."
     }
   },
   "Insurances": {
@@ -203,8 +212,7 @@
       "roles": {
         "directorChair": "Director / Președinte al Consiliului",
         "director": "Director",
-        "ceo": "Director general (CEO)",
-        "coo": "Director operațional (COO)"
+        "ceo": "Director general (CEO)"
       }
     },
     "digital": {

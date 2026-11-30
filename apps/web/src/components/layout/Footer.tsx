@@ -139,8 +139,8 @@ export function Footer() {
               <dl className="mt-7 grid grid-cols-2 gap-x-8 gap-y-6 text-[13px] text-brand-sky lg:grid-cols-1 lg:gap-y-3">
                 <div className="space-y-3">
                   <dt className="font-semibold text-white">{t("weekdays")}</dt>
-                  <dd>8u30 – 12u30</dd>
-                  <dd>13u00 – 17u00</dd>
+                  <dd>8u30 - 12u30</dd>
+                  <dd>13u00 - 17u00</dd>
                 </div>
                 <div className="space-y-3">
                   <dt className="font-semibold text-white">{t("weekend")}</dt>
@@ -222,7 +222,7 @@ export function Footer() {
                 <Fragment key={item.label}>
                   {/* Decorative separator — also divides the links from the © line. */}
                   <span aria-hidden="true" className="text-white/40">
-                    &ndash;
+                    -
                   </span>
                   <Link
                     href={item.href}

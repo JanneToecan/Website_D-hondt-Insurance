@@ -28,7 +28,8 @@
       "eyebrow": "Dlaczego D'hondt Insurance",
       "body": "Jesteśmy ubezpieczycielem każdej firmy MŚP. Przewoźnik, firma budowlana czy stolarz? Mówimy — dosłownie i w przenośni — Twoim językiem. U nas nie ma pośredników ani skomplikowanych konstrukcji, lecz zawsze konkretne i przejrzyste doradztwo.",
       "cta": "Nasze podejście",
-      "image": "Nasze biuro w Brugii"
+      "image": "Nasze biuro w Brugii",
+      "personalBody": "Jesteśmy ubezpieczycielem każdej firmy MŚP. Przewoźnik, firma budowlana czy stolarz? Mówimy — dosłownie i w przenośni — Twoim językiem. U nas nie ma pośredników ani skomplikowanych konstrukcji, lecz zawsze konkretne i przejrzyste doradztwo."
     },
     "pillars": {
       "entrepreneurs": {
@@ -68,7 +69,9 @@
       "advice": {
         "title": "Doradztwo na miarę",
         "body": "Nie masz pewności, jakiego ubezpieczenia potrzebujesz? Nasi specjaliści chętnie Ci pomogą.",
-        "cta": "Skontaktuj się"
+        "cta": "Skontaktuj się",
+        "personalBody": "Nie masz pewności, jakiego ubezpieczenia potrzebujesz? Nasi specjaliści chętnie Ci pomogą.",
+        "personalCta": "Skontaktuj się"
       }
     },
     "jobs": {
@@ -83,6 +86,12 @@
       "heading": "Bądź na bieżąco",
       "body": "Informujemy Cię o najnowszych aktualnościach w D'hondt Insurance, zmianach w ubezpieczeniach i nowych polisach.",
       "more": "Czytaj więcej"
+    },
+    "personalHero": {
+      "introLead": "W D'hondt Insurance wszystko kręci się wokół bezpieczeństwa i spokoju, dopasowanego do Twojego życia i firmy.",
+      "intro": "Tym, co nas wyróżnia, jest połączenie dogłębnej wiedzy eksperckiej, cyfrowej efektywności i indywidualnego podejścia. Niezależnie od tego, czy jesteś przedsiębiorcą, osobą samozatrudnioną czy klientem indywidualnym: sprawiamy, że złożone ubezpieczenia stają się jasne i praktyczne.",
+      "intro2": "Dzięki wieloletniemu doświadczeniu i solidnej znajomości branży łączymy doradztwo z inteligentną cyfryzacją. Dzięki temu nasi klienci zyskują szybkość, przejrzystość i lepszy ogląd.",
+      "intro3": "W D'hondt Insurance wybierasz przemyślane doradztwo i właściwą ochronę — bez niespodzianek, z maksymalnym bezpieczeństwem."
     }
   },
   "Insurances": {
@@ -203,8 +212,7 @@
       "roles": {
         "directorChair": "Dyrektor / Przewodniczący Zarządu",
         "director": "Dyrektor",
-        "ceo": "Dyrektor generalny",
-        "coo": "Dyrektor operacyjny"
+        "ceo": "Dyrektor generalny"
       }
     },
     "digital": {

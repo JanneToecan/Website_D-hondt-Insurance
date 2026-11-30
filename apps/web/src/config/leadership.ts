@@ -6,7 +6,7 @@
  * wireframe (left to right).
  */
 
-export type LeadershipRole = "directorChair" | "director" | "ceo" | "coo";
+export type LeadershipRole = "directorChair" | "director" | "ceo";
 
 /**
  * Where the portrait's crop window sits. The near-square frame shows ~63% of
@@ -39,16 +39,10 @@ export const LEADERSHIP: LeadershipMember[] = [
     focus: "center",
   },
   {
-    name: "Matthias De Croock",
+    name: "Mathias De Croock",
     role: "director",
     image: "/images/about/matthias-de-croock.webp",
     focus: "low",
-  },
-  {
-    name: "Louic Matthijs",
-    role: "coo",
-    image: "/images/about/louic-matthijs.webp",
-    focus: "center",
   },
 ];
 

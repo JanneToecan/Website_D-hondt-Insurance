@@ -28,7 +28,8 @@
       "eyebrow": "Warum D'hondt Insurance",
       "body": "Wir sind der Versicherer jedes KMU. Transporteur, Bauunternehmen oder Schreiner? Wir sprechen — im wörtlichen wie im übertragenen Sinne — Ihre Sprache. Bei uns gibt es keine Zwischenhändler oder komplizierten Konstruktionen, sondern stets klare und transparente Beratung.",
       "cta": "Unser Vorgehen",
-      "image": "Unser Büro in Brügge"
+      "image": "Unser Büro in Brügge",
+      "personalBody": "Wir sind der Versicherer jedes KMU. Transporteur, Bauunternehmen oder Schreiner? Wir sprechen — im wörtlichen wie im übertragenen Sinne — Ihre Sprache. Bei uns gibt es keine Zwischenhändler oder komplizierten Konstruktionen, sondern stets klare und transparente Beratung."
     },
     "pillars": {
       "entrepreneurs": {
@@ -68,7 +69,9 @@
       "advice": {
         "title": "Maßgeschneiderte Beratung",
         "body": "Nicht sicher, welche Versicherung Sie brauchen? Unsere Spezialisten helfen Ihnen gerne weiter.",
-        "cta": "Kontaktieren Sie uns"
+        "cta": "Kontaktieren Sie uns",
+        "personalBody": "Nicht sicher, welche Versicherung Sie brauchen? Unsere Spezialisten helfen Ihnen gerne weiter.",
+        "personalCta": "Kontaktieren Sie uns"
       }
     },
     "jobs": {
@@ -83,6 +86,12 @@
       "heading": "Bleiben Sie auf dem Laufenden",
       "body": "Wir halten Sie über die neuesten Entwicklungen bei D'hondt Insurance, Veränderungen im Versicherungsbereich und neue Policen auf dem Laufenden.",
       "more": "Mehr lesen"
+    },
+    "personalHero": {
+      "introLead": "Bei D'hondt Insurance dreht sich alles um Sicherheit und Sorgenfreiheit, maßgeschneidert auf Ihr Leben und Ihr Unternehmen.",
+      "intro": "Was uns auszeichnet, ist die Kombination aus tiefgehender Expertise, digitaler Effizienz und einem persönlichen Ansatz. Ob Unternehmer, Selbstständiger oder Privatperson: Wir machen komplexe Versicherungen verständlich und praktisch anwendbar.",
+      "intro2": "Dank jahrelanger Erfahrung und fundierter Branchenkenntnis verbinden wir Beratung mit intelligenter Digitalisierung. So gewinnen unsere Kunden an Geschwindigkeit, Übersicht und Klarheit.",
+      "intro3": "Bei D'hondt Insurance entscheiden Sie sich für durchdachte Beratung und den richtigen Versicherungsschutz — ohne Überraschungen, mit maximaler Sicherheit."
     }
   },
   "Insurances": {
@@ -203,8 +212,7 @@
       "roles": {
         "directorChair": "Direktor / Vorsitzender des Vorstands",
         "director": "Direktor",
-        "ceo": "CEO",
-        "coo": "COO"
+        "ceo": "CEO"
       }
     },
     "digital": {

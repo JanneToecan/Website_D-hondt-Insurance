@@ -22,7 +22,7 @@ export default async function HomePage({
   return (
     <>
       <Hero audience={audience} />
-      <WhySection />
+      <WhySection audience={audience} />
 
       {/* Business shows three pillars; personal shows its insurance grid, the
           same one as on /personal/insurances (meeting 2026-10-19). */}

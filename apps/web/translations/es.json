@@ -28,7 +28,8 @@
       "eyebrow": "Por qué D'hondt Insurance",
       "body": "Somos la aseguradora de toda pyme. ¿Transportista, empresa de construcción o carpintero? Hablamos su idioma — literal y figuradamente. Con nosotros no hay intermediarios ni construcciones complicadas, sino siempre un asesoramiento claro y transparente.",
       "cta": "Nuestro enfoque",
-      "image": "Nuestra oficina en Brujas"
+      "image": "Nuestra oficina en Brujas",
+      "personalBody": "Somos la aseguradora de toda pyme. ¿Transportista, empresa de construcción o carpintero? Hablamos su idioma — literal y figuradamente. Con nosotros no hay intermediarios ni construcciones complicadas, sino siempre un asesoramiento claro y transparente."
     },
     "pillars": {
       "entrepreneurs": {
@@ -68,7 +69,9 @@
       "advice": {
         "title": "Asesoramiento a medida",
         "body": "¿No está seguro de qué seguro necesita? Nuestros especialistas estarán encantados de ayudarle.",
-        "cta": "Contáctenos"
+        "cta": "Contáctenos",
+        "personalBody": "¿No está seguro de qué seguro necesita? Nuestros especialistas estarán encantados de ayudarle.",
+        "personalCta": "Contáctenos"
       }
     },
     "jobs": {
@@ -83,6 +86,12 @@
       "heading": "Manténgase al día",
       "body": "Le mantenemos informado sobre las últimas novedades de D'hondt Insurance, la evolución de los seguros y las nuevas pólizas.",
       "more": "Leer más"
+    },
+    "personalHero": {
+      "introLead": "En D'hondt Insurance todo gira en torno a la seguridad y la tranquilidad, a la medida de su vida y su empresa.",
+      "intro": "Lo que nos distingue es la combinación de una experiencia profunda, la eficiencia digital y un enfoque personal. Ya sea empresario, autónomo o particular: hacemos que los seguros complejos sean claros y prácticos.",
+      "intro2": "Gracias a años de experiencia y a un sólido conocimiento del sector, combinamos el asesoramiento con una digitalización inteligente. Así, nuestros clientes ganan en rapidez, visión de conjunto y claridad.",
+      "intro3": "En D'hondt Insurance opta por un asesoramiento meditado y una cobertura correcta — sin sorpresas, con la máxima seguridad."
     }
   },
   "Insurances": {
@@ -203,8 +212,7 @@
       "roles": {
         "directorChair": "Director / Presidente del Consejo",
         "director": "Director",
-        "ceo": "CEO",
-        "coo": "COO"
+        "ceo": "CEO"
       }
     },
     "digital": {

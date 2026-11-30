@@ -28,7 +28,8 @@
       "eyebrow": "Pourquoi D'hondt Insurance",
       "body": "Nous sommes l'assureur de chaque PME. Transporteur, entreprise de construction ou menuisier ? Nous parlons votre langue — au sens propre comme au figuré. Chez nous, pas d'intermédiaires ni de montages compliqués, mais toujours des conseils clairs et transparents.",
       "cta": "Notre approche",
-      "image": "Notre bureau à Bruges"
+      "image": "Notre bureau à Bruges",
+      "personalBody": "Nous sommes l'assureur de chaque PME. Transporteur, entreprise de construction ou menuisier ? Nous parlons votre langue — au sens propre comme au figuré. Chez nous, pas d'intermédiaires ni de montages compliqués, mais toujours des conseils clairs et transparents."
     },
     "pillars": {
       "entrepreneurs": {
@@ -68,7 +69,9 @@
       "advice": {
         "title": "Conseils sur mesure",
         "body": "Vous ne savez pas quelle assurance vous convient ? Nos spécialistes se feront un plaisir de vous aider.",
-        "cta": "Contactez-nous"
+        "cta": "Contactez-nous",
+        "personalBody": "Vous ne savez pas quelle assurance vous convient ? Nos spécialistes se feront un plaisir de vous aider.",
+        "personalCta": "Contactez-nous"
       }
     },
     "jobs": {
@@ -83,6 +86,12 @@
       "heading": "Restez informé",
       "body": "Nous vous tenons au courant des dernières nouveautés chez D'hondt Insurance, des évolutions dans les assurances et des nouvelles polices.",
       "more": "Lire la suite"
+    },
+    "personalHero": {
+      "introLead": "Chez D'hondt Insurance, tout tourne autour de la sécurité et de la sérénité, sur mesure pour votre vie et votre entreprise.",
+      "intro": "Ce qui nous distingue, c'est la combinaison d'une expertise approfondie, d'une efficacité numérique et d'une approche personnelle. Que vous soyez entrepreneur, indépendant ou particulier : nous rendons les assurances complexes claires et concrètement applicables.",
+      "intro2": "Grâce à des années d'expérience et à une solide connaissance des secteurs, nous combinons le conseil avec une digitalisation intelligente. Nos clients y gagnent en rapidité, en clarté et en vue d'ensemble.",
+      "intro3": "Chez D'hondt Insurance, vous optez pour des conseils réfléchis et une couverture correcte — sans surprises, avec une sécurité maximale."
     }
   },
   "Insurances": {
@@ -203,8 +212,7 @@
       "roles": {
         "directorChair": "Administrateur / Président du conseil d'administration",
         "director": "Administrateur",
-        "ceo": "CEO",
-        "coo": "COO"
+        "ceo": "CEO"
       }
     },
     "digital": {

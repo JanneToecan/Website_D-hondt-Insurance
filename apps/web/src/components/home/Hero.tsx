@@ -33,6 +33,8 @@ const HERO_MEDIA_CLASS = `relative overflow-hidden ${HERO_MEDIA_BOX}`;
 export function Hero({ audience }: { audience: Audience }) {
   const t = useTranslations("Home");
   const videoSrc = HERO_VIDEO[audience];
+  // The personal home has its own lead and intro (Janne's text edits, 2026-11-28).
+  const intro = audience === "personal" ? "personalHero." : "";
 
   return (
     <section className="bg-white">
@@ -94,17 +96,17 @@ export function Hero({ audience }: { audience: Audience }) {
             <div className="lg:pl-10 xl:pl-14">
               <div aria-hidden className="mt-10 h-1.5 w-20 bg-brand-sky lg:mt-16" />
               <p className="mt-7 text-[clamp(1.0625rem,1.1905vw,1.375rem)] font-semibold leading-[1.35] text-brand-navy">
-                {t("introLead")}
+                {t(`${intro}introLead`)}
               </p>
 
-              {/* Both homes share one intro (Figma 2026-10-15: the personal
-                  home now carries the business text, confirmed with Janne).
+              {/* Each home has its own intro since Janne's text edits of
+                  2026-11-28 (before that, both shared the business text).
                   The ondernemer/particulier toggle that followed is gone from
                   the frames; the header's switch does that job. */}
               <div className={`mt-4 space-y-4 ${BODY_TEXT} text-brand-ink`}>
-                <p>{t("intro")}</p>
-                <p>{t("intro2")}</p>
-                <p>{t("intro3")}</p>
+                <p>{t(`${intro}intro`)}</p>
+                <p>{t(`${intro}intro2`)}</p>
+                <p>{t(`${intro}intro3`)}</p>
               </div>
             </div>
           </div>

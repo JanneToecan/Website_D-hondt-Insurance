@@ -1,4 +1,5 @@
 import { useTranslations } from "next-intl";
+import type { Audience } from "@/config/audiences";
 import { Container } from "@/components/ui/Container";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { Photo } from "@/components/ui/Photo";
@@ -6,7 +7,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { BODY_TEXT } from "@/components/ui/typography";
 import { SECTION_BOTTOM } from "@/components/ui/spacing";
 
-export function WhySection() {
+export function WhySection({ audience }: { audience: Audience }) {
   const t = useTranslations("Home.why");
 
   // items-end: the heading/body/button block sits flush with the bottom of the
@@ -22,7 +23,7 @@ export function WhySection() {
       />
       <div className="max-w-md">
         <SectionHeading
-          description={<p className={`mt-5 ${BODY_TEXT} text-brand-ink`}>{t("body")}</p>}
+          description={<p className={`mt-5 ${BODY_TEXT} text-brand-ink`}>{t(audience === "personal" ? "personalBody" : "body")}</p>}
           actions={<ButtonLink href="/approach">{t("cta")}</ButtonLink>}
         >
           {t("eyebrow")}

@@ -29,7 +29,8 @@
       "eyebrow": "Why D'hondt Insurance",
       "body": "We are the insurer for every SME. Haulier, construction firm or joiner? We speak your language — literally and figuratively. With us there are no middlemen or complicated constructions, just straight-to-the-point, transparent advice.",
       "cta": "Our approach",
-      "image": "Our office in Bruges"
+      "image": "Our office in Bruges",
+      "personalBody": "We are the insurer for every SME. Haulier, construction firm or joiner? We speak your language — literally and figuratively. With us there are no middlemen or complicated constructions, just straight-to-the-point, transparent advice."
     },
     "pillars": {
       "entrepreneurs": {
@@ -69,7 +70,9 @@
       "advice": {
         "title": "Tailored advice",
         "body": "Not sure which insurance you need? Our specialists are happy to help.",
-        "cta": "Contact us"
+        "cta": "Contact us",
+        "personalBody": "Not sure which insurance you need? Our specialists are happy to help.",
+        "personalCta": "Contact us"
       },
       "eyebrowAll": "All our insurance for businesses",
       "eyebrowPersonal": "Our personal insurance"
@@ -86,6 +89,12 @@
       "heading": "Stay up to date",
       "body": "We keep you up to date on all the latest news at D'hondt Insurance, developments in insurance, new policies in our range and much more!",
       "more": "Read more"
+    },
+    "personalHero": {
+      "introLead": "At D'hondt Insurance everything revolves around security and peace of mind, tailored to your life and business.",
+      "intro": "What sets us apart is the combination of deep expertise, digital efficiency and a personal approach. Whether you are an entrepreneur, self-employed or a private individual: we make complex insurance clear and practical.",
+      "intro2": "Thanks to years of experience and strong sector knowledge, we combine advice with smart digitalisation. That way our clients gain speed, overview and clarity.",
+      "intro3": "With D'hondt Insurance you choose considered advice and the right cover — no surprises, maximum certainty."
     }
   },
   "Insurances": {
@@ -737,7 +746,8 @@
     },
     "construction": {
       "intro": "Construction projects are becoming ever more complex, and the financial consequences of damage can be considerable. From unforeseen damage during the works to liabilities afterwards: good protection is essential to safeguard your investment and the progress of your project.",
-      "tabsHeading": "Our construction insurances"
+      "tabsHeading": "Our construction insurances",
+      "heroHeading": "Tailored insurance"
     },
     "vehicles": {
       "intro": "Vehicles are indispensable to your day-to-day operations. An accident, damage or a technical fault can cause high costs and disrupt your activities. With the right insurance you limit the financial impact of unexpected situations.",
@@ -845,11 +855,13 @@
           }
         }
       },
-      "tabsHeading": "Our vehicle insurances"
+      "tabsHeading": "Our vehicle insurances",
+      "heroHeading": "Tailored insurance"
     },
     "transport": {
       "intro": "Transporting goods comes with risks, from damage or loss to unexpected delays. With the right transport insurance you protect your goods and your business against the financial consequences and bring more certainty to your logistics operations.",
-      "tabsHeading": "Our transport insurances"
+      "tabsHeading": "Our transport insurances",
+      "heroHeading": "Tailored insurance"
     },
     "marine": {
       "intro": "Maritime activities involve a wide range of risks, from damage to vessels to loss of or damage to goods. With the right insurance you protect your vessel, cargo and other maritime interests, both at sea and on inland waterways.",
@@ -869,19 +881,23 @@
           }
         }
       },
-      "tabsHeading": "Our marine insurances"
+      "tabsHeading": "Our marine insurances",
+      "heroHeading": "Tailored insurance"
     },
     "workAccidents": {
       "intro": "An accident at work can have a major impact on your employees and your business. Good insurance offers financial protection when an employee has an accident at work or on the way to and from work, and helps you meet your legal obligations.",
-      "tabsHeading": "Protection against workplace accidents"
+      "tabsHeading": "Protection against workplace accidents",
+      "heroHeading": "Tailored insurance"
     },
     "digitalRisks": {
       "intro": "At D’hondt Insurance we help you protect your business against digital risks. We tailor the cover to your activities and arrange the right protection against cyberattacks, data breaches and other digital incidents.",
-      "tabsHeading": "Protection against digital risks"
+      "tabsHeading": "Protection against digital risks",
+      "heroHeading": "Tailored insurance"
     },
     "events": {
       "intro": "At D’hondt Insurance we arrange the right protection for your event, from preparation to wrap-up. We take the risks of your event into account, so you can organise it with peace of mind.",
-      "tabsHeading": "Our event insurances"
+      "tabsHeading": "Our event insurances",
+      "heroHeading": "Tailored insurance"
     },
     "bicycle": {
       "intro": "A bike is often a valuable investment and deserves the right protection. At D’hondt Insurance we arrange insurance that suits your bike and how you use it, with protection against theft and damage among others. So you can ride carefree, with extra security on the way.",
@@ -901,7 +917,8 @@
           }
         }
       },
-      "tabsHeading": "Our bicycle insurance"
+      "tabsHeading": "Our bicycle insurance",
+      "heroHeading": "Tailored insurance"
     },
     "sport": {
       "intro": "An injury or accident can affect not only your sport, but also your income and plans for the future. We arrange personal accident insurance that protects you against the financial consequences of an unexpected break in your sporting career.",
@@ -921,7 +938,8 @@
           }
         }
       },
-      "tabsHeading": "Our sports insurances"
+      "tabsHeading": "Our sports insurances",
+      "heroHeading": "Tailored insurance"
     },
     "breadcrumbRoot": "Insurances",
     "questions": "Any questions? <link>Contact us</link> for more info."
@@ -992,8 +1010,7 @@
       "roles": {
         "directorChair": "Director / Chair of the Board",
         "director": "Director",
-        "ceo": "CEO",
-        "coo": "COO"
+        "ceo": "CEO"
       }
     },
     "digital": {
