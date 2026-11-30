@@ -21,13 +21,12 @@ const HERO_VIDEO: Partial<Record<Audience, string>> = {
 // (Janne, 2026-11-30), with a floor so a short window doesn't flatten it; on
 // smaller screens, where it sits above the text, it is square.
 //
-// The arch is an ELLIPTICAL radius: 29% of the box's width by 37% of its height,
-// traced off the designer's reference, so it scales with the box. The
-// horizontal radius is capped at what it measures on the 1512px design board
-// (~17rem), so a wide screen doesn't stretch the corner sideways (Janne,
-// 2026-09-30: same corner always).
+// The arch has a FIXED size (Janne, 2026-11-30: a bit rounder, and always the
+// same shape and length, whatever the screen): an ellipse of 20rem across by
+// 24rem down from lg. On a phone the box is only ~24rem wide, so there it is
+// a fixed, smaller 9rem by 11rem.
 const HERO_MEDIA_BOX =
-  "aspect-square w-full rounded-tr-[min(29%,17rem)_37%] lg:aspect-auto lg:h-[calc(100svh-5.5rem)] lg:min-h-[36rem]";
+  "aspect-square w-full rounded-tr-[9rem_11rem] lg:aspect-auto lg:h-[calc(100svh-5.5rem)] lg:min-h-[36rem] lg:rounded-tr-[20rem_24rem]";
 const HERO_MEDIA_CLASS = `relative overflow-hidden ${HERO_MEDIA_BOX}`;
 
 export function Hero({ audience }: { audience: Audience }) {
@@ -70,14 +69,10 @@ export function Hero({ audience }: { audience: Audience }) {
             horizontal padding sets the minimum gutter, so the copy never crowds
             the video's arch on the left.
 
-            From xl the block starts just under the end of the video's arch
-            (Janne, 2026-10-16) instead of being centred: the arch is 37% of the
-            box's height, and the box is the screen height under the header
-            (5.5rem), at least 36rem.
-
-            Home V2 (2026-10-26) made the title much larger and pulled it up
-            beside the curve: it now starts a quarter of the way down the box. */}
-        <div className="flex flex-col justify-center px-6 py-12 lg:px-12 lg:py-16 xl:justify-start xl:px-20 xl:pb-16 xl:pt-[calc(max(100svh-5.5rem,36rem)*0.26)]">
+            From xl the block is not centred but hangs from the top, beside
+            the video's curve (Janne, 2026-10-16; Home V2, 2026-10-26). The
+            arch is a fixed 24rem tall, so the title starts at a fixed 17rem. */}
+        <div className="flex flex-col justify-center px-6 py-12 lg:px-12 lg:py-16 xl:justify-start xl:px-20 xl:pb-16 xl:pt-[17rem]">
           <div className={`w-full ${PROSE_COLUMN} lg:mx-auto`}>
             {/* Home V2: "We protect" in semibold over an italic "your future",
                 75px on the 1512px board and scaling with the layout from
