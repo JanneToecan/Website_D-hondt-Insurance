@@ -2,8 +2,8 @@
  * Body-copy size for every paragraph on the site.
  *
  * `text-body` is generated from the `--text-body` theme token in globals.css:
- * a fixed 12px with its line-height (Janne, 2026-12-01: paragraphs 12px
- * everywhere).
+ * a fixed 16px with its line-height (Janne, 2026-12-01: paragraphs the same
+ * size everywhere, 16px).
  *
  * Apply this to the paragraph itself, or to a wrapper when several paragraphs
  * sit together (e.g. the home hero's intro block). Titles, labels, buttons and
@@ -13,7 +13,7 @@ export const BODY_TEXT = "text-body";
 
 /**
  * Body copy inside a card. It was 13px (Janne, 2026-10-16); since 2026-12-01
- * every paragraph is 12px, so it is the same as `BODY_TEXT`. Kept as its own
+ * every paragraph is 16px, so it is the same as `BODY_TEXT`. Kept as its own
  * name so the card paragraphs can differ again without hunting them down.
  */
 export const CARD_TEXT = "text-body";

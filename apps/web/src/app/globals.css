@@ -22,12 +22,12 @@
   --font-sans-italic: var(--font-poppins-italic);
   --font-mono: var(--font-geist-mono);
 
-  /* Body copy: 12px everywhere, at every screen width (Janne, 2026-12-01).
-     It used to grow with the viewport above the 1512px design board
-     (clamp(0.75rem, 0.7937vw, 1.0625rem)); she wants the drawn 12px instead.
+  /* Body copy: 16px everywhere, at every screen width (Janne, 2026-12-01:
+     first 12px, then 16px). It used to grow with the viewport above the
+     1512px design board (clamp(0.75rem, 0.7937vw, 1.0625rem)).
      Declaring it in Tailwind's `--text-*` namespace is what generates the
      `text-body` utility. */
-  --text-body: 0.75rem;
+  --text-body: 1rem;
   --text-body--line-height: 1.5;
 }
 
