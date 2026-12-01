@@ -161,23 +161,26 @@ export function Header() {
     >
       {/* Spacing tightens between lg and xl: at 1024 the full desktop nav,
           with "Schadeaangifte" as a menu item since 2026-10-19, only just fits. */}
-      <div className="flex items-end justify-between gap-4 px-6 pb-3 lg:gap-4 xl:gap-6 xl:px-8">
+      <div className="flex items-end justify-between gap-3 px-4 pb-3 min-[400px]:gap-4 min-[400px]:px-6 lg:gap-4 xl:gap-6 xl:px-8">
         {/* Left: logo (its bar touches the top edge) + audience toggle.
             `self-stretch` + `self-start` keep the logo pinned to the top even
-            though the taller right column sets the header's height. Gaps + logo
-            step down on phones so the toggle + hamburger fit a 320px bar. */}
-        <div className="flex items-end gap-4 self-stretch sm:gap-8 lg:gap-5 xl:gap-8">
+            though the taller right column sets the header's height. Below 400px
+            the padding, gaps, logo and toggle text step down once more, so the
+            bar fits a 320px phone without scrolling sideways (2026-12-01: it
+            overflowed by 4px at 375 and 59px at 320). The menu drawer's own
+            bar repeats these classes so nothing shifts when it opens. */}
+        <div className="flex items-end gap-2.5 self-stretch min-[360px]:gap-3 min-[400px]:gap-4 sm:gap-8 lg:gap-5 xl:gap-8">
           <Link
             href="/"
             className="shrink-0 self-start"
             onMouseEnter={close}
             onFocus={close}
           >
-            <Logo tone="navy" className="h-12 sm:h-16" />
+            <Logo tone="navy" className="h-9 min-[360px]:h-10 min-[400px]:h-12 sm:h-16" />
           </Link>
 
           <nav
-            className="flex items-center gap-4 pb-2.5 sm:gap-6"
+            className="flex items-center gap-2.5 pb-2.5 min-[360px]:gap-3 min-[400px]:gap-4 sm:gap-6"
             aria-label="Audience"
           >
             {AUDIENCES.map((option) => (
@@ -186,7 +189,7 @@ export function Header() {
                 href={`/${option}`}
                 onMouseEnter={close}
                 onFocus={close}
-                className={`whitespace-nowrap text-[13px] font-bold uppercase tracking-wide text-brand-navy sm:text-[15px] ${
+                className={`whitespace-nowrap text-[11px] font-bold uppercase tracking-normal text-brand-navy min-[360px]:text-[12px] min-[360px]:tracking-wide min-[400px]:text-[13px] sm:text-[15px] ${
                   option === audience
                     ? "underline decoration-2 underline-offset-[6px]"
                     : "hover:opacity-70"
@@ -364,18 +367,18 @@ export function Header() {
         >
           {/* A copy of the header bar (same logo size, alignment and padding),
               so nothing shifts when the drawer opens over it. */}
-          <div className="flex items-end justify-between gap-4 border-b border-brand-line bg-white px-6 pb-3">
-            <div className="flex items-end gap-4 self-stretch sm:gap-8">
+          <div className="flex items-end justify-between gap-3 border-b border-brand-line bg-white px-4 pb-3 min-[400px]:gap-4 min-[400px]:px-6">
+            <div className="flex items-end gap-2.5 self-stretch min-[360px]:gap-3 min-[400px]:gap-4 sm:gap-8">
               <Link href="/" onClick={closeMobile} className="shrink-0 self-start">
-                <Logo tone="navy" className="h-12 sm:h-16" />
+                <Logo tone="navy" className="h-9 min-[360px]:h-10 min-[400px]:h-12 sm:h-16" />
               </Link>
-              <nav className="flex items-center gap-4 pb-2.5 sm:gap-6" aria-label="Audience">
+              <nav className="flex items-center gap-2.5 pb-2.5 min-[360px]:gap-3 min-[400px]:gap-4 sm:gap-6" aria-label="Audience">
                 {AUDIENCES.map((option) => (
                   <Link
                     key={option}
                     href={`/${option}`}
                     onClick={closeMobile}
-                    className={`whitespace-nowrap text-[13px] font-bold uppercase tracking-wide text-brand-navy sm:text-[15px] ${
+                    className={`whitespace-nowrap text-[11px] font-bold uppercase tracking-normal text-brand-navy min-[360px]:text-[12px] min-[360px]:tracking-wide min-[400px]:text-[13px] sm:text-[15px] ${
                       option === audience
                         ? "underline decoration-2 underline-offset-[6px]"
                         : "hover:opacity-70"

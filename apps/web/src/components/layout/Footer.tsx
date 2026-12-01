@@ -166,7 +166,7 @@ export function Footer() {
           <div className="order-1 md:order-none md:col-start-2 md:row-start-1 md:justify-self-end">
             <Link
               href="/newsletter"
-              className={`${PILL} bg-brand-sky text-brand-navy hover:bg-white`}
+              className={`${PILL} bg-brand-sky text-brand-navy hover:bg-white max-[359px]:whitespace-normal max-[359px]:text-center`}
             >
               {t("newsletter")}
             </Link>
