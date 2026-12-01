@@ -102,8 +102,43 @@ function AdviceBand() {
 }
 
 /**
- * The "Onze verzekeringen" grid. Business: 12 categories in rows of four, the
- * advice tile after the last (with 12 it starts a row of its own). Personal: 9 in rows of three, then the advice
+ * The business "Advies op maat" as a full-width band, for when the last row of
+ * cells is full and the tile would otherwise sit alone on a row of its own
+ * (12 categories since 2026-11-28; Janne, 2026-12-01). Same navy and rounded
+ * bottom as the personal band. From lg it sits on the four columns above, with
+ * the cells' own padding: the title in the first column, the text across the
+ * second and third, the link in the fourth, so each part starts on the same
+ * line as the cells above it.
+ */
+function BusinessAdviceBand() {
+  const t = useTranslations("Home.insurances");
+  // From lg each part starts where a cell's label starts: the cell padding
+  // (2rem) + its number column (1.75rem) + the gap (0.75rem) = 4.5rem.
+  const cellText = "lg:pr-8 lg:pl-[4.5rem]";
+  return (
+    <div className="grid grid-cols-1 gap-3 rounded-b-[4.5rem] bg-brand-navy p-5 pb-12 text-white sm:p-7 sm:pb-14 lg:grid-cols-4 lg:items-baseline lg:gap-0 lg:px-0 lg:pt-10 lg:pb-14">
+      <h3 className={`text-base font-semibold uppercase tracking-wide ${cellText}`}>
+        {t("advice.title")}
+      </h3>
+      <p className={`${BODY_TEXT} text-white/80 lg:col-span-2 ${cellText}`}>
+        {t("advice.body")}
+      </p>
+      <div className={`mt-3 lg:mt-0 ${cellText}`}>
+        <Link
+          href="/contact"
+          className="text-sm font-bold text-white underline underline-offset-4"
+        >
+          {t("advice.cta")}
+        </Link>
+      </div>
+    </div>
+  );
+}
+
+/**
+ * The "Onze verzekeringen" grid. Business: 12 categories in rows of four,
+ * closed by the advice tile in the last row, or by a full-width advice band
+ * when that row is full (as it is with 12). Personal: 9 in rows of three, then the advice
  * as a full-width band.
  * `tinted` picks which rows get the sky band — "outer" (home) or "middle"
  * (verzekeringen overview). `withHeader` shows the eyebrow + "meer info" pill;
@@ -135,6 +170,9 @@ export function InsuranceGrid({
     categories.slice(r * perRow, (r + 1) * perRow),
   );
   const band = audience === "personal";
+  // Business: a full last row leaves no room for the tile, so the advice
+  // becomes a band of its own instead of one tile on an empty row.
+  const businessBand = !band && categories.length % perRow === 0;
 
   const cell = (
     cat: { key: string; slug: string },
@@ -209,9 +247,15 @@ export function InsuranceGrid({
       <div className={`space-y-0 ${withHeader ? "mt-16 sm:mx-[2.36rem] lg:mx-[2.43rem] lg:mt-24" : ""}`}>
         {rows.map((cats, r) =>
           // Rows alternate: "outer" tints the 1st and 3rd, "middle" the 2nd.
-          row(cats, r * perRow, (r % 2 === 0) === (tinted === "outer"), !band && r === rows.length - 1),
+          row(
+            cats,
+            r * perRow,
+            (r % 2 === 0) === (tinted === "outer"),
+            !band && !businessBand && r === rows.length - 1,
+          ),
         )}
         {band ? <AdviceBand /> : null}
+        {businessBand ? <BusinessAdviceBand /> : null}
       </div>
     </Container>
   );
