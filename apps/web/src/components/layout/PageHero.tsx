@@ -128,7 +128,7 @@ export function PageHero({
       {hero}
       {/* Same grid as SectionHeading, with an invisible book icon, so the
           paragraphs start exactly at the card's text edge. */}
-      <div className="grid grid-cols-[auto_1fr] gap-x-2.5 bg-white pt-2 pr-6 pl-6 sm:pr-10 sm:pl-10 lg:pl-20">
+      <div className="grid grid-cols-[auto_1fr] gap-x-2.5 bg-white pt-2 pr-6 pl-6 sm:pt-14 lg:pt-20 sm:pr-10 sm:pl-10 lg:pl-20">
         <BookMark className={`invisible ${HEADING_SIZE}`} />
         <div className="grid max-w-5xl gap-4 md:grid-cols-2 md:gap-12">
           {continuation.map((paragraph) => (
