@@ -126,15 +126,19 @@ export function PageHero({
   return (
     <>
       {hero}
-      {/* Same grid as SectionHeading, with an invisible book icon, so the
-          paragraphs start exactly at the card's text edge. */}
-      <div className="grid grid-cols-[auto_1fr] gap-x-2.5 bg-white pt-2 pr-6 pl-6 sm:pt-14 lg:pt-20 sm:pr-10 sm:pl-10 lg:pl-20">
+      {/* An editorial spread under the photo (Janne, 2026-12-01: "high end"):
+          the paragraphs side by side from md, each opened by the short sky
+          rule of the home hero, set a little airier than body copy. Same grid
+          as SectionHeading with an invisible book icon, so the text starts
+          exactly on the card's text edge. */}
+      <div className="grid grid-cols-[auto_1fr] gap-x-2.5 bg-white pt-4 pr-6 pb-20 pl-6 sm:pt-16 sm:pr-10 sm:pl-10 lg:pt-24 lg:pb-28 lg:pl-20">
         <BookMark className={`invisible ${HEADING_SIZE}`} />
-        <div className="grid max-w-5xl gap-4 md:grid-cols-2 md:gap-12">
+        <div className="grid max-w-[68rem] gap-10 md:grid-cols-2 md:gap-16 lg:gap-24">
           {continuation.map((paragraph) => (
-            <p key={paragraph} className={`${BODY_TEXT} text-brand-ink`}>
-              {paragraph}
-            </p>
+            <div key={paragraph} className="max-w-[30rem]">
+              <span aria-hidden className="block h-1 w-12 bg-brand-sky" />
+              <p className={`mt-6 ${BODY_TEXT} leading-relaxed text-brand-ink`}>{paragraph}</p>
+            </div>
           ))}
         </div>
       </div>

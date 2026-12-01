@@ -12,8 +12,10 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 export function AboutFigures() {
   const t = useTranslations("About.figures");
 
+  // Its own top padding: the "Internationaal verhaal" band above ends flush
+  // (2026-12-01).
   return (
-    <Container className="pb-20 lg:pb-28">
+    <Container className="py-20 lg:py-28">
       <div className="grid gap-10 lg:grid-cols-[1fr_auto_1fr] lg:items-start lg:gap-8">
         <SectionHeading>{t("title")}</SectionHeading>
 
