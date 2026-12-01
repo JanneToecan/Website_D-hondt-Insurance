@@ -262,7 +262,7 @@ function Aside({ base, kind }: { base: string; kind: "stat" | "note" }) {
       {kind === "stat" ? (
         <>
           <p className="mt-3 text-4xl font-bold tracking-tight">{part("value")}</p>
-          <p className="mt-1 text-sm text-white/80">{part("caption")}</p>
+          <p className={`mt-1 ${BODY_TEXT} text-white/80`}>{part("caption")}</p>
         </>
       ) : (
         <>

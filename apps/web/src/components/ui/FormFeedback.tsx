@@ -52,7 +52,7 @@ export function FormError({
     // `role="alert"` because this interrupts — the visitor thinks they are done.
     <div role="alert" className="mt-6 rounded-xl border border-red-300 bg-red-50 p-4">
       <p className="text-sm font-semibold text-red-800">{title}</p>
-      <p className="mt-1 max-w-xl text-sm text-red-800">{body}</p>
+      <p className={`mt-1 max-w-xl ${BODY_TEXT} text-red-800`}>{body}</p>
       <button
         type="button"
         onClick={onRetry}

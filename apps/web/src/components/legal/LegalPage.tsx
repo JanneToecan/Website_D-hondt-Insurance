@@ -54,7 +54,7 @@ export function LegalPage({ docKey }: { docKey: string }) {
                 // showed filler would be worse than an admittedly unfinished one.
                 <p
                   role="note"
-                  className="mt-8 rounded-xl border border-amber-300 bg-amber-50 p-4 text-sm text-amber-900"
+                  className={`mt-8 rounded-xl border border-amber-300 bg-amber-50 p-4 ${BODY_TEXT} text-amber-900`}
                 >
                   {t("placeholderNotice")}
                 </p>
@@ -63,7 +63,7 @@ export function LegalPage({ docKey }: { docKey: string }) {
               {dutchOnly ? (
                 <p
                   role="note"
-                  className="mt-8 rounded-xl border border-brand-line bg-brand-sky-soft p-4 text-sm text-brand-ink"
+                  className={`mt-8 rounded-xl border border-brand-line bg-brand-sky-soft p-4 ${BODY_TEXT} text-brand-ink`}
                 >
                   {t("dutchOnlyNotice")}
                 </p>

@@ -1,9 +1,9 @@
 /**
  * Body-copy size for every paragraph on the site.
  *
- * `text-body` is generated from the `--text-body` theme token in globals.css,
- * which carries both the fluid font-size and its line-height — see that file for
- * why the size scales with the viewport instead of sitting at a fixed 12px.
+ * `text-body` is generated from the `--text-body` theme token in globals.css:
+ * a fixed 12px with its line-height (Janne, 2026-12-01: paragraphs 12px
+ * everywhere).
  *
  * Apply this to the paragraph itself, or to a wrapper when several paragraphs
  * sit together (e.g. the home hero's intro block). Titles, labels, buttons and
@@ -12,11 +12,11 @@
 export const BODY_TEXT = "text-body";
 
 /**
- * Body copy inside a card: 13px on the board against body's 12px (Janne,
- * 2026-10-16). Same fluid logic as `text-body`: 0.86vw == 13px at 1512, a 13px
- * floor below that and a cap for ultrawide screens.
+ * Body copy inside a card. It was 13px (Janne, 2026-10-16); since 2026-12-01
+ * every paragraph is 12px, so it is the same as `BODY_TEXT`. Kept as its own
+ * name so the card paragraphs can differ again without hunting them down.
  */
-export const CARD_TEXT = "text-[clamp(0.8125rem,0.86vw,1.15rem)] leading-normal";
+export const CARD_TEXT = "text-body";
 
 /**
  * Width of a `SectionHeading`'s icon column — the BookMark glyph plus the grid's

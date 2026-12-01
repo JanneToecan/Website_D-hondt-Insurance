@@ -22,19 +22,12 @@
   --font-sans-italic: var(--font-poppins-italic);
   --font-mono: var(--font-geist-mono);
 
-  /* Body copy. The wireframes are drawn on a 1512px board, where the designer
-     specced paragraphs at 12px. But everything around them — columns, photos,
-     gutters — is sized in fr/%, so on a wider screen the layout grows while a
-     fixed 12px does not, and the type reads smaller than it did on the board.
-     Hence a fluid size rather than a fixed one:
-
-         0.7937vw == 12px exactly at the 1512px design width
-
-     Below 1512px it holds at the 12px floor, matching the board. Above it the
-     text grows with the layout, capping at 17px (~2140px viewport) so it can't
-     run away on an ultrawide monitor. Declaring it in Tailwind's `--text-*`
-     namespace is what generates the `text-body` utility. */
-  --text-body: clamp(0.75rem, 0.7937vw, 1.0625rem);
+  /* Body copy: 12px everywhere, at every screen width (Janne, 2026-12-01).
+     It used to grow with the viewport above the 1512px design board
+     (clamp(0.75rem, 0.7937vw, 1.0625rem)); she wants the drawn 12px instead.
+     Declaring it in Tailwind's `--text-*` namespace is what generates the
+     `text-body` utility. */
+  --text-body: 0.75rem;
   --text-body--line-height: 1.5;
 }
 

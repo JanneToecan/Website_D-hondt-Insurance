@@ -180,7 +180,7 @@ export function InsuranceTabs({
               )}
               {/* Justified, so the lines run edge to edge across the photo's width
                   (Janne, 2026-10-16). */}
-              <p className="mt-4 text-sm text-brand-ink">
+              <p className={`mt-4 ${BODY_TEXT} text-brand-ink`}>
                 {t.rich("InsuranceDetail.questions", {
                   link: (chunks) => (
                     <Link
