@@ -8,8 +8,8 @@ import { BODY_TEXT } from "@/components/ui/typography";
 
 /**
  * "Digitalisering troef": arch photo left, starting on the page's left edge
- * (see AboutFrame), prose + tools CTA right, ending on the right edge so
- * both margins are equal (2026-12-02).
+ * (see AboutFrame), prose + tools CTA right. As originally designed: photo
+ * and text meet in the middle of the page (Janne, 2026-12-02).
  */
 export function AboutDigital() {
   const t = useTranslations("About.digital");
@@ -25,10 +25,10 @@ export function AboutDigital() {
           alt={t("image")}
           mask="arch-tr"
           sizes="(min-width: 1024px) 28rem, 100vw"
-          className={`${SIDE_PHOTO_ASPECT} w-full ${SIDE_COLUMN}`}
+          className={`${SIDE_PHOTO_ASPECT} w-full ${SIDE_COLUMN} lg:justify-self-end`}
         />
 
-        <div className={`${SIDE_COLUMN} lg:justify-self-end`}>
+        <div className={SIDE_COLUMN}>
           <SectionHeading
             description={
               <p

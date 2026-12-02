@@ -16,10 +16,10 @@ export function AboutFigures() {
   // (2026-12-01).
   return (
     <AboutFrame className="py-20 lg:py-28">
-      <div className="grid gap-10 lg:grid-cols-[1fr_auto] lg:items-start lg:gap-8">
+      <div className="grid gap-10 lg:grid-cols-[1fr_auto_1fr] lg:items-start lg:gap-8">
         <SectionHeading>{t("title")}</SectionHeading>
 
-        <ul className="space-y-6 lg:justify-self-end">
+        <ul className="space-y-6">
           {ABOUT_FIGURES.map((figure) => (
             <li
               key={figure.key}
@@ -39,6 +39,10 @@ export function AboutFigures() {
             </li>
           ))}
         </ul>
+
+        {/* Balances the first track so the figures stay page-centred, as
+            originally designed (Janne, 2026-12-02). */}
+        <div aria-hidden className="hidden lg:block" />
 
       </div>
     </AboutFrame>
