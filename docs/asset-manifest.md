@@ -281,6 +281,7 @@ run the other way round, so the bar follows the blocks.
 | Web (public/images/) | Master (docs/assets/photos/) | Original delivered name |
 |---|---|---|
 | `about/team-container-terminal.webp` | `about/team-container-terminal.png` | `Over ons/148 D'hondt Insurance (59 of 80).png` |
+| `about/team-reach-stacker.webp` | `about/team-reach-stacker.jpg` | `148_Dhondt_Insurance.jpg` (2026-12-02: replaces team-container-terminal as the Over ons hero, 2576px wide, crop `object-[50%_22%]`) |
 | ~~`about/dhondt-insurance-building.webp`~~ (removed 2026-10-19) | `about/dhondt-insurance-building.png` | `Over ons/D'hondt_Insurance_Building.png` |
 | `about/louic-matthijs.webp` | `about/louic-matthijs.jpg` | `Over ons/impakt 20250527-131.jpg` |
 | `about/kurt-dhondt.webp` | `about/kurt-dhondt.jpg` | `Over ons/impakt 20250527-132.jpg` |

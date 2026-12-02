@@ -9,7 +9,10 @@ export function AboutHero() {
 
   return (
     <PageHero
-      src="/images/about/team-container-terminal.webp"
+      src="/images/about/team-reach-stacker.webp"
+      // The team photo of 2026-12-02 is taller (2576×1145) than the strip it
+      // fills, so the crop sits high enough to keep the top row's heads in.
+      imgClassName="object-[50%_22%]"
       alt={t("heroImage")}
       title={t("title")}
       eyebrow={t("eyebrow")}
