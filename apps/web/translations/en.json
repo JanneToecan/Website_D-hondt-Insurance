@@ -2422,6 +2422,40 @@
     "employmentLabel": "Employment type",
     "empty": "There are currently no open positions. Feel free to send us a spontaneous application.",
     "vacancies": {
+      "private-client-account-manager": {
+        "title": "Account manager, private clients",
+        "location": "Sint-Andries (Bruges)",
+        "contract": "Full-time - immediate start",
+        "intro": "Alongside our strong position in business insurance (transport, fleets, fire, liability, cyber), we want to keep growing our private-client portfolio. For that we are looking for a driven account manager to help build it.\n\nAs account manager for private clients, you are the commercial point of contact for our private clients and prospects. You advise them on both non-life and life insurance, including car insurance, home and fire insurance, family liability, legal assistance, hospitalisation and dental cover, and life insurance: pension savings, long-term savings and death cover.",
+        "tasks": [
+          "You actively build new client relationships: prospecting, following up leads and referrals, meetings at the office or at the client's home.",
+          "You manage and develop an existing private-client portfolio: annual reviews, opportunities for additional policies, client retention.",
+          "You map the client's needs and turn them into clear advice.",
+          "You request quotes from several insurers, compare them and present a clear proposal to the client.",
+          "You negotiate premiums and terms with insurers.",
+          "You keep close track of your files and commercial activity in our CRM system.",
+          "You work closely with our back office and claims handlers, so the client is well looked after from A to Z.",
+          "You help reach clear commercial targets for new business and portfolio growth."
+        ],
+        "profile": [
+          "You have a bachelor's degree or an equivalent level through experience.",
+          "You have at least 2 to 3 years' experience selling insurance or financial products (broker, agency, bank or insurer).",
+          "You meet the FSMA knowledge requirements (PCP or responsible for distribution), or are willing to obtain them shortly.",
+          "You are commercially minded, get energy from client contact and take the initiative.",
+          "You work in a structured and independent way, and follow up your appointments and files closely.",
+          "You communicate fluently and clearly, orally and in writing.",
+          "You speak fluent Dutch; good French is a plus.",
+          "You hold a category B driving licence."
+        ],
+        "offer": [
+          "An engaging, commercial role with plenty of autonomy at a growing, independent broker.",
+          "Fair pay: a fixed salary plus a variable part linked to your results.",
+          "A company car, laptop and mobile phone.",
+          "Meal vouchers, group insurance and hospitalisation insurance.",
+          "Training and support, both technical and commercial.",
+          "A close-knit team with short decision lines."
+        ]
+      },
       "account-manager-boar": {
         "title": "Account Manager Non-Life Insurance",
         "location": "Sint-Andries (Bruges)",

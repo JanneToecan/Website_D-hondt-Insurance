@@ -2967,6 +2967,40 @@
     "employmentLabel": "Type aanstelling",
     "empty": "Er zijn momenteel geen openstaande vacatures. Stuur ons gerust een spontane sollicitatie.",
     "vacancies": {
+      "private-client-account-manager": {
+        "title": "Accountmanager particulieren",
+        "location": "Sint-Andries (Brugge)",
+        "contract": "Voltijds - onmiddellijke start",
+        "intro": "Naast onze sterke positie in bedrijfsverzekeringen (transport, wagenparken, brand, aansprakelijkheid, cyber) willen wij onze particuliere portefeuille verder laten groeien. Daarvoor zoeken wij een gedreven accountmanager die deze portefeuille mee uitbouwt.\n\nAls accountmanager particulieren ben je het commerciële aanspreekpunt voor onze particuliere klanten en prospecten. Je adviseert hen zowel in niet-leven (varia) als in leven, onder meer over autoverzekering, woning- en brandverzekering, familiale aansprakelijkheid, rechtsbijstand, hospitalisatie- en tandzorgverzekering, en levensverzekeringen: pensioensparen, langetermijnsparen en overlijdensdekking.",
+        "tasks": [
+          "Je bouwt actief nieuwe klantenrelaties op: prospectie, opvolging van leads en doorverwijzingen, afspraken op kantoor of bij de klant thuis.",
+          "Je beheert en ontwikkelt een bestaande particuliere portefeuille: jaarlijkse doorlichting, opportuniteiten voor bijkomende polissen, behoud van klanten.",
+          "Je brengt de behoeften van de klant in kaart en vertaalt die naar een helder advies.",
+          "Je vraagt offertes op bij verschillende verzekeraars, vergelijkt ze en stelt een duidelijk voorstel voor aan de klant.",
+          "Je onderhandelt met verzekeraars over premies en voorwaarden.",
+          "Je volgt je dossiers en commerciële activiteit nauwkeurig op in ons CRM-systeem.",
+          "Je werkt nauw samen met onze binnendienst en schadebeheerders, zodat de klant van A tot Z goed geholpen wordt.",
+          "Je werkt mee aan het behalen van duidelijke commerciële doelstellingen voor new business en portefeuillegroei."
+        ],
+        "profile": [
+          "Je hebt een bachelordiploma of gelijkwaardig niveau door ervaring.",
+          "Je hebt minstens 2 à 3 jaar ervaring in de verkoop van verzekeringen of financiële producten (makelaarskantoor, agentschap, bank of verzekeraar).",
+          "Je beschikt over de FSMA-kennisvereisten (PCP of verantwoordelijke distributie), of je bent bereid ze op korte termijn te behalen.",
+          "Je bent commercieel ingesteld, haalt energie uit klantencontact en durft zelf initiatief te nemen.",
+          "Je werkt gestructureerd en zelfstandig, en volgt je afspraken en dossiers strikt op.",
+          "Je communiceert vlot en duidelijk, mondeling en schriftelijk.",
+          "Je spreekt vloeiend Nederlands; een goede kennis van het Frans is een pluspunt.",
+          "Je hebt een rijbewijs B."
+        ],
+        "offer": [
+          "Een boeiende, commerciële functie met veel autonomie in een groeiend en onafhankelijk makelaarskantoor.",
+          "Een correcte verloning: een vast loon, aangevuld met een variabel gedeelte gekoppeld aan je resultaten.",
+          "Een bedrijfswagen, laptop en gsm.",
+          "Maaltijdcheques, groepsverzekering en hospitalisatieverzekering.",
+          "Opleiding en ondersteuning, zowel technisch als commercieel.",
+          "Een collegiaal team met korte beslissingslijnen."
+        ]
+      },
       "account-manager-boar": {
         "title": "Accountmanager BOAR-verzekeringen",
         "location": "Sint-Andries (Brugge)",

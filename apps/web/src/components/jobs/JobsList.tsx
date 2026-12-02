@@ -177,7 +177,7 @@ export function JobsList({ onApply }: { onApply: (vacancyKey: string) => void })
                             <h4 className="text-base font-semibold uppercase tracking-wide text-brand-navy">
                               {heading(v.key, "description")}
                             </h4>
-                            <p className={`mt-5 ${BODY_TEXT} leading-snug text-brand-slate`}>
+                            <p className={`mt-5 whitespace-pre-line ${BODY_TEXT} leading-snug text-brand-slate`}>
                               {t(`vacancies.${v.key}.intro`)}
                             </p>
                           </div>

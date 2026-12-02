@@ -1591,6 +1591,40 @@
     "employmentLabel": "Type de contrat",
     "empty": "Il n'y a actuellement aucun poste vacant. N'hésitez pas à nous envoyer une candidature spontanée.",
     "vacancies": {
+      "private-client-account-manager": {
+        "title": "Account manager particuliers",
+        "location": "Sint-Andries (Bruges)",
+        "contract": "Temps plein - entrée immédiate",
+        "intro": "Outre notre position forte en assurances d'entreprise (transport, flottes, incendie, responsabilité, cyber), nous voulons continuer à développer notre portefeuille de particuliers. Pour cela, nous cherchons un account manager motivé qui contribue à le développer.\n\nEn tant qu'account manager particuliers, vous êtes l'interlocuteur commercial de nos clients et prospects particuliers. Vous les conseillez aussi bien en non-vie (IARD) qu'en vie, notamment sur l'assurance auto, l'assurance habitation et incendie, la responsabilité civile familiale, la protection juridique, l'assurance hospitalisation et soins dentaires, et les assurances vie : épargne-pension, épargne à long terme et couverture décès.",
+        "tasks": [
+          "Vous développez activement de nouvelles relations clients : prospection, suivi des leads et des recommandations, rendez-vous au bureau ou au domicile du client.",
+          "Vous gérez et développez un portefeuille de particuliers existant : analyse annuelle, opportunités de polices supplémentaires, fidélisation des clients.",
+          "Vous identifiez les besoins du client et les traduisez en un conseil clair.",
+          "Vous demandez des offres à différents assureurs, les comparez et présentez une proposition claire au client.",
+          "Vous négociez les primes et les conditions avec les assureurs.",
+          "Vous suivez rigoureusement vos dossiers et votre activité commerciale dans notre CRM.",
+          "Vous travaillez en étroite collaboration avec notre service interne et nos gestionnaires sinistres, pour que le client soit bien aidé de A à Z.",
+          "Vous contribuez à atteindre des objectifs commerciaux clairs en matière de new business et de croissance du portefeuille."
+        ],
+        "profile": [
+          "Vous avez un diplôme de bachelier ou un niveau équivalent acquis par l'expérience.",
+          "Vous avez au moins 2 à 3 ans d'expérience dans la vente d'assurances ou de produits financiers (bureau de courtage, agence, banque ou assureur).",
+          "Vous disposez des connaissances professionnelles FSMA (PCP ou responsable de la distribution), ou vous êtes prêt(e) à les obtenir à court terme.",
+          "Vous avez l'esprit commercial, le contact client vous donne de l'énergie et vous osez prendre des initiatives.",
+          "Vous travaillez de manière structurée et autonome, et suivez rigoureusement vos rendez-vous et dossiers.",
+          "Vous communiquez de manière fluide et claire, à l'oral comme à l'écrit.",
+          "Vous parlez couramment le néerlandais ; une bonne connaissance du français est un atout.",
+          "Vous avez un permis B."
+        ],
+        "offer": [
+          "Une fonction commerciale passionnante avec beaucoup d'autonomie dans un bureau de courtage indépendant en croissance.",
+          "Une rémunération correcte : un salaire fixe, complété par une partie variable liée à vos résultats.",
+          "Une voiture de société, un ordinateur portable et un GSM.",
+          "Chèques-repas, assurance groupe et assurance hospitalisation.",
+          "Formation et accompagnement, tant techniques que commerciaux.",
+          "Une équipe soudée avec des lignes de décision courtes."
+        ]
+      },
       "account-manager-boar": {
         "title": "Account Manager Assurances Non-Vie",
         "location": "Sint-Andries (Bruges)",

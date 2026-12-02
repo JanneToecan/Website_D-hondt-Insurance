@@ -23,6 +23,12 @@ export type Vacancy = {
 };
 
 export const VACANCIES: Vacancy[] = [
+  // Added 2026-12-02 on top (Janne; text from "Account Manager Particulieren
+  // (m/v)"). Applications go to hr@, as the document asks.
+  {
+    key: "private-client-account-manager",
+    contactEmail: "hr@dhondt-insurance.com",
+  },
   {
     key: "account-manager-boar",
     contactEmail: "kurt.dhondt@dhondt-insurance.com",
