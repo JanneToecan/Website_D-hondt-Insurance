@@ -30,7 +30,9 @@ export function AboutDigital() {
         <div className={SIDE_COLUMN}>
           <SectionHeading
             description={
-              <p className={`mt-5 whitespace-pre-line ${BODY_TEXT} text-brand-ink`}>
+              <p
+                className={`mt-5 whitespace-pre-line ${BODY_TEXT} text-brand-ink`}
+              >
                 {t("body")}
               </p>
             }

@@ -81,7 +81,9 @@ export function PageHero({
         mask="none"
         priority
         sizes={
-          offsetForCard ? "(min-width: 640px) calc(100vw + 33rem), 100vw" : "100vw"
+          offsetForCard
+            ? "(min-width: 640px) calc(100vw + 33rem), 100vw"
+            : "100vw"
         }
         imgClassName={imgClassName}
         className={`w-full ${heightClassName} ${
@@ -104,7 +106,13 @@ export function PageHero({
                   {title}
                 </h1>
               }
-              description={<p className={`mt-4 whitespace-pre-line ${BODY_TEXT} text-brand-ink`}>{intro}</p>}
+              description={
+                <p
+                  className={`mt-4 whitespace-pre-line ${BODY_TEXT} text-brand-ink`}
+                >
+                  {intro}
+                </p>
+              }
             >
               {eyebrow}
             </SectionHeading>
@@ -113,7 +121,11 @@ export function PageHero({
               <h1 className="text-4xl font-semibold uppercase leading-none tracking-tight text-brand-navy lg:text-[45px]">
                 {title}
               </h1>
-              <p className={`mt-4 whitespace-pre-line ${BODY_TEXT} text-brand-ink`}>{intro}</p>
+              <p
+                className={`mt-4 whitespace-pre-line ${BODY_TEXT} text-brand-ink`}
+              >
+                {intro}
+              </p>
             </>
           )}
         </div>
@@ -130,16 +142,24 @@ export function PageHero({
           the paragraphs side by side from md, each opened by the short sky
           rule of the home hero, set a little airier than body copy. Same grid
           as SectionHeading with an invisible book icon, so the text starts
-          exactly on the card's text edge. */}
-      <div className="grid grid-cols-[auto_1fr] gap-x-2.5 bg-white pt-4 pr-6 pb-20 pl-6 sm:pt-16 sm:pr-10 sm:pl-10 lg:pt-24 lg:pb-28 lg:pl-20">
-        <BookMark className={`invisible ${HEADING_SIZE}`} />
-        <div className="grid max-w-[68rem] gap-10 md:grid-cols-2 md:gap-16 lg:gap-24">
-          {continuation.map((paragraph) => (
-            <div key={paragraph} className="max-w-[30rem]">
-              <span aria-hidden className="block h-1 w-12 bg-brand-sky" />
-              <p className={`mt-6 ${BODY_TEXT} leading-relaxed text-brand-ink`}>{paragraph}</p>
-            </div>
-          ))}
+          on the page frame of "Over ons" (AboutFrame), centred like the rest of the site. */}
+      <div className="bg-white pt-4 pb-20 sm:pt-16 lg:pt-24 lg:pb-28">
+        <div
+          className={`grid grid-cols-[auto_1fr] gap-x-2.5 mx-auto w-full max-w-7xl px-6 sm:px-10 lg:px-12`}
+        >
+          <BookMark className={`invisible ${HEADING_SIZE}`} />
+          <div className="grid max-w-[68rem] gap-10 md:grid-cols-2 md:gap-16 lg:gap-24">
+            {continuation.map((paragraph) => (
+              <div key={paragraph} className="max-w-[30rem]">
+                <span aria-hidden className="block h-1 w-12 bg-brand-sky" />
+                <p
+                  className={`mt-6 ${BODY_TEXT} leading-relaxed text-brand-ink`}
+                >
+                  {paragraph}
+                </p>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </>

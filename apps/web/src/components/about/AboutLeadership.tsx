@@ -35,7 +35,9 @@ export function AboutLeadership() {
         <AboutFrame>
           <div className="grid gap-6 lg:grid-cols-[1fr_auto] lg:items-start lg:gap-16">
             <SectionHeading>{t("title")}</SectionHeading>
-            <p className={`max-w-sm ${BODY_TEXT} text-brand-ink`}>{t("intro")}</p>
+            <p className={`max-w-sm ${BODY_TEXT} text-brand-ink`}>
+              {t("intro")}
+            </p>
           </div>
 
           {/* Three portraits since 2026-11-30: three columns, held to about

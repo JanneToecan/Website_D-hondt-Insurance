@@ -1,15 +1,15 @@
 import type { ReactNode } from "react";
 
 /**
- * The page frame of "Over ons" (2026-12-01). Every section starts on the same
- * left edge as the hero card's text: 1.5rem on a phone, 2.5rem from sm, 5rem
- * from lg, the hero card's own padding. The content is held to 80rem but not
- * centred, so on very wide screens it stays on that edge instead of drifting
- * away from the hero.
- *
- * The site-wide <Container> is centred at max-w-7xl with 2.5-3rem padding;
- * on this page that gave a second left edge next to the hero's.
+ * The page frame of "Over ons" (2026-12-02): the site's own centred frame
+ * (max-w-7xl, like <Container> and the footer), so on wide screens the page
+ * keeps the same margins as every other page instead of hugging the left
+ * edge. On a phone it keeps 1.5rem, like the hero card. Every section of the
+ * page, the intro continuation included, sits in this one frame, so they all
+ * share one left and one right edge.
  */
+export const ABOUT_FRAME = "mx-auto w-full max-w-7xl px-6 sm:px-10 lg:px-12";
+
 export function AboutFrame({
   children,
   className = "",
@@ -17,9 +17,5 @@ export function AboutFrame({
   children: ReactNode;
   className?: string;
 }) {
-  return (
-    <div className={`w-full px-6 sm:px-10 lg:px-20 ${className}`}>
-      <div className="max-w-[80rem]">{children}</div>
-    </div>
-  );
+  return <div className={`${ABOUT_FRAME} ${className}`}>{children}</div>;
 }
