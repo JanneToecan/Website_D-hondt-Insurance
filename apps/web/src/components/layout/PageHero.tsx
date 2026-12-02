@@ -148,9 +148,9 @@ export function PageHero({
           className={`grid grid-cols-[auto_1fr] gap-x-2.5 mx-auto w-full max-w-7xl px-6 sm:px-10 lg:px-12`}
         >
           <BookMark className={`invisible ${HEADING_SIZE}`} />
-          <div className="grid max-w-[68rem] gap-10 md:grid-cols-2 md:gap-16 lg:gap-24">
+          <div className="grid gap-10 md:grid-cols-2 md:gap-16 lg:gap-24">
             {continuation.map((paragraph) => (
-              <div key={paragraph} className="max-w-[30rem]">
+              <div key={paragraph}>
                 <span aria-hidden className="block h-1 w-12 bg-brand-sky" />
                 <p
                   className={`mt-6 ${BODY_TEXT} leading-relaxed text-brand-ink`}

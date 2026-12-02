@@ -8,7 +8,8 @@ import { BODY_TEXT } from "@/components/ui/typography";
 
 /**
  * "Digitalisering troef": arch photo left, starting on the page's left edge
- * (see AboutFrame), prose + tools CTA right.
+ * (see AboutFrame), prose + tools CTA right, ending on the right edge so
+ * both margins are equal (2026-12-02).
  */
 export function AboutDigital() {
   const t = useTranslations("About.digital");
@@ -27,7 +28,7 @@ export function AboutDigital() {
           className={`${SIDE_PHOTO_ASPECT} w-full ${SIDE_COLUMN}`}
         />
 
-        <div className={SIDE_COLUMN}>
+        <div className={`${SIDE_COLUMN} lg:justify-self-end`}>
           <SectionHeading
             description={
               <p
