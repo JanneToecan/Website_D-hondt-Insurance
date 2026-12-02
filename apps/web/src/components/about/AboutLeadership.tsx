@@ -40,16 +40,16 @@ export function AboutLeadership() {
             </p>
           </div>
 
-          {/* Three portraits since 2026-11-30: three columns, held to about
-              the width four had, so each portrait keeps its size. */}
-          <ul className="mt-14 grid grid-cols-2 gap-x-8 gap-y-10 sm:max-w-2xl sm:grid-cols-3 lg:max-w-[54rem] lg:gap-x-16">
+          {/* Three portraits across the full width of the frame, larger and
+              with more air under the heading (Janne, 2026-12-02). */}
+          <ul className="mt-16 grid grid-cols-2 gap-x-8 gap-y-12 sm:grid-cols-3 lg:mt-24 lg:gap-x-16">
             {LEADERSHIP.map((member) => (
               <li key={member.name}>
                 <Photo
                   src={member.image}
                   alt={member.name}
                   mask="dome"
-                  sizes="(min-width: 640px) 22vw, 45vw"
+                  sizes="(min-width: 1280px) 384px, (min-width: 640px) 30vw, 45vw"
                   imgClassName={PORTRAIT_FOCUS[member.focus]}
                   className="aspect-[270/285] w-full"
                 />
