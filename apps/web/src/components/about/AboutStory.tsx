@@ -1,8 +1,7 @@
 import { useTranslations } from "next-intl";
 import { ABOUT_FRAME } from "@/components/about/AboutFrame";
-import { Photo } from "@/components/ui/Photo";
+import { ABOUT_FIGURES } from "@/config/leadership";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { SIDE_COLUMN, SIDE_PHOTO_ASPECT } from "@/components/ui/textWidths";
 import { BODY_TEXT } from "@/components/ui/typography";
 
 /**
@@ -17,6 +16,7 @@ import { BODY_TEXT } from "@/components/ui/typography";
  */
 export function AboutStory() {
   const t = useTranslations("About.story");
+  const figures = useTranslations("About.figures");
 
   return (
     <section className="bg-brand-sky-soft">
@@ -26,7 +26,7 @@ export function AboutStory() {
         <SectionHeading
           description={
             <p
-              className={`mt-6 max-w-[32rem] whitespace-pre-line ${BODY_TEXT} leading-relaxed text-brand-ink`}
+              className={`mt-6 whitespace-pre-line ${BODY_TEXT} leading-relaxed text-brand-ink`}
             >
               {t("body")}
             </p>
@@ -35,13 +35,21 @@ export function AboutStory() {
           {t("title")}
         </SectionHeading>
 
-        <Photo
-          src="/images/jobs/team-working-office-desk.webp"
-          alt={t("image")}
-          mask="arch-tl"
-          sizes="(min-width: 1024px) 28rem, 100vw"
-          className={`${SIDE_PHOTO_ASPECT} w-full ${SIDE_COLUMN} lg:w-md`}
-        />
+        <ul className="space-y-6 lg:translate-x-[100px] lg:translate-y-[1.5rem]">
+          {ABOUT_FIGURES.map((figure) => (
+            <li
+              key={figure.key}
+              className="grid grid-cols-[4.5rem_1fr] items-end gap-x-3"
+            >
+              <span className="-mb-[0.2em] text-right text-5xl font-bold leading-none tabular-nums text-brand-navy">
+                {figure.value}
+              </span>
+              <span className="border-b-2 border-brand-navy pb-2 pr-8 text-base font-semibold uppercase tracking-wide text-brand-navy">
+                {figures(figure.key)}
+              </span>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   );
