@@ -4,6 +4,7 @@
     "personal": "Privat",
     "sectors": "Branchen",
     "insurances": "Lösungen",
+    "personalInsurances": "Persönliche Versicherungen",
     "tools": "Digitale Tools",
     "contact": "Kontakt",
     "about": "Über uns",
@@ -72,7 +73,9 @@
         "cta": "Kontaktieren Sie uns",
         "personalBody": "Nicht sicher, welche Versicherung Sie brauchen? Unsere Spezialisten helfen Ihnen gerne weiter.",
         "personalCta": "Kontaktieren Sie uns"
-      }
+      },
+      "eyebrowAll": "Alle Versicherungen für Unternehmen",
+      "eyebrowPersonal": "Unsere persönlichen Versicherungen"
     },
     "jobs": {
       "title": "Jobs – komm arbeiten bei D'hondt Insurance!",
@@ -154,6 +157,30 @@
     "sportEvent": {
       "label": "Sport & Event",
       "teaser": "Versichert beim Sport und bei Veranstaltungen."
+    },
+    "art": {
+      "label": "Kunst",
+      "teaser": "Schützen Sie Ihre Kunstwerke und Sammlung vor Diebstahl, Feuer und Beschädigung."
+    },
+    "pleasureBoats": {
+      "label": "Sportboote",
+      "teaser": "Ihr Boot ist auf dem Wasser, im Winterlager und unterwegs versichert."
+    },
+    "legalAid": {
+      "label": "Rechtsschutz",
+      "teaser": "Bei einem Rechtsstreit stehen Sie nicht allein da und müssen sich von den Kosten nicht abschrecken lassen."
+    },
+    "hospitalisation": {
+      "label": "Krankenhausversicherung",
+      "teaser": "Wir übernehmen Ihre Krankenhauskosten, damit Sie sich auf Ihre Genesung konzentrieren können."
+    },
+    "pensionDeath": {
+      "label": "Pension & Todesfall",
+      "teaser": "Bauen Sie Ihre Pension auf und schützen Sie die Menschen, die Ihnen wichtig sind."
+    },
+    "businessLegalAid": {
+      "label": "Rechtsschutz",
+      "teaser": "Ein Rechtsstreit? Sie müssen ihn nicht allein bewältigen."
     }
   },
   "InsurancesPage": {
@@ -167,6 +194,13 @@
       "body": "Sicher und gut versichert unterwegs mit dem umfassendsten und sichersten Versicherungspaket für einen Transporteur. Lernen Sie das Transport Insurance Package von D'hondt Insurance kennen.",
       "cta": "Mehr Infos",
       "image": "LKW auf der Autobahn"
+    },
+    "personal": {
+      "title": "Persönliche Versicherungen",
+      "subtitle": "Gut versichert, zu Hause und unterwegs",
+      "intro": "Von Ihrem Zuhause und Ihrem Auto bis zu Ihrer Familie, Ihrer Freizeit und Ihrer späteren Pension: Wir suchen für jedes Risiko den passenden Schutz. Klare Beratung, ohne Kleingedrucktes.",
+      "imageLeft": "Eine Familie fährt gemeinsam mit dem Fahrrad durch die Berge",
+      "imageRight": "Hände um ein Modellhaus"
     }
   },
   "Approach": {
@@ -189,6 +223,10 @@
       "three": {
         "title": "Die ideale Lösung",
         "body": "Auf Basis aller gesammelten Informationen schlagen wir ein maßgeschneidertes Versicherungspaket vor. Wir kombinieren verschiedene Policen, sodass alles, was Ihnen wichtig ist, gut versichert ist. So können Sie sicher sein, dass Sie einen vollständigen, genau auf Ihr Unternehmen abgestimmten Schutz haben."
+      },
+      "four": {
+        "title": "Wir bleiben Ihr Ansprechpartner",
+        "body": "Nach der Unterzeichnung beginnt unsere Arbeit erst richtig. Wir kümmern uns um Änderungen und Bescheinigungen, unterstützen Sie im Schadenfall und prüfen jedes Jahr gemeinsam, ob noch alles passt."
       }
     }
   },
@@ -198,16 +236,18 @@
     "intro": "Wir sind der Versicherer jedes KMU. Spediteur, Bauunternehmen oder Profisportler? Wir sprechen Ihre Sprache – im wörtlichen wie im übertragenen Sinne. Bei uns gibt es keine Zwischenhändler oder komplizierten Konstruktionen, sondern einfach eine zielgerichtete, transparente Beratung.",
     "story": {
       "title": "Eine internationale Geschichte",
+      "image": "Kollegen bei der Arbeit in unserem Büro in Brügge",
       "body": "Vor mehr als 20 Jahren sind wir einem unserer Kunden nach Polen gefolgt. Diese internationale Präsenz ist in den letzten 5 Jahren nur stärker geworden. Wir legen Wert darauf, Ihrem Unternehmen im Ausland denselben Service zu garantieren wie in Belgien. Wir arbeiten immer direkt mit ausländischen Versicherern zusammen. Unsere Leute, unser Service! Kein Aufwand mit Netzwerken oder dem Einschalten lokaler Makler.\n\nIn unseren strategisch wichtigsten Ländern (Polen, Deutschland) haben wir eigene Büros. In Spanien und Frankreich sind wir derzeit dabei, eigene Büros aufzubauen. Diese gründliche Internationalisierung führt dazu, dass wir bei D'hondt Insurance mehr als 13 verschiedene Sprachen sprechen."
     },
     "figures": {
       "title": "Ein paar Zahlen",
       "employees": "Mitarbeiter in unserem Unternehmen",
-      "languages": "Verschiedene Sprachen"
+      "languages": "Verschiedene Sprachen",
+      "offices": "Büros"
     },
     "leadership": {
       "title": "Lernen Sie unsere Geschäftsführung kennen",
-      "intro": "Bei D'hondt Insurance steht ein erfahrenes und engagiertes Führungsteam bereit, um Sie mit Fachwissen und Zuversicht durch Ihre Versicherungsentscheidungen zu begleiten.",
+      "intro": "Besuchen Sie eines unserer Büros oder lassen Sie uns zu Ihnen kommen. Ihre feste Ansprechperson ist auch direkt erreichbar.",
       "groupImage": "Das Führungsteam von D'hondt Insurance",
       "roles": {
         "directorChair": "Direktor / Vorsitzender des Vorstands",
@@ -236,6 +276,9 @@
     "heroImage": "Kollegen, die sich gemeinsam ein digitales Tool auf einem Laptop ansehen",
     "more": "Mehr erfahren",
     "videosEyebrow": "Unsere Tools in Aktion",
+    "personal": {
+      "intro": "Auch als Privatperson haben Sie bei D'hondt Insurance alles digital griffbereit. Mit Mobiss haben Sie Ihren Versicherungsnachweis immer dabei und können Schäden sofort melden. In der Kundenzone rufen Sie Ihre Policen und Akten ab, wann immer es Ihnen passt."
+    },
     "videos": {
       "mobility": "So funktioniert Mobility",
       "mobiss": "So funktioniert Mobiss"
@@ -264,7 +307,15 @@
     "energy": "Energie",
     "marine": "Marine",
     "retail": "Einzelhandel",
-    "selfEmployed": "Selbstständige"
+    "selfEmployed": "Selbstständige",
+    "transportLogistics": "Transport & Logistik",
+    "productionFood": "Produktion & Lebensmittel",
+    "tradeRetailHospitality": "Handel, Einzelhandel & Gastgewerbe",
+    "professionsIt": "Freie Berufe & IT",
+    "passengerTransport": "Personenverkehr & Busse",
+    "maritime": "Maritim",
+    "sportEvents": "Sport & Veranstaltungen",
+    "executivesHoldings": "Geschäftsführer & Holdinggesellschaften"
   },
   "SectorDetail": {
     "contactCta": "Kontakt aufnehmen",
@@ -1422,7 +1473,13 @@
       "attachments": "Anhänge hinzufügen (optional)",
       "privacy": "Ich stimme der <link>Datenschutzerklärung</link> von D'hondt Insurance zu.",
       "recaptcha": "Diese Website ist durch reCAPTCHA geschützt; es gelten die Datenschutzerklärung und die Nutzungsbedingungen von Google.",
-      "submit": "Schadenmeldung absenden"
+      "submit": "Schadenmeldung absenden",
+      "mainActivity": "Haupttätigkeit",
+      "attachmentsNote": "Max. 5 Dateien, insgesamt max. 10 MB (PDF, Foto, Word, Excel).",
+      "attachmentsTooMany": "Sie können höchstens {max} Dateien hinzufügen.",
+      "attachmentsTooLarge": "Die Anhänge sind insgesamt zu groß (max. 10 MB).",
+      "attachmentsWrongType": "Wählen Sie eine PDF-, Foto-, Word- oder Excel-Datei.",
+      "attachmentsRemove": "Entfernen"
     },
     "status": {
       "submitting": "Wird gesendet …",
@@ -1463,7 +1520,10 @@
     "weekend": "Sa – So",
     "closed": "geschlossen",
     "support": "Beistand 24/7",
-    "newsletter": "Newsletter abonnieren"
+    "newsletter": "Newsletter abonnieren",
+    "mailUs": "Schreiben Sie uns",
+    "callUs": "Rufen Sie uns an",
+    "complaints": "Beschwerden"
   },
   "Contact": {
     "title": "Kontakt",
@@ -1487,7 +1547,12 @@
       "attachments": "Anhänge hinzufügen (optional)",
       "privacy": "Ich stimme der <link>Datenschutzerklärung</link> von D'hondt Insurance zu.",
       "recaptcha": "Diese Website ist durch reCAPTCHA geschützt; es gelten die Datenschutzerklärung und die Nutzungsbedingungen von Google.",
-      "submit": "Nachricht senden"
+      "submit": "Nachricht senden",
+      "attachmentsNote": "Max. 5 Dateien, insgesamt max. 10 MB (PDF, Foto, Word, Excel).",
+      "attachmentsTooMany": "Sie können höchstens {max} Dateien hinzufügen.",
+      "attachmentsTooLarge": "Die Anhänge sind insgesamt zu groß (max. 10 MB).",
+      "attachmentsWrongType": "Wählen Sie eine PDF-, Foto-, Word- oder Excel-Datei.",
+      "attachmentsRemove": "Entfernen"
     },
     "status": {
       "submitting": "Wird gesendet …",
@@ -1500,10 +1565,13 @@
     },
     "offices": {
       "eyebrow": "Unsere Büros",
-      "intro": "Bei D'hondt Insurance steht ein erfahrenes und engagiertes Führungsteam bereit, um Sie mit Fachwissen und Vertrauen bei Ihren Versicherungsentscheidungen zu begleiten.",
+      "intro": "Besuchen Sie eines unserer Büros oder lassen Sie uns zu Ihnen kommen. Ihre feste Ansprechperson ist auch direkt erreichbar.",
       "brugge": "Brügge",
       "moeskroen": "Mouscron",
-      "warsaw": "Warschau (Polen)"
+      "warsaw": "Warschau (Polen)",
+      "mapLabel": "Karte von Belgien und Polen mit unseren Büros in Brügge, Mouscron und Warschau",
+      "visitWebsite": "Website besuchen",
+      "viewOnMap": "Auf der Karte ansehen"
     }
   },
   "Jobs": {
@@ -1523,6 +1591,40 @@
     "employmentLabel": "Art der Beschäftigung",
     "empty": "Derzeit gibt es keine offenen Stellen. Senden Sie uns gerne eine Initiativbewerbung.",
     "vacancies": {
+      "private-client-account-manager": {
+        "title": "Kundenbetreuer Privatkunden",
+        "location": "Sint-Andries (Brügge)",
+        "contract": "Vollzeit – sofortiger Einstieg",
+        "intro": "Neben unserer starken Position in der Unternehmensversicherung (Transport, Fuhrparks, Feuer, Haftpflicht und Cyber) möchten wir unser Privatkundengeschäft weiter ausbauen. Dafür suchen wir eine engagierte Kundenbetreuerin oder einen engagierten Kundenbetreuer, die oder der dieses Portfolio mitentwickelt.\n\nAls Kundenbetreuer für Privatkunden sind Sie die kommerzielle Ansprechperson für unsere Privatkunden und Interessenten. Sie beraten sie sowohl zu Nichtlebensversicherungen als auch zu Lebensversicherungen, unter anderem zu Kfz-, Wohngebäude- und Feuerversicherungen, Privathaftpflicht, Rechtsschutz, Krankenhaus- und Zahnversicherungen sowie Vorsorge- und Lebensversicherungen wie Pensionssparen, langfristigem Sparen und Todesfallschutz.",
+        "tasks": [
+          "Sie bauen aktiv neue Kundenbeziehungen auf: durch Akquise, Nachverfolgung von Leads und Empfehlungen sowie Termine im Büro oder beim Kunden zu Hause.",
+          "Sie betreuen und entwickeln ein bestehendes Privatkundenportfolio weiter: jährliche Überprüfung, Möglichkeiten für zusätzliche Policen und Kundenbindung.",
+          "Sie ermitteln die Bedürfnisse der Kunden und übersetzen diese in eine klare Beratung.",
+          "Sie holen Angebote bei verschiedenen Versicherern ein, vergleichen sie und unterbreiten den Kunden einen verständlichen Vorschlag.",
+          "Sie verhandeln mit Versicherern über Beiträge und Vertragsbedingungen.",
+          "Sie pflegen Ihre Akten und Vertriebsaktivitäten sorgfältig in unserem CRM-System.",
+          "Sie arbeiten eng mit unserem Innendienst und Schadenmanagement zusammen, damit die Kunden von Anfang bis Ende gut betreut werden.",
+          "Sie tragen dazu bei, klare Vertriebsziele für Neugeschäft und Portfoliowachstum zu erreichen."
+        ],
+        "profile": [
+          "Sie haben einen Bachelorabschluss oder vergleichbare Kenntnisse und Fähigkeiten durch Berufserfahrung.",
+          "Sie verfügen über mindestens 2 bis 3 Jahre Erfahrung im Vertrieb von Versicherungen oder Finanzprodukten, etwa bei einem Makler, einer Agentur, einer Bank oder einem Versicherer.",
+          "Sie erfüllen die FSMA-Kenntnisanforderungen (PCP oder verantwortliche Person für den Vertrieb) oder sind bereit, diese kurzfristig zu erwerben.",
+          "Sie sind vertriebsorientiert, haben Freude am Kundenkontakt und ergreifen selbst die Initiative.",
+          "Sie arbeiten strukturiert und selbstständig und behalten Termine und Vorgänge zuverlässig im Blick.",
+          "Sie kommunizieren mündlich und schriftlich klar und sicher.",
+          "Sie sprechen fließend Niederländisch; gute Französischkenntnisse sind von Vorteil.",
+          "Sie besitzen einen Führerschein der Klasse B."
+        ],
+        "offer": [
+          "Eine vielseitige Vertriebsfunktion mit viel Eigenständigkeit in einem wachsenden, unabhängigen Maklerbüro.",
+          "Eine faire Vergütung mit festem Gehalt und einem leistungsabhängigen variablen Anteil.",
+          "Ein Firmenwagen, Laptop und Mobiltelefon.",
+          "Essensgutscheine, Gruppenversicherung und Krankenhausversicherung.",
+          "Fachliche und vertriebliche Weiterbildung und Unterstützung.",
+          "Ein kollegiales Team mit kurzen Entscheidungswegen."
+        ]
+      },
       "account-manager-boar": {
         "title": "Account Manager Sachversicherungen",
         "location": "Sint-Andries (Brügge)",
@@ -1788,7 +1890,303 @@
       "news-updates": "Neuigkeiten & Updates",
       "tips-advice": "Tipps & Ratschläge"
     },
-    "articles": {}
+    "articles": {
+      "sellers-interest-cargo-insurance": {
+        "title": "Verkäuferinteresse: Sind Sie beim Gütertransport finanziell gut abgesichert?",
+        "excerpt": "Das Verkäuferinteresse ist ein Begriff aus dem Transport- und Versicherungsrecht. Es handelt sich um eine Zusatzdeckung zur Gütertransportversicherung, die das finanzielle Risiko des Verkäufers schützt, wenn Waren während des Transports beschädigt werden oder verloren gehen.",
+        "body": [
+          "## Was ist das?",
+          "Das Verkäuferinteresse ist ein Begriff aus dem Transport- und Versicherungsrecht. Es handelt sich um eine Zusatzdeckung zur Gütertransportversicherung, die das finanzielle Risiko des Verkäufers schützt, wenn Waren während des Transports beschädigt werden oder verloren gehen.",
+          "## Warum ist diese Deckung nötig?",
+          "Im internationalen Handel, der häufig durch Incoterms geregelt wird, geht das Transportrisiko manchmal schon sehr früh auf den Käufer über, zum Beispiel sobald die Waren das Werk des Verkäufers verlassen. Der Käufer ist dann für die Versicherung des Transports verantwortlich.",
+          "Für den Verkäufer kann jedoch ein Problem entstehen, wenn:",
+          "• die Waren unterwegs beschädigt werden oder verloren gehen.",
+          "• der Käufer die Rechnung noch nicht oder nicht vollständig bezahlt hat.",
+          "• der Käufer anschließend die Zahlung verweigert oder die Dokumente nicht annimmt, weil die Waren beschädigt sind, oder weil er zahlungsunfähig wird.",
+          "Da das Risiko offiziell bereits beim Käufer lag, kann der Verkäufer grundsätzlich keine Ansprüche aus einer gewöhnlichen Transportversicherung geltend machen. Er hat aber weiterhin ein wirtschaftliches Interesse: Zahlt der Käufer nicht, möchte der Verkäufer die beschädigte Ware zurückerhalten oder den Schaden anderweitig geltend machen können.",
+          "## Was leistet die Deckung des Verkäuferinteresses?",
+          "Mit einer Klausel zum Verkäuferinteresse, die häufig in den Allgemeinen Bedingungen einer offenen Transportpolice enthalten ist, kann die Versicherung einspringen, wenn nicht bezahlt wird und die Transportversicherung der säumigen Partei keine Deckung bietet oder diese Partei nicht mitwirkt. Diese Deckung wird üblicherweise von der interessierten Partei abgeschlossen, also von derjenigen, die dafür am besten aufgestellt ist.",
+          "Die Deckung bietet damit ein finanzielles Sicherheitsnetz, wenn ein versicherter Transportschaden oder Verlust dazu führt, dass der noch offene Teil des Verkaufspreises nicht eingezogen werden kann.",
+          "## Wichtiger Hinweis",
+          "Das Verkäuferinteresse (Seller’s Interest / Contingency) gilt für Transporte, bei denen das Risiko eines Verlusts oder einer Beschädigung vertraglich bereits auf eine andere Partei übergegangen ist.",
+          "Diese Deckung kommt außerdem nur bei Jahrespolicen mit Vorschuss und Abrechnung zum Tragen, nicht bei Deklarationspolicen.",
+          "Haben Sie Fragen zum Verkäuferinteresse oder möchten Sie wissen, ob diese Deckung in Ihrer Transportversicherung enthalten ist? Wenden Sie sich gerne für eine persönliche Beratung an Ihren Versicherungsmakler."
+        ]
+      },
+      "vehicle-inspection-rules-flanders": {
+        "title": "Technische Fahrzeugprüfung in Flandern wird gelockert: Was bedeutet das für Sie?",
+        "excerpt": "Die flämische Regierung hat die Vorschriften für die technische Fahrzeugprüfung angepasst. Die Prüfung bleibt bestehen und ist weiterhin wichtig für die Verkehrssicherheit, doch die Regeln werden in mehreren Punkten einfacher und weniger streng.",
+        "body": [
+          "## Worum geht es?",
+          "Die flämische Regierung hat die Vorschriften für die regelmäßige technische Fahrzeugprüfung angepasst. Die Prüfung bleibt bestehen und ist weiterhin wichtig für die Verkehrssicherheit, doch die Regeln werden in mehreren Punkten einfacher und weniger streng als bisher.",
+          "Konkret müssen viele Fahrzeuge künftig seltener zur Prüfung. Außerdem müssen Sie bei der Prüfung keinen Versicherungsnachweis mehr vorlegen, und bei einem schwerwiegenden Mangel erhalten Sie mehr Zeit für die Reparatur Ihres Fahrzeugs. Auch die verpflichtende Gebrauchtwagenprüfung beim Verkauf eines Autos entfällt in vielen Fällen.",
+          "Die Änderung folgt dem Grundsatz „kein Gold-Plating“: Flandern hatte bisher in mehreren Bereichen strengere Regeln als von der EU vorgeschrieben. Mit der Reform nähert sich die flämische Regelung der europäischen Richtlinie an. Dadurch sollen die Prüfstellen entlastet und der Service für die Bürgerinnen und Bürger verbessert werden.",
+          "## Wann treten die Änderungen in Kraft?",
+          "Die flämische Regierung hat die neuen Regeln am 10. Juli 2026 endgültig verabschiedet. Die Reform tritt in zwei Phasen in Kraft:",
+          "• Ab dem 1. September 2026 gelten die meisten Änderungen: die neuen Prüfintervalle, der Wegfall des Versicherungsnachweises bei der Prüfung und die längere Reparaturfrist bei einem schwerwiegenden Mangel.",
+          "• Ab dem 1. Januar 2027 entfällt die verpflichtende Gebrauchtwagenprüfung beim Verkauf eines Fahrzeugs in Flandern, ausgenommen importierte Fahrzeuge (siehe unten).",
+          "Für leichte Nutzfahrzeuge wird die neue Regel je nach Alter des Fahrzeugs schrittweise eingeführt: ab dem 1. September 2026 für Fahrzeuge bis zu 4 Jahren, ab dem 1. September 2027 für Fahrzeuge bis zu 8 Jahren und ab dem 1. September 2028 für Fahrzeuge über 8 Jahren.",
+          "## Was ändert sich genau?",
+          "Es wird unterschieden zwischen den Änderungen ab dem 1. September 2026 und den zusätzlichen Änderungen ab dem 1. Januar 2027:",
+          "• Ab dem 1. September 2026: Pkw müssen unabhängig vom Alter alle 2 Jahre zur Prüfung. Die jährliche Prüfung älterer Fahrzeuge entfällt. Auch leichte Nutzfahrzeuge, Anhänger, land- und forstwirtschaftliche Fahrzeuge sowie Zirkus- und Jahrmarktfahrzeuge werden statt jährlich nur noch alle 2 Jahre geprüft. Fahrschulwagen, Taxis, Krankenwagen, Busse und Reisebusse müssen künftig jährlich statt alle 3 oder 6 Monate geprüft werden. Eine separate Prüfung der Anhängerkupplung und ein Versicherungsnachweis sind nicht mehr nötig. Bei einem schwerwiegenden Mangel haben Sie 2 Monate statt 15 Tage für die Reparatur; bei einem kleinen Verwaltungsfehler erhalten Sie künftig einen regulären Prüfbericht.",
+          "• Ab dem 1. Januar 2027: Beim Verkauf eines Autos oder Motorrads in Flandern entfällt die verpflichtende Gebrauchtwagenprüfung. Für importierte Fahrzeuge bleibt sie zum Schutz des Käufers und des Fahrzeugs vorgeschrieben. Eine freiwillige Prüfung vor dem Verkauf, etwa um einem Käufer Sicherheit zu geben, ist weiterhin möglich.",
+          "## Für wen ist das wichtig?",
+          "Fast alle Autobesitzer in Flandern sind betroffen: Die neue zweijährliche Prüfung für alle Pkw betrifft die größte Fahrzeuggruppe auf den Straßen. Auch Fahrer leichter Nutzfahrzeuge, Anhänger, Taxis, Fahrschulwagen und Busse werden die Änderungen bemerken. Dasselbe gilt für alle, die ab 2027 einen Gebrauchtwagen kaufen oder verkaufen.",
+          "Haben Sie Fragen dazu, was diese Änderungen konkret für Ihre Situation bedeuten? Wenden Sie sich gerne für eine persönliche Beratung an Ihren Versicherungsmakler."
+        ]
+      },
+      "right-to-be-forgotten-insurance": {
+        "title": "Das Recht auf Vergessenwerden in Belgien (Krankheit und Versicherung)",
+        "excerpt": "Das Recht auf Vergessenwerden soll Menschen, die eine schwere Krankheit wie Krebs oder eine chronische Erkrankung hatten, den Zugang zu bestimmten Versicherungen erleichtern.",
+        "body": [
+          "## Was ist das?",
+          "Das Recht auf Vergessenwerden soll Menschen, die eine schwere Krankheit wie Krebs oder eine chronische Erkrankung hatten, den Zugang zu bestimmten Versicherungen erleichtern. Es handelt sich um eine gesetzliche Regelung, die Versicherern verbietet, frühere Gesundheitsprobleme dauerhaft als Grund für eine Ablehnung oder einen höheren Beitrag heranzuziehen.",
+          "Unter bestimmten Voraussetzungen dürfen Versicherer eine frühere Erkrankung bei der Beurteilung eines Versicherungsantrags nicht mehr berücksichtigen. Das gilt nicht nur für Krebs, sondern auch für andere chronische Erkrankungen wie HIV, Hepatitis oder Mukoviszidose.",
+          "Wer dieses Recht in Anspruch nehmen kann, zahlt nicht nur weniger für die Versicherung, sondern darf auch nicht mehr abgelehnt werden.",
+          "## Wann wurde es eingeführt?",
+          "Bei Restschuldversicherungen gilt das Recht auf Vergessenwerden bereits seit 2019. Menschen mit einer chronischen Erkrankung und ehemalige Krebspatientinnen und -patienten hatten große Schwierigkeiten, eine solche Versicherung abzuschließen, oder mussten hohe Beiträge zahlen. Seit 2019 dürfen Versicherer bei der Risikobeurteilung Erkrankungen nicht mehr berücksichtigen, deren Behandlung erfolgreich abgeschlossen wurde.",
+          "Seit 2022 gilt das Recht auf Vergessenwerden auch beim Abschluss einer Einkommensausfallversicherung.",
+          "## Wie funktioniert die Regelung heute?",
+          "Bei Krebs und chronischen Erkrankungen gelten unterschiedliche Regeln:",
+          "• Krebs: Die Offenlegungspflicht entfällt, wenn jemand seit mindestens fünf Jahren krebsfrei ist und es in diesem Zeitraum keinen Rückfall gab. Für bestimmte Krebsarten gelten noch kürzere Fristen.",
+          "• Chronische Erkrankungen: Hier bleibt die Offenlegungspflicht bestehen. Versicherer dürfen die Auswirkungen der Erkrankung jedoch nicht frei beurteilen, sondern müssen sich an einen gesetzlichen Referenzraster halten, der die maximalen Zuschläge und Bedingungen festlegt.",
+          "Seit dem 1. Juni 2026 müssen ehemalige Krebspatientinnen und -patienten, die die gesetzlichen Voraussetzungen erfüllen, ihre frühere Krebserkrankung bei einem Versicherungsantrag außerdem nicht mehr angeben.",
+          "## Was hat sich am 1. Juni 2026 geändert?",
+          "Das Gesetz vom 20. Januar 2025 hat das Recht auf Vergessenwerden ausgeweitet. Es ändert das Versicherungsgesetz vom 4. April 2014 und ist am 1. Juni 2026 in Kraft getreten.",
+          "Die Erweiterung bringt drei wichtige Vorteile:",
+          "## 1. Keine Offenlegungspflicht mehr für bestimmte ehemalige Krebspatienten",
+          "Wer in den fünf Jahren nach Ende der Behandlung keinen Rückfall hatte, muss die Krebserkrankung bei einem Versicherungsantrag nicht mehr angeben. Damit ist am stärksten gewährleistet, dass der Versicherer diese frühere Erkrankung nicht mehr berücksichtigt. Bestimmte Krebsarten und chronische Erkrankungen können aufgrund eines Königlichen Erlasses zudem früher vergessen werden. Für bestimmte Brust- und Hautkrebsarten gilt beispielsweise eine Frist von einem Jahr, für bestimmte Schilddrüsenkrebsarten eine Frist von drei Jahren.",
+          "## 2. Ausweitung auf die Reiserücktrittsversicherung",
+          "Seit dem 1. Juni 2026 gilt das Recht auf Vergessenwerden auch für Reiserücktrittsversicherungen. Versicherer dürfen eine frühere Erkrankung nicht mehr als Grund für die Ablehnung einer Leistung anführen, wenn die versicherte Person nachweisen kann, dass ihr Gesundheitszustand zum Zeitpunkt der Reisebuchung stabil war.",
+          "## 3. Informationspflicht für Versicherer",
+          "Versicherer müssen potenzielle Versicherungsnehmer nun über das Recht auf Vergessenwerden informieren. Streitfälle können dem Überwachungsbüro vorgelegt werden, das zu gleichen Teilen aus Vertretern der Versicherungsbranche, Patientenorganisationen und Verbrauchern besteht. Die Unterstützung durch das Büro ist kostenlos.",
+          "Haben Sie Fragen zum Recht auf Vergessenwerden oder zu seinen Auswirkungen auf Ihre Versicherungen? Die Makler von D’hondt Insurance beraten Sie gerne persönlich und unterstützen Sie dabei, eine Versicherungslösung zu finden, die zu Ihrer Situation passt. Die neue Regelung bietet Menschen mit einer Krankheitsgeschichte zusätzlichen Schutz und neue Möglichkeiten."
+        ]
+      },
+      "holiday-home-abroad": {
+        "title": "Versichern Sie Ihre Immobilie im Ausland ganz unbesorgt",
+        "excerpt": "Ein Zweitwohnsitz in Spanien, ein Ferienhaus in Frankreich, eine Mietimmobilie in Portugal oder eine über die eigene Gesellschaft gehaltene Anlageimmobilie: Immer mehr Belgier besitzen Immobilien im Ausland.",
+        "body": [
+          "Ein Zweitwohnsitz in Spanien, ein Ferienhaus in Frankreich, eine Mietimmobilie in Portugal oder eine über die eigene Gesellschaft gehaltene Anlageimmobilie: Immer mehr Belgier besitzen Immobilien im Ausland. Diese bieten interessante Chancen, bringen aber auch besondere Risiken und Pflichten mit sich.",
+          "Viele Eigentümer gehen davon aus, dass ihre belgischen Versicherungslösungen automatisch auch im Ausland Schutz bieten. In der Praxis ist es jedoch selten so einfach. Bei der Versicherung ausländischer Immobilien müssen die örtlichen Gesetze, besondere Risiken und die Nutzung der Immobilie berücksichtigt werden.",
+          "## Warum wird eine Immobilie im Ausland anders versichert?",
+          "Jedes Land hat einen eigenen Versicherungsmarkt, eigene Vorschriften und eigene Haftungsregeln.",
+          "Auch die Risiken unterscheiden sich je nach Region erheblich. Dazu zählen Waldbrände in Südeuropa, Erdbeben in bestimmten Gebieten, strengere Sicherheitsanforderungen oder andere Regeln zur Haftung gegenüber Dritten.",
+          "Wer eine Immobilie im Ausland besitzt, sollte seine Versicherungsstruktur daher gründlich prüfen lassen. Eine Standardpolice bietet nicht immer den erforderlichen Schutz.",
+          "## Welche Risiken werden häufig unterschätzt?",
+          "Eine Immobilie im Ausland steht oft längere Zeit leer. Dadurch steigt das Risiko von Diebstahl, Vandalismus oder Schäden, die erst spät entdeckt werden.",
+          "Bei einer Vermietung kommen weitere Punkte hinzu, etwa die Haftung gegenüber Mietern, durch Dritte verursachte Schäden oder Zeiten ohne Belegung. Auch die Abwicklung eines Schadensfalls unterscheidet sich oft von der in Belgien. Örtliche Verfahren, Sprachunterschiede und abweichende Vorschriften können einen Schadenfall komplizierter machen als erwartet.",
+          "## Was kann eine Versicherung für ausländische Immobilien abdecken?",
+          "Mögliche Deckungen sind unter anderem:",
+          "• Brand- und Explosionsschäden",
+          "• Sturm- und Naturkatastrophenschäden",
+          "• Wasserschäden",
+          "• Diebstahl und Vandalismus",
+          "• Haftpflicht als Eigentümer",
+          "• Rechtsschutz",
+          "• Mietausfall",
+          "• zusätzliche Deckungen bei Leerstand oder Vermietung",
+          "Da sich der Deckungsumfang je nach Land und Versicherer stark unterscheiden kann, sollten Sie die Bedingungen sorgfältig vergleichen.",
+          "Vergessen Sie auch Ihr Fahrzeug im Ausland nicht.",
+          "Viele Eigentümer ausländischer Immobilien haben auch ein Auto vor Ort. Dafür gelten oft andere Versicherungsregeln und Verwaltungspflichten als in Belgien.",
+          "Sowohl Ihre Immobilie als auch Ihr Fahrzeug richtig zu versichern, erfordert daher häufig eine maßgeschneiderte Lösung, die zu Ihrer Situation und dem Land passt, in dem sich die Risiken befinden.",
+          "Fragen? Wir helfen Ihnen gerne.",
+          "D’hondt Insurance unterstützt Privatpersonen, Unternehmer und Investoren dabei, Immobilien und Fahrzeuge im Ausland richtig zu versichern. Dank unserer Erfahrung und unseres Partnernetzwerks helfen wir Ihnen, eine passende Lösung zu finden und Ihre Investition bestmöglich zu schützen.",
+          "Besitzen Sie einen Zweitwohnsitz, ein Ferienhaus, eine Mietimmobilie oder ein Fahrzeug im Ausland? Kontaktieren Sie D’hondt Insurance für eine maßgeschneiderte Beratung."
+        ]
+      },
+      "self-employed-on-the-road": {
+        "title": "Versicherung für den Transport eigener Güter: Ist Ihre Ausrüstung unterwegs gut geschützt?",
+        "excerpt": "Für viele Selbstständige und Unternehmer ist der Lieferwagen mehr als nur ein Transportmittel. Oft ist er eine mobile Werkstatt voller Werkzeuge, Maschinen, Materialien oder Handelswaren.",
+        "body": [
+          "Für viele Selbstständige und Unternehmer ist der Lieferwagen mehr als nur ein Transportmittel. Oft ist er eine mobile Werkstatt voller Werkzeuge, Maschinen, Materialien oder Handelswaren.",
+          "Doch was passiert, wenn diese Güter unterwegs beschädigt werden, gestohlen werden oder verloren gehen? Viele Unternehmer glauben, dass ihre Kfz-Versicherung dafür aufkommt. In der Praxis ist das meist nicht der Fall. Deshalb gibt es eine spezielle Versicherung: die Versicherung für den Transport eigener Güter.",
+          "In diesem Artikel erklären wir einfach, was diese Versicherung abdeckt und warum sie für Ihr Unternehmen wichtig sein kann.",
+          "## Was ist eine Versicherung für den Transport eigener Güter?",
+          "Eine Versicherung für den Transport eigener Güter schützt den Wert der Güter und Materialien, die Sie zu beruflichen Zwecken selbst transportieren. Es geht also nicht um das Fahrzeug selbst, sondern um dessen Inhalt.",
+          "Dazu zählen zum Beispiel:",
+          "• Werkzeuge",
+          "• Maschinen",
+          "• professionelle Arbeitsmittel",
+          "• Handelswaren",
+          "Sobald diese Güter Ihren festen Standort verlassen und unterwegs sind, sind sie zusätzlichen Risiken ausgesetzt. Die Versicherung schützt Sie vor finanziellen Schäden, wenn während des Transports etwas passiert.",
+          "## Welche Risiken sind versichert?",
+          "Je nach gewähltem Tarif kann die Versicherung bei Schäden oder Verlusten durch unvorhergesehene Ereignisse während des Transports leisten. Die Deckung kann beispielsweise gelten bei:",
+          "• Schäden durch einen Verkehrsunfall",
+          "• Feuer",
+          "• Diebstahl",
+          "• Vandalismus",
+          "• Schäden beim Be- und Entladen",
+          "Die Deckung beginnt meist mit dem Verladen der Güter und gilt während der Fahrt. In vielen Fällen besteht der Schutz auch bei kurzen Zwischenstopps, etwa zum Tanken oder bei einem Kundenbesuch.",
+          "## Was ist nicht versichert?",
+          "Wie bei jeder Versicherung gibt es auch hier Ausschlüsse.",
+          "Schäden durch normale Abnutzung oder Alterung sind beispielsweise meist nicht gedeckt. Auch Schäden durch mangelhafte Verpackung oder einen Materialfehler sind häufig ausgeschlossen.",
+          "Vorsätzlich verursachte Schäden und grobe Fahrlässigkeit sind grundsätzlich ebenfalls nicht versichert. Deshalb ist es wichtig, Ihre Police auf Ihre Tätigkeiten abzustimmen.",
+          "## Worin unterscheidet sie sich von einer Kfz-Versicherung?",
+          "Eine klassische Kfz-Versicherung deckt Schäden gegenüber Dritten und, je nach Tarif, Schäden am Fahrzeug selbst. Der Inhalt Ihres Fahrzeugs ist normalerweise nicht mitversichert.",
+          "Schäden an oder der Verlust von Werkzeugen, Handelswaren oder Arbeitsmitteln gehen daher oft zu Ihren eigenen Lasten.",
+          "Eine Versicherung für den Transport eigener Güter schließt diese Lücke und schützt gezielt die transportierten Güter.",
+          "## Wie wird die Entschädigung berechnet?",
+          "Bei dieser Versicherung wird eine Versicherungssumme je Fahrzeug oder Transport festgelegt. Sie sollte dem tatsächlichen Wert Ihrer Güter entsprechen. Ist der Wert zu niedrig angesetzt, besteht das Risiko einer Unterversicherung.",
+          "Im Schadenfall wird die Entschädigung anhand des Warenwerts zum Zeitpunkt des Vorfalls berechnet, gegebenenfalls abzüglich einer Wertminderung.",
+          "## Für wen ist diese Versicherung interessant?",
+          "Sie ist besonders interessant für Selbstständige und Unternehmen, die regelmäßig berufliche Ausrüstung oder Waren transportieren. Dazu gehören Bauunternehmer, Installateure, Techniker, Händler und andere Berufstätige, die auf ihre Arbeitsmittel angewiesen sind. Ein Schaden oder Verlust unterwegs kann die Fortführung ihrer Tätigkeiten unmittelbar beeinträchtigen.",
+          "## Ist es Zeit, Ihre Versicherung zu überprüfen?",
+          "Transportieren Sie regelmäßig Materialien, Werkzeuge oder Waren für Ihre berufliche Tätigkeit? Dann sollten Sie prüfen, ob Sie dafür richtig versichert sind.",
+          "## Sind Sie unsicher oder möchten Sie wissen, welche Lösung zu Ihrer Situation passt?",
+          "Wenden Sie sich gerne an D’hondt Insurance. Wir sehen uns Ihre Situation gemeinsam an und beraten Sie klar und passend zu Ihren Tätigkeiten und Risiken."
+        ]
+      },
+      "insurance-tax-increase-july-2026": {
+        "title": "Wichtige Änderung: Versicherungssteuer steigt ab dem 1. Juli 2026",
+        "excerpt": "Ab dem 1. Juli 2026 ändert sich in Belgien die Besteuerung bestimmter Versicherungen. In diesem Artikel erklären wir Schritt für Schritt, was sich ändert und was das konkret für Sie bedeutet.",
+        "body": [
+          "Ab dem 1. Juli 2026 ändert sich in Belgien die Besteuerung bestimmter Versicherungen. Das klingt vielleicht kompliziert, ist aber eigentlich ganz einfach. In diesem Artikel erklären wir Schritt für Schritt, was sich ändert und was das konkret für Sie bedeutet.",
+          "## Was ist die Versicherungssteuer?",
+          "Wenn Sie eine Versicherung abschließen, zum Beispiel für Ihr Auto, Ihr Zuhause oder Ihre Privathaftpflicht, zahlen Sie einen Beitrag. Dieser besteht aus zwei Teilen:",
+          "• einem Betrag für die Versicherung selbst",
+          "• und einer Steuer für den Staat, der sogenannten Versicherungssteuer",
+          "Sie ist vergleichbar mit der Mehrwertsteuer, die Sie beim Einkauf im Geschäft zahlen.",
+          "## Was ändert sich ab dem 1. Juli 2026?",
+          "Die föderale Regierung hat beschlossen, die Versicherungssteuer auf Nichtlebensversicherungen zu erhöhen.",
+          "Konkret:",
+          "• Die Steuer steigt von 9,25 % auf 9,60 %.",
+          "• Die Änderung tritt am 1. Juli 2026 in Kraft.",
+          "Es handelt sich um eine Entscheidung der Regierung. Versicherer haben darauf keinen Einfluss.",
+          "## Welche Versicherungen sind betroffen?",
+          "Die Erhöhung gilt für die meisten klassischen Sachversicherungen, zum Beispiel:",
+          "• Kfz-Versicherungen",
+          "• Feuerversicherungen für Wohngebäude",
+          "• Privathaftpflichtversicherungen",
+          "• und andere Nichtlebensversicherungen",
+          "Wichtig: Nicht alle Versicherungen sind betroffen, etwa bestimmte Lebensversicherungen. Die meisten alltäglichen Versicherungen fallen jedoch darunter.",
+          "## Was bedeutet das konkret für Sie?",
+          "Für die meisten Menschen bleiben die Auswirkungen begrenzt.",
+          "Sie können Folgendes erwarten:",
+          "• Ihr Beitrag wird geringfügig höher.",
+          "• Die Änderung gilt ab dem nächsten Fälligkeitstermin nach dem 1. Juli 2026.",
+          "• Der Anstieg ist ausschließlich auf die Steuer zurückzuführen, nicht auf die Versicherung selbst.",
+          "Gut zu wissen:",
+          "• Ihre Garantien und Deckungen bleiben unverändert.",
+          "• Ihr Vertrag ändert sich nicht.",
+          "Es handelt sich also nicht um eine inhaltliche Änderung, sondern nur um eine steuerliche Anpassung.",
+          "## Wie stark steigt die Versicherungssteuer?",
+          "Da die Steuerdifferenz relativ gering ist (0,35 %), belaufen sich die Auswirkungen meist auf wenige Euro pro Jahr, abhängig von Ihrem Beitrag.",
+          "Ein guter Zeitpunkt, um Ihre Versicherungen zu überprüfen.",
+          "Auch wenn die Erhöhung selbst gering ist, bietet sich jetzt eine gute Gelegenheit, Ihre Versicherungen durchzugehen.",
+          "Fragen Sie sich zum Beispiel:",
+          "• Passen meine Versicherungen noch zu meiner aktuellen Situation?",
+          "• Zahle ich vielleicht zu viel?",
+          "• Habe ich möglicherweise doppelte oder fehlende Deckungen?",
+          "Fragen? Wir helfen Ihnen gerne.",
+          "## Sind Sie unsicher oder möchten Sie einfach prüfen lassen, ob alles noch passt?",
+          "Kontaktieren Sie uns gerne. Wir prüfen Ihre Situation gemeinsam und beraten Sie verständlich und unverbindlich."
+        ]
+      },
+      "retention-is-the-new-recruitment": {
+        "title": "Mitarbeiterbindung ist das neue Recruiting",
+        "excerpt": "In einem angespannten Arbeitsmarkt entscheidet nicht mehr nur die Einstellung neuer Mitarbeiter, sondern auch die Bindung bestehender Talente.",
+        "body": [
+          "In einem angespannten Arbeitsmarkt entscheidet nicht mehr nur die Einstellung neuer Mitarbeiter, sondern auch die Bindung bestehender Talente. Zahlen von SD Worx zeigen, dass die durchschnittliche Betriebszugehörigkeit in Belgien weiter sinkt: Beschäftigte bleiben im Schnitt weniger als acht Jahre beim selben Arbeitgeber. Mitarbeiterbindung ist damit zu einer zentralen Herausforderung für jede Organisation geworden.",
+          "## 1. Gesamtvergütung als strategischer Hebel",
+          "Während früher das Bruttogehalt im Vordergrund stand, betrachten Beschäftigte heute das gesamte Vergütungspaket. Leistungen wie ein Firmenwagen, Fahrradleasing, zusätzliche Urlaubstage oder ein Cafeteriaplan gewinnen an Bedeutung. Gerade Letzterer gibt Beschäftigten mehr Eigenständigkeit: Sie wählen selbst, welche Vorteile für sie am wertvollsten sind. Das steigert nicht nur die Zufriedenheit, sondern auch das Gefühl, anerkannt zu werden.",
+          "## 2. Sicherheit und Fürsorge: eine stille Bindungskraft",
+          "Sicherheit schafft Vertrauen. Gruppenversicherungen, Krankenhausversicherungen und Einkommensschutz sind Zusatzleistungen, deren Wirkung auf die Mitarbeiterbindung oft unterschätzt wird. Sie geben Beschäftigten bei Krankheit, Unfall oder im Ruhestand finanzielle Sicherheit. Nicht selten sind diese Leistungen ausschlaggebend, wenn jemand überlegt, zu bleiben oder zu gehen.",
+          "## 3. Flexibilität für Menschen und Unternehmen",
+          "Eine moderne Strategie zur Mitarbeiterbindung ist individuell. Was Berufseinsteiger brauchen, unterscheidet sich von den Bedürfnissen einer Person mit Familie oder am Ende ihrer Laufbahn. Flexible Vergütungspakete – etwa mit modularen Versicherungsplänen oder Wahlbudgets – schaffen innerhalb eines gemeinsamen Rahmens Raum für persönliche Präferenzen.",
+          "Mitarbeiter zu halten erfordert heute einen strategischen Ansatz. Das ist nicht nur eine Aufgabe der Personalabteilung, sondern profitiert auch vom Wissen von Fachleuten für Vergütung, Wohlbefinden und Versicherungen. Wer in langfristiges Engagement investiert, investiert in die Zukunft der Organisation.",
+          "Artikel aus dem Sterck Magazine, Oktober 2025."
+        ]
+      },
+      "vapz-contribution-changes-2026": {
+        "title": "Änderung der VAPZ-Beiträge ab 2026: Was bedeutet das für Sie?",
+        "excerpt": "Ab 2026 treten wichtige Änderungen bei der Freien Zusatzpension für Selbstständige (VAPZ) in Kraft. Für viele Unternehmer ist das eine gute Nachricht: Sie erhalten mehr Möglichkeiten, steuerbegünstigt eine Zusatzpension aufzubauen.",
+        "body": [
+          "Ab 2026 treten wichtige Änderungen bei der Freien Zusatzpension für Selbstständige (VAPZ) in Kraft. Für viele Unternehmer ist das eine gute Nachricht: Sie erhalten mehr Möglichkeiten, steuerbegünstigt eine Zusatzpension aufzubauen.",
+          "## Was genau ändert sich?",
+          "• Höhere Beiträge möglich: Der Höchstbeitrag für eine klassische VAPZ steigt von 8,17 % auf 8,50 % des Referenzeinkommens. Auch die soziale VAPZ wird erhöht. Das bedeutet mehr Steuervorteile und eine höhere Zusatzpension.",
+          "• Auch für nebenberuflich Selbstständige: Bisher war die VAPZ hauptsächlich Selbstständigen im Hauptberuf zugänglich. Ab 2026 wird sie auch auf nebenberuflich Selbstständige ausgeweitet. Ein wichtiger Schritt zu mehr Gleichbehandlung.",
+          "• Besserer Schutz für selbstständige Frauen: Nach einer Geburt werden Unternehmerinnen zwei statt eines Quartals von den Sozialbeiträgen befreit.",
+          "## Ein einfacheres und klareres System",
+          "Die Regierung plant, verschiedene Pensionsregelungen wie VAPZ, POZ und IPT zu harmonisieren. Weniger Komplexität, mehr Transparenz.",
+          "## Warum ist das wichtig für Sie?",
+          "Diese Änderungen können direkte Vorteile bringen: höhere steuerliche Abzüge, besseren Sozialschutz und einen höheren Pensionsaufbau. Was genau das für Sie bedeutet, hängt jedoch stark von Ihrer persönlichen Situation ab.",
+          "Deshalb ist es wichtig, schon jetzt zu prüfen, wie Sie sich am besten vorbereiten und welche Entscheidungen den größten Vorteil bringen.",
+          "## Ihr nächster Schritt",
+          "Möchten Sie wissen, wie viel mehr Sie ab 2026 einzahlen können? Oder sind Sie nebenberuflich selbstständig und möchten nun ebenfalls die VAPZ nutzen?",
+          "Wenden Sie sich an Ihren Makler bei D’hondt Insurance. Gemeinsam prüfen wir, was diese Reformen konkret für Sie bedeuten und wie Sie den größtmöglichen Vorteil daraus ziehen können."
+        ]
+      },
+      "machinery-breakdown-insurance": {
+        "title": "Maschinenbruchversicherung: unverzichtbarer Schutz für Ihr Unternehmen",
+        "excerpt": "Für viele Unternehmen, die auf technische Anlagen und Maschinen angewiesen sind, kann ein plötzlicher Maschinenbruch erhebliche finanzielle Verluste verursachen. Eine Maschinenbruchversicherung schützt Sie vor den unerwarteten Kosten defekter Maschinen und Betriebsmittel.",
+        "body": [
+          "Für viele Unternehmen, die auf technische Anlagen und Maschinen angewiesen sind, kann ein plötzlicher Maschinenbruch erhebliche finanzielle Verluste verursachen. Bei D’hondt Insurance wissen wir, wie wichtig der Schutz Ihres Unternehmens ist. Eine Maschinenbruchversicherung schützt Sie vor den unerwarteten Kosten defekter Maschinen und Betriebsmittel.",
+          "## Was ist eine Maschinenbruchversicherung?",
+          "Eine Maschinenbruchversicherung ist eine spezielle Versicherung, die Ihre Betriebsmittel – fest installierte und mobile Maschinen – gegen plötzliche und unvorhersehbare Schäden schützt. Sie gilt ausschließlich für die berufliche Nutzung, nicht für private Zwecke.",
+          "Mit einer Maschinenversicherung begrenzen Sie die finanziellen Folgen eines technischen Problems und behalten die Kontinuität Ihres Betriebs besser im Griff.",
+          "## Was deckt eine Maschinenbruchversicherung ab?",
+          "Unsere Maschinenbruchversicherung folgt dem Prinzip „Allgefahren außer“: Grundsätzlich sind fast alle Risiken gedeckt, sofern sie nicht ausdrücklich ausgeschlossen sind. Das bietet Ihrem Unternehmen einen umfassenden und verlässlichen Schutz.",
+          "Zu den wichtigen Deckungen gehören unter anderem:",
+          "• Glasbruch an Maschinen oder Bildschirmen.",
+          "• Diebstahl oder versuchter Diebstahl von Maschinen.",
+          "• Brandschäden an Ihren Betriebsmitteln.",
+          "• Schäden an regelmäßig auszutauschenden Teilen, sofern zugleich weitere Schäden entstanden sind.",
+          "• Kosten für Demontage, Versetzen oder erneute Montage von Maschinen zu Wartungs- oder Reparaturzwecken.",
+          "• Transport mobiler Betriebsmittel auf dem Landweg, einschließlich Be- und Entladen.",
+          "• Erstattung von Räumungs-, Entsorgungs- und Transportkosten.",
+          "• Deckung für Ersatzgeräte, die vorübergehend von Dritten bereitgestellt werden.",
+          "Bei reparierbaren Schäden erfolgt die Entschädigung auf Basis der Reparaturrechnung ohne Abzug für Wertminderung. So genießen Sie umfassenden Schutz.",
+          "## Wo gilt der Versicherungsschutz?",
+          "Der Standardschutz unserer Maschinenbruchversicherung gilt in Belgien und den Nachbarländern. Wenn Ihr Unternehmen international tätig ist, kann eine erweiterte Deckung für andere Regionen beantragt werden.",
+          "Möchten Sie wissen, wie eine Maschinenbruchversicherung Ihr Unternehmen vor unerwarteten Kosten schützen kann? Kontaktieren Sie noch heute Ihren Berater bei D’hondt Insurance für fachkundige Beratung und eine maßgeschneiderte Lösung.",
+          "## Warum D’hondt Insurance wählen?",
+          "Bei D’hondt Insurance verbinden wir Fachwissen mit persönlichem Service. Wir helfen Ihnen, die passende Versicherung für die Bedürfnisse Ihres Unternehmens zu wählen. Eine Maschinenbruchversicherung verhindert, dass unerwartete Defekte Ihre Rentabilität beeinträchtigen, und gibt Ihnen Sicherheit."
+        ]
+      },
+      "why-invest-in-employee-benefits": {
+        "title": "Warum Ihr Unternehmen in Mitarbeiterleistungen investieren sollte",
+        "excerpt": "Das Wohlbefinden, die Arbeitszufriedenheit und das Engagement der Beschäftigten zu verbessern, gehört heute zu den wichtigsten Aufgaben von HR-Teams. Im Rahmen von Employer Branding und Talententwicklung gibt es verschiedene Strategien – darunter ein durchdachtes Programm für Mitarbeiterleistungen.",
+        "body": [
+          "Das Wohlbefinden, die Arbeitszufriedenheit und das Engagement der Beschäftigten zu verbessern, gehört heute zu den wichtigsten Aufgaben von HR-Teams. Im Rahmen von Employer Branding und Talententwicklung gibt es verschiedene Strategien – darunter ein durchdachtes Programm für Mitarbeiterleistungen.",
+          "## Was sind Mitarbeiterleistungen?",
+          "Mitarbeiterleistungen sind zusätzliche Vergütungen und Vorteile, die Beschäftigte neben ihrem Gehalt erhalten. Sie sollen das Wohlbefinden und die Zufriedenheit der Mitarbeitenden verbessern. Dazu können gesetzlich vorgeschriebene Leistungen wie Mutterschafts- und Vaterschaftsurlaub gehören oder zusätzliche Angebote wie Pensionsregelungen, Krankenversicherungen, bezahlter Urlaub sowie Lern- und Weiterbildungsmöglichkeiten.",
+          "## Warum sind Mitarbeiterleistungen wichtig?",
+          "Mitarbeiterleistungen spielen eine wichtige Rolle für die Zufriedenheit und das Wohlbefinden der Beschäftigten. Sie tragen zu höherer Produktivität bei und helfen dabei, Talente zu gewinnen und zu halten. Außerdem stärken sie die Wettbewerbsfähigkeit einer Organisation und senken die Kosten für Personalwechsel und Neueinstellungen.",
+          "Solche Vorteile zeigen, dass sich eine Organisation um das Wohl und die Zukunft ihrer Mitarbeitenden kümmert, und verbessern so das gesamte Arbeitserlebnis.",
+          "## Welche Arten von Mitarbeiterleistungen gibt es?",
+          "Die konkrete Ausgestaltung unterscheidet sich je nach Land und geltender Gesetzgebung. Wer international tätig ist, sollte die jeweils geltenden Vorschriften prüfen. Die folgende Liste mit Möglichkeiten ist nicht abschließend:",
+          "• Krankenhausversicherung",
+          "• Versicherung für ambulante Behandlungskosten",
+          "• Zahnversicherung",
+          "• Berufsunfallversicherung: Erweiterungen des Schutzes bei Arbeitsunfällen oder Verletzungen am Arbeitsplatz oder im Privatleben.",
+          "• Pensionsaufbau: Zusatzpensionen über den Arbeitgeber, gegebenenfalls ergänzt durch Leistungen wie Todesfallschutz, Prämienbefreiung oder eine zusätzliche Leistung bei vorübergehender Arbeitsunfähigkeit.",
+          "• Cafeteriaplan: Sie bündeln verschiedene Möglichkeiten in einem Paket, und die Beschäftigten wählen selbst, wofür ihr Budget eingesetzt wird.",
+          "Darüber hinaus gibt es viele Möglichkeiten außerhalb des Versicherungsbereichs, etwa Essensgutscheine oder Fahrradleasing.",
+          "## Die Wirkung von Mitarbeiterleistungen auf Organisationen",
+          "Mitarbeiterleistungen bringen nicht nur den Beschäftigten Vorteile, sondern auch der Organisation als Ganzes. Sie stärken das positive Unternehmensimage und schaffen ein attraktiveres Arbeitsumfeld. Hinzu kommen finanzielle Vorteile:",
+          "• Niedrigere Steuerbemessungsgrundlage: Einige Leistungen, etwa Kranken- oder Zahnversicherungen, sind steuerlich begünstigt und senken dadurch die steuerpflichtige Bemessungsgrundlage.",
+          "• Befreiung oder Senkung von Sozialbeiträgen: Bestimmte Vorteile, etwa Essensgutscheine oder Pensionssparen, sind bis zu einer gesetzlichen Höchstgrenze von der Einkommensteuer befreit.",
+          "• Mehr Effizienz mit demselben Budget: Beschäftigte erhalten einen höheren Nettovorteil, ohne dass dadurch die Lohnkosten des Arbeitgebers steigen.",
+          "## Wie richten Sie ein wirksames Programm für Mitarbeiterleistungen ein?",
+          "Nachdem Sie gesehen haben, warum Mitarbeiterleistungen wertvoll sind, können Sie ein eigenes Programm aufsetzen. Ein guter Plan beginnt mit einer klaren Strategie:",
+          "• Legen Sie das Budget fest: Machen Sie transparent, welcher Gesamtbetrag zur Verfügung steht und wie viel pro Person eingesetzt werden kann. So werden die realistischen Möglichkeiten klar.",
+          "• Ermitteln Sie die Bedürfnisse Ihrer Beschäftigten: In modernen Arbeitsumgebungen arbeiten oft mehrere Generationen zusammen, jede mit eigenen Vorlieben. Ältere Beschäftigte bevorzugen häufiger finanzielle Sicherheit, jüngere legen oft mehr Wert auf Flexibilität oder Weiterbildung.",
+          "• Erstellen Sie eine Liste der Leistungen: Entscheiden Sie, ob Sie einen einheitlichen Plan oder mehrere maßgeschneiderte Pläne anbieten. Ein individuelles Angebot passt besser zu den jeweiligen Bedürfnissen, ist jedoch etwas aufwendiger zu verwalten.",
+          "• Kommunizieren Sie den Plan klar: Beschäftigte müssen wissen, welche Vorteile verfügbar sind. Nutzen Sie interne Kommunikationskanäle und erwähnen Sie das Angebot auch bei der Personalgewinnung.",
+          "• Messen Sie die Ergebnisse: Bewerten Sie die Auswirkungen Ihres Programms auf Engagement, Loyalität, Mitarbeiterbindung und Zufriedenheit. Diese Daten helfen Ihnen, Anpassungen vorzunehmen und den Plan weiter zu verbessern.",
+          "## Fazit",
+          "Mitarbeiterleistungen sind ein wesentlicher Bestandteil, um Talente zu gewinnen, zu halten und zu motivieren. Wenn Unternehmen in das Wohlbefinden und die Entwicklung ihrer Mitarbeitenden investieren, können sie die Arbeitszufriedenheit und Produktivität steigern und zugleich ihre Wettbewerbsfähigkeit stärken. Ein gut durchdachtes Programm trägt zu einem positiven Arbeitsumfeld und einer stärkeren Unternehmenskultur bei.",
+          "## Interesse?",
+          "Für weitere Informationen wenden Sie sich an louic.matthijs@dhondt-insurance.com."
+        ]
+      }
+    },
+    "contactCta": "Kontaktieren Sie uns",
+    "pagination": "Seitennummerierung",
+    "previous": "Zurück",
+    "next": "Weiter",
+    "page": "Seite {page}"
   },
   "Cookies": {
     "title": "Cookies auf dieser Website",

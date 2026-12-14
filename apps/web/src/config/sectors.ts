@@ -67,6 +67,8 @@ export type SectorDetail = {
  */
 export type SectorProfile = {
   heroImage: string;
+  /** Optional crop tweak for the full-width hero, as a Tailwind object-position class. */
+  heroImagePosition?: string;
   /** Keys under `SectorProfile.<sector>.challenges`, in display order. */
   challenges: string[];
   /** `BUSINESS_INSURANCES` keys, in display order. */
@@ -125,6 +127,7 @@ export const SECTORS: Sector[] = [
     slug: "construction",
     profile: {
       heroImage: `${CONSTRUCTION}/workers-scaffolding-building-facade.webp`,
+      heroImagePosition: "object-[50%_40%]",
       challenges: ["siteDamage", "tenYear", "crews"],
       insurances: ["construction", "liability", "workAccidents", "vehicles", "goods"],
     },
@@ -133,7 +136,7 @@ export const SECTORS: Sector[] = [
     key: "productionFood",
     slug: "production-food",
     profile: {
-      heroImage: `${FOOD}/bottling-line-conveyor.webp`,
+      heroImage: `${FOOD}/worker-between-fermentation-tanks.webp`,
       challenges: ["breakdown", "productLiability", "fire"],
       insurances: ["goods", "liability", "transport", "workAccidents", "digitalRisks"],
     },
@@ -160,7 +163,7 @@ export const SECTORS: Sector[] = [
     key: "passengerTransport",
     slug: "passenger-transport",
     profile: {
-      heroImage: "/images/insurances/blue-bus-city-motion.webp",
+      heroImage: "/images/sectors/passenger-transport/passenger-transport-bus-motion.webp",
       challenges: ["passengers", "vehicleDamage", "claimHistory"],
       insurances: ["vehicles", "liability", "workAccidents", "goods"],
     },
@@ -169,7 +172,7 @@ export const SECTORS: Sector[] = [
     key: "maritime",
     slug: "maritime",
     profile: {
-      heroImage: `${MARINE}/port-workers-container-crane.webp`,
+      heroImage: `${MARINE}/sport-fishing-boat-ocean.webp`,
       challenges: ["hull", "cargo", "portLiability"],
       insurances: ["marine", "transport", "liability", "workAccidents"],
     },

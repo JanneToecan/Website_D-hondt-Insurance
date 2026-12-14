@@ -1,7 +1,7 @@
 import { useTranslations } from "next-intl";
 import { Container } from "@/components/ui/Container";
 import { Photo } from "@/components/ui/Photo";
-import { SectionHeading } from "@/components/ui/SectionHeading";
+import { HEADING_SIZE, SectionHeading } from "@/components/ui/SectionHeading";
 import { SIDE_PHOTO_ASPECT } from "@/components/ui/textWidths";
 import { BODY_TEXT } from "@/components/ui/typography";
 
@@ -66,7 +66,7 @@ export function ApproachSteps() {
                   The padding is what lets it run on past the last line of copy,
                   as drawn in the wireframe. */}
               <div className="pb-5">
-                <h3 className="text-xl font-semibold uppercase leading-tight tracking-wide text-brand-navy">
+                <h3 className={`${HEADING_SIZE} font-semibold uppercase tracking-wide text-brand-navy`}>
                   {t(`steps.${key}.title`)}
                 </h3>
                 <p className={`mt-3 ${BODY_TEXT} text-brand-ink`}>

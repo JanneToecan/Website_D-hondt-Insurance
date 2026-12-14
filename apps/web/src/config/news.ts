@@ -36,6 +36,12 @@ export type Article = {
 /** Newest first is applied in `getArticles()`, so source order is free. */
 const ARTICLES: Article[] = [
   {
+    slug: "workplace-accident-reporting-2027",
+    image: "/images/news/workplace-accident-reporting-2027.webp",
+    date: "2026-10-30",
+    category: "news-updates",
+  },
+  {
     slug: "sellers-interest-cargo-insurance",
     image: "/images/news/sellers-interest-cargo-insurance.webp",
     date: "2026-09-11",

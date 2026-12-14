@@ -5,9 +5,8 @@ import { BODY_TEXT } from "@/components/ui/typography";
 
 /**
  * The intro under a sector hero (per the wireframe): three columns spanning the
- * full content width — a wider book-marked heading, then the two lead paragraphs
- * — with a "Contacteer ons" pill under the last paragraph. The heading column is
- * ~1.6× a body column so it reads on two lines without wrapping cramped.
+ * full content width — a book-marked heading, then the two lead paragraphs —
+ * with a "Contacteer ons" pill under the last paragraph.
  *
  * The personal-insurance pages reuse it on the sky band (`tone="sky"`) with no
  * pill, and their columns hold several paragraphs, split on blank lines in the
@@ -28,12 +27,11 @@ export function SectorIntro({
 }) {
   return (
     <section className={tone === "sky" ? "bg-brand-sky" : "bg-white"}>
-      {/* Three columns spanning the full content width, per the wireframe: a
-          wider heading, then the two body paragraphs. */}
+      {/* Three equal columns spanning the full content width. */}
       <div
-        className={`${SECTOR_CONTAINER} grid gap-8 pb-16 pt-20 lg:grid-cols-[1.6fr_1fr_1fr] lg:gap-10 lg:pb-20 lg:pt-28`}
+        className={`${SECTOR_CONTAINER} grid gap-8 pb-16 pt-20 lg:grid-cols-3 lg:gap-10 lg:pb-20 lg:pt-28`}
       >
-        <SectionHeading>{heading}</SectionHeading>
+        <SectionHeading allowWordBreaks={false}>{heading}</SectionHeading>
 
         {/* Several sector intros run on from the first column into the second
             mid-sentence, like a newspaper. Stacked on a phone the two would

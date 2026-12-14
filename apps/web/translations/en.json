@@ -2722,6 +2722,22 @@
       "tips-advice": "Tips & advice"
     },
     "articles": {
+      "workplace-accident-reporting-2027": {
+        "title": "Reporting workplace accidents: what changes on 1 January 2027?",
+        "excerpt": "From 1 January 2027, the ASR Workplace Accidents application will be discontinued. Employers will report workplace accidents directly to their insurer. Find out who needs to make changes and what to do after a serious accident.",
+        "body": [
+          "From 1 January 2027, the way workplace accidents are reported will change: the ASR Workplace Accidents application on the Social Security portal will be discontinued. New reports will go directly to the insurer.",
+          "## Who needs to make changes?",
+          "Most employers already report accidents directly to their insurer and will not need to change their process. If your organisation still uses ASR, arrange an alternative before 2027.",
+          "## How do you report an accident?",
+          "You will report the accident to your insurer. This can be done digitally through the insurer’s application, on paper, or with help from your broker, insurance agent or social secretariat.",
+          "## In the event of a serious workplace accident",
+          "For a serious accident, the competent prevention service investigates what happened. A detailed report must reach the labour inspectorate within ten days. The inspectorate must be notified immediately in the event of a fatal accident and certain accidents resulting in lasting injury.",
+          "## Prepare your organisation",
+          "Check whether you use ASR, choose an alternative reporting channel if needed, and agree internally who is responsible. The Social Security portal provides an online tool to check whether an accident is serious; a new module is planned for 2027.",
+          "Also review whether your workplace accident insurance still fits your business. If you have questions about reporting or your insurance, D’hondt Insurance is happy to help."
+        ]
+      },
       "sellers-interest-cargo-insurance": {
         "title": "Seller’s interest: are you financially protected when shipping goods?",
         "excerpt": "Seller’s interest is a term from transport and insurance law. It is an additional cover on a cargo insurance policy that protects the seller’s financial risk if goods are damaged or lost during transport.",
@@ -3067,12 +3083,6 @@
     "insurancesHeading": "Insurance that fits",
     "moreAbout": "More about {title}",
     "contactCta": "Contact us",
-    "contact": {
-      "heading": "Your dedicated contact",
-      "pending": "Every sector has a dedicated contact at our office who knows your file. Call us or send a message and we will put you straight in touch with the right person.",
-      "call": "Call {phone}",
-      "write": "Send a message"
-    },
     "transportLogistics": {
       "intro": {
         "heading": "Insurance for transport and logistics companies",

@@ -56,7 +56,7 @@ export function NewsTeaser() {
                 sizes="(min-width: 768px) 30vw, 100vw"
                 className="aspect-square w-full"
               />
-              <h3 className="mt-6 text-lg font-semibold uppercase leading-snug tracking-wide text-brand-navy">
+              <h3 className="mt-6 hyphens-none text-lg font-semibold uppercase leading-snug tracking-wide text-brand-navy">
                 {tNews(`articles.${article.slug}.title`)}
               </h3>
               <span className="mt-auto self-start pt-3 text-sm font-bold text-brand-navy underline underline-offset-4">

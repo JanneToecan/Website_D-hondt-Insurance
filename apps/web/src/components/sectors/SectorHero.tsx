@@ -22,10 +22,12 @@ export function SectorHero({
   src,
   title,
   tone = "white",
+  imgClassName,
 }: {
   src?: string;
   title: string;
   tone?: "white" | "sky";
+  imgClassName?: string;
 }) {
   const sky = tone === "sky";
   return (
@@ -38,6 +40,7 @@ export function SectorHero({
           priority
           sizes="100vw"
           className={HERO_BOX}
+          imgClassName={imgClassName}
         />
       ) : (
         <ImagePlaceholder mask="none" tone="navy" className={HERO_BOX} />
@@ -54,7 +57,7 @@ export function SectorHero({
           large as the home's "We protect your future" from sm (Janne,
           2026-10-16); long names may wrap inside the tab on a phone. */}
       <div className="pointer-events-none absolute inset-x-0 bottom-0 flex justify-center px-6">
-        <span className={`max-w-full rounded-t-[1.5rem] ${sky ? "bg-brand-sky" : "bg-white"} px-7 py-2.5 text-center text-2xl font-semibold uppercase leading-[1.02] tracking-tight text-brand-navy [overflow-wrap:anywhere] hyphens-auto sm:px-10 sm:py-4 sm:text-[40px] lg:text-[45px]`}>
+        <span className={`max-w-full rounded-t-[2.5rem] ${sky ? "bg-brand-sky" : "bg-white"} px-7 py-2.5 text-center text-2xl font-semibold uppercase leading-[1.02] tracking-tight text-brand-navy hyphens-none sm:px-10 sm:py-4 sm:text-[40px] lg:text-[45px]`}>
           {title}
         </span>
       </div>

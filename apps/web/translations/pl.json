@@ -4,6 +4,7 @@
     "personal": "Osoby prywatne",
     "sectors": "Sektory",
     "insurances": "Rozwiązania",
+    "personalInsurances": "Ubezpieczenia osobiste",
     "tools": "Narzędzia cyfrowe",
     "contact": "Kontakt",
     "about": "O nas",
@@ -72,7 +73,9 @@
         "cta": "Skontaktuj się",
         "personalBody": "Nie masz pewności, jakiego ubezpieczenia potrzebujesz? Nasi specjaliści chętnie Ci pomogą.",
         "personalCta": "Skontaktuj się"
-      }
+      },
+      "eyebrowAll": "Wszystkie nasze ubezpieczenia dla firm",
+      "eyebrowPersonal": "Nasze ubezpieczenia osobiste"
     },
     "jobs": {
       "title": "Praca – dołącz do zespołu D'hondt Insurance!",
@@ -154,6 +157,30 @@
     "sportEvent": {
       "label": "Sport i wydarzenia",
       "teaser": "Ubezpieczony podczas uprawiania sportu i na wydarzeniach."
+    },
+    "art": {
+      "label": "Sztuka",
+      "teaser": "Chroń swoje dzieła sztuki i kolekcję przed kradzieżą, pożarem i uszkodzeniem."
+    },
+    "pleasureBoats": {
+      "label": "Łodzie rekreacyjne",
+      "teaser": "Twoja łódź jest ubezpieczona na wodzie, w zimowym hangarze i podczas transportu."
+    },
+    "legalAid": {
+      "label": "Ochrona prawna",
+      "teaser": "W sporze nie jesteś sam, a koszty nie muszą Cię powstrzymywać."
+    },
+    "hospitalisation": {
+      "label": "Ubezpieczenie szpitalne",
+      "teaser": "Pokrywamy koszty hospitalizacji, abyś mógł skupić się na powrocie do zdrowia."
+    },
+    "pensionDeath": {
+      "label": "Emerytura i śmierć",
+      "teaser": "Buduj swoją emeryturę i chroń bliskich, których zostawisz."
+    },
+    "businessLegalAid": {
+      "label": "Ochrona prawna",
+      "teaser": "Spór? Nie musisz mierzyć się z nim samodzielnie."
     }
   },
   "InsurancesPage": {
@@ -167,6 +194,13 @@
       "body": "Bezpiecznie i dobrze ubezpieczony w trasie dzięki najbardziej kompleksowemu i bezpiecznemu pakietowi ubezpieczeń dla przewoźnika. Poznaj Transport Insurance Package od D'hondt Insurance.",
       "cta": "Więcej informacji",
       "image": "Ciężarówka na autostradzie"
+    },
+    "personal": {
+      "title": "Ubezpieczenia osobiste",
+      "subtitle": "Dobra ochrona w domu i w drodze",
+      "intro": "Od domu i samochodu po rodzinę, czas wolny i przyszłą emeryturę: dobieramy ochronę do każdego ryzyka. Jasne doradztwo, bez drobnego druku.",
+      "imageLeft": "Rodzina wspólnie jeździ na rowerach w górach",
+      "imageRight": "Dłonie wokół modelu domu"
     }
   },
   "Approach": {
@@ -189,6 +223,10 @@
       "three": {
         "title": "Najlepsze rozwiązanie",
         "body": "Na podstawie wszystkich zebranych informacji proponujemy pakiet ubezpieczeń na miarę. Łączymy różne polisy tak, aby wszystko, co dla Ciebie ważne, było dobrze ubezpieczone. Możesz więc mieć pewność pełnej ochrony, w pełni dopasowanej do Twojej firmy."
+      },
+      "four": {
+        "title": "Nadal jesteśmy do Twojej dyspozycji",
+        "body": "Podpisanie umowy to dopiero początek naszej pracy. Zajmujemy się zmianami i zaświadczeniami, pomagamy w razie szkody i co roku wspólnie sprawdzamy, czy wszystko nadal jest odpowiednie."
       }
     }
   },
@@ -198,12 +236,14 @@
     "intro": "Jesteśmy ubezpieczycielem każdej firmy z sektora MŚP. Przewoźnik, firma budowlana czy zawodowy sportowiec? Mówimy Twoim językiem – dosłownie i w przenośni. Bez pośredników i skomplikowanych konstrukcji, po prostu konkretne i przejrzyste doradztwo.",
     "story": {
       "title": "Międzynarodowa historia",
-      "body": "Ponad 20 lat temu podążyliśmy za jednym z naszych klientów do Polski. Ta międzynarodowa obecność w ciągu ostatnich 5 lat tylko się umocniła. Zależy nam, by zagwarantować Twojej firmie za granicą taką samą obsługę jak w Belgii. Zawsze współpracujemy bezpośrednio z zagranicznymi ubezpieczycielami. Nasi ludzie, nasza obsługa! Bez zamieszania z sieciami czy angażowania lokalnych brokerów.\n\nW naszych najbardziej strategicznych krajach (Polska, Niemcy) mamy własne biura. W Hiszpanii i we Francji obecnie tworzymy własne oddziały. Dzięki tej gruntownej internacjonalizacji w D'hondt Insurance mówimy ponad 13 różnymi językami."
+      "image": "Współpracownicy podczas pracy w naszym biurze w Brugii",
+        "body": "Ponad 20 lat temu podążyliśmy za jednym z naszych klientów do Polski. Ta międzynarodowa obecność w ciągu ostatnich 5 lat tylko się umocniła. Zależy nam, by zagwarantować Twojej firmie za granicą taką samą obsługę jak w Belgii. Zawsze współpracujemy bezpośrednio z zagranicznymi ubezpieczycielami. Nasi ludzie, nasza obsługa! Bez zamieszania z sieciami czy angażowania lokalnych brokerów.\n\nW naszych najbardziej strategicznych krajach (Polska, Niemcy) mamy własne biura. W Hiszpanii i we Francji obecnie tworzymy własne oddziały. Dzięki tej gruntownej internacjonalizacji w D'hondt Insurance mówimy ponad 13 różnymi językami."
     },
     "figures": {
       "title": "Kilka liczb",
       "employees": "Pracowników w naszej firmie",
-      "languages": "Różnych języków"
+      "languages": "Różnych języków",
+      "offices": "Biura"
     },
     "leadership": {
       "title": "Poznaj nasz zarząd",
@@ -236,6 +276,9 @@
     "heroImage": "Współpracownicy wspólnie oglądający narzędzie cyfrowe na laptopie",
     "more": "Dowiedz się więcej",
     "videosEyebrow": "Nasze narzędzia w akcji",
+    "personal": {
+      "intro": "Jako klient indywidualny również masz wszystko pod ręką w wersji cyfrowej dzięki D'hondt Insurance. Z Mobiss zawsze masz przy sobie potwierdzenie ubezpieczenia i możesz od razu zgłosić szkodę. W Strefie Klienta sprawdzisz swoje polisy i sprawy w dogodnym dla siebie momencie."
+    },
     "videos": {
       "mobility": "Jak działa Mobility",
       "mobiss": "Jak działa Mobiss"
@@ -264,7 +307,15 @@
     "energy": "Energia",
     "marine": "Marine",
     "retail": "Handel detaliczny",
-    "selfEmployed": "Samozatrudnieni"
+    "selfEmployed": "Samozatrudnieni",
+    "transportLogistics": "Transport i logistyka",
+    "productionFood": "Produkcja i żywność",
+    "tradeRetailHospitality": "Handel, sprzedaż detaliczna i hotelarstwo",
+    "professionsIt": "Wolne zawody i IT",
+    "passengerTransport": "Transport pasażerski i autobusy",
+    "maritime": "Branża morska",
+    "sportEvents": "Sport i wydarzenia",
+    "executivesHoldings": "Kadry zarządzające i holdingi"
   },
   "SectorDetail": {
     "contactCta": "Skontaktuj się",
@@ -1422,7 +1473,13 @@
       "attachments": "Dodaj załączniki (opcjonalnie)",
       "privacy": "Akceptuję <link>politykę prywatności</link> D'hondt Insurance.",
       "recaptcha": "Ta strona jest chroniona przez reCAPTCHA; obowiązują polityka prywatności i warunki korzystania z usług Google.",
-      "submit": "Zgłoś szkodę"
+      "submit": "Zgłoś szkodę",
+      "mainActivity": "Główna działalność",
+      "attachmentsNote": "Maks. 5 plików, łącznie maks. 10 MB (PDF, zdjęcie, Word, Excel).",
+      "attachmentsTooMany": "Możesz dodać maksymalnie {max} plików.",
+      "attachmentsTooLarge": "Łączny rozmiar załączników jest zbyt duży (maks. 10 MB).",
+      "attachmentsWrongType": "Wybierz plik PDF, zdjęcie albo plik Word lub Excel.",
+      "attachmentsRemove": "Usuń"
     },
     "status": {
       "submitting": "Wysyłanie...",
@@ -1463,7 +1520,10 @@
     "weekend": "Sob – Nd",
     "closed": "zamknięte",
     "support": "Pomoc 24/7",
-    "newsletter": "Zapisz się do newslettera"
+    "newsletter": "Zapisz się do newslettera",
+    "mailUs": "Napisz do nas",
+    "callUs": "Zadzwoń do nas",
+    "complaints": "Skargi"
   },
   "Contact": {
     "title": "Kontakt",
@@ -1487,7 +1547,12 @@
       "attachments": "Dodaj załączniki (opcjonalnie)",
       "privacy": "Akceptuję <link>politykę prywatności</link> D'hondt Insurance.",
       "recaptcha": "Ta strona jest chroniona przez reCAPTCHA; obowiązują polityka prywatności i warunki korzystania z usług Google.",
-      "submit": "Wyślij wiadomość"
+      "submit": "Wyślij wiadomość",
+      "attachmentsNote": "Maks. 5 plików, łącznie maks. 10 MB (PDF, zdjęcie, Word, Excel).",
+      "attachmentsTooMany": "Możesz dodać maksymalnie {max} plików.",
+      "attachmentsTooLarge": "Łączny rozmiar załączników jest zbyt duży (maks. 10 MB).",
+      "attachmentsWrongType": "Wybierz plik PDF, zdjęcie albo plik Word lub Excel.",
+      "attachmentsRemove": "Usuń"
     },
     "status": {
       "submitting": "Wysyłanie...",
@@ -1500,10 +1565,13 @@
     },
     "offices": {
       "eyebrow": "Nasze biura",
-      "intro": "W D'hondt Insurance doświadczony i zaangażowany zespół zarządzający jest gotów doradzić Ci z wiedzą i zaufaniem przy wyborze ubezpieczeń.",
+      "intro": "Odwiedź jedno z naszych biur albo pozwól nam przyjechać do Ciebie. Możesz również skontaktować się bezpośrednio ze swoim stałym opiekunem.",
       "brugge": "Brugia",
       "moeskroen": "Mouscron",
-      "warsaw": "Warszawa (Polska)"
+      "warsaw": "Warszawa (Polska)",
+      "mapLabel": "Mapa Belgii i Polski z naszymi biurami w Brugii, Mouscron i Warszawie",
+      "visitWebsite": "Odwiedź stronę internetową",
+      "viewOnMap": "Zobacz na mapie"
     }
   },
   "Jobs": {
@@ -1523,6 +1591,40 @@
     "employmentLabel": "Rodzaj zatrudnienia",
     "empty": "Obecnie nie ma otwartych stanowisk. Śmiało wyślij nam spontaniczną aplikację.",
     "vacancies": {
+      "private-client-account-manager": {
+        "title": "Opiekun klienta indywidualnego",
+        "location": "Sint-Andries (Brugia)",
+        "contract": "Pełny etat – natychmiastowe rozpoczęcie pracy",
+        "intro": "Oprócz silnej pozycji w ubezpieczeniach dla firm (transport, floty, pożar, odpowiedzialność cywilna i cyberbezpieczeństwo) chcemy dalej rozwijać portfel klientów indywidualnych. Szukamy zaangażowanej osoby, która pomoże nam go rozbudować.\n\nJako opiekun klienta indywidualnego będziesz handlowym punktem kontaktu dla naszych obecnych i potencjalnych klientów prywatnych. Będziesz doradzać w zakresie ubezpieczeń majątkowych i na życie, między innymi ubezpieczeń samochodu, domu i od ognia, OC w życiu prywatnym, ochrony prawnej, ubezpieczeń szpitalnych i stomatologicznych, a także ubezpieczeń na życie: oszczędzania emerytalnego, długoterminowego i ochrony na wypadek śmierci.",
+        "tasks": [
+          "Aktywnie nawiążesz nowe relacje z klientami: będziesz pozyskiwać klientów, śledzić kontakty i polecenia oraz umawiać spotkania w biurze lub w domu klienta.",
+          "Będziesz obsługiwać i rozwijać istniejący portfel klientów indywidualnych: przeprowadzać coroczne przeglądy, szukać możliwości zawarcia dodatkowych polis i dbać o utrzymanie klientów.",
+          "Poznasz potrzeby klienta i przełożysz je na jasne doradztwo.",
+          "Uzyskasz oferty od różnych ubezpieczycieli, porównasz je i przedstawisz klientowi czytelną propozycję.",
+          "Będziesz negocjować z ubezpieczycielami składki i warunki.",
+          "Będziesz dokładnie prowadzić swoje sprawy i monitorować działania handlowe w naszym systemie CRM.",
+          "Będziesz ściśle współpracować z naszym zespołem wewnętrznym i zespołem likwidacji szkód, aby zapewnić klientom dobrą obsługę od początku do końca.",
+          "Będziesz współtworzyć realizację konkretnych celów handlowych dotyczących nowej sprzedaży i wzrostu portfela."
+        ],
+        "profile": [
+          "Masz tytuł licencjata lub równoważne kompetencje zdobyte dzięki doświadczeniu.",
+          "Masz co najmniej 2–3 lata doświadczenia w sprzedaży ubezpieczeń lub produktów finansowych, na przykład w biurze brokerskim, agencji, banku lub firmie ubezpieczeniowej.",
+          "Spełniasz wymagania dotyczące wiedzy FSMA (PCP lub osoba odpowiedzialna za dystrybucję) albo chcesz je uzyskać w najbliższym czasie.",
+          "Masz zmysł handlowy, lubisz kontakt z klientami i potrafisz samodzielnie podejmować inicjatywę.",
+          "Pracujesz samodzielnie i w uporządkowany sposób, rzetelnie pilnując spotkań i spraw.",
+          "Komunikujesz się jasno i swobodnie w mowie oraz piśmie.",
+          "Biegle mówisz po niderlandzku; dobra znajomość francuskiego będzie dodatkowym atutem.",
+          "Masz prawo jazdy kategorii B."
+        ],
+        "offer": [
+          "Ciekawa praca handlowa z dużą samodzielnością w rozwijającym się, niezależnym biurze brokerskim.",
+          "Uczciwe wynagrodzenie: stała pensja oraz część zmienna zależna od wyników.",
+          "Samochód służbowy, laptop i telefon komórkowy.",
+          "Bony żywieniowe, ubezpieczenie grupowe i ubezpieczenie szpitalne.",
+          "Szkolenia i wsparcie techniczne oraz handlowe.",
+          "Zgrany zespół i krótkie ścieżki podejmowania decyzji."
+        ]
+      },
       "account-manager-boar": {
         "title": "Account Manager ds. ubezpieczeń majątkowych",
         "location": "Sint-Andries (Brugia)",
@@ -1788,7 +1890,303 @@
       "news-updates": "Wiadomości i aktualizacje",
       "tips-advice": "Wskazówki i porady"
     },
-    "articles": {}
+    "articles": {
+      "sellers-interest-cargo-insurance": {
+        "title": "Interes sprzedawcy: czy transport towarów jest dobrze zabezpieczony finansowo?",
+        "excerpt": "Interes sprzedawcy to pojęcie z prawa transportowego i ubezpieczeniowego. Jest to dodatkowa ochrona w ramach ubezpieczenia transportu towarów, która zabezpiecza sprzedawcę przed stratami finansowymi, gdy towary zostaną uszkodzone lub utracone podczas transportu.",
+        "body": [
+          "## Na czym to polega?",
+          "Interes sprzedawcy to pojęcie z prawa transportowego i ubezpieczeniowego. Jest to dodatkowa ochrona w ramach ubezpieczenia transportu towarów, która zabezpiecza sprzedawcę przed stratami finansowymi, gdy towary zostaną uszkodzone lub utracone podczas transportu.",
+          "## Dlaczego taka ochrona jest potrzebna?",
+          "W handlu międzynarodowym, często regulowanym przez Incoterms, ryzyko transportu może przejść na kupującego bardzo wcześnie, na przykład gdy towary opuszczą fabrykę sprzedawcy. Wówczas za ubezpieczenie transportu odpowiada kupujący.",
+          "Sprzedawca może jednak napotkać problem, gdy:",
+          "• towary zostaną uszkodzone lub utracone w drodze.",
+          "• kupujący nie zapłacił jeszcze całej faktury albo nie zapłacił jej wcale.",
+          "• kupujący następnie odmawia zapłaty lub przyjęcia dokumentów, ponieważ towary są uszkodzone albo kupujący staje się niewypłacalny.",
+          "Ponieważ ryzyko formalnie spoczywało już na kupującym, sprzedawca co do zasady nie może zgłosić roszczenia z typowego ubezpieczenia transportowego. Nadal ma jednak interes ekonomiczny: jeśli kupujący nie zapłaci, sprzedawca chce odzyskać uszkodzone towary lub móc dochodzić odszkodowania w inny sposób.",
+          "## Co obejmuje ochrona interesu sprzedawcy?",
+          "Klauzula interesu sprzedawcy, często zawarta w ogólnych warunkach polisy otwartej, może zapewnić wypłatę, gdy należność nie zostanie zapłacona, a ubezpieczenie transportowe strony zalegającej z płatnością nie zapewnia ochrony lub strona ta odmawia współpracy. Zazwyczaj tę ochronę wykupuje zainteresowana strona, czyli ta, która jest do tego najlepiej przygotowana.",
+          "Ochrona stanowi więc finansowe zabezpieczenie, gdy objęta ubezpieczeniem szkoda lub utrata podczas transportu uniemożliwia odzyskanie pozostałej do zapłaty części ceny sprzedaży.",
+          "## Ważne zastrzeżenie",
+          "Interes sprzedawcy (Seller’s Interest / Contingency) dotyczy transportów, w przypadku których ryzyko utraty lub uszkodzenia zostało już umownie przeniesione na inną stronę.",
+          "Ochrona ta ma zastosowanie wyłącznie do polis rocznych rozliczanych na podstawie zaliczki i późniejszego rozliczenia, a nie do polis deklaracyjnych.",
+          "Masz pytania dotyczące interesu sprzedawcy albo chcesz sprawdzić, czy ta ochrona jest częścią Twojego ubezpieczenia transportowego? Skontaktuj się ze swoim brokerem, aby uzyskać indywidualną poradę."
+        ]
+      },
+      "vehicle-inspection-rules-flanders": {
+        "title": "Łagodniejsze badania techniczne pojazdów we Flandrii: co to oznacza dla Ciebie?",
+        "excerpt": "Rząd Flamandzki zmienił przepisy dotyczące badań technicznych pojazdów. Badania nadal będą obowiązkowe i ważne dla bezpieczeństwa ruchu drogowego, ale w kilku kwestiach zasady staną się prostsze i mniej rygorystyczne.",
+        "body": [
+          "## Na czym polega zmiana?",
+          "Rząd Flamandzki zmienił przepisy dotyczące okresowych badań technicznych pojazdów. Badania pozostają obowiązkowe i nadal są ważne dla bezpieczeństwa ruchu drogowego, ale w kilku kwestiach zasady będą prostsze i mniej rygorystyczne niż dotychczas.",
+          "W praktyce wiele pojazdów będzie musiało przechodzić badanie rzadziej, podczas badania nie trzeba już będzie przedstawiać potwierdzenia ubezpieczenia, a w przypadku poważnej usterki właściciel otrzyma więcej czasu na naprawę samochodu. W wielu przypadkach zniknie również obowiązkowe badanie używanego pojazdu przy sprzedaży samochodu.",
+          "Zmiana wynika z zasady „bez gold-platingu”: dotychczas Flandria w kilku obszarach wprowadzała surowsze wymagania niż te przewidziane przez Unię Europejską. Reforma zbliża przepisy flamandzkie do dyrektywy europejskiej, co ma zmniejszyć obciążenie stacji kontroli i poprawić obsługę obywateli.",
+          "## Kiedy zmiany wejdą w życie?",
+          "Rząd Flamandzki ostatecznie zatwierdził nowe zasady 10 lipca 2026 r. Reforma zostanie wprowadzona w dwóch etapach:",
+          "• Od 1 września 2026 r. zaczną obowiązywać najważniejsze zmiany: nowe częstotliwości badań, zniesienie obowiązku przedstawiania potwierdzenia ubezpieczenia oraz dłuższy termin naprawy poważnej usterki.",
+          "• Od 1 stycznia 2027 r. zniesione zostanie obowiązkowe badanie używanego pojazdu przy sprzedaży we Flandrii, z wyjątkiem pojazdów importowanych (więcej poniżej).",
+          "Nowe zasady dotyczące lekkich pojazdów użytkowych będą wprowadzane stopniowo, w zależności od wieku pojazdu: od 1 września 2026 r. dla pojazdów do 4 lat, od 1 września 2027 r. dla pojazdów do 8 lat, a od 1 września 2028 r. dla pojazdów starszych niż 8 lat.",
+          "## Co dokładnie się zmieni?",
+          "Należy rozróżnić zmiany obowiązujące od 1 września 2026 r. i dodatkowe zmiany wchodzące w życie 1 stycznia 2027 r.:",
+          "• Od 1 września 2026 r.: samochody osobowe będą przechodzić badanie co 2 lata, bez względu na wiek. Zniknie coroczne badanie starszych samochodów. Lekkie pojazdy użytkowe, przyczepy, pojazdy rolnicze i leśne oraz pojazdy cyrkowe i wesołych miasteczek również będą badane co 2 lata zamiast co roku. Samochody szkół jazdy, taksówki, karetki, autobusy i autokary będą badane co roku, a nie co 3 lub 6 miesięcy. Nie będzie już trzeba osobno badać haka holowniczego ani przedstawiać potwierdzenia ubezpieczenia. W przypadku poważnej usterki czas na naprawę wyniesie 2 miesiące zamiast 15 dni, a za drobny błąd administracyjny będzie wydawane zwykłe zaświadczenie z badania.",
+          "• Od 1 stycznia 2027 r.: przy sprzedaży samochodu lub motocykla we Flandrii zniknie obowiązkowe badanie pojazdu używanego. W przypadku pojazdów sprowadzanych z zagranicy badanie nadal będzie obowiązkowe, aby chronić kupującego i pojazd. Badanie przed sprzedażą, na przykład w celu uspokojenia kupującego, będzie nadal możliwe, ale dobrowolne.",
+          "## Kogo dotyczą te zmiany?",
+          "Zmiany dotyczą niemal każdego właściciela samochodu we Flandrii: nowe badanie co dwa lata wszystkich samochodów osobowych obejmie największą grupę pojazdów na drogach. Różnicę odczują także kierowcy lekkich pojazdów użytkowych, przyczep, taksówek, samochodów szkół jazdy i autobusów, a także osoby kupujące lub sprzedające samochód używany od 2027 r.",
+          "Masz pytania o to, co te zmiany oznaczają w Twojej sytuacji? Skontaktuj się ze swoim brokerem, aby uzyskać indywidualną poradę."
+        ]
+      },
+      "right-to-be-forgotten-insurance": {
+        "title": "Prawo do bycia zapomnianym w Belgii (choroba i ubezpieczenia)",
+        "excerpt": "Prawo do bycia zapomnianym ma ułatwić osobom po ciężkiej chorobie, takiej jak nowotwór lub choroba przewlekła, dostęp do niektórych ubezpieczeń.",
+        "body": [
+          "## Na czym polega to prawo?",
+          "Prawo do bycia zapomnianym ma ułatwić osobom po ciężkiej chorobie, takiej jak nowotwór lub choroba przewlekła, dostęp do niektórych ubezpieczeń. Jest to regulacja prawna, która zabrania ubezpieczycielom bezterminowego wykorzystywania wcześniejszych problemów zdrowotnych jako powodu odmowy ubezpieczenia lub naliczenia wyższej składki.",
+          "Pod pewnymi warunkami ubezpieczyciele nie mogą już brać pod uwagę przebytej choroby podczas oceny wniosku ubezpieczeniowego. Dotyczy to nie tylko nowotworów, ale także innych chorób przewlekłych, takich jak HIV, zapalenie wątroby czy mukowiscydoza.",
+          "Osoby objęte tym prawem nie tylko płacą mniej za ubezpieczenie, ale nie można im również odmówić jego zawarcia.",
+          "## Kiedy wprowadzono to prawo?",
+          "Prawo do bycia zapomnianym obowiązuje od 2019 r. w przypadku ubezpieczeń salda zadłużenia. Osoby z chorobą przewlekłą i osoby po nowotworze miały duże trudności z uzyskaniem takiego ubezpieczenia lub musiały płacić wysoką składkę. Od 2019 r. ubezpieczyciel nie może uwzględniać przy ocenie ryzyka chorób, których leczenie zakończyło się pomyślnie.",
+          "Od 2022 r. prawo do bycia zapomnianym obejmuje również ubezpieczenie gwarantowanego dochodu.",
+          "## Jak przepisy działają obecnie?",
+          "Obowiązują różne zasady dotyczące nowotworów i chorób przewlekłych:",
+          "• Nowotwór: obowiązek informowania wygasa, jeśli od co najmniej pięciu lat dana osoba jest zdrowa i w tym czasie nie doszło do nawrotu choroby. W przypadku niektórych nowotworów obowiązują krótsze okresy.",
+          "• Choroby przewlekłe: obowiązek informowania pozostaje. Ubezpieczyciel nie może jednak dowolnie określać wpływu choroby i musi stosować się do ustawowej tabeli referencyjnej określającej maksymalne zwyżki składek i warunki.",
+          "Od 1 czerwca 2026 r. osoby po nowotworze, które spełniają warunki ustawowe, nie muszą już podawać tej choroby w przeszłości we wniosku ubezpieczeniowym.",
+          "## Co zmieniło się od 1 czerwca 2026 r.?",
+          "Ustawa z 20 stycznia 2025 r. rozszerzyła prawo do bycia zapomnianym. Zmienia ona ustawę o ubezpieczeniach z 4 kwietnia 2014 r. i weszła w życie 1 czerwca 2026 r.",
+          "Rozszerzenie przynosi trzy ważne korzyści:",
+          "## 1. Brak obowiązku informowania w przypadku niektórych osób po nowotworze",
+          "Osoba, u której przez pięć lat od zakończenia leczenia nie doszło do nawrotu choroby, nie musi już wspominać o nowotworze we wniosku ubezpieczeniowym. Daje to najsilniejszą gwarancję, że ubezpieczyciel nie uwzględni tej choroby. Na mocy dekretu królewskiego niektóre nowotwory i choroby przewlekłe mogą zostać zapomniane szybciej. Na przykład w przypadku niektórych nowotworów piersi i skóry okres wynosi rok, a w przypadku niektórych nowotworów tarczycy trzy lata.",
+          "## 2. Rozszerzenie na ubezpieczenie od kosztów anulowania podróży",
+          "Od 1 czerwca 2026 r. prawo do bycia zapomnianym obejmuje również ubezpieczenie od kosztów anulowania podróży. Ubezpieczyciele nie mogą już powoływać się na przebytą chorobę, aby odmówić wypłaty, jeśli ubezpieczony może wykazać, że jego stan zdrowia był stabilny w chwili rezerwacji podróży.",
+          "## 3. Obowiązek informacyjny ubezpieczycieli",
+          "Ubezpieczyciele muszą teraz informować osoby ubiegające się o ubezpieczenie o prawie do bycia zapomnianym. Spory można kierować do Biura Monitorującego, w którym zasiada równa liczba przedstawicieli branży ubezpieczeniowej, organizacji pacjentów i konsumentów. Pomoc biura jest bezpłatna.",
+          "Masz pytania o prawo do bycia zapomnianym lub jego wpływ na Twoje ubezpieczenia? Brokerzy D’hondt Insurance chętnie udzielą indywidualnej porady i pomogą znaleźć rozwiązanie ubezpieczeniowe dopasowane do Twojej sytuacji. Nowe przepisy zapewniają dodatkową ochronę i możliwości osobom z historią choroby."
+        ]
+      },
+      "holiday-home-abroad": {
+        "title": "Ubezpiecz swoją nieruchomość za granicą bez obaw",
+        "excerpt": "Drugi dom w Hiszpanii, dom wakacyjny we Francji, nieruchomość na wynajem w Portugalii lub inwestycja posiadana przez firmę: coraz więcej Belgów ma nieruchomości za granicą.",
+        "body": [
+          "Drugi dom w Hiszpanii, dom wakacyjny we Francji, nieruchomość na wynajem w Portugalii lub inwestycja posiadana przez firmę: coraz więcej Belgów ma nieruchomości za granicą. Choć dają one ciekawe możliwości, wiążą się też ze szczególnymi ryzykami i obowiązkami.",
+          "Wielu właścicieli zakłada, że ich belgijskie ubezpieczenia automatycznie chronią także za granicą. W praktyce rzadko jest to takie proste. Ubezpieczając nieruchomość za granicą, trzeba uwzględnić lokalne przepisy, specyficzne zagrożenia i sposób użytkowania nieruchomości.",
+          "## Dlaczego nieruchomość za granicą ubezpiecza się inaczej?",
+          "Każdy kraj ma własny rynek ubezpieczeń, przepisy i zasady odpowiedzialności cywilnej.",
+          "Ryzyka również znacznie różnią się w zależności od regionu. Mogą to być pożary lasów w południowej Europie, trzęsienia ziemi w niektórych obszarach, surowsze wymagania bezpieczeństwa lub inne zasady odpowiedzialności wobec osób trzecich.",
+          "Właściciel nieruchomości za granicą powinien zatem zlecić dokładną analizę swojej ochrony ubezpieczeniowej. Standardowa polisa nie zawsze zapewnia niezbędną ochronę.",
+          "## Jakie ryzyka są często niedoceniane?",
+          "Dom za granicą często pozostaje pusty przez dłuższy czas. Zwiększa to ryzyko kradzieży, wandalizmu lub szkód, które zostaną późno zauważone.",
+          "Wynajem wiąże się z dodatkowymi kwestiami, takimi jak odpowiedzialność wobec najemców, szkody spowodowane przez osoby trzecie czy okresy bez lokatorów. Likwidacja szkody również często przebiega inaczej niż w Belgii. Lokalne procedury, różnice językowe i odmienne przepisy mogą sprawić, że zgłoszenie szkody będzie bardziej skomplikowane, niż się spodziewasz.",
+          "## Co może obejmować ubezpieczenie nieruchomości za granicą?",
+          "Możliwe zakresy ochrony obejmują między innymi:",
+          "• szkody pożarowe i wybuchowe",
+          "• szkody spowodowane przez burze i klęski żywiołowe",
+          "• szkody wyrządzone przez wodę",
+          "• kradzież i wandalizm",
+          "• odpowiedzialność cywilną właściciela",
+          "• ochronę prawną",
+          "• utratę czynszu",
+          "• dodatkową ochronę na czas niezamieszkania lub wynajmu",
+          "Zakres ubezpieczenia może się znacznie różnić w zależności od kraju i ubezpieczyciela, dlatego należy dokładnie porównać warunki.",
+          "Pamiętaj także o pojeździe za granicą.",
+          "Wielu właścicieli nieruchomości za granicą ma tam również samochód. W jego przypadku także mogą obowiązywać inne zasady ubezpieczenia i wymogi administracyjne niż w Belgii.",
+          "Prawidłowe ubezpieczenie zarówno nieruchomości, jak i pojazdu często wymaga indywidualnego rozwiązania, dopasowanego do Twojej sytuacji i kraju, w którym znajdują się te ryzyka.",
+          "Masz pytania? Chętnie pomożemy.",
+          "D’hondt Insurance pomaga osobom prywatnym, przedsiębiorcom i inwestorom odpowiednio ubezpieczać nieruchomości i pojazdy za granicą. Dzięki naszemu doświadczeniu i sieci partnerów pomożemy znaleźć rozwiązanie dopasowane do Twojej sytuacji i zapewniające inwestycji optymalną ochronę.",
+          "Masz drugi dom, dom wakacyjny, nieruchomość na wynajem lub pojazd za granicą? Skontaktuj się z D’hondt Insurance, aby uzyskać indywidualną poradę."
+        ]
+      },
+      "self-employed-on-the-road": {
+        "title": "Ubezpieczenie własnych towarów w transporcie: czy Twój sprzęt jest dobrze chroniony w drodze?",
+        "excerpt": "Dla wielu osób samozatrudnionych i przedsiębiorców samochód dostawczy to coś więcej niż środek transportu. Często jest to mobilny warsztat pełen narzędzi, maszyn, materiałów lub towarów.",
+        "body": [
+          "Dla wielu osób samozatrudnionych i przedsiębiorców samochód dostawczy to coś więcej niż środek transportu. Często jest to mobilny warsztat pełen narzędzi, maszyn, materiałów lub towarów.",
+          "Co jednak, jeśli towary zostaną uszkodzone, skradzione lub utracone w drodze? Wielu przedsiębiorców uważa, że obejmuje je ubezpieczenie samochodu. W praktyce zazwyczaj tak nie jest. Dlatego istnieje specjalne ubezpieczenie: ubezpieczenie własnych towarów w transporcie.",
+          "W tym artykule wyjaśniamy prostym językiem, czym jest to ubezpieczenie, co obejmuje i dlaczego może być ważne dla Twojej firmy.",
+          "## Czym jest ubezpieczenie własnych towarów w transporcie?",
+          "Ubezpieczenie własnych towarów w transporcie chroni wartość towarów lub materiałów, które przewozisz samodzielnie do celów zawodowych. Ochrona nie dotyczy samego pojazdu, lecz jego zawartości.",
+          "Mogą to być na przykład:",
+          "• narzędzia",
+          "• maszyny",
+          "• profesjonalny sprzęt roboczy",
+          "• towary handlowe",
+          "Gdy tylko te przedmioty opuszczą Twoją stałą lokalizację i znajdą się w drodze, są narażone na dodatkowe ryzyka. Ubezpieczenie chroni przed stratami finansowymi, jeśli podczas transportu coś się wydarzy.",
+          "## Jakie ryzyka są objęte ochroną?",
+          "W zależności od wybranego wariantu ubezpieczenie może pokryć szkody lub straty spowodowane nieprzewidzianymi zdarzeniami podczas transportu. Ochrona może obejmować między innymi:",
+          "• szkody w wyniku wypadku drogowego",
+          "• pożar",
+          "• kradzież",
+          "• wandalizm",
+          "• uszkodzenia podczas załadunku i rozładunku",
+          "Ochrona zwykle zaczyna obowiązywać w chwili załadunku i trwa podczas podróży. W wielu przypadkach obejmuje również krótkie postoje, na przykład tankowanie lub wizytę u klienta.",
+          "## Co nie jest ubezpieczone?",
+          "Jak w przypadku każdego ubezpieczenia, obowiązują również wyłączenia.",
+          "Szkody wynikające z normalnego zużycia lub starzenia się zwykle nie są objęte ochroną. Często wyłączone są także szkody spowodowane niewłaściwym opakowaniem lub wadą własną materiału.",
+          "Szkody wyrządzone umyślnie i rażące niedbalstwo zasadniczo również nie są ubezpieczone. Dlatego ważne jest odpowiednie dopasowanie polisy do prowadzonej działalności.",
+          "## Czym to ubezpieczenie różni się od ubezpieczenia samochodu?",
+          "Standardowe ubezpieczenie samochodu obejmuje szkody wyrządzone osobom trzecim, a w zależności od wariantu także szkody w samym pojeździe. Zawartość pojazdu zazwyczaj nie jest objęta ubezpieczeniem.",
+          "Oznacza to, że koszty uszkodzenia lub utraty narzędzi, towarów handlowych czy sprzętu roboczego często ponosisz samodzielnie.",
+          "Ubezpieczenie własnych towarów w transporcie uzupełnia tę lukę i chroni konkretnie przewożone towary.",
+          "## Jak ustalana jest wysokość odszkodowania?",
+          "W ramach ubezpieczenia ustala się sumę ubezpieczenia dla pojazdu lub transportu. Powinna ona odpowiadać rzeczywistej wartości towarów. Zaniżenie tej wartości grozi niedoubezpieczeniem.",
+          "W razie szkody odszkodowanie oblicza się na podstawie wartości towarów w chwili zdarzenia, z uwzględnieniem ewentualnego zużycia.",
+          "## Dla kogo to ubezpieczenie jest przydatne?",
+          "Jest szczególnie przydatne dla osób samozatrudnionych i firm, które regularnie przewożą materiały lub towary wykorzystywane zawodowo. Dotyczy to między innymi wykonawców, instalatorów, techników, handlowców i innych osób, dla których sprzęt jest niezbędny do pracy. Szkoda lub utrata w drodze może bezpośrednio zakłócić ciągłość ich działalności.",
+          "## Czy warto sprawdzić swoje ubezpieczenie?",
+          "Czy regularnie przewozisz materiały, narzędzia lub towary w ramach działalności zawodowej? Warto sprawdzić, czy masz odpowiednią ochronę.",
+          "## Masz wątpliwości albo chcesz sprawdzić, które rozwiązanie najlepiej pasuje do Twojej sytuacji?",
+          "Skontaktuj się z D’hondt Insurance. Wspólnie przeanalizujemy Twoją sytuację i doradzimy jasno, uwzględniając Twoją działalność i ryzyka."
+        ]
+      },
+      "insurance-tax-increase-july-2026": {
+        "title": "Ważna zmiana: podatek od ubezpieczeń wzrośnie od 1 lipca 2026 r.",
+        "excerpt": "Od 1 lipca 2026 r. zmieni się opodatkowanie niektórych ubezpieczeń w Belgii. W tym artykule wyjaśniamy krok po kroku, co się zmieni i jakie będzie to miało dla Ciebie znaczenie.",
+        "body": [
+          "Od 1 lipca 2026 r. zmieni się opodatkowanie niektórych ubezpieczeń w Belgii. Może to brzmieć skomplikowanie, ale w rzeczywistości jest dość proste. W tym artykule wyjaśniamy krok po kroku, co się zmieni i jakie będzie to miało dla Ciebie znaczenie.",
+          "## Czym są podatki od ubezpieczeń?",
+          "Wykupując ubezpieczenie, na przykład samochodu, domu lub odpowiedzialności cywilnej w życiu prywatnym, płacisz składkę. Składa się ona z dwóch części:",
+          "• kwoty za samo ubezpieczenie",
+          "• oraz podatku dla państwa, czyli podatku od ubezpieczeń",
+          "Można go porównać z podatkiem VAT płaconym podczas zakupów w sklepie.",
+          "## Co zmieni się od 1 lipca 2026 r.?",
+          "Rząd federalny postanowił podwyższyć podatek od ubezpieczeń innych niż na życie.",
+          "Konkretnie:",
+          "• stawka wzrośnie z 9,25% do 9,60%",
+          "• zmiana wejdzie w życie 1 lipca 2026 r.",
+          "To decyzja rządu, na którą ubezpieczyciele nie mają wpływu.",
+          "## Których ubezpieczeń dotyczy zmiana?",
+          "Podwyżka obejmuje większość typowych ubezpieczeń majątkowych, takich jak:",
+          "• ubezpieczenia samochodowe",
+          "• ubezpieczenia od ognia dla domu",
+          "• ubezpieczenia odpowiedzialności cywilnej w życiu prywatnym",
+          "• inne ubezpieczenia inne niż na życie",
+          "Ważne: nie obejmuje wszystkich ubezpieczeń, na przykład niektórych ubezpieczeń na życie. Dotyczy jednak większości codziennych ubezpieczeń.",
+          "## Co to konkretnie oznacza dla Ciebie?",
+          "Dla większości osób wpływ zmiany będzie niewielki.",
+          "Możesz spodziewać się, że:",
+          "• składka nieznacznie wzrośnie",
+          "• zmiana zostanie uwzględniona przy najbliższym terminie płatności po 1 lipca 2026 r.",
+          "• wzrost wynika wyłącznie z podatku, a nie ze zmiany samego ubezpieczenia",
+          "Warto wiedzieć:",
+          "• Twoje gwarancje i zakres ochrony pozostają bez zmian",
+          "• umowa się nie zmienia",
+          "Nie jest to zatem zmiana zakresu ubezpieczenia, lecz jedynie dostosowanie podatkowe.",
+          "## O ile wzrośnie podatek od ubezpieczeń?",
+          "Ponieważ różnica w stawce jest stosunkowo niewielka (0,35%), wpływ zwykle ograniczy się do kilku euro rocznie, w zależności od wysokości składki.",
+          "To dobry moment, aby sprawdzić swoje ubezpieczenia.",
+          "Choć sama podwyżka jest niewielka, warto przy tej okazji przejrzeć posiadane ubezpieczenia.",
+          "Zadaj sobie na przykład pytania:",
+          "• Czy moje ubezpieczenia nadal odpowiadają mojej obecnej sytuacji?",
+          "• Czy nie płacę zbyt dużo?",
+          "• Czy mam powielające się albo brakujące zakresy ochrony?",
+          "Masz pytania? Chętnie pomożemy.",
+          "## Masz wątpliwości albo chcesz po prostu sprawdzić, czy wszystko nadal jest odpowiednio ubezpieczone?",
+          "Skontaktuj się z nami. Wspólnie przeanalizujemy Twoją sytuację i udzielimy jasnej porady, bez zobowiązań."
+        ]
+      },
+      "retention-is-the-new-recruitment": {
+        "title": "Utrzymanie pracowników to nowa rekrutacja",
+        "excerpt": "Na napiętym rynku pracy o sukcesie decyduje już nie tylko zatrudnianie nowych osób, lecz także utrzymywanie talentów w firmie.",
+        "body": [
+          "Na napiętym rynku pracy o sukcesie decyduje już nie tylko zatrudnianie nowych osób, lecz także utrzymywanie talentów w firmie. Dane SD Worx pokazują, że średni staż pracy w Belgii nadal się skraca: pracownicy pozostają u tego samego pracodawcy średnio krócej niż osiem lat. Utrzymanie pracowników stało się więc kluczowym wyzwaniem dla każdej organizacji.",
+          "## 1. Całkowite wynagrodzenie jako narzędzie strategiczne",
+          "Kiedyś najważniejsze było wynagrodzenie brutto, dziś pracownicy patrzą na cały pakiet. Coraz większe znaczenie mają samochód służbowy, leasing roweru, dodatkowe dni urlopu czy plan kafeteryjny. Ten ostatni daje pracownikom większą swobodę: sami wybierają najbardziej wartościowe dla siebie świadczenia. Zwiększa to nie tylko satysfakcję, ale też poczucie docenienia.",
+          "## 2. Bezpieczeństwo i troska: dyskretna siła przywiązania do firmy",
+          "Bezpieczeństwo buduje zaufanie. Ubezpieczenia grupowe, szpitalne i ochrona dochodu to świadczenia pozapłacowe, których wpływ na utrzymanie pracowników bywa niedoceniany. Zapewniają pracownikom spokój finansowy w razie choroby, wypadku lub przejścia na emeryturę. Nierzadko te zabezpieczenia przesądzają o tym, czy pracownik zdecyduje się zostać, czy odejść.",
+          "## 3. Elastyczność dopasowana do ludzi i firmy",
+          "Nowoczesna strategia utrzymania pracowników wymaga indywidualnego podejścia. Potrzeby młodej osoby rozpoczynającej karierę różnią się od potrzeb pracownika z rodziną lub osoby pod koniec kariery zawodowej. Elastyczny pakiet wynagrodzeń, na przykład z modułowymi ubezpieczeniami lub budżetem do samodzielnego wykorzystania, daje przestrzeń na osobiste preferencje w ramach wspólnych zasad.",
+          "Utrzymanie pracowników wymaga dziś strategicznego podejścia. To nie tylko zadanie działu HR: warto korzystać także z wiedzy ekspertów od wynagrodzeń, dobrostanu i ubezpieczeń. Inwestowanie w trwałe zaangażowanie to inwestowanie w przyszłość organizacji.",
+          "Artykuł z magazynu Sterck, październik 2025 r."
+        ]
+      },
+      "vapz-contribution-changes-2026": {
+        "title": "Zmiany składek VAPZ od 2026 r.: co to oznacza dla Ciebie?",
+        "excerpt": "Od 2026 r. wejdą w życie ważne zmiany dotyczące Wolnej Dodatkowej Emerytury dla Samozatrudnionych (VAPZ). To dobra wiadomość dla wielu przedsiębiorców: zyskają więcej możliwości budowania emerytury na korzystnych podatkowo warunkach.",
+        "body": [
+          "Od 2026 r. wejdą w życie ważne zmiany dotyczące Wolnej Dodatkowej Emerytury dla Samozatrudnionych (VAPZ). To dobra wiadomość dla wielu przedsiębiorców: zyskają więcej możliwości budowania emerytury na korzystnych podatkowo warunkach.",
+          "## Co dokładnie się zmieni?",
+          "• Możliwość wpłacania wyższych składek: maksymalna składka w ramach klasycznego VAPZ wzrośnie z 8,17% do 8,50% dochodu referencyjnego. Zwiększy się również społeczny VAPZ. Oznacza to większą korzyść podatkową i wyższą emeryturę dodatkową.",
+          "• Także dla osób samozatrudnionych dodatkowo: obecnie VAPZ jest dostępny głównie dla osób samozatrudnionych w głównym zawodzie. Od 2026 r. obejmie również osoby prowadzące działalność dodatkowo. To ważny krok w kierunku równego traktowania.",
+          "• Lepsza ochrona dla samozatrudnionych kobiet: po porodzie przedsiębiorczynie będą zwolnione ze składek na ubezpieczenie społeczne przez dwa kwartały zamiast jednego.",
+          "## Prostszy i bardziej przejrzysty system",
+          "Rząd planuje ujednolicić różne systemy emerytalne, takie jak VAPZ, POZ i IPT. Mniej złożoności, więcej przejrzystości.",
+          "## Dlaczego to ważne dla Ciebie?",
+          "Zmiany mogą przynieść bezpośrednie korzyści: większe odliczenia podatkowe, lepszą ochronę społeczną i wyższe oszczędności emerytalne. Konkretne skutki zależą jednak od Twojej sytuacji osobistej.",
+          "Dlatego warto już teraz sprawdzić, jak najlepiej się przygotować i które rozwiązania będą najkorzystniejsze.",
+          "## Co dalej?",
+          "Chcesz wiedzieć, o ile więcej możesz wpłacać od 2026 r.? A może prowadzisz działalność dodatkową i chcesz wreszcie również skorzystać z VAPZ?",
+          "Skontaktuj się ze swoim brokerem z D’hondt Insurance. Wspólnie sprawdzimy, co te reformy oznaczają w praktyce i jak najlepiej je wykorzystać."
+        ]
+      },
+      "machinery-breakdown-insurance": {
+        "title": "Ubezpieczenie od awarii maszyn: niezbędna ochrona Twojej firmy",
+        "excerpt": "Dla wielu firm korzystających z instalacji technicznych i maszyn nagła awaria może oznaczać poważne straty finansowe. Ubezpieczenie od awarii maszyn chroni przed nieoczekiwanymi kosztami związanymi z uszkodzeniem maszyn i wyposażenia firmy.",
+        "body": [
+          "Dla wielu firm korzystających z instalacji technicznych i maszyn nagła awaria może oznaczać poważne straty finansowe. W D’hondt Insurance rozumiemy, jak ważna jest ochrona Twojej firmy. Ubezpieczenie od awarii maszyn chroni przed nieoczekiwanymi kosztami związanymi z uszkodzeniem maszyn i wyposażenia firmy.",
+          "## Czym jest ubezpieczenie od awarii maszyn?",
+          "To specjalistyczne ubezpieczenie, które chroni wyposażenie firmy, zarówno maszyny stacjonarne, jak i mobilne, przed nagłymi i nieprzewidzianymi szkodami. Dotyczy wyłącznie zastosowań zawodowych, a nie prywatnych.",
+          "Ubezpieczenie maszyn ogranicza finansowe skutki problemów technicznych i pozwala lepiej kontrolować ciągłość działalności.",
+          "## Co obejmuje ubezpieczenie od awarii maszyn?",
+          "Nasze ubezpieczenie działa na zasadzie „od wszystkich ryzyk z wyjątkiem wyraźnie wyłączonych”, co oznacza, że obejmuje niemal wszystkie ryzyka, chyba że zostały wyraźnie wyłączone. Zapewnia to firmie szeroką i niezawodną ochronę.",
+          "Ważne zakresy ochrony obejmują między innymi:",
+          "• stłuczenie szyb w maszynach lub ekranów",
+          "• kradzież lub próbę kradzieży maszyn",
+          "• szkody pożarowe w wyposażeniu",
+          "• uszkodzenie części wymagających regularnej wymiany, pod warunkiem że wystąpiły również inne szkody",
+          "• koszty demontażu, przeniesienia lub ponownego montażu maszyn na potrzeby konserwacji lub naprawy",
+          "• transport lądowy sprzętu mobilnego, w tym załadunek i rozładunek",
+          "• zwrot kosztów sprzątania, utylizacji i transportu",
+          "• ochronę sprzętu zastępczego czasowo udostępnionego przez osoby trzecie",
+          "W przypadku szkód możliwych do naprawienia odszkodowanie jest ustalane na podstawie faktury za naprawę, bez potrącania amortyzacji, co zapewnia pełną ochronę.",
+          "## Gdzie obowiązuje ochrona?",
+          "Standardowa ochrona ubezpieczenia od awarii maszyn obowiązuje w Belgii i krajach sąsiednich. Jeśli Twoja firma działa za granicą, można wnioskować o rozszerzenie ochrony na inne regiony.",
+          "Chcesz sprawdzić, jak ubezpieczenie od awarii maszyn może ochronić firmę przed nieoczekiwanymi kosztami? Skontaktuj się już dziś ze swoim doradcą w D’hondt Insurance, aby uzyskać fachową poradę i rozwiązanie dopasowane do potrzeb.",
+          "## Dlaczego warto wybrać D’hondt Insurance?",
+          "W D’hondt Insurance łączymy wiedzę z indywidualną obsługą. Pomagamy dobrać ubezpieczenie do potrzeb Twojej firmy. Ubezpieczenie od awarii maszyn zapobiega temu, by niespodziewane usterki obniżały rentowność, i daje Ci większy spokój."
+        ]
+      },
+      "why-invest-in-employee-benefits": {
+        "title": "Dlaczego Twoja firma powinna inwestować w świadczenia pracownicze",
+        "excerpt": "Poprawa dobrostanu, zadowolenia z pracy i zaangażowania pracowników jest dziś jednym z najważniejszych priorytetów zespołów HR. W ramach budowania marki pracodawcy i rozwijania talentów można stosować różne strategie, w tym dobrze zaplanowany program świadczeń pracowniczych.",
+        "body": [
+          "Poprawa dobrostanu, zadowolenia z pracy i zaangażowania pracowników jest dziś jednym z najważniejszych priorytetów zespołów HR. W ramach budowania marki pracodawcy i rozwijania talentów można stosować różne strategie, w tym dobrze zaplanowany program świadczeń pracowniczych.",
+          "## Czym są świadczenia pracownicze?",
+          "Są to dodatkowe wynagrodzenia i korzyści, które pracownicy otrzymują poza pensją. Ich celem jest poprawa dobrostanu i zadowolenia zespołu. Mogą obejmować świadczenia wymagane prawem, takie jak urlop macierzyński i ojcowski, albo dodatki, na przykład plany emerytalne, ubezpieczenia zdrowotne, płatne urlopy oraz możliwości nauki i szkoleń.",
+          "## Dlaczego świadczenia pracownicze są ważne?",
+          "Odgrywają ważną rolę w zwiększaniu zadowolenia i dobrostanu pracowników. Przyczyniają się do wyższej produktywności oraz pomagają przyciągać i zatrzymywać talenty. Wzmacniają też przewagę konkurencyjną organizacji i ograniczają koszty rotacji pracowników oraz rekrutacji nowych osób.",
+          "Świadczenia pokazują, że organizacja troszczy się o dobro i przyszłość zespołu, a tym samym poprawiają ogólne doświadczenia pracowników.",
+          "## Jakie rodzaje świadczeń są dostępne?",
+          "Dokładna oferta zależy od kraju i obowiązujących przepisów. Firmy działające międzynarodowo powinny sprawdzić zasady obowiązujące w każdym kraju. Poniższa lista możliwości nie jest wyczerpująca:",
+          "• ubezpieczenie szpitalne",
+          "• plan kosztów leczenia ambulatoryjnego",
+          "• opieka stomatologiczna",
+          "• ubezpieczenie zawodowe: rozszerzenie ochrony na wypadek wypadku przy pracy lub obrażeń w miejscu pracy, a także w życiu prywatnym",
+          "• oszczędzanie na emeryturę: dodatkowe świadczenia emerytalne przez pracodawcę, opcjonalnie uzupełnione o ochronę na wypadek śmierci, zwolnienie ze składek lub dopłatę przy czasowej niezdolności do pracy",
+          "• plan kafeteryjny: zestaw różnych możliwości, w którym pracownik sam wybiera, na jakie świadczenia przeznaczy budżet",
+          "Istnieje wiele innych rozwiązań niezwiązanych z branżą ubezpieczeniową, takich jak bony żywieniowe czy leasing rowerów.",
+          "## Wpływ świadczeń pracowniczych na organizacje",
+          "Świadczenia przynoszą korzyści nie tylko pracownikom, lecz także całej organizacji. Wspierają pozytywny wizerunek firmy i tworzą bardziej atrakcyjne środowisko pracy. Mogą również przynosić korzyści finansowe:",
+          "• niższa podstawa opodatkowania: niektóre świadczenia, na przykład ubezpieczenia medyczne lub stomatologiczne, są korzystne podatkowo i obniżają podstawę opodatkowania",
+          "• zwolnienie lub obniżenie składek na ubezpieczenie społeczne: niektóre korzyści, takie jak bony żywieniowe lub oszczędzanie emerytalne, są zwolnione z podatku dochodowego do ustawowego limitu",
+          "• większa efektywność przy tym samym budżecie: pracownicy otrzymują wyższą korzyść netto bez zwiększania kosztów wynagrodzeń pracodawcy",
+          "## Jak stworzyć skuteczny program świadczeń?",
+          "Skoro wiesz już, dlaczego świadczenia pracownicze są wartościowe, możesz przygotować własny program. Dobry plan zaczyna się od jasnej strategii:",
+          "• Ustal budżet: jasno określ całkowitą dostępną kwotę i budżet na pracownika. Dzięki temu łatwiej będzie wskazać realne możliwości.",
+          "• Poznaj potrzeby zespołu: w nowoczesnym miejscu pracy często współpracują różne pokolenia, a każde ma inne preferencje. Starsi pracownicy częściej wybierają bezpieczeństwo finansowe, młodsi mogą bardziej cenić elastyczność lub możliwości szkoleniowe.",
+          "• Przygotuj listę świadczeń: zdecyduj, czy zaoferujesz jeden wspólny plan, czy kilka wariantów dopasowanych do potrzeb. Indywidualna oferta lepiej odpowiada na konkretne potrzeby, choć jest nieco trudniejsza w obsłudze.",
+          "• Jasno przedstaw program: pracownicy powinni wiedzieć, jakie świadczenia są dostępne. Wykorzystaj kanały komunikacji wewnętrznej i wspominaj o ofercie podczas rekrutacji.",
+          "• Mierz wyniki: oceń wpływ programu na zaangażowanie, lojalność, utrzymanie pracowników i zadowolenie. Te dane pomogą wprowadzać zmiany i ulepszać program.",
+          "## Podsumowanie",
+          "Świadczenia pracownicze są ważnym elementem przyciągania, utrzymywania i motywowania talentów. Inwestując w dobrostan i rozwój zespołu, firmy mogą zwiększać zadowolenie z pracy i produktywność, a także wzmacniać swoją przewagę konkurencyjną. Dobrze przemyślany program pomaga tworzyć pozytywne środowisko pracy i silniejszą kulturę organizacyjną.",
+          "## Zainteresowany?",
+          "Skontaktuj się z louic.matthijs@dhondt-insurance.com, aby uzyskać więcej informacji."
+        ]
+      }
+    },
+    "contactCta": "Skontaktuj się z nami",
+    "pagination": "Paginacja",
+    "previous": "Wstecz",
+    "next": "Dalej",
+    "page": "Strona {page}"
   },
   "Cookies": {
     "title": "Pliki cookie na tej stronie",

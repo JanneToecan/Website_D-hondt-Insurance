@@ -4,6 +4,7 @@
     "personal": "Persoane fizice",
     "sectors": "Sectoare",
     "insurances": "Soluții",
+    "personalInsurances": "Asigurări personale",
     "tools": "Instrumente digitale",
     "contact": "Contact",
     "about": "Despre noi",
@@ -72,7 +73,9 @@
         "cta": "Contactați-ne",
         "personalBody": "Nu sunteți sigur de ce asigurare aveți nevoie? Specialiștii noștri vă ajută cu plăcere.",
         "personalCta": "Contactați-ne"
-      }
+      },
+      "eyebrowAll": "Toate asigurările noastre pentru companii",
+      "eyebrowPersonal": "Asigurările noastre personale"
     },
     "jobs": {
       "title": "Cariere – vino să lucrezi la D'hondt Insurance!",
@@ -154,6 +157,30 @@
     "sportEvent": {
       "label": "Sport și evenimente",
       "teaser": "Asigurat la practicarea sportului și la evenimente."
+    },
+    "art": {
+      "label": "Artă",
+      "teaser": "Protejați-vă operele de artă și colecția împotriva furtului, incendiului și deteriorării."
+    },
+    "pleasureBoats": {
+      "label": "Ambarcațiuni de agrement",
+      "teaser": "Ambarcațiunea dumneavoastră este asigurată pe apă, în depozitul de iarnă și în timpul transportului."
+    },
+    "legalAid": {
+      "label": "Protecție juridică",
+      "teaser": "În cazul unui litigiu, beneficiați de sprijin fără ca teama de costuri să vă împiedice."
+    },
+    "hospitalisation": {
+      "label": "Spitalizare",
+      "teaser": "Cheltuielile de spitalizare sunt acoperite, astfel încât să vă puteți concentra asupra recuperării."
+    },
+    "pensionDeath": {
+      "label": "Pensie și deces",
+      "teaser": "Economisiți pentru pensie și protejați-i pe cei dragi care vă vor supraviețui."
+    },
+    "businessLegalAid": {
+      "label": "Protecție juridică",
+      "teaser": "Un litigiu? Nu trebuie să îl înfruntați singur."
     }
   },
   "InsurancesPage": {
@@ -167,6 +194,13 @@
       "body": "La drum, bine asigurat și în siguranță, cu cel mai complet și sigur pachet de asigurări pentru un transportator. Descoperiți Transport Insurance Package de la D'hondt Insurance.",
       "cta": "Mai multe informații",
       "image": "Camion pe autostradă"
+    },
+    "personal": {
+      "title": "Asigurări personale",
+      "subtitle": "Asigurat acasă și la drum",
+      "intro": "De la locuință și mașină până la familie, timpul liber și pensia viitoare: găsim acoperirea potrivită pentru fiecare risc. Consultanță clară, fără detalii ascunse.",
+      "imageLeft": "O familie se plimbă cu bicicleta prin munți",
+      "imageRight": "Mâini în jurul unei machete de casă"
     }
   },
   "Approach": {
@@ -189,6 +223,10 @@
       "three": {
         "title": "Soluția ideală",
         "body": "Pe baza tuturor informațiilor obținute, vă propunem un pachet de asigurări personalizat. Combinăm diferite polițe astfel încât tot ceea ce este important pentru dumneavoastră să fie bine asigurat. Astfel puteți fi sigur de o acoperire completă, perfect adaptată companiei dumneavoastră."
+      },
+      "four": {
+        "title": "Rămânem persoana dumneavoastră de contact",
+        "body": "După semnarea contractului, munca noastră abia începe. Ne ocupăm de modificări și adeverințe, vă sprijinim în cazul unei daune și verificăm împreună în fiecare an dacă totul este în continuare potrivit."
       }
     }
   },
@@ -198,12 +236,14 @@
     "intro": "Suntem asigurătorul fiecărui IMM. Transportator, firmă de construcții sau sportiv profesionist? Vorbim limba dumneavoastră – la propriu și la figurat. Fără intermediari sau construcții complicate aici, doar consultanță la obiect și transparentă.",
     "story": {
       "title": "O poveste internațională",
+      "image": "Colegii noștri lucrând la biroul din Bruges",
       "body": "În urmă cu peste 20 de ani am urmat unul dintre clienții noștri în Polonia. Această prezență internațională nu a făcut decât să se consolideze în ultimii 5 ani. Insistăm să garantăm afacerii dumneavoastră același serviciu în străinătate ca în Belgia. Lucrăm întotdeauna direct cu asigurătorii străini. Oamenii noștri, serviciul nostru! Fără bătăi de cap cu rețele sau cu implicarea unor brokeri locali.\n\nÎn țările noastre cele mai strategice (Polonia, Germania) avem propriile birouri. În Spania și Franța ne înființăm în prezent propriile birouri. Această internaționalizare temeinică înseamnă că la D'hondt Insurance vorbim peste 13 limbi diferite."
     },
     "figures": {
       "title": "Câteva cifre",
       "employees": "Angajați în compania noastră",
-      "languages": "Limbi diferite"
+      "languages": "Limbi diferite",
+      "offices": "Birouri"
     },
     "leadership": {
       "title": "Cunoașteți conducerea noastră",
@@ -236,6 +276,9 @@
     "heroImage": "Colegi care privesc împreună un instrument digital pe un laptop",
     "more": "Aflați mai multe",
     "videosEyebrow": "Instrumentele noastre în acțiune",
+    "personal": {
+      "intro": "Și ca persoană fizică aveți totul la îndemână în format digital la D'hondt Insurance. Cu Mobiss aveți mereu la dumneavoastră dovada asigurării și puteți raporta imediat o daună. În Zona Clienților puteți consulta polițele și dosarele oricând vă convine."
+    },
     "videos": {
       "mobility": "Cum funcționează Mobility",
       "mobiss": "Cum funcționează Mobiss"
@@ -264,7 +307,15 @@
     "energy": "Energie",
     "marine": "Marine",
     "retail": "Retail",
-    "selfEmployed": "Liber-profesioniști"
+    "selfEmployed": "Liber-profesioniști",
+    "transportLogistics": "Transport și logistică",
+    "productionFood": "Producție și alimentație",
+    "tradeRetailHospitality": "Comerț, retail și ospitalitate",
+    "professionsIt": "Profesii liberale și IT",
+    "passengerTransport": "Transport de persoane și autobuze",
+    "maritime": "Maritim",
+    "sportEvents": "Sport și evenimente",
+    "executivesHoldings": "Conducători de companii și holdinguri"
   },
   "SectorDetail": {
     "contactCta": "Luați legătura",
@@ -1422,7 +1473,13 @@
       "attachments": "Adăugați atașamente (opțional)",
       "privacy": "Sunt de acord cu <link>politica de confidențialitate</link> a D'hondt Insurance.",
       "recaptcha": "Acest site este protejat de reCAPTCHA; se aplică politica de confidențialitate și termenii și condițiile Google.",
-      "submit": "Trimiteți declarația de daună"
+      "submit": "Trimiteți declarația de daună",
+      "mainActivity": "Activitatea principală",
+      "attachmentsNote": "Max. 5 fișiere, în total max. 10 MB (PDF, fotografie, Word, Excel).",
+      "attachmentsTooMany": "Puteți adăuga cel mult {max} fișiere.",
+      "attachmentsTooLarge": "Atașamentele depășesc dimensiunea totală maximă (10 MB).",
+      "attachmentsWrongType": "Alegeți un fișier PDF, o fotografie sau un fișier Word ori Excel.",
+      "attachmentsRemove": "Eliminați"
     },
     "status": {
       "submitting": "Se trimite...",
@@ -1463,7 +1520,10 @@
     "weekend": "Sâm – Dum",
     "closed": "închis",
     "support": "Asistență 24/7",
-    "newsletter": "Abonați-vă la newsletter"
+    "newsletter": "Abonați-vă la newsletter",
+    "mailUs": "Trimiteți-ne un e-mail",
+    "callUs": "Sunați-ne",
+    "complaints": "Reclamații"
   },
   "Contact": {
     "title": "Contact",
@@ -1487,7 +1547,12 @@
       "attachments": "Adăugați atașamente (opțional)",
       "privacy": "Sunt de acord cu <link>politica de confidențialitate</link> a D'hondt Insurance.",
       "recaptcha": "Acest site este protejat de reCAPTCHA; se aplică politica de confidențialitate și termenii și condițiile Google.",
-      "submit": "Trimite mesajul"
+      "submit": "Trimite mesajul",
+      "attachmentsNote": "Max. 5 fișiere, în total max. 10 MB (PDF, fotografie, Word, Excel).",
+      "attachmentsTooMany": "Puteți adăuga cel mult {max} fișiere.",
+      "attachmentsTooLarge": "Atașamentele depășesc dimensiunea totală maximă (10 MB).",
+      "attachmentsWrongType": "Alegeți un fișier PDF, o fotografie sau un fișier Word ori Excel.",
+      "attachmentsRemove": "Eliminați"
     },
     "status": {
       "submitting": "Se trimite...",
@@ -1500,10 +1565,13 @@
     },
     "offices": {
       "eyebrow": "Birourile noastre",
-      "intro": "La D'hondt Insurance, o echipă de conducere experimentată și dedicată este pregătită să vă ghideze cu cunoștințe și încredere în alegerile dumneavoastră de asigurare.",
+      "intro": "Vizitați unul dintre birourile noastre sau permiteți-ne să venim la dumneavoastră. Persoana dumneavoastră de contact obișnuită este disponibilă și direct.",
       "brugge": "Bruges",
       "moeskroen": "Mouscron",
-      "warsaw": "Varșovia (Polonia)"
+      "warsaw": "Varșovia (Polonia)",
+      "mapLabel": "Harta Belgiei și Poloniei cu birourile noastre din Bruges, Mouscron și Varșovia",
+      "visitWebsite": "Vizitați site-ul web",
+      "viewOnMap": "Vizualizați pe hartă"
     }
   },
   "Jobs": {
@@ -1523,6 +1591,40 @@
     "employmentLabel": "Tipul de angajare",
     "empty": "În prezent nu există posturi deschise. Nu ezitați să ne trimiteți o candidatură spontană.",
     "vacancies": {
+      "private-client-account-manager": {
+        "title": "Manager de cont pentru clienți persoane fizice",
+        "location": "Sint-Andries (Bruges)",
+        "contract": "Normă întreagă – începere imediată",
+        "intro": "Pe lângă poziția noastră puternică în asigurările pentru companii (transport, flote, incendiu, răspundere civilă și riscuri cibernetice), dorim să ne dezvoltăm în continuare portofoliul de clienți persoane fizice. Căutăm o persoană motivată care să contribuie la dezvoltarea acestuia.\n\nÎn calitate de manager de cont pentru persoane fizice, veți fi punctul de contact comercial pentru clienții și potențialii noștri clienți individuali. Le veți oferi consultanță atât pentru asigurări generale, cât și pentru asigurări de viață, inclusiv pentru asigurări auto, de locuință și incendiu, răspundere civilă familială, protecție juridică, spitalizare și stomatologie, precum și pentru asigurări de viață: economisire pentru pensie, economisire pe termen lung și protecție în caz de deces.",
+        "tasks": [
+          "Veți dezvolta activ relații noi cu clienții: prospectare, urmărirea contactelor și recomandărilor și întâlniri la birou sau la domiciliul clientului.",
+          "Veți administra și dezvolta un portofoliu existent de clienți persoane fizice: revizuiri anuale, oportunități pentru polițe suplimentare și fidelizarea clienților.",
+          "Veți identifica nevoile clientului și le veți transforma în recomandări clare.",
+          "Veți solicita oferte de la diferiți asigurători, le veți compara și veți prezenta clientului o propunere clară.",
+          "Veți negocia primele și condițiile cu asigurătorii.",
+          "Veți urmări cu atenție dosarele și activitatea comercială în sistemul nostru CRM.",
+          "Veți colabora îndeaproape cu echipele noastre interne și de gestionare a daunelor pentru a oferi clientului sprijin complet, de la început până la sfârșit.",
+          "Veți contribui la atingerea unor obiective comerciale clare privind clienții noi și creșterea portofoliului."
+        ],
+        "profile": [
+          "Aveți o diplomă de licență sau competențe echivalente dobândite prin experiență.",
+          "Aveți cel puțin 2–3 ani de experiență în vânzarea de asigurări sau produse financiare, într-un brokeraj, o agenție, o bancă sau o companie de asigurări.",
+          "Îndepliniți cerințele de cunoștințe FSMA (PCP sau responsabil cu distribuția) ori sunteți dispus să le obțineți în scurt timp.",
+          "Aveți orientare comercială, vă place contactul cu clienții și luați inițiativa.",
+          "Lucrați organizat și independent și vă urmăriți cu strictețe întâlnirile și dosarele.",
+          "Comunicați clar și fluent, atât oral, cât și în scris.",
+          "Vorbiți fluent neerlandeza; cunoașterea bună a limbii franceze constituie un avantaj.",
+          "Aveți permis de conducere categoria B."
+        ],
+        "offer": [
+          "Un rol comercial interesant, cu multă autonomie, într-un broker independent aflat în creștere.",
+          "Remunerație corectă: salariu fix și o componentă variabilă legată de rezultate.",
+          "Mașină de serviciu, laptop și telefon mobil.",
+          "Tichete de masă, asigurare de grup și asigurare de spitalizare.",
+          "Formare și sprijin, atât tehnic, cât și comercial.",
+          "O echipă colegială și un proces decizional cu puține niveluri."
+        ]
+      },
       "account-manager-boar": {
         "title": "Account Manager Asigurări Non-Viață",
         "location": "Sint-Andries (Bruges)",
@@ -1788,7 +1890,303 @@
       "news-updates": "Noutăți și actualizări",
       "tips-advice": "Sfaturi și recomandări"
     },
-    "articles": {}
+    "articles": {
+      "sellers-interest-cargo-insurance": {
+        "title": "Interesul vânzătorului: sunteți protejat financiar în timpul transportului de mărfuri?",
+        "excerpt": "Interesul vânzătorului este un concept din dreptul transporturilor și din dreptul asigurărilor. Este o acoperire suplimentară la asigurarea transportului de mărfuri, care protejează riscul financiar al vânzătorului dacă bunurile sunt deteriorate sau pierdute în timpul transportului.",
+        "body": [
+          "## Ce este?",
+          "Interesul vânzătorului este un concept din dreptul transporturilor și din dreptul asigurărilor. Este o acoperire suplimentară la asigurarea transportului de mărfuri, care protejează riscul financiar al vânzătorului dacă bunurile sunt deteriorate sau pierdute în timpul transportului.",
+          "## De ce este necesară această acoperire?",
+          "În comerțul internațional, reglementat adesea prin Incoterms, riscul transportului poate trece foarte devreme la cumpărător, de exemplu în momentul în care bunurile părăsesc fabrica vânzătorului. În acest caz, cumpărătorul răspunde de asigurarea transportului.",
+          "Totuși, vânzătorul poate întâmpina o problemă dacă:",
+          "• bunurile sunt deteriorate sau pierdute pe drum.",
+          "• cumpărătorul nu a plătit încă factura integral sau parțial.",
+          "• ulterior, cumpărătorul refuză să plătească sau să accepte documentele deoarece bunurile sunt deteriorate ori deoarece devine insolvabil.",
+          "Întrucât riscul revenea oficial cumpărătorului, în principiu vânzătorul nu poate solicita despăgubiri în baza unei asigurări obișnuite de transport. Cu toate acestea, el păstrează un interes economic: dacă cumpărătorul nu plătește, vânzătorul dorește să recupereze bunurile deteriorate sau să poată solicita despăgubiri pe altă cale.",
+          "## Ce acoperă interesul vânzătorului?",
+          "O clauză privind interesul vânzătorului, inclusă adesea în condițiile generale ale unei polițe deschise, poate permite intervenția asigurării dacă plata nu se efectuează, iar asigurarea de transport a părții restante nu oferă acoperire sau partea respectivă refuză să coopereze. De regulă, această garanție este încheiată de partea interesată, adică de cea mai bine plasată să o facă.",
+          "Astfel, garanția oferă o plasă de siguranță financiară atunci când o daună sau o pierdere acoperită în timpul transportului împiedică recuperarea părții neachitate din prețul de vânzare.",
+          "## O precizare importantă",
+          "Interesul vânzătorului (Seller’s Interest / Contingency) se aplică transporturilor în care riscul de pierdere sau deteriorare a fost deja transferat contractual unei alte părți.",
+          "În plus, această garanție se aplică numai polițelor anuale cu avans și regularizare, nu și polițelor declarative.",
+          "Aveți întrebări despre interesul vânzătorului sau doriți să aflați dacă această garanție este inclusă în asigurarea dumneavoastră de transport? Contactați brokerul pentru consultanță personalizată."
+        ]
+      },
+      "vehicle-inspection-rules-flanders": {
+        "title": "Inspecția tehnică a vehiculelor se relaxează în Flandra: ce înseamnă acest lucru pentru dumneavoastră?",
+        "excerpt": "Guvernul flamand a modificat regulile privind inspecția tehnică a vehiculelor. Inspecția rămâne obligatorie și importantă pentru siguranța rutieră, însă regulile devin mai simple și mai puțin stricte în mai multe privințe.",
+        "body": [
+          "## Despre ce este vorba?",
+          "Guvernul flamand a modificat regulile privind inspecția tehnică periodică a vehiculelor. Inspecția rămâne obligatorie și importantă pentru siguranța rutieră, însă regulile devin mai simple și mai puțin stricte decât până acum în mai multe privințe.",
+          "Concret, multe vehicule vor trebui să treacă mai rar inspecția, nu va mai trebui să prezentați dovada asigurării la inspecție și veți avea mai mult timp să reparați mașina în cazul unei defecțiuni grave. În multe cazuri va dispărea și inspecția obligatorie a vehiculelor second-hand la vânzarea unei mașini.",
+          "Schimbarea respectă principiul „fără gold-plating”: până acum, Flandra impunea în mai multe domenii reguli mai stricte decât cerințele europene. Prin această reformă, reglementările flamande se aliniază mai bine directivei europene, ceea ce ar trebui să reducă presiunea asupra centrelor de inspecție și să îmbunătățească serviciile pentru cetățeni.",
+          "## Când intră în vigoare?",
+          "Guvernul flamand a aprobat definitiv noile reguli la 10 iulie 2026. Reforma va intra în vigoare în două etape:",
+          "• De la 1 septembrie 2026 intră în vigoare majoritatea schimbărilor: noile intervale de inspecție, eliminarea dovezii asigurării la inspecție și prelungirea termenului de reparație în cazul unei defecțiuni grave.",
+          "• De la 1 ianuarie 2027, inspecția obligatorie a vehiculelor second-hand la vânzarea unui vehicul în Flandra va fi eliminată, cu excepția vehiculelor importate (a se vedea mai jos).",
+          "Pentru vehiculele comerciale ușoare, noua regulă va fi introdusă treptat în funcție de vechimea vehiculului: de la 1 septembrie 2026 pentru vehiculele de până la 4 ani, de la 1 septembrie 2027 pentru cele de până la 8 ani și de la 1 septembrie 2028 pentru cele mai vechi de 8 ani.",
+          "## Ce se schimbă mai exact?",
+          "Trebuie să facem distincția între schimbările care intră în vigoare la 1 septembrie 2026 și cele suplimentare, aplicabile de la 1 ianuarie 2027:",
+          "• De la 1 septembrie 2026: autoturismele vor trece inspecția o dată la 2 ani, indiferent de vechime. Se elimină excepția pentru mașinile mai vechi, care erau verificate anual. Vehiculele comerciale ușoare, remorcile, vehiculele agricole și forestiere, precum și vehiculele de circ sau bâlci vor trece și ele de la inspecții anuale la inspecții o dată la 2 ani. Mașinile școlilor de șoferi, taxiurile, ambulanțele, autobuzele și autocarele vor fi verificate anual, în loc de o dată la 3 sau 6 luni. Nu va mai fi necesară verificarea separată a cârligului de remorcare sau prezentarea dovezii asigurării. Pentru o defecțiune gravă veți avea 2 luni pentru reparație, în loc de 15 zile; pentru o mică eroare administrativă veți primi un certificat obișnuit de inspecție.",
+          "• De la 1 ianuarie 2027: la vânzarea unei mașini sau motociclete în Flandra, inspecția obligatorie a vehiculului second-hand va fi eliminată. Pentru vehiculele importate din străinătate, inspecția va rămâne obligatorie pentru a proteja cumpărătorul și vehiculul. Inspecția înainte de vânzare, de exemplu pentru a liniști cumpărătorul, va fi în continuare posibilă, dar voluntară.",
+          "## Pe cine afectează?",
+          "Aproape toți proprietarii de autoturisme din Flandra sunt afectați: noua inspecție o dată la doi ani pentru toate autoturismele privește cea mai mare categorie de vehicule de pe șosea. Schimbarea va fi resimțită și de cei care conduc vehicule comerciale ușoare, remorci, taxiuri, mașini de școală de șoferi sau autobuze, precum și de cei care cumpără sau vând o mașină second-hand începând din 2027.",
+          "Aveți întrebări despre ce înseamnă concret aceste schimbări pentru dumneavoastră? Contactați brokerul pentru consultanță personalizată."
+        ]
+      },
+      "right-to-be-forgotten-insurance": {
+        "title": "Dreptul de a fi uitat în Belgia (boală și asigurări)",
+        "excerpt": "Dreptul de a fi uitat urmărește să ajute persoanele care au suferit de o boală gravă, precum cancerul sau o afecțiune cronică, să aibă acces mai ușor la anumite asigurări.",
+        "body": [
+          "## Ce este?",
+          "Dreptul de a fi uitat urmărește să ajute persoanele care au suferit de o boală gravă, precum cancerul sau o afecțiune cronică, să aibă acces mai ușor la anumite asigurări. Este o reglementare legală care interzice asigurătorilor să folosească pe termen nelimitat problemele medicale din trecut ca motiv pentru a refuza o persoană sau pentru a-i percepe o primă mai mare.",
+          "În anumite condiții, asigurătorii nu mai pot lua în considerare o boală anterioară atunci când evaluează o cerere de asigurare. Regula se aplică nu numai cancerului, ci și altor boli cronice, precum HIV, hepatita sau fibroza chistică.",
+          "Persoanele care beneficiază de acest drept nu numai că plătesc mai puțin pentru asigurare, ci nici nu mai pot fi refuzate.",
+          "## Când a fost introdus?",
+          "Dreptul de a fi uitat există din 2019 pentru asigurarea de sold restant. Persoanele cu afecțiuni cronice și foștii pacienți oncologici întâmpinau mari dificultăți în obținerea unei astfel de asigurări sau trebuiau să plătească prime ridicate. Din 2019, asigurătorul nu mai poate lua în considerare, la evaluarea riscului, afecțiunile al căror tratament s-a încheiat cu succes.",
+          "Din 2022, dreptul de a fi uitat se aplică și la încheierea unei asigurări de venit garantat.",
+          "## Cum funcționează astăzi?",
+          "Există o diferență importantă între cancer și bolile cronice:",
+          "• Cancer: obligația de declarare încetează atunci când o persoană este vindecată de cel puțin cinci ani și nu a avut o recidivă în acest interval. Pentru anumite tipuri de cancer se aplică termene chiar mai scurte.",
+          "• Boli cronice: obligația de declarare rămâne valabilă. Totuși, asigurătorul nu poate stabili în mod liber impactul afecțiunii, ci trebuie să respecte un barem legal de referință care stabilește suprataxele și condițiile maxime.",
+          "Din 1 iunie 2026, foștii pacienți oncologici care îndeplinesc condițiile legale nu mai trebuie să menționeze cancerul din trecut într-o cerere de asigurare.",
+          "## Ce s-a schimbat de la 1 iunie 2026?",
+          "Legea din 20 ianuarie 2025 a extins și mai mult dreptul de a fi uitat. Aceasta modifică legea asigurărilor din 4 aprilie 2014 și a intrat în vigoare la 1 iunie 2026.",
+          "Extinderea aduce trei avantaje importante:",
+          "## 1. Nu mai există obligația de declarare pentru anumite persoane care au avut cancer",
+          "Persoanele care nu au avut o recidivă în cei cinci ani de la încheierea tratamentului nu mai trebuie să menționeze cancerul într-o cerere de asigurare. Aceasta oferă cea mai puternică garanție că asigurătorul nu va mai lua în considerare boala din trecut. În plus, prin decret regal, anumite tipuri de cancer și boli cronice pot fi uitate mai repede. De exemplu, pentru unele tipuri de cancer mamar și de piele termenul este de un an, iar pentru unele cancere tiroidiene este de trei ani.",
+          "## 2. Extinderea la asigurarea de anulare a călătoriei",
+          "Din 1 iunie 2026, dreptul de a fi uitat se aplică și asigurării de anulare a călătoriei. Asigurătorii nu mai pot invoca o boală anterioară pentru a refuza o despăgubire dacă persoana asigurată poate demonstra că starea sa de sănătate era stabilă în momentul rezervării călătoriei.",
+          "## 3. Obligația de informare a asigurătorilor",
+          "Asigurătorii sunt acum obligați să informeze potențialii asigurați despre dreptul de a fi uitat. Litigiile pot fi prezentate Biroului de monitorizare, format dintr-un număr egal de reprezentanți ai sectorului asigurărilor, ai organizațiilor de pacienți și ai consumatorilor. Intervenția biroului este gratuită.",
+          "Aveți întrebări despre dreptul de a fi uitat sau despre impactul acestuia asupra asigurărilor dumneavoastră? Brokerii D’hondt Insurance vă oferă cu plăcere consultanță personalizată și vă ajută să găsiți o soluție de asigurare potrivită situației dumneavoastră. Noile reguli oferă protecție și oportunități suplimentare persoanelor cu antecedente medicale."
+        ]
+      },
+      "holiday-home-abroad": {
+        "title": "Asigurați-vă fără griji proprietatea din străinătate",
+        "excerpt": "O a doua locuință în Spania, o casă de vacanță în Franța, o proprietate de închiriat în Portugalia sau o investiție imobiliară deținută prin companie: tot mai mulți belgieni dețin proprietăți în străinătate.",
+        "body": [
+          "O a doua locuință în Spania, o casă de vacanță în Franța, o proprietate de închiriat în Portugalia sau o investiție imobiliară deținută prin companie: tot mai mulți belgieni dețin proprietăți în străinătate. Deși oferă oportunități interesante, acestea implică și riscuri și obligații specifice.",
+          "Mulți proprietari presupun că asigurările belgiene îi protejează automat și în străinătate. În practică, lucrurile rareori sunt atât de simple. Asigurarea unei proprietăți în străinătate necesită o abordare diferită, care ține cont de legislația locală, riscurile specifice și modul de utilizare a imobilului.",
+          "## De ce se asigură diferit o proprietate din străinătate?",
+          "Fiecare țară are propria piață de asigurări, propriile reglementări și reguli privind răspunderea civilă.",
+          "Riscurile diferă semnificativ și de la o regiune la alta. De exemplu, incendiile de pădure din sudul Europei, cutremurele din anumite zone, cerințe de siguranță mai stricte sau reguli diferite privind răspunderea față de terți.",
+          "Prin urmare, proprietarii de imobile în străinătate ar trebui să solicite o analiză aprofundată a structurii de asigurare. O poliță standard nu oferă întotdeauna protecția necesară.",
+          "## Ce riscuri sunt adesea subestimate?",
+          "O locuință din străinătate rămâne adesea goală perioade îndelungate. Astfel crește riscul de furt, vandalism sau daune descoperite târziu.",
+          "În cazul închirierii apar și alte aspecte de luat în considerare, precum răspunderea față de chiriași, daunele provocate de terți sau perioadele fără ocupanți. Gestionarea unui dosar de daună diferă adesea de cea din Belgia. Procedurile locale, diferențele de limbă și regulile diferite pot face ca o cerere de despăgubire să fie mai complicată decât vă așteptați.",
+          "## Ce poate include asigurarea unei proprietăți din străinătate?",
+          "Acoperirile posibile includ:",
+          "• daune provocate de incendiu și explozie",
+          "• daune provocate de furtună și dezastre naturale",
+          "• daune provocate de apă",
+          "• furt și vandalism",
+          "• răspunderea civilă în calitate de proprietar",
+          "• protecție juridică",
+          "• pierderea chiriei",
+          "• acoperiri suplimentare pentru perioadele de neocupare sau închiriere",
+          "Deoarece acoperirea poate varia considerabil între țări și asigurători, este important să comparați cu atenție condițiile.",
+          "Nu uitați nici de vehiculul dumneavoastră din străinătate.",
+          "Mulți proprietari de imobile în străinătate au și o mașină acolo. Și pentru aceasta se aplică adesea reguli de asigurare și obligații administrative diferite de cele din Belgia.",
+          "Asigurarea corectă atât a proprietății, cât și a vehiculului necesită adesea o soluție personalizată, adaptată situației dumneavoastră și țării în care se află riscurile.",
+          "Aveți întrebări? Vă ajutăm cu plăcere.",
+          "D’hondt Insurance îi ajută pe particulari, antreprenori și investitori să își asigure corect proprietățile și vehiculele din străinătate. Datorită experienței și rețelei noastre de parteneri, vă ajutăm să găsiți o soluție potrivită situației dumneavoastră și care vă protejează investiția în mod optim.",
+          "Aveți o a doua locuință, o casă de vacanță, o proprietate de închiriat sau un vehicul în străinătate? Contactați D’hondt Insurance pentru consultanță personalizată."
+        ]
+      },
+      "self-employed-on-the-road": {
+        "title": "Asigurarea bunurilor proprii în tranzit: sunt bunurile dumneavoastră protejate pe drum?",
+        "excerpt": "Pentru mulți liber-profesioniști și antreprenori, autoutilitara este mai mult decât un mijloc de transport. Adesea este un atelier mobil plin de unelte, utilaje, materiale sau mărfuri.",
+        "body": [
+          "Pentru mulți liber-profesioniști și antreprenori, autoutilitara este mai mult decât un mijloc de transport. Adesea este un atelier mobil plin de unelte, utilaje, materiale sau mărfuri.",
+          "Dar ce se întâmplă dacă bunurile sunt deteriorate, furate sau pierdute pe drum? Mulți antreprenori cred că asigurarea auto acoperă aceste situații. În practică, de cele mai multe ori nu este așa. De aceea există o asigurare specială: asigurarea bunurilor proprii în tranzit.",
+          "În acest articol explicăm pe înțelesul tuturor ce este această asigurare, ce acoperă și de ce poate fi importantă pentru afacerea dumneavoastră.",
+          "## Ce este asigurarea bunurilor proprii în tranzit?",
+          "Asigurarea bunurilor proprii în tranzit protejează valoarea bunurilor sau materialelor pe care le transportați în scop profesional. Nu este vorba despre vehicul, ci despre conținutul acestuia.",
+          "De exemplu:",
+          "• unelte",
+          "• utilaje",
+          "• echipamente profesionale de lucru",
+          "• mărfuri",
+          "Din momentul în care aceste bunuri părăsesc locația dumneavoastră obișnuită și sunt transportate, ele sunt expuse unor riscuri suplimentare. Asigurarea vă protejează împotriva pierderilor financiare dacă se întâmplă ceva în timpul transportului.",
+          "## Ce riscuri sunt acoperite?",
+          "În funcție de formula aleasă, asigurarea poate interveni pentru daune sau pierderi cauzate de evenimente neprevăzute în timpul transportului. Acoperirea poate include, printre altele:",
+          "• daune provocate de un accident rutier",
+          "• incendiu",
+          "• furt",
+          "• vandalism",
+          "• daune în timpul încărcării și descărcării",
+          "Acoperirea începe de obicei în momentul încărcării bunurilor și continuă pe durata călătoriei. În multe cazuri, protecția rămâne valabilă și în timpul opririlor scurte, de exemplu pentru alimentare sau pentru o vizită la un client.",
+          "## Ce nu este asigurat?",
+          "Ca în cazul oricărei asigurări, există și excluderi.",
+          "Daunele provocate de uzura normală sau de vechime nu sunt de obicei acoperite. Sunt excluse adesea și daunele cauzate de ambalarea necorespunzătoare sau de un defect propriu al materialului.",
+          "Daunele intenționate și neglijența gravă nu sunt, în principiu, asigurate. De aceea este important să adaptați polița la activitățile dumneavoastră.",
+          "## Care este diferența față de asigurarea auto?",
+          "O asigurare auto clasică acoperă daunele provocate terților și, în funcție de formula aleasă, daunele aduse vehiculului în sine. Conținutul vehiculului nu este de obicei asigurat.",
+          "Asta înseamnă că daunele sau pierderea uneltelor, mărfurilor ori echipamentelor de lucru rămân adesea în sarcina dumneavoastră.",
+          "Asigurarea bunurilor proprii în tranzit acoperă această lacună și protejează în mod specific bunurile transportate.",
+          "## Cum se stabilește despăgubirea?",
+          "Această asigurare stabilește o sumă asigurată pentru fiecare vehicul sau transport. Suma trebuie să corespundă valorii reale a bunurilor. Dacă valoarea este estimată prea jos, există riscul de subasigurare.",
+          "În caz de daună, despăgubirea se calculează în funcție de valoarea bunurilor la momentul incidentului, cu aplicarea eventuală a unei deprecieri.",
+          "## Cui îi este utilă această asigurare?",
+          "Este deosebit de utilă pentru liber-profesioniștii și întreprinderile care transportă în mod regulat materiale sau bunuri profesionale. De exemplu, pentru constructori, instalatori, tehnicieni, comercianți și alți profesioniști care depind de echipamentele lor pentru a lucra. Daunele sau pierderile pe drum pot afecta direct continuitatea activității.",
+          "## Este momentul să vă verificați asigurarea?",
+          "Transportați în mod regulat materiale, unelte sau mărfuri pentru activitatea dumneavoastră profesională? Atunci merită să verificați dacă aveți o asigurare adecvată.",
+          "## Aveți dubii sau doriți să aflați ce soluție se potrivește cel mai bine situației dumneavoastră?",
+          "Contactați D’hondt Insurance. Vom analiza împreună situația dumneavoastră și vă vom oferi sfaturi clare, adaptate activității și riscurilor pe care le aveți."
+        ]
+      },
+      "insurance-tax-increase-july-2026": {
+        "title": "Schimbare importantă: taxa pe asigurări crește de la 1 iulie 2026",
+        "excerpt": "De la 1 iulie 2026 se schimbă impozitarea anumitor asigurări în Belgia. În acest articol explicăm pas cu pas ce se modifică și ce înseamnă concret pentru dumneavoastră.",
+        "body": [
+          "De la 1 iulie 2026 se schimbă impozitarea anumitor asigurări în Belgia. Poate părea complicat, dar în realitate este destul de simplu. În acest articol explicăm pas cu pas ce se modifică și ce înseamnă concret pentru dumneavoastră.",
+          "## Ce sunt taxele pe asigurări?",
+          "Atunci când încheiați o asigurare, de exemplu pentru mașină, locuință sau răspundere civilă familială, plătiți o primă. Aceasta este formată din două părți:",
+          "• o sumă pentru asigurarea propriu-zisă",
+          "• și un impozit pentru stat, numit taxa pe asigurări",
+          "Este comparabilă cu TVA-ul pe care îl plătiți când faceți cumpărături.",
+          "## Ce se schimbă de la 1 iulie 2026?",
+          "Guvernul federal a decis să majoreze taxa pentru asigurările generale, altele decât cele de viață.",
+          "Concret:",
+          "• taxa crește de la 9,25% la 9,60%",
+          "• schimbarea intră în vigoare la 1 iulie 2026",
+          "Este o decizie a guvernului, asupra căreia asigurătorii nu au nicio influență.",
+          "## Ce asigurări sunt afectate?",
+          "Majorarea se aplică majorității asigurărilor generale de bunuri și accidente, precum:",
+          "• asigurările auto",
+          "• asigurările împotriva incendiilor pentru locuință",
+          "• asigurările de răspundere civilă familială",
+          "• și alte asigurări generale, altele decât cele de viață",
+          "Important: nu sunt afectate toate asigurările, de exemplu unele asigurări de viață. Totuși, majoritatea asigurărilor obișnuite intră sub incidența acestei schimbări.",
+          "## Ce înseamnă concret pentru dumneavoastră?",
+          "Pentru majoritatea oamenilor, impactul va fi limitat.",
+          "Vă puteți aștepta la următoarele:",
+          "• prima va crește ușor",
+          "• schimbarea se aplică de la următoarea scadență de după 1 iulie 2026",
+          "• majorarea este cauzată doar de taxă, nu de asigurarea propriu-zisă",
+          "De reținut:",
+          "• garanțiile și acoperirile rămân exact aceleași",
+          "• contractul dumneavoastră nu se modifică",
+          "Prin urmare, nu este o modificare a conținutului asigurării, ci doar o ajustare fiscală.",
+          "## Cu cât crește taxa pe asigurări?",
+          "Deoarece diferența de taxă este relativ mică (0,35%), impactul se limitează de obicei la câțiva euro pe an, în funcție de valoarea primei.",
+          "Un moment potrivit pentru a vă revizui asigurările.",
+          "Chiar dacă majorarea în sine este mică, este o ocazie bună să vă analizați asigurările.",
+          "De exemplu, întrebați-vă:",
+          "• Asigurările mele mai corespund situației actuale?",
+          "• Nu plătesc prea mult?",
+          "• Am acoperiri duplicate sau îmi lipsește vreo protecție?",
+          "Aveți întrebări? Vă ajutăm cu plăcere.",
+          "## Aveți dubii sau doriți doar să verificați dacă totul este în regulă?",
+          "Nu ezitați să ne contactați. Vom analiza împreună situația dumneavoastră și vă vom oferi sfaturi clare, fără obligații."
+        ]
+      },
+      "retention-is-the-new-recruitment": {
+        "title": "Păstrarea angajaților este noua recrutare",
+        "excerpt": "Pe o piață a muncii competitivă, diferența nu o mai face doar recrutarea, ci și păstrarea talentelor.",
+        "body": [
+          "Pe o piață a muncii competitivă, diferența nu o mai face doar recrutarea, ci și păstrarea talentelor. Datele SD Worx arată că vechimea medie în muncă în Belgia continuă să scadă: angajații rămân în medie mai puțin de opt ani la același angajator. Astfel, păstrarea personalului a devenit o provocare esențială pentru orice organizație.",
+          "## 1. Pachetul total de recompense, un instrument strategic",
+          "Dacă înainte salariul brut era prioritar, astăzi angajații analizează întregul pachet de recompense. Beneficii precum mașina de serviciu, leasingul pentru biciclete, zilele suplimentare de concediu sau planul de beneficii flexibile devin tot mai importante. Mai ales acesta din urmă le oferă angajaților autonomie: ei aleg beneficiile care contează cel mai mult pentru ei. Astfel cresc atât satisfacția, cât și sentimentul de apreciere.",
+          "## 2. Siguranța și grija: o forță discretă de fidelizare",
+          "Siguranța creează încredere. Asigurările de grup, de spitalizare și protecția venitului sunt beneficii extralegale al căror impact asupra păstrării angajaților este adesea subestimat. Acestea le oferă angajaților liniște financiară în caz de boală, accident sau pensionare. Nu de puține ori, aceste garanții sunt decisive când un angajat ezită între a rămâne și a pleca.",
+          "## 3. Flexibilitate adaptată oamenilor și companiei",
+          "O strategie modernă de păstrare a personalului este personalizată. Nevoile unui tânăr aflat la început de carieră diferă de cele ale unui angajat cu familie sau ale cuiva aflat spre finalul carierei. Flexibilitatea în pachetul de recompense, prin planuri de asigurare modulare sau bugete la alegere, creează loc pentru preferințe personale într-un cadru colectiv.",
+          "Păstrarea personalului necesită astăzi o abordare strategică. Nu este doar o responsabilitate a departamentului de resurse umane: contribuția specialiștilor în recompense, bunăstare și asigurări este de asemenea valoroasă. Investiția într-un angajament de durată este o investiție în viitorul organizației.",
+          "Articol din revista Sterck, octombrie 2025."
+        ]
+      },
+      "vapz-contribution-changes-2026": {
+        "title": "Modificări ale contribuțiilor VAPZ din 2026: ce înseamnă pentru dumneavoastră?",
+        "excerpt": "Din 2026 intră în vigoare schimbări importante pentru Pensia Suplimentară Liberă pentru Persoanele Independente (VAPZ). Este o veste bună pentru mulți antreprenori: vor avea mai multe posibilități de a economisi pentru pensie cu avantaje fiscale.",
+        "body": [
+          "Din 2026 intră în vigoare schimbări importante pentru Pensia Suplimentară Liberă pentru Persoanele Independente (VAPZ). Este o veste bună pentru mulți antreprenori: vor avea mai multe posibilități de a economisi pentru pensie cu avantaje fiscale.",
+          "## Ce se schimbă mai exact?",
+          "• Contribuții mai mari: contribuția maximă pentru un VAPZ clasic crește de la 8,17% la 8,50% din venitul de referință. Crește și VAPZ social. Asta înseamnă avantaje fiscale mai mari și o pensie suplimentară mai consistentă.",
+          "• Și pentru activitatea independentă secundară: în prezent, VAPZ este accesibil în principal persoanelor independente cu activitate de bază. Din 2026 se va extinde și la persoanele independente cu activitate complementară. Un pas important spre tratament egal.",
+          "• Protecție mai bună pentru femeile independente: după naștere, antreprenoarele vor fi scutite de contribuțiile sociale timp de două trimestre, în loc de unul.",
+          "## Un sistem mai simplu și mai clar",
+          "Guvernul intenționează să armonizeze diferitele sisteme de pensii, precum VAPZ, POZ și IPT. Mai puțină complexitate, mai multă transparență.",
+          "## De ce este important pentru dumneavoastră",
+          "Aceste modificări pot aduce beneficii directe: deduceri fiscale mai mari, protecție socială mai bună și economii mai consistente pentru pensie. Totuși, efectul concret depinde de situația dumneavoastră personală.",
+          "De aceea, este important să analizați din timp cum vă puteți pregăti și ce opțiuni sunt cele mai avantajoase.",
+          "## Următorul pas",
+          "Doriți să aflați cu cât veți putea contribui în plus din 2026? Sau desfășurați o activitate independentă secundară și doriți să beneficiați și dumneavoastră de VAPZ?",
+          "Contactați brokerul dumneavoastră de la D’hondt Insurance. Vom analiza împreună ce înseamnă concret aceste reforme și cum puteți obține maximum de beneficii."
+        ]
+      },
+      "machinery-breakdown-insurance": {
+        "title": "Asigurarea împotriva avariilor utilajelor: protecție esențială pentru compania dumneavoastră",
+        "excerpt": "Pentru multe companii care depind de instalații tehnice și utilaje, o avarie bruscă poate provoca pierderi financiare importante. Asigurarea împotriva avariilor utilajelor vă protejează de costurile neprevăzute cauzate de defectarea mașinilor și echipamentelor companiei.",
+        "body": [
+          "Pentru multe companii care depind de instalații tehnice și utilaje, o avarie bruscă poate provoca pierderi financiare importante. La D’hondt Insurance înțelegem cât de importantă este protejarea companiei dumneavoastră. Asigurarea împotriva avariilor utilajelor vă protejează de costurile neprevăzute cauzate de defectarea mașinilor și echipamentelor companiei.",
+          "## Ce este asigurarea împotriva avariilor utilajelor?",
+          "Este o asigurare specializată care protejează echipamentele companiei, atât utilajele fixe, cât și cele mobile, împotriva daunelor bruște și neprevăzute. Se aplică exclusiv utilizării profesionale, nu celei private.",
+          "Asigurarea utilajelor limitează consecințele financiare ale unei probleme tehnice și vă ajută să mențineți sub control continuitatea activității.",
+          "## Ce acoperă asigurarea împotriva avariilor utilajelor?",
+          "Asigurarea noastră funcționează pe principiul „toate riscurile, cu excepția celor excluse explicit”: sunt acoperite aproape toate riscurile, cu excepția celor excluse în mod expres. Astfel, compania dumneavoastră beneficiază de o protecție amplă și sigură.",
+          "Printre acoperirile importante se numără:",
+          "• spargerea geamurilor utilajelor sau a ecranelor",
+          "• furtul sau tentativa de furt a utilajelor",
+          "• daune provocate de incendiu echipamentelor",
+          "• avarierea pieselor care trebuie înlocuite periodic, cu condiția să existe și alte daune",
+          "• costurile de demontare, mutare sau remontare a utilajelor pentru întreținere sau reparații",
+          "• transportul terestru al echipamentelor mobile, inclusiv încărcarea și descărcarea",
+          "• rambursarea cheltuielilor de curățare, eliminare și transport",
+          "• acoperirea echipamentelor de înlocuire furnizate temporar de terți",
+          "Pentru daunele care pot fi reparate, despăgubirea se bazează pe factura de reparație fără deducerea deprecierii, ceea ce vă oferă protecție completă.",
+          "## Unde sunteți asigurat?",
+          "Acoperirea standard a asigurării noastre împotriva avariilor utilajelor este valabilă în Belgia și în țările vecine. Dacă firma dumneavoastră operează la nivel internațional, puteți solicita extinderea acoperirii în alte regiuni.",
+          "Doriți să aflați cum vă poate proteja compania o asigurare împotriva avariilor utilajelor de costurile neprevăzute? Contactați astăzi consilierul D’hondt Insurance pentru consultanță de specialitate și o soluție personalizată.",
+          "## De ce să alegeți D’hondt Insurance?",
+          "La D’hondt Insurance combinăm experiența cu serviciile personalizate. Vă ajutăm să alegeți asigurarea potrivită nevoilor companiei dumneavoastră. Asigurarea împotriva avariilor utilajelor împiedică defecțiunile neașteptate să vă afecteze profitabilitatea și vă oferă liniște."
+        ]
+      },
+      "why-invest-in-employee-benefits": {
+        "title": "De ce ar trebui compania dumneavoastră să investească în beneficii pentru angajați",
+        "excerpt": "Îmbunătățirea bunăstării, satisfacției profesionale și implicării angajaților este astăzi una dintre principalele priorități ale echipelor de resurse umane. În contextul imaginii de angajator și al dezvoltării talentelor, există mai multe strategii, inclusiv crearea unui program bine gândit de beneficii pentru angajați.",
+        "body": [
+          "Îmbunătățirea bunăstării, satisfacției profesionale și implicării angajaților este astăzi una dintre principalele priorități ale echipelor de resurse umane. În contextul imaginii de angajator și al dezvoltării talentelor, există mai multe strategii, inclusiv crearea unui program bine gândit de beneficii pentru angajați.",
+          "## Ce sunt beneficiile pentru angajați?",
+          "Sunt beneficii și forme de remunerare suplimentare pe care angajații le primesc pe lângă salariu. Scopul lor este să îmbunătățească bunăstarea și satisfacția angajaților. Pot fi beneficii prevăzute de lege, precum concediul de maternitate și paternitate, sau avantaje suplimentare, precum planuri de pensii, asigurări de sănătate, concediu plătit și oportunități de învățare și formare.",
+          "## De ce sunt importante beneficiile pentru angajați?",
+          "Acestea au un rol important în creșterea satisfacției și bunăstării angajaților. Contribuie la creșterea productivității și reprezintă un instrument eficient pentru atragerea și păstrarea talentelor. De asemenea, consolidează avantajul competitiv al organizației și reduc costurile asociate fluctuației de personal și recrutării de noi angajați.",
+          "Beneficiile arată că organizația este preocupată de bunăstarea și viitorul angajaților săi și contribuie astfel la îmbunătățirea experienței profesionale generale.",
+          "## Ce tipuri de beneficii există?",
+          "Oferta concretă diferă de la o țară la alta, în funcție de legislația aplicabilă. Dacă operați la nivel internațional, este important să verificați regulile din fiecare țară. Lista de mai jos nu este exhaustivă:",
+          "• asigurare de spitalizare",
+          "• plan pentru cheltuieli medicale ambulatorii",
+          "• îngrijire stomatologică",
+          "• asigurare profesională: extinderea protecției în caz de accidente sau vătămări la locul de muncă ori în viața privată",
+          "• economisire pentru pensie: pensii suplimentare prin angajator, eventual completate cu acoperire în caz de deces, scutirea de la plata primelor sau o indemnizație suplimentară în caz de incapacitate temporară de muncă",
+          "• plan cafeteria: mai multe opțiuni sunt oferite într-un singur pachet, iar angajatul alege beneficiile pentru care folosește bugetul",
+          "Există și multe alte opțiuni care nu țin de sectorul asigurărilor, precum tichetele de masă sau leasingul de biciclete.",
+          "## Impactul beneficiilor pentru angajați asupra organizațiilor",
+          "Beneficiile sunt avantajoase nu numai pentru angajați, ci și pentru organizație în ansamblu. Contribuie la o imagine pozitivă a companiei și la un mediu de lucru mai atractiv. Există și beneficii financiare:",
+          "• reducerea bazei impozabile: unele beneficii, precum asigurările medicale sau stomatologice, au un regim fiscal avantajos și reduc baza impozabilă",
+          "• scutirea sau reducerea contribuțiilor sociale: anumite beneficii, precum tichetele de masă sau economisirea pentru pensie, sunt scutite de impozitul pe venit până la limita legală",
+          "• eficiență mai mare cu același buget: angajații primesc un beneficiu net mai mare fără creșterea costurilor salariale pentru angajator",
+          "## Cum creați un program eficient de beneficii?",
+          "Acum că știți de ce sunt valoroase aceste beneficii, puteți crea propriul program. Un plan bun începe cu o strategie clară:",
+          "• Stabiliți bugetul: comunicați transparent suma totală disponibilă și bugetul care poate fi alocat fiecărui angajat. Astfel, veți ști ce opțiuni sunt realizabile.",
+          "• Analizați nevoile personalului: la locul de muncă modern colaborează adesea mai multe generații, fiecare cu preferințe diferite. Angajații mai în vârstă preferă adesea siguranța financiară, în timp ce colegii mai tineri pot aprecia flexibilitatea sau oportunitățile de formare.",
+          "• Întocmiți o listă de beneficii: decideți dacă veți oferi un plan uniform sau mai multe planuri personalizate. O ofertă individuală răspunde mai bine nevoilor specifice, deși este ceva mai complex de administrat.",
+          "• Comunicați clar programul: angajații trebuie să știe ce beneficii sunt disponibile. Folosiți canalele interne de comunicare și menționați programul și în timpul recrutării.",
+          "• Măsurați rezultatele: evaluați impactul programului asupra implicării, loialității, păstrării angajaților și satisfacției. Aceste date vă ajută să faceți ajustări și să îmbunătățiți programul.",
+          "## Concluzie",
+          "Beneficiile pentru angajați sunt esențiale pentru atragerea, păstrarea și motivarea talentelor. Investind în bunăstarea și dezvoltarea angajaților, companiile pot crește satisfacția profesională și productivitatea, consolidându-și în același timp avantajul competitiv. Un program bine conceput contribuie la un mediu de lucru pozitiv și la o cultură organizațională mai puternică.",
+          "## Vă interesează?",
+          "Contactați louic.matthijs@dhondt-insurance.com pentru mai multe informații."
+        ]
+      }
+    },
+    "contactCta": "Contactați-ne",
+    "pagination": "Paginare",
+    "previous": "Anterior",
+    "next": "Următorul",
+    "page": "Pagina {page}"
   },
   "Cookies": {
     "title": "Cookie-uri pe acest site",

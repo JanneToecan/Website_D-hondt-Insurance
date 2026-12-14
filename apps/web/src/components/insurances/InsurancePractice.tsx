@@ -15,10 +15,10 @@ export function InsurancePractice({ insuranceKey }: { insuranceKey: string }) {
 
   return (
     <section className="bg-white">
-      <div className={`${SECTOR_CONTAINER} py-20 lg:py-28`}>
+      <div className={`${SECTOR_CONTAINER} py-20 lg:py-24`}>
         <SectionHeading
           description={
-            <p className={`mt-5 max-w-3xl ${BODY_TEXT} text-brand-ink`}>
+            <p className={`mt-5 max-w-[52rem] leading-relaxed ${BODY_TEXT} text-brand-ink`}>
               {t(`${insuranceKey}.practice`)}
             </p>
           }

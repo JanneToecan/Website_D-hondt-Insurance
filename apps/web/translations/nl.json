@@ -3267,6 +3267,22 @@
       "tips-advice": "Tips & advies"
     },
     "articles": {
+      "workplace-accident-reporting-2027": {
+        "title": "Aangifte arbeidsongevallen: wat wijzigt vanaf 1 januari 2027?",
+        "excerpt": "Vanaf 1 januari 2027 verdwijnt de toepassing ASR Arbeidsongevallen. Werkgevers geven een arbeidsongeval dan rechtstreeks aan bij hun verzekeraar. Lees wie iets moet aanpassen en wat te doen bij een ernstig ongeval.",
+        "body": [
+          "Vanaf 1 januari 2027 verandert de manier waarop arbeidsongevallen worden aangegeven: de toepassing ASR Arbeidsongevallen op het portaal van de Sociale Zekerheid verdwijnt. Nieuwe aangiftes gaan voortaan rechtstreeks naar de verzekeraar.",
+          "## Voor wie verandert er iets?",
+          "De meeste werkgevers geven ongevallen al rechtstreeks aan hun verzekeraar en hoeven niets te wijzigen. Gebruikt uw organisatie ASR nog? Leg dan voor 2027 een andere werkwijze vast.",
+          "## Hoe doet u aangifte?",
+          "U meldt het ongeval voortaan bij uw verzekeraar. Dat kan digitaal via de toepassing van de verzekeraar, op papier, of via uw makelaar, verzekeringsagent of sociaal secretariaat.",
+          "## Bij een ernstig arbeidsongeval",
+          "Bij een ernstig ongeval onderzoekt de bevoegde preventiedienst wat er is gebeurd. Binnen tien dagen moet een uitgebreid verslag bij de arbeidsinspectie liggen. Bij een dodelijk ongeval en bepaalde ongevallen met blijvend letsel moet de inspectie onmiddellijk worden verwittigd.",
+          "## Bereid uw organisatie voor",
+          "Controleer of u ASR gebruikt, kies zo nodig een alternatief aangiftekanaal en spreek intern af wie verantwoordelijk is. De Sociale Zekerheid biedt een online hulpmiddel om na te gaan of een ongeval ernstig is; vanaf 2027 komt er een nieuwe module.",
+          "Bekijk ook of uw arbeidsongevallenverzekering nog bij uw bedrijf past. Hebt u vragen over de aangifte of uw verzekering? D’hondt Insurance helpt u graag verder."
+        ]
+      },
       "sellers-interest-cargo-insurance": {
         "title": "Verkopersbelang: bent u bij goederentransport financieel goed beschermd?",
         "excerpt": "Verkopersbelang is een term uit het transportrecht en verzekeringsrecht. Het is een aanvullende dekking op een goederentransportverzekering die het financiële risico van de verkoper beschermt als goederen tijdens het transport beschadigd raken of verloren gaan.",
@@ -4570,12 +4586,6 @@
     "insurancesHeading": "Passende verzekeringen",
     "moreAbout": "Meer over {title}",
     "contactCta": "Contacteer ons",
-    "contact": {
-      "heading": "Uw vaste contactpersoon",
-      "pending": "Voor elke sector heeft u bij ons een vaste contactpersoon die uw dossier kent. Bel ons of stuur een bericht, dan brengen we u meteen in contact met de juiste persoon.",
-      "call": "Bel {phone}",
-      "write": "Stuur een bericht"
-    },
     "transportLogistics": {
       "intro": {
         "heading": "Verzekeringen voor transport- en logistieke bedrijven",

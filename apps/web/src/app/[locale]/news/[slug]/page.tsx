@@ -76,7 +76,7 @@ export default async function ArticlePage({
                 {format.dateTime(new Date(article.date), { dateStyle: "long" })}
               </time>
             </p>
-            <h1 className="mt-4 hyphens-auto text-3xl font-semibold uppercase leading-tight tracking-wide text-brand-navy [overflow-wrap:anywhere] sm:text-4xl lg:text-[45px] lg:leading-[55px]">
+            <h1 className="mt-4 hyphens-none text-3xl font-semibold uppercase leading-tight tracking-wide text-brand-navy sm:text-4xl lg:text-[45px] lg:leading-[55px]">
               {t(`articles.${slug}.title`)}
             </h1>
           </div>

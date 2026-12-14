@@ -4,6 +4,7 @@
     "personal": "Particular",
     "sectors": "Sectores",
     "insurances": "Soluciones",
+    "personalInsurances": "Seguros personales",
     "tools": "Herramientas digitales",
     "contact": "Contacto",
     "about": "Sobre nosotros",
@@ -72,7 +73,9 @@
         "cta": "Contáctenos",
         "personalBody": "¿No está seguro de qué seguro necesita? Nuestros especialistas estarán encantados de ayudarle.",
         "personalCta": "Contáctenos"
-      }
+      },
+      "eyebrowAll": "Todos nuestros seguros para empresas",
+      "eyebrowPersonal": "Nuestros seguros personales"
     },
     "jobs": {
       "title": "Empleo – ¡ven a trabajar en D'hondt Insurance!",
@@ -154,6 +157,30 @@
     "sportEvent": {
       "label": "Deporte y eventos",
       "teaser": "Asegurado al practicar deporte y en eventos."
+    },
+    "art": {
+      "label": "Arte",
+      "teaser": "Proteja sus obras de arte y su colección contra el robo, el incendio y los daños."
+    },
+    "pleasureBoats": {
+      "label": "Embarcaciones de recreo",
+      "teaser": "Su embarcación está asegurada en el agua, durante el invernaje y en ruta."
+    },
+    "legalAid": {
+      "label": "Defensa jurídica",
+      "teaser": "Afronte un conflicto con respaldo, sin que los costes se lo impidan."
+    },
+    "hospitalisation": {
+      "label": "Hospitalización",
+      "teaser": "Cubrimos sus gastos hospitalarios para que pueda centrarse en recuperarse."
+    },
+    "pensionDeath": {
+      "label": "Pensión y fallecimiento",
+      "teaser": "Ahorre para su jubilación y proteja a quienes deja atrás."
+    },
+    "businessLegalAid": {
+      "label": "Defensa jurídica",
+      "teaser": "¿Un conflicto? No tendrá que afrontarlo en solitario."
     }
   },
   "InsurancesPage": {
@@ -167,6 +194,13 @@
       "body": "En la carretera, bien asegurado y con seguridad, con el paquete de seguros más completo y seguro para un transportista. Descubra el Transport Insurance Package de D'hondt Insurance.",
       "cta": "Más información",
       "image": "Camión en la autopista"
+    },
+    "personal": {
+      "title": "Seguros personales",
+      "subtitle": "Bien asegurado, en casa y en ruta",
+      "intro": "Desde su vivienda y su coche hasta su familia, su tiempo libre y su futura jubilación: buscamos la cobertura adecuada para cada riesgo. Asesoramiento claro, sin letra pequeña.",
+      "imageLeft": "Una familia pasea en bicicleta por la montaña",
+      "imageRight": "Manos alrededor de una casa en miniatura"
     }
   },
   "Approach": {
@@ -189,6 +223,10 @@
       "three": {
         "title": "La solución ideal",
         "body": "Sobre la base de toda la información obtenida, proponemos un paquete de seguros a medida. Combinamos diferentes pólizas para que todo lo que usted considera importante quede bien asegurado. Así puede estar seguro de una cobertura completa, totalmente adaptada a su empresa."
+      },
+      "four": {
+        "title": "Seguimos a su lado",
+        "body": "Nuestro trabajo no termina con la firma; es entonces cuando empieza de verdad. Gestionamos cambios y certificados, le ayudamos si sufre un siniestro y revisamos cada año con usted que todo siga en orden."
       }
     }
   },
@@ -198,12 +236,14 @@
     "intro": "Somos la aseguradora de toda pyme. ¿Transportista, empresa de construcción o deportista profesional? Hablamos su idioma, tanto literal como figuradamente. Aquí no hay intermediarios ni construcciones complicadas, solo asesoramiento directo y transparente.",
     "story": {
       "title": "Una historia internacional",
+      "image": "Compañeros trabajando en nuestra oficina de Brujas",
       "body": "Hace más de 20 años seguimos a uno de nuestros clientes hasta Polonia. Esa presencia internacional no ha hecho más que reforzarse durante los últimos 5 años. Insistimos en garantizar a su empresa el mismo servicio en el extranjero que en Bélgica. Siempre trabajamos directamente con las aseguradoras extranjeras. ¡Nuestra gente, nuestro servicio! Sin complicaciones con redes ni con la intervención de corredores locales.\n\nEn nuestros países más estratégicos (Polonia, Alemania) contamos con oficinas propias. En España y Francia estamos abriendo actualmente nuestras propias oficinas. Esta profunda internacionalización hace que en D'hondt Insurance hablemos más de 13 idiomas diferentes."
     },
     "figures": {
       "title": "Algunas cifras",
       "employees": "Empleados en nuestra empresa",
-      "languages": "Idiomas diferentes"
+      "languages": "Idiomas diferentes",
+      "offices": "Oficinas"
     },
     "leadership": {
       "title": "Conozca a nuestra dirección",
@@ -236,6 +276,9 @@
     "heroImage": "Compañeros consultando juntos una herramienta digital en un portátil",
     "more": "Más información",
     "videosEyebrow": "Nuestras herramientas en acción",
+    "personal": {
+      "intro": "Como particular, también tiene todo lo que necesita en formato digital con D'hondt Insurance. Con Mobiss siempre lleva consigo el justificante del seguro y puede declarar un siniestro al momento. En la Zona de Cliente consulta sus pólizas y expedientes cuando le convenga."
+    },
     "videos": {
       "mobility": "Cómo funciona Mobility",
       "mobiss": "Cómo funciona Mobiss"
@@ -264,7 +307,15 @@
     "energy": "Energía",
     "marine": "Marine",
     "retail": "Comercio minorista",
-    "selfEmployed": "Autónomos"
+    "selfEmployed": "Autónomos",
+    "transportLogistics": "Transporte y logística",
+    "productionFood": "Producción y alimentación",
+    "tradeRetailHospitality": "Comercio, venta minorista y hostelería",
+    "professionsIt": "Profesiones liberales e informática",
+    "passengerTransport": "Transporte de pasajeros y autobuses",
+    "maritime": "Marítimo",
+    "sportEvents": "Deporte y eventos",
+    "executivesHoldings": "Directivos y sociedades holding"
   },
   "SectorDetail": {
     "contactCta": "Póngase en contacto",
@@ -1422,7 +1473,13 @@
       "attachments": "Añadir archivos adjuntos (opcional)",
       "privacy": "Acepto la <link>política de privacidad</link> de D'hondt Insurance.",
       "recaptcha": "Este sitio está protegido por reCAPTCHA; se aplican la Política de Privacidad y las Condiciones del Servicio de Google.",
-      "submit": "Enviar declaración de siniestro"
+      "submit": "Enviar declaración de siniestro",
+      "mainActivity": "Actividad principal",
+      "attachmentsNote": "Máx. 5 archivos, máx. 10 MB en total (PDF, foto, Word, Excel).",
+      "attachmentsTooMany": "Puede añadir un máximo de {max} archivos.",
+      "attachmentsTooLarge": "Los archivos adjuntos superan el tamaño máximo total (10 MB).",
+      "attachmentsWrongType": "Elija un archivo PDF, una foto o un archivo Word o Excel.",
+      "attachmentsRemove": "Eliminar"
     },
     "status": {
       "submitting": "Enviando...",
@@ -1463,7 +1520,10 @@
     "weekend": "Sáb – Dom",
     "closed": "cerrado",
     "support": "Asistencia 24/7",
-    "newsletter": "Suscríbase a nuestro boletín"
+    "newsletter": "Suscríbase a nuestro boletín",
+    "mailUs": "Escríbanos",
+    "callUs": "Llámenos",
+    "complaints": "Reclamaciones"
   },
   "Contact": {
     "title": "Contacto",
@@ -1487,7 +1547,12 @@
       "attachments": "Añadir archivos adjuntos (opcional)",
       "privacy": "Acepto la <link>política de privacidad</link> de D'hondt Insurance.",
       "recaptcha": "Este sitio está protegido por reCAPTCHA; se aplican la Política de Privacidad y las Condiciones del Servicio de Google.",
-      "submit": "Enviar mensaje"
+      "submit": "Enviar mensaje",
+      "attachmentsNote": "Máx. 5 archivos, máx. 10 MB en total (PDF, foto, Word, Excel).",
+      "attachmentsTooMany": "Puede añadir un máximo de {max} archivos.",
+      "attachmentsTooLarge": "Los archivos adjuntos superan el tamaño máximo total (10 MB).",
+      "attachmentsWrongType": "Elija un archivo PDF, una foto o un archivo Word o Excel.",
+      "attachmentsRemove": "Eliminar"
     },
     "status": {
       "submitting": "Enviando...",
@@ -1500,10 +1565,13 @@
     },
     "offices": {
       "eyebrow": "Nuestras oficinas",
-      "intro": "En D'hondt Insurance, un equipo directivo experimentado y comprometido está listo para guiarle con conocimiento y confianza en sus decisiones de seguro.",
+      "intro": "Visite una de nuestras oficinas o permítanos acercarnos a usted. También puede contactar directamente con su persona de contacto habitual.",
       "brugge": "Brujas",
       "moeskroen": "Mouscron",
-      "warsaw": "Varsovia (Polonia)"
+      "warsaw": "Varsovia (Polonia)",
+      "mapLabel": "Mapa de Bélgica y Polonia con nuestras oficinas en Brujas, Mouscron y Varsovia",
+      "visitWebsite": "Visitar sitio web",
+      "viewOnMap": "Ver en el mapa"
     }
   },
   "Jobs": {
@@ -1523,6 +1591,40 @@
     "employmentLabel": "Tipo de contrato",
     "empty": "Actualmente no hay puestos vacantes. No dude en enviarnos una candidatura espontánea.",
     "vacancies": {
+      "private-client-account-manager": {
+        "title": "Gestor de cuentas de clientes particulares",
+        "location": "Sint-Andries (Brujas)",
+        "contract": "Jornada completa – incorporación inmediata",
+        "intro": "Además de nuestra sólida posición en seguros para empresas (transporte, flotas, incendio, responsabilidad civil y ciberriesgos), queremos seguir ampliando nuestra cartera de clientes particulares. Para ello buscamos a una persona dinámica que contribuya a desarrollar esta cartera.\n\nComo gestor de cuentas de particulares, será el contacto comercial de nuestros clientes y futuros clientes particulares. Les asesorará tanto en seguros de no vida como de vida, por ejemplo, sobre seguros de automóvil, hogar e incendio, responsabilidad civil familiar, defensa jurídica, hospitalización y dental, así como seguros de vida: ahorro para la jubilación, ahorro a largo plazo y cobertura de fallecimiento.",
+        "tasks": [
+          "Desarrollará activamente nuevas relaciones con clientes: prospección, seguimiento de contactos y recomendaciones, y reuniones en la oficina o en el domicilio del cliente.",
+          "Gestionará y desarrollará una cartera existente de clientes particulares: revisiones anuales, oportunidades para contratar pólizas adicionales y fidelización.",
+          "Identificará las necesidades del cliente y las convertirá en un asesoramiento claro.",
+          "Solicitará ofertas a varias aseguradoras, las comparará y presentará una propuesta clara al cliente.",
+          "Negociará primas y condiciones con las aseguradoras.",
+          "Mantendrá un seguimiento preciso de sus expedientes y actividad comercial en nuestro sistema CRM.",
+          "Colaborará estrechamente con nuestros equipos internos y de gestión de siniestros para ofrecer al cliente una buena atención de principio a fin.",
+          "Contribuirá a alcanzar objetivos comerciales claros de nuevo negocio y crecimiento de la cartera."
+        ],
+        "profile": [
+          "Tiene una titulación de grado o una experiencia equivalente.",
+          "Cuenta con al menos 2 o 3 años de experiencia en la venta de seguros o productos financieros, en una correduría, agencia, banco o aseguradora.",
+          "Cumple los requisitos de conocimientos de la FSMA (PCP o responsable de distribución) o está dispuesto a obtenerlos en breve.",
+          "Tiene orientación comercial, disfruta del contacto con clientes y toma la iniciativa.",
+          "Trabaja de forma estructurada e independiente y hace un seguimiento riguroso de sus citas y expedientes.",
+          "Se comunica con claridad y soltura, tanto oralmente como por escrito.",
+          "Habla neerlandés con fluidez; se valorará un buen conocimiento del francés.",
+          "Tiene permiso de conducir B."
+        ],
+        "offer": [
+          "Un puesto comercial interesante y autónomo en una correduría independiente en crecimiento.",
+          "Una remuneración justa: salario fijo más una parte variable vinculada a los resultados.",
+          "Coche de empresa, ordenador portátil y teléfono móvil.",
+          "Vales de comida, seguro colectivo y seguro de hospitalización.",
+          "Formación y apoyo, tanto técnico como comercial.",
+          "Un equipo cordial y una estructura con pocas capas de decisión."
+        ]
+      },
       "account-manager-boar": {
         "title": "Account Manager de Seguros No Vida",
         "location": "Sint-Andries (Brujas)",
@@ -1788,7 +1890,303 @@
       "news-updates": "Noticias y novedades",
       "tips-advice": "Consejos y asesoramiento"
     },
-    "articles": {}
+    "articles": {
+      "sellers-interest-cargo-insurance": {
+        "title": "Interés del vendedor: ¿está protegido económicamente durante el transporte de mercancías?",
+        "excerpt": "El interés del vendedor es un concepto del derecho del transporte y de seguros. Es una cobertura complementaria del seguro de transporte de mercancías que protege el riesgo financiero del vendedor si estas sufren daños o se pierden durante el transporte.",
+        "body": [
+          "## ¿Qué es?",
+          "El interés del vendedor es un concepto del derecho del transporte y de seguros. Es una cobertura complementaria del seguro de transporte de mercancías que protege el riesgo financiero del vendedor si estas sufren daños o se pierden durante el transporte.",
+          "## ¿Por qué es necesaria esta cobertura?",
+          "En el comercio internacional, a menudo regulado por los Incoterms, el riesgo del transporte puede pasar muy pronto al comprador, por ejemplo, cuando las mercancías salen de la fábrica del vendedor. En ese caso, el comprador es responsable de asegurar el transporte.",
+          "Sin embargo, el vendedor puede tener un problema si:",
+          "• las mercancías sufren daños o se pierden durante el trayecto.",
+          "• el comprador todavía no ha pagado la factura, o no la ha pagado por completo.",
+          "• el comprador se niega a pagar o no acepta los documentos porque los productos están dañados, o porque se declara insolvente.",
+          "Como el riesgo ya correspondía oficialmente al comprador, en principio el vendedor no puede reclamar al seguro de transporte estándar. Sin embargo, sigue teniendo un interés económico: si el comprador no paga, el vendedor quiere recuperar las mercancías dañadas o poder reclamar la pérdida por otra vía.",
+          "## ¿Qué cubre el interés del vendedor?",
+          "Una cláusula de interés del vendedor, que suele incluirse en las condiciones generales de una póliza abierta, permite que el seguro intervenga si no se paga y el seguro de transporte de la parte incumplidora no ofrece cobertura o esta se niega a colaborar. Normalmente contrata esta garantía la parte interesada, es decir, quien está en mejores condiciones para hacerlo.",
+          "La garantía ofrece así una red de seguridad financiera cuando un daño o una pérdida cubierta durante el transporte impide recuperar la parte pendiente del precio de venta.",
+          "## Un matiz importante",
+          "El interés del vendedor (Seller’s Interest / Contingency) se aplica a los transportes en los que el riesgo de pérdida o daño ya se ha transferido contractualmente a otra parte.",
+          "Además, esta garantía solo se aplica a pólizas anuales con anticipo y liquidación, y no a las pólizas declarativas.",
+          "¿Tiene preguntas sobre el interés del vendedor o quiere saber si esta garantía está incluida en su seguro de transporte? Consulte a su corredor para recibir asesoramiento personalizado."
+        ]
+      },
+      "vehicle-inspection-rules-flanders": {
+        "title": "Se flexibiliza la inspección técnica de vehículos en Flandes: ¿qué implica para usted?",
+        "excerpt": "El Gobierno flamenco ha modificado la normativa de inspección técnica de vehículos. La inspección se mantiene y sigue siendo importante para la seguridad vial, pero las reglas serán más sencillas y menos estrictas en varios aspectos.",
+        "body": [
+          "## ¿De qué se trata?",
+          "El Gobierno flamenco ha modificado la normativa de inspección técnica periódica de vehículos. La inspección se mantiene y sigue siendo importante para la seguridad vial, pero las reglas serán más sencillas y menos estrictas que hasta ahora en varios aspectos.",
+          "En concreto, muchos vehículos tendrán que pasar la inspección con menos frecuencia, ya no tendrá que presentar un justificante del seguro y dispondrá de más tiempo para reparar el vehículo si se detecta un defecto grave. En muchos casos también desaparecerá la inspección obligatoria de vehículos de segunda mano al vender un coche.",
+          "El cambio responde al principio de «no añadir requisitos más estrictos que los europeos»: hasta ahora, Flandes imponía en varios ámbitos normas más estrictas que las exigidas por Europa. Con esta reforma, la normativa flamenca se ajusta más a la directiva europea, lo que debería aliviar la presión sobre los centros de inspección y mejorar el servicio a la ciudadanía.",
+          "## ¿Cuándo entra en vigor?",
+          "El Gobierno flamenco aprobó definitivamente las nuevas reglas el 10 de julio de 2026. La reforma se aplicará en dos fases:",
+          "• A partir del 1 de septiembre de 2026 entrará en vigor la mayoría de los cambios: las nuevas frecuencias de inspección, la eliminación del justificante del seguro y el plazo de reparación más largo en caso de defecto grave.",
+          "• A partir del 1 de enero de 2027 desaparecerá la inspección obligatoria de segunda mano al vender un vehículo en Flandes, salvo para los vehículos importados (véase más abajo).",
+          "Para los vehículos comerciales ligeros, la nueva regla se introducirá gradualmente según la antigüedad del vehículo: desde el 1 de septiembre de 2026 para vehículos de hasta 4 años, desde el 1 de septiembre de 2027 para los de hasta 8 años y desde el 1 de septiembre de 2028 para los de más de 8 años.",
+          "## ¿Qué cambia exactamente?",
+          "Hay una diferencia clara entre los cambios que entran en vigor el 1 de septiembre de 2026 y los que se aplican a partir del 1 de enero de 2027:",
+          "• Desde el 1 de septiembre de 2026: los turismos deberán pasar la inspección cada 2 años, independientemente de su antigüedad. Desaparece la inspección anual para los coches más antiguos. Los vehículos comerciales ligeros, remolques, vehículos agrícolas y forestales, y vehículos de circo o feria también pasarán de una inspección anual a una cada 2 años. Los vehículos de autoescuela, taxis, ambulancias, autobuses y autocares deberán pasarla cada año, en lugar de cada 3 o 6 meses. Ya no será necesario inspeccionar por separado el enganche del remolque ni presentar un justificante del seguro. Si hay un defecto grave, dispondrá de 2 meses para repararlo en lugar de 15 días; ante un pequeño error administrativo recibirá un certificado de inspección normal.",
+          "• Desde el 1 de enero de 2027: al vender un coche o una moto en Flandes desaparecerá la inspección obligatoria de segunda mano. Seguirá siendo obligatoria para los vehículos importados del extranjero, a fin de proteger al comprador y al vehículo. Aún será posible realizar una inspección voluntaria antes de la venta, por ejemplo, para tranquilizar al comprador.",
+          "## ¿A quién afecta?",
+          "La medida afecta a casi todos los propietarios de coches en Flandes: la nueva inspección bienal de todos los turismos se aplica al grupo más numeroso de vehículos en circulación. También notarán la diferencia quienes conduzcan un vehículo comercial ligero, remolque, taxi, coche de autoescuela o autobús, así como quienes compren o vendan un coche de segunda mano a partir de 2027.",
+          "¿Tiene preguntas sobre lo que estos cambios significan concretamente para usted? Consulte a su corredor para recibir asesoramiento personalizado."
+        ]
+      },
+      "right-to-be-forgotten-insurance": {
+        "title": "El derecho al olvido en Bélgica (enfermedad y seguros)",
+        "excerpt": "El derecho al olvido ayuda a las personas que han padecido una enfermedad grave, como cáncer o una afección crónica, a acceder más fácilmente a determinados seguros.",
+        "body": [
+          "## ¿Qué es?",
+          "El derecho al olvido ayuda a las personas que han padecido una enfermedad grave, como cáncer o una afección crónica, a acceder más fácilmente a determinados seguros. Es una norma legal que prohíbe a las aseguradoras utilizar de forma permanente problemas de salud anteriores como motivo para rechazar a alguien o cobrarle una prima más alta.",
+          "En determinadas condiciones, las aseguradoras ya no pueden tener en cuenta una enfermedad pasada al evaluar una solicitud de seguro. Esto no solo se aplica al cáncer, sino también a otras enfermedades crónicas, como el VIH, la hepatitis o la fibrosis quística.",
+          "Quienes se benefician de este derecho no solo pagan menos por su seguro, sino que tampoco pueden ser rechazados.",
+          "## ¿Cuándo se introdujo?",
+          "El derecho al olvido existe desde 2019 para los seguros de saldo pendiente: las personas con una enfermedad crónica y quienes han superado un cáncer tenían grandes dificultades para contratar este seguro o debían pagar una prima elevada. Desde 2019, la aseguradora no puede tener en cuenta, al evaluar el riesgo, las enfermedades cuyo tratamiento haya concluido con éxito.",
+          "Desde 2022, el derecho al olvido también se aplica al contratar un seguro de ingresos garantizados.",
+          "## ¿Cómo funciona actualmente?",
+          "Hay una diferencia importante entre el cáncer y las enfermedades crónicas:",
+          "• Cáncer: la obligación de declarar desaparece cuando la persona lleva al menos cinco años curada y no ha sufrido una recaída durante ese periodo. Para ciertos tipos de cáncer, los plazos son incluso más cortos.",
+          "• Enfermedades crónicas: en este caso se mantiene la obligación de declarar. Sin embargo, la aseguradora no puede determinar libremente el impacto de la afección: debe respetar una tabla de referencia legal que establece las sobreprimas y condiciones máximas.",
+          "Desde el 1 de junio de 2026, quienes hayan superado un cáncer y cumplan las condiciones legales tampoco tienen que mencionar ese antecedente al solicitar un seguro.",
+          "## ¿Qué cambió a partir del 1 de junio de 2026?",
+          "La ley del 20 de enero de 2025 amplió aún más el derecho al olvido. Modifica la ley de seguros del 4 de abril de 2014 y entró en vigor el 1 de junio de 2026.",
+          "La ampliación ofrece tres ventajas importantes:",
+          "## 1. Se elimina la obligación de declarar para determinadas personas que han superado un cáncer",
+          "Quien no haya sufrido una recaída durante los cinco años posteriores al final del tratamiento ya no tiene que mencionar el cáncer al solicitar un seguro. Esto ofrece la mayor garantía de que la aseguradora deje de tener en cuenta la enfermedad anterior. Además, un real decreto puede establecer plazos más cortos para olvidar ciertos tipos de cáncer y enfermedades crónicas. Por ejemplo, el plazo es de un año para determinados cánceres de mama y de piel, y de tres años para algunos cánceres de tiroides.",
+          "## 2. Se amplía al seguro de cancelación de viaje",
+          "Desde el 1 de junio de 2026, el derecho al olvido también se aplica a los seguros de cancelación de viaje. Las aseguradoras ya no pueden utilizar una enfermedad anterior para denegar una prestación si la persona asegurada demuestra que su estado de salud era estable cuando reservó el viaje.",
+          "## 3. Obligación de información para las aseguradoras",
+          "Ahora las aseguradoras deben informar a los posibles asegurados sobre el derecho al olvido. Los conflictos pueden someterse a la Oficina de Seguimiento, integrada por el mismo número de representantes del sector asegurador, organizaciones de pacientes y consumidores. La intervención de la Oficina es gratuita.",
+          "¿Tiene preguntas sobre el derecho al olvido o sobre cómo afecta a sus seguros? Los corredores de D’hondt Insurance estarán encantados de asesorarle y ayudarle a encontrar una solución de seguro adecuada a su situación. Esta nueva normativa ofrece más protección y oportunidades a las personas con antecedentes médicos."
+        ]
+      },
+      "holiday-home-abroad": {
+        "title": "Asegure su propiedad en el extranjero sin preocupaciones",
+        "excerpt": "Una segunda residencia en España, una casa de vacaciones en Francia, una vivienda de alquiler en Portugal o una propiedad de inversión a través de su empresa: cada vez más belgas tienen inmuebles en el extranjero.",
+        "body": [
+          "Una segunda residencia en España, una casa de vacaciones en Francia, una vivienda de alquiler en Portugal o una propiedad de inversión a través de su empresa: cada vez más belgas tienen inmuebles en el extranjero. Aunque ofrecen oportunidades interesantes, también implican riesgos y obligaciones específicos.",
+          "Muchos propietarios suponen que sus seguros belgas también les protegen automáticamente en el extranjero. En la práctica, no suele ser tan sencillo. Asegurar una propiedad en otro país requiere un enfoque distinto que tenga en cuenta la legislación local, los riesgos específicos y el uso del inmueble.",
+          "## ¿Por qué se asegura de forma distinta una propiedad en el extranjero?",
+          "Cada país tiene su propio mercado de seguros, normativa y reglas de responsabilidad civil.",
+          "Además, los riesgos varían considerablemente de una región a otra: incendios forestales en el sur de Europa, terremotos en determinadas zonas, requisitos de seguridad más estrictos o normas distintas sobre responsabilidad frente a terceros.",
+          "Por eso conviene que quienes tienen una propiedad en el extranjero revisen a fondo su estructura de seguros. Una póliza estándar no siempre ofrece la protección necesaria.",
+          "## ¿Qué riesgos suelen subestimarse?",
+          "Una vivienda en el extranjero suele permanecer vacía durante largos periodos. Esto aumenta el riesgo de robo, vandalismo o daños que se detectan tarde.",
+          "Si se alquila, hay que tener en cuenta otros aspectos, como la responsabilidad frente a los inquilinos, los daños causados por terceros o los periodos sin ocupación. La gestión de un siniestro también suele ser distinta de la que se realiza en Bélgica. Los procedimientos locales, las diferencias lingüísticas y una normativa diferente pueden hacer que una reclamación sea más compleja de lo esperado.",
+          "## ¿Qué puede incluir el seguro de una propiedad en el extranjero?",
+          "Entre las posibles coberturas se encuentran:",
+          "• Daños por incendio y explosión",
+          "• Daños por tormentas y catástrofes naturales",
+          "• Daños por agua",
+          "• Robo y vandalismo",
+          "• Responsabilidad civil como propietario",
+          "• Defensa jurídica",
+          "• Pérdida de alquileres",
+          "• Coberturas adicionales para periodos de desocupación o alquiler",
+          "Como las coberturas pueden variar mucho entre países y aseguradoras, es importante comparar cuidadosamente las condiciones.",
+          "No se olvide tampoco de su vehículo en el extranjero.",
+          "Muchos propietarios de inmuebles en el extranjero también tienen un coche allí. En este caso también suelen aplicarse reglas de seguro y obligaciones administrativas distintas de las de Bélgica.",
+          "Asegurar correctamente tanto su propiedad como su vehículo suele requerir una solución a medida, adaptada a su situación y al país donde se encuentran los riesgos.",
+          "¿Tiene preguntas? Estamos aquí para ayudarle.",
+          "D’hondt Insurance asesora a particulares, empresarios e inversores para asegurar correctamente propiedades y vehículos en el extranjero. Gracias a nuestra experiencia y red de colaboradores, le ayudamos a encontrar una solución adecuada a su situación que proteja al máximo su inversión.",
+          "¿Tiene una segunda residencia, casa de vacaciones, vivienda de alquiler o vehículo en el extranjero? Contacte con D’hondt Insurance para recibir asesoramiento personalizado."
+        ]
+      },
+      "self-employed-on-the-road": {
+        "title": "Seguro de transporte de bienes propios: ¿está bien protegido su material durante el trayecto?",
+        "excerpt": "Para muchos autónomos y empresarios, la furgoneta es mucho más que un medio de transporte. A menudo es un taller sobre ruedas lleno de herramientas, máquinas, materiales o mercancías.",
+        "body": [
+          "Para muchos autónomos y empresarios, la furgoneta es mucho más que un medio de transporte. A menudo es un taller sobre ruedas lleno de herramientas, máquinas, materiales o mercancías.",
+          "Pero ¿qué ocurre si esos bienes sufren daños, son robados o se pierden durante el trayecto? Muchos empresarios creen que su seguro de automóvil cubre estos casos. En la práctica, normalmente no es así. Por eso existe un seguro específico: el seguro de transporte de bienes propios.",
+          "En este artículo explicamos de forma sencilla qué es este seguro, qué cubre y por qué puede ser importante para su empresa.",
+          "## ¿Qué es el seguro de transporte de bienes propios?",
+          "El seguro de transporte de bienes propios protege el valor de los bienes o materiales que usted transporta para fines profesionales. No cubre el vehículo en sí, sino su contenido.",
+          "Por ejemplo:",
+          "• herramientas",
+          "• máquinas",
+          "• material de trabajo profesional",
+          "• mercancías",
+          "En cuanto estos bienes salen de su ubicación habitual y se ponen en camino, quedan expuestos a riesgos adicionales. Este seguro le protege frente a pérdidas económicas si ocurre algo durante el transporte.",
+          "## ¿Qué riesgos están cubiertos?",
+          "Según la modalidad elegida, este seguro puede cubrir daños o pérdidas causados por sucesos imprevistos durante el transporte. La cobertura puede incluir, entre otros:",
+          "• daños por accidente de tráfico",
+          "• incendio",
+          "• robo",
+          "• vandalismo",
+          "• daños durante la carga y descarga",
+          "La cobertura suele comenzar cuando se cargan los bienes y se mantiene durante el trayecto. En muchos casos, también sigue vigente durante paradas breves, como al repostar o visitar a un cliente.",
+          "## ¿Qué no está asegurado?",
+          "Como en cualquier seguro, también hay exclusiones.",
+          "Por ejemplo, normalmente no se cubren los daños por desgaste normal o envejecimiento. También suelen excluirse los daños debidos a un embalaje deficiente o a un defecto propio del material.",
+          "Los daños intencionados y la negligencia grave tampoco suelen estar asegurados. Por eso es importante adaptar bien la póliza a su actividad.",
+          "## ¿En qué se diferencia de un seguro de automóvil?",
+          "Un seguro de automóvil clásico cubre los daños a terceros y, según la modalidad, los daños al propio vehículo. Por lo general, no asegura el contenido del vehículo.",
+          "Esto significa que los daños o la pérdida de sus herramientas, mercancías o material de trabajo suelen correr por su cuenta.",
+          "El seguro de transporte de bienes propios cubre esa carencia y protege específicamente los bienes que transporta.",
+          "## ¿Cómo se calcula la indemnización?",
+          "Este seguro establece un capital asegurado por vehículo o por transporte. Debe corresponder al valor real de sus bienes. Si se calcula por debajo de ese valor, corre el riesgo de infraseguro.",
+          "En caso de siniestro, la indemnización se calcula según el valor de los bienes en el momento del incidente, aplicando una posible depreciación.",
+          "## ¿A quién le interesa este seguro?",
+          "Es especialmente interesante para autónomos y empresas que transportan regularmente materiales o bienes profesionales. Por ejemplo, contratistas, instaladores, técnicos, comerciantes y otros profesionales cuyo trabajo depende de sus herramientas. Los daños o pérdidas durante el trayecto pueden afectar directamente a la continuidad de su actividad.",
+          "## ¿Es hora de revisar su seguro?",
+          "¿Transporta con frecuencia materiales, herramientas o mercancías para su actividad profesional? Conviene comprobar si cuenta con la cobertura adecuada.",
+          "## ¿Tiene dudas o quiere saber qué solución se adapta mejor a su situación?",
+          "Contacte con D’hondt Insurance. Estudiaremos su situación con usted y le ofreceremos asesoramiento claro, adaptado a su actividad y sus riesgos."
+        ]
+      },
+      "insurance-tax-increase-july-2026": {
+        "title": "Cambio importante: el impuesto sobre seguros sube a partir del 1 de julio de 2026",
+        "excerpt": "A partir del 1 de julio de 2026 cambia en Bélgica la fiscalidad de determinados seguros. En este artículo explicamos paso a paso qué cambia y qué significa concretamente para usted.",
+        "body": [
+          "A partir del 1 de julio de 2026 cambia en Bélgica la fiscalidad de determinados seguros. Puede sonar complicado, pero en realidad es bastante sencillo. En este artículo explicamos paso a paso qué cambia y qué significa concretamente para usted.",
+          "## ¿Qué son los impuestos sobre los seguros?",
+          "Al contratar un seguro, por ejemplo para su coche, vivienda o responsabilidad familiar, paga una prima. Esta se compone de dos partes:",
+          "• una cantidad destinada al propio seguro",
+          "• y un impuesto para el Estado: el impuesto sobre los seguros",
+          "Es comparable al IVA que paga al comprar algo en una tienda.",
+          "## ¿Qué cambia a partir del 1 de julio de 2026?",
+          "El Gobierno federal ha decidido aumentar el impuesto sobre los seguros de no vida.",
+          "En concreto:",
+          "• El impuesto sube del 9,25 % al 9,60 %.",
+          "• El cambio entra en vigor el 1 de julio de 2026.",
+          "Es una decisión del Gobierno y las aseguradoras no pueden influir en ella.",
+          "## ¿A qué seguros afecta?",
+          "El aumento se aplica a la mayoría de los seguros de daños habituales, como:",
+          "• seguros de automóvil",
+          "• seguros de incendio para la vivienda",
+          "• seguros de responsabilidad familiar",
+          "• y otros seguros de no vida",
+          "Importante: no afecta a todos los seguros, por ejemplo, algunos seguros de vida quedan excluidos. Sin embargo, sí afecta a la mayoría de los seguros habituales.",
+          "## ¿Qué significa concretamente para usted?",
+          "Para la mayoría de las personas, el impacto será limitado.",
+          "Puede esperar lo siguiente:",
+          "• su prima subirá ligeramente",
+          "• el cambio se aplicará en el siguiente vencimiento posterior al 1 de julio de 2026",
+          "• el aumento se debe únicamente al impuesto, no al propio seguro",
+          "A tener en cuenta:",
+          "• sus garantías y coberturas seguirán exactamente igual",
+          "• su contrato no cambiará",
+          "Por tanto, no es un cambio en el contenido, sino únicamente un ajuste fiscal.",
+          "## ¿Cuánto sube el impuesto sobre los seguros?",
+          "Como la diferencia fiscal es relativamente pequeña (0,35 %), el impacto suele limitarse a unos pocos euros al año, según el importe de la prima.",
+          "Un buen momento para revisar sus seguros.",
+          "Aunque el aumento en sí sea pequeño, es una buena ocasión para revisar sus seguros.",
+          "Por ejemplo, pregúntese:",
+          "• ¿Mis seguros siguen adaptándose a mi situación actual?",
+          "• ¿Estoy pagando demasiado?",
+          "• ¿Tengo coberturas duplicadas o alguna cobertura que me falte?",
+          "¿Tiene preguntas? Estamos aquí para ayudarle.",
+          "## ¿Tiene dudas o simplemente quiere comprobar que todo sigue en orden?",
+          "Contacte con nosotros. Revisaremos juntos su situación y le asesoraremos con claridad y sin compromiso."
+        ]
+      },
+      "retention-is-the-new-recruitment": {
+        "title": "Retener es el nuevo reclutar",
+        "excerpt": "En un mercado laboral ajustado, ya no solo marca la diferencia contratar, sino también conservar el talento.",
+        "body": [
+          "En un mercado laboral ajustado, ya no solo marca la diferencia contratar, sino también conservar el talento. Las cifras de SD Worx muestran que la antigüedad media en Bélgica sigue disminuyendo: los empleados permanecen menos de ocho años en una misma empresa. La retención se ha convertido así en un reto fundamental para cualquier organización.",
+          "## 1. La remuneración total como palanca estratégica",
+          "Antes primaba el salario bruto; hoy los empleados valoran el paquete retributivo completo. Elementos como el coche de empresa, el alquiler de bicicletas, los días de vacaciones adicionales o un plan de cafetería cobran importancia. Este último ofrece más autonomía: cada persona elige las ventajas que más valora. Esto aumenta tanto la satisfacción como la sensación de reconocimiento.",
+          "## 2. Seguridad y cuidado: una fuerza discreta de fidelización",
+          "La seguridad genera confianza. Los seguros colectivos, de hospitalización y de protección de ingresos son ventajas extralegales cuyo impacto en la retención suele subestimarse. Aportan tranquilidad financiera en caso de enfermedad, accidente o jubilación. A menudo, estas coberturas son decisivas cuando una persona duda entre quedarse o marcharse.",
+          "## 3. Flexibilidad adaptada a las personas y a la empresa",
+          "Una política moderna de retención se adapta a cada persona. Las necesidades de quien empieza su carrera son distintas de las de una persona con familia o al final de su trayectoria profesional. Incorporar flexibilidad al paquete retributivo, por ejemplo mediante seguros modulares o presupuestos de libre elección, permite atender preferencias personales dentro de un marco colectivo.",
+          "Retener al personal exige hoy un enfoque estratégico. No es solo una cuestión de Recursos Humanos: también conviene contar con especialistas en remuneración, bienestar y seguros. Invertir en un compromiso duradero es invertir en el futuro de la organización.",
+          "Artículo de Sterck Magazine, octubre de 2025."
+        ]
+      },
+      "vapz-contribution-changes-2026": {
+        "title": "Cambios en las aportaciones VAPZ a partir de 2026: ¿qué significan para usted?",
+        "excerpt": "A partir de 2026 entran en vigor cambios importantes en la Pensión Complementaria Libre para Autónomos (VAPZ). Son buenas noticias para muchos empresarios: tendrán más opciones para constituir una pensión con ventajas fiscales.",
+        "body": [
+          "A partir de 2026 entran en vigor cambios importantes en la Pensión Complementaria Libre para Autónomos (VAPZ). Son buenas noticias para muchos empresarios: tendrán más opciones para constituir una pensión con ventajas fiscales.",
+          "## ¿Qué cambia exactamente?",
+          "• Posibilidad de aportar más: la prima máxima de una VAPZ clásica sube del 8,17 % al 8,50 % de los ingresos de referencia. También aumenta la VAPZ social. Esto significa más ventajas fiscales y una pensión complementaria más alta.",
+          "• También para quienes trabajan por cuenta propia como actividad secundaria: hasta ahora, la VAPZ estaba destinada principalmente a los autónomos a título principal. Desde 2026 se ampliará también a los autónomos a título complementario. Un paso importante hacia la igualdad de trato.",
+          "• Mayor protección para las autónomas: después de dar a luz, las empresarias estarán exentas de cotizaciones sociales durante dos trimestres en lugar de uno.",
+          "## Un sistema más sencillo y claro",
+          "El Gobierno prevé armonizar los distintos regímenes de pensiones, como la VAPZ, la POZ y la IPT. Menos complejidad y más transparencia.",
+          "## Por qué es importante para usted",
+          "Estos cambios pueden ofrecerle ventajas directas: mayores deducciones fiscales, mejor protección social y más ahorro para la jubilación. Sin embargo, el efecto concreto depende de su situación personal.",
+          "Por eso es importante analizar desde ahora cómo prepararse y qué opciones pueden resultarle más ventajosas.",
+          "## El siguiente paso",
+          "¿Quiere saber cuánto más podrá aportar a partir de 2026? ¿O trabaja por cuenta propia como actividad secundaria y quiere empezar a beneficiarse también de la VAPZ?",
+          "Contacte con su corredor de D’hondt Insurance. Analizaremos juntos qué significan estos cambios para usted y cómo sacarles el máximo partido."
+        ]
+      },
+      "machinery-breakdown-insurance": {
+        "title": "Seguro de avería de maquinaria: esencial para proteger su empresa",
+        "excerpt": "Para muchas empresas que dependen de instalaciones técnicas y maquinaria, una avería repentina puede provocar pérdidas económicas importantes. El seguro de avería de maquinaria le protege frente a los costes imprevistos de máquinas y equipos averiados.",
+        "body": [
+          "Para muchas empresas que dependen de instalaciones técnicas y maquinaria, una avería repentina puede provocar pérdidas económicas importantes. En D’hondt Insurance sabemos lo importante que es proteger su empresa. El seguro de avería de maquinaria le protege frente a los costes imprevistos de máquinas y equipos averiados.",
+          "## ¿Qué es el seguro de avería de maquinaria?",
+          "Es un seguro especializado que protege los equipos de su empresa, tanto máquinas fijas como móviles, frente a daños repentinos e imprevistos. Se aplica exclusivamente al uso profesional, no al privado.",
+          "Asegurar sus máquinas limita las consecuencias económicas de un problema técnico y le permite controlar mejor la continuidad de su actividad.",
+          "## ¿Qué cubre el seguro de avería de maquinaria?",
+          "Nuestro seguro funciona según el principio de «todo riesgo salvo lo expresamente excluido»: cubre prácticamente todos los riesgos, excepto aquellos que se excluyen de forma explícita. Así ofrece a su empresa una protección amplia y fiable.",
+          "Entre las coberturas importantes se encuentran:",
+          "• Rotura de cristales de máquinas o pantallas.",
+          "• Robo o intento de robo de maquinaria.",
+          "• Daños por incendio en sus equipos.",
+          "• Daños en piezas que deban sustituirse periódicamente, siempre que también haya otros daños.",
+          "• Costes de desmontaje, traslado o nuevo montaje de máquinas para su mantenimiento o reparación.",
+          "• Traslado terrestre de equipos móviles, incluida la carga y descarga.",
+          "• Reembolso de los gastos de limpieza, eliminación y transporte.",
+          "• Cobertura de equipos de sustitución proporcionados temporalmente por terceros.",
+          "Si el daño puede repararse, la indemnización se calcula según la factura de reparación, sin aplicar depreciación, para que disfrute de una protección completa.",
+          "## ¿Dónde está cubierto?",
+          "La cobertura estándar es válida en Bélgica y los países vecinos. Si su empresa opera a escala internacional, puede solicitar una ampliación a otras regiones.",
+          "¿Quiere saber cómo puede proteger su empresa un seguro de avería de maquinaria? Contacte hoy mismo con su asesor de D’hondt Insurance para recibir asesoramiento experto y una solución a medida.",
+          "## ¿Por qué elegir D’hondt Insurance?",
+          "En D’hondt Insurance combinamos experiencia y atención personalizada. Le ayudamos a elegir el seguro que mejor se adapte a las necesidades de su empresa. El seguro de avería de maquinaria evita que los fallos imprevistos perjudiquen su rentabilidad y le aporta tranquilidad."
+        ]
+      },
+      "why-invest-in-employee-benefits": {
+        "title": "Por qué su empresa debería invertir en beneficios para los empleados",
+        "excerpt": "Mejorar el bienestar, la satisfacción laboral y el compromiso de los empleados es hoy una de las principales prioridades de los equipos de Recursos Humanos. En el contexto de la marca empleadora y el desarrollo del talento, existen distintas estrategias, entre ellas diseñar un programa bien pensado de beneficios para empleados.",
+        "body": [
+          "Mejorar el bienestar, la satisfacción laboral y el compromiso de los empleados es hoy una de las principales prioridades de los equipos de Recursos Humanos. En el contexto de la marca empleadora y el desarrollo del talento, existen distintas estrategias, entre ellas diseñar un programa bien pensado de beneficios para empleados.",
+          "## ¿Qué son los beneficios para empleados?",
+          "Son remuneraciones y ventajas adicionales que los empleados reciben además del salario. Su objetivo es mejorar su bienestar y satisfacción. Pueden ser derechos legales, como el permiso de maternidad y paternidad, o prestaciones adicionales, como planes de pensiones, seguros médicos, vacaciones pagadas y oportunidades de formación.",
+          "## ¿Por qué son importantes?",
+          "Los beneficios para empleados desempeñan un papel importante en su satisfacción y bienestar. Contribuyen a aumentar la productividad y son una herramienta eficaz para atraer y retener talento. Además, refuerzan la ventaja competitiva de la organización y reducen los costes asociados a la rotación de personal y las nuevas contrataciones.",
+          "Estos beneficios demuestran que la organización se preocupa por el bienestar y el futuro de su plantilla y ayudan a mejorar la experiencia general de los empleados.",
+          "## ¿Qué tipos de beneficios existen?",
+          "La oferta concreta depende de cada país y de la legislación aplicable. Si opera internacionalmente, es importante comprobar las normas vigentes en cada país. Esta lista de opciones no es exhaustiva:",
+          "• Seguro de hospitalización",
+          "• Plan de gastos ambulatorios",
+          "• Atención dental",
+          "• Seguro profesional: ampliaciones de cobertura para accidentes o lesiones laborales, o también en el ámbito privado.",
+          "• Ahorro para la jubilación: planes de pensiones complementarios a través de la empresa, posiblemente con cobertura de fallecimiento, exención de primas o complementos durante una incapacidad temporal.",
+          "• Plan de cafetería: reúne distintas opciones en un paquete y permite que cada empleado elija a qué beneficios destina su presupuesto.",
+          "También hay muchas opciones ajenas al sector de los seguros, como los vales de comida y el alquiler de bicicletas.",
+          "## El impacto de los beneficios para empleados en las organizaciones",
+          "Estos beneficios favorecen tanto a los empleados como a la organización en su conjunto. Contribuyen a una imagen empresarial positiva y a un entorno laboral más atractivo. También pueden aportar ventajas económicas:",
+          "• Reducción de la base imponible: algunas prestaciones, como los seguros médicos o dentales, tienen un tratamiento fiscal favorable y reducen la base imponible.",
+          "• Exención o reducción de cotizaciones sociales: ciertas ventajas, como los vales de comida o el ahorro para la jubilación, están exentas del impuesto sobre la renta hasta un límite legal.",
+          "• Mayor eficiencia con el mismo presupuesto: los empleados reciben un beneficio neto mayor sin que aumenten los costes salariales de la empresa.",
+          "## ¿Cómo diseñar un programa de beneficios eficaz?",
+          "Ahora que conoce el valor de estos beneficios, puede crear su propio programa. Un buen plan empieza con una estrategia clara:",
+          "• Defina el presupuesto: explique con claridad el importe total disponible y cuánto puede destinarse a cada empleado. Así delimitará las opciones viables.",
+          "• Investigue las necesidades de su plantilla: en los lugares de trabajo actuales suelen convivir varias generaciones, cada una con preferencias distintas. Los empleados de más edad suelen valorar la seguridad financiera; los más jóvenes pueden dar prioridad a la flexibilidad o la formación.",
+          "• Elabore una lista de beneficios: decida si ofrecerá un plan uniforme o varios planes a medida. Una propuesta individual se ajusta mejor a las necesidades, aunque su gestión sea algo más compleja.",
+          "• Comunique el plan con claridad: los empleados deben saber qué ventajas tienen disponibles. Utilice los canales de comunicación internos y mencione también el plan durante la contratación.",
+          "• Mida los resultados: evalúe el impacto del programa en el compromiso, la lealtad, la retención y la satisfacción. Estos datos le ayudarán a ajustar y mejorar el plan.",
+          "## Conclusión",
+          "Los beneficios para empleados son esenciales para atraer, conservar y motivar talento. Al invertir en el bienestar y el desarrollo de su plantilla, las empresas pueden aumentar la satisfacción laboral y la productividad, además de reforzar su ventaja competitiva. Un programa bien diseñado contribuye a crear un entorno de trabajo positivo y una cultura empresarial más sólida.",
+          "## ¿Le interesa?",
+          "Contacte con louic.matthijs@dhondt-insurance.com para obtener más información."
+        ]
+      }
+    },
+    "contactCta": "Contacte con nosotros",
+    "pagination": "Paginación",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "page": "Página {page}"
   },
   "Cookies": {
     "title": "Cookies en este sitio web",

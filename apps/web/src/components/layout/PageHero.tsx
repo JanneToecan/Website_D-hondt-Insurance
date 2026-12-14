@@ -98,7 +98,7 @@ export function PageHero({
       <div className="hero-scrim pointer-events-none absolute inset-x-0 bottom-0 h-[10%]" />
 
       <div className="absolute bottom-0 left-0 flex min-h-[64%] w-[min(33rem,calc(100%_-_1.5rem))] flex-col justify-center rounded-tr-[5rem] bg-white py-[clamp(1.5rem,3.5vw,3rem)] pr-8 pl-6 sm:rounded-tr-[12rem] sm:pl-10 lg:pl-20">
-        <div className="max-w-[20rem]">
+        <div className="max-w-[21.25rem]">
           {eyebrow ? (
             <SectionHeading
               above={

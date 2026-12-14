@@ -37,6 +37,7 @@ export function SectionHeading({
   actions,
   as: Tag = "h2" as ElementType,
   tone = "navy",
+  allowWordBreaks = true,
   className = "",
 }: {
   children: ReactNode;
@@ -45,6 +46,7 @@ export function SectionHeading({
   actions?: ReactNode;
   as?: ElementType;
   tone?: Tone;
+  allowWordBreaks?: boolean;
   className?: string;
 }) {
   return (
@@ -63,9 +65,11 @@ export function SectionHeading({
 
       {/* The taller desktop line moves the text down, so the glyph follows. */}
       <BookMark className={`mt-[0.15em] lg:mt-[0.22em] ${HEADING_SIZE}`} />
-      {/* Hyphenate, and break as a last resort: Dutch compounds such as
-          "aansprakelijkheidsverzekeringen" are wider than a phone otherwise. */}
-      <Tag className={`${HEADING_SIZE} hyphens-auto font-semibold uppercase tracking-wide [overflow-wrap:anywhere]`}>
+      <Tag
+        className={`${HEADING_SIZE} ${
+          allowWordBreaks ? "hyphens-auto [overflow-wrap:anywhere]" : "hyphens-none"
+        } font-semibold uppercase tracking-wide`}
+      >
         {children}
       </Tag>
       {description ? (

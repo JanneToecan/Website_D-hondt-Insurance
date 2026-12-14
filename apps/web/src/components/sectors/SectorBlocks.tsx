@@ -127,6 +127,7 @@ function BlockRow({
             book icon hangs top-left and every line of content sits in the column
             to its right — the icon-left-of-content motif the other pages use. */}
         <SectionHeading
+          allowWordBreaks={false}
           description={
             <p className={`mt-4 ${BODY_TEXT} text-brand-ink`}>
               {t(`${base}.body`)}

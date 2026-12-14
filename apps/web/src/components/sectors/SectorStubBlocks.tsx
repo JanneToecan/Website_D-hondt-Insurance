@@ -55,6 +55,7 @@ export async function SectorStubBlocks() {
                   }`}
                 >
                   <SectionHeading
+                    allowWordBreaks={false}
                     description={
                       <p className={`mt-4 ${BODY_TEXT} text-brand-ink`}>
                         {t(`blocks.${block.key}.body`)}

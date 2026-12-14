@@ -11,7 +11,6 @@ import { InsuranceGrid } from "@/components/home/InsuranceGrid";
 import { getSectorProducts } from "@/config/productDetails";
 import {
   SectorChallenges,
-  SectorContact,
   SectorInsurances,
 } from "@/components/sectors/SectorProfileSections";
 
@@ -63,7 +62,11 @@ export default async function SectorPage({
     const tProfile = await getTranslations("SectorProfile");
     return (
       <>
-        <SectorHero src={sector.profile.heroImage} title={title} />
+        <SectorHero
+          src={sector.profile.heroImage}
+          title={title}
+          imgClassName={sector.profile.heroImagePosition}
+        />
         <SectorIntro
           heading={tProfile(`${sector.key}.intro.heading`)}
           body={tProfile(`${sector.key}.intro.body`)}
@@ -72,7 +75,6 @@ export default async function SectorPage({
         />
         <SectorChallenges sectorKey={sector.key} challenges={sector.profile.challenges} />
         <SectorInsurances insurances={sector.profile.insurances} />
-        <SectorContact contact={sector.profile.contact} />
       </>
     );
   }

@@ -25,7 +25,7 @@ export function SectorProducts({
   return (
     <section className="bg-brand-sky">
       <div className={`${SECTOR_CONTAINER} ${SECTION_Y}`}>
-        <SectionHeading>{heading}</SectionHeading>
+        <SectionHeading allowWordBreaks={false}>{heading}</SectionHeading>
         <div className="mx-auto mt-12 grid max-w-6xl grid-cols-1 gap-4 sm:grid-cols-2 lg:mt-16 lg:grid-cols-4">
           {products.map((product, i) => (
             <ProductCard

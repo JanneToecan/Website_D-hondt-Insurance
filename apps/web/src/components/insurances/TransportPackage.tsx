@@ -27,12 +27,14 @@ export function TransportPackage({ audience }: { audience: Audience }) {
           description={
             <p className={`mt-5 max-w-md ${BODY_TEXT} text-brand-ink`}>{t("body")}</p>
           }
+          actions={
+            <ButtonLink href={`/${audience}/insurances/transport`}>
+              {t("cta")}
+            </ButtonLink>
+          }
         >
           {t("title")}
         </SectionHeading>
-        <ButtonLink href={`/${audience}/insurances/transport`} className="mt-7">
-          {t("cta")}
-        </ButtonLink>
       </div>
     </Container>
   );

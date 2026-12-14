@@ -256,6 +256,7 @@ run the other way round, so the bar follows the blocks.
 | Web (public/images/) | Master (docs/assets/photos/) | Original delivered name |
 |---|---|---|
 | `news/client-handover-brochure-reception.webp` | `news/client-handover-brochure-reception.jpg` | `Nieuws/impakt 20250527-1.jpg` |
+| `news/workplace-accident-reporting-2027.webp` | `news/AdobeStock_520480718_lichter.jpg` | `AdobeStock_520480718_lichter.jpg` |
 | ~~`news/business-meeting-growth-chart.webp`~~ (removed 2026-10-19) | `news/business-meeting-growth-chart.jpeg` | `Nieuws/openart-0217738374800441f48ceb9aa55112abbdf6fec19339eb33d9e1e_0_1773837521942_ac3efdc4.jpeg` |
 | `news/contractor-van-tools-equipment.webp` | `news/contractor-van-tools-equipment.jpg` | `Nieuws/openart-image_1778575765535_1ea14b03_1778575766478_bd54e304.jpg` |
 | `news/mediterranean-holiday-home-sea-view.webp` | `news/mediterranean-holiday-home-sea-view.jpg` | `Nieuws/Verzekering eigendom buitenland.jpg` |
@@ -336,6 +337,7 @@ In every folder the one wide `openart-*` image (~2.4:1) is the hero; the
 | `sectors/marine/port-workers-container-crane.webp` | `sectors/marine/port-workers-container-crane.jpeg` | `Sectoren/Marine/AdobeStock_499354108-min-aspect-ratio-590-480-1-scaled.jpeg` |
 | `sectors/marine/ropes-tied-metal-bollard-min-scaled-aspect-ratio-590-480-scaled.webp` | `sectors/marine/ropes-tied-metal-bollard-min-scaled-aspect-ratio-590-480-scaled.jpg` | `Sectoren/Marine/ropes-tied-metal-bollard-min-scaled-aspect-ratio-590-480-scaled.jpg` |
 | `sectors/marine/cargo-ship-containers-deck.webp` | `sectors/marine/cargo-ship-containers-deck.jpg` | `Sectoren/Marine/water-travel-transportation-tranquil-scene-public-transportation-orange-ship-red-large-container-big_t20_3J44b7-scaled-1-aspect-ratio-590-480.jpg` |
+| `sectors/passenger-transport/passenger-transport-bus-motion.webp` | `sectors/passenger-transport/passenger-transport-bus-motion.png` | `Firefly_Gemini Flash_bus in motion, ideaal voor een achtergrondfoto, bijna niets van een achtergrond zicht 646390 (1).png` |
 | `sectors/media-events/youth-sports-team-huddle.webp` | `sectors/media-events/youth-sports-team-huddle.jpeg` | `Sectoren/Media & Event/AdobeStock_1494869885-min-scaled-aspect-ratio-590-480-scaled.jpeg` |
 | `sectors/media-events/wet-folding-chairs-lawn.webp` | `sectors/media-events/wet-folding-chairs-lawn.jpeg` | `Sectoren/Media & Event/AdobeStock_1840017846-min-scaled-aspect-ratio-590-480-scaled.jpeg` |
 | `sectors/media-events/hands-holding-video-camera.webp` | `sectors/media-events/hands-holding-video-camera.jpeg` | `Sectoren/Media & Event/AdobeStock_235414759.jpeg` |

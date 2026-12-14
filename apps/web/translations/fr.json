@@ -3067,12 +3067,6 @@
     "insurancesHeading": "Les assurances qui vous conviennent",
     "moreAbout": "En savoir plus sur {title}",
     "contactCta": "Contactez-nous",
-    "contact": {
-      "heading": "Votre interlocuteur fixe",
-      "pending": "Pour chaque secteur, vous avez chez nous un interlocuteur fixe qui connaît votre dossier. Appelez-nous ou envoyez-nous un message, et nous vous mettons immédiatement en contact avec la bonne personne.",
-      "call": "Appeler le {phone}",
-      "write": "Envoyer un message"
-    },
     "transportLogistics": {
       "intro": {
         "heading": "Assurances pour les entreprises de transport et de logistique",
