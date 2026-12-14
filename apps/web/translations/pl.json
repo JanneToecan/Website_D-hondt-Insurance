@@ -1891,6 +1891,22 @@
       "tips-advice": "Wskazówki i porady"
     },
     "articles": {
+      "workplace-accident-reporting-2027": {
+        "title": "Zgłaszanie wypadków przy pracy: co zmieni się od 1 stycznia 2027 r.?",
+        "excerpt": "Od 1 stycznia 2027 r. aplikacja ASR Wypadki przy pracy zostanie wycofana. Pracodawcy będą odtąd zgłaszać wypadki przy pracy bezpośrednio u swojego ubezpieczyciela. Sprawdź, kto powinien zmienić procedurę i co zrobić w razie poważnego wypadku.",
+        "body": [
+          "Od 1 stycznia 2027 r. zmieni się sposób zgłaszania wypadków przy pracy: aplikacja ASR Wypadki przy pracy w portalu Ubezpieczeń Społecznych zostanie wycofana. Nowe zgłoszenia będą przekazywane bezpośrednio ubezpieczycielowi.",
+          "## Kogo dotyczą zmiany?",
+          "Większość pracodawców już teraz zgłasza wypadki bezpośrednio ubezpieczycielowi i nie musi nic zmieniać. Jeśli Twoja organizacja nadal korzysta z ASR, przed 2027 r. ustal inną procedurę.",
+          "## Jak zgłosić wypadek?",
+          "Wypadek będzie trzeba zgłosić ubezpieczycielowi. Można to zrobić cyfrowo za pośrednictwem aplikacji ubezpieczyciela, w formie papierowej lub z pomocą brokera, agenta ubezpieczeniowego albo sekretariatu socjalnego.",
+          "## W razie poważnego wypadku przy pracy",
+          "W przypadku poważnego wypadku właściwa służba prewencyjna bada jego okoliczności. Szczegółowy raport musi trafić do inspekcji pracy w ciągu dziesięciu dni. O wypadku śmiertelnym oraz niektórych wypadkach powodujących trwałe obrażenia należy niezwłocznie powiadomić inspekcję.",
+          "## Przygotuj swoją organizację",
+          "Sprawdź, czy korzystasz z ASR, w razie potrzeby wybierz inny kanał zgłoszeń i ustal wewnętrznie, kto będzie za to odpowiedzialny. Ubezpieczenia Społeczne udostępniają narzędzie online, które pomaga ustalić, czy wypadek jest poważny; od 2027 r. dostępny będzie nowy moduł.",
+          "Sprawdź także, czy ubezpieczenie wypadkowe nadal odpowiada potrzebom Twojej firmy. Masz pytania dotyczące zgłoszenia lub ubezpieczenia? D’hondt Insurance chętnie Ci pomoże."
+        ]
+      },
       "sellers-interest-cargo-insurance": {
         "title": "Interes sprzedawcy: czy transport towarów jest dobrze zabezpieczony finansowo?",
         "excerpt": "Interes sprzedawcy to pojęcie z prawa transportowego i ubezpieczeniowego. Jest to dodatkowa ochrona w ramach ubezpieczenia transportu towarów, która zabezpiecza sprzedawcę przed stratami finansowymi, gdy towary zostaną uszkodzone lub utracone podczas transportu.",

@@ -11,6 +11,7 @@ export function AboutHero() {
     <PageHero
       src="/images/about/team-reach-stacker.webp"
       imgClassName="object-contain"
+      quality={90}
       offsetForCard={false}
       alt={t("heroImage")}
       title={t("title")}

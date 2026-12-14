@@ -1891,6 +1891,22 @@
       "tips-advice": "Tipps & Ratschläge"
     },
     "articles": {
+      "workplace-accident-reporting-2027": {
+        "title": "Meldung von Arbeitsunfällen: Was ändert sich ab dem 1. Januar 2027?",
+        "excerpt": "Ab dem 1. Januar 2027 wird die Anwendung ASR Arbeitsunfälle eingestellt. Arbeitgeber melden Arbeitsunfälle dann direkt ihrem Versicherer. Erfahren Sie, wer seine Abläufe anpassen muss und was bei einem schweren Unfall zu tun ist.",
+        "body": [
+          "Ab dem 1. Januar 2027 ändert sich das Verfahren zur Meldung von Arbeitsunfällen: Die Anwendung ASR Arbeitsunfälle auf dem Portal der Sozialen Sicherheit wird eingestellt. Neue Meldungen gehen künftig direkt an den Versicherer.",
+          "## Für wen ändert sich etwas?",
+          "Die meisten Arbeitgeber melden Unfälle bereits direkt ihrem Versicherer und müssen nichts ändern. Wenn Ihre Organisation ASR noch nutzt, sollten Sie vor 2027 ein anderes Verfahren festlegen.",
+          "## Wie melden Sie einen Unfall?",
+          "Künftig melden Sie den Unfall Ihrem Versicherer. Das ist digital über die Anwendung des Versicherers, auf Papier oder mit Unterstützung Ihres Versicherungsmaklers, Versicherungsvertreters oder Sozialsekretariats möglich.",
+          "## Bei einem schweren Arbeitsunfall",
+          "Bei einem schweren Unfall untersucht der zuständige Präventionsdienst den Hergang. Innerhalb von zehn Tagen muss der Arbeitsinspektion ein ausführlicher Bericht vorliegen. Bei einem tödlichen Unfall und bei bestimmten Unfällen mit bleibenden Verletzungen muss die Inspektion unverzüglich benachrichtigt werden.",
+          "## Bereiten Sie Ihre Organisation vor",
+          "Prüfen Sie, ob Sie ASR nutzen, wählen Sie gegebenenfalls einen anderen Meldekanal und legen Sie intern fest, wer verantwortlich ist. Die Soziale Sicherheit bietet ein Online-Tool, mit dem sich feststellen lässt, ob ein Unfall schwer ist; ab 2027 wird ein neues Modul verfügbar sein.",
+          "Prüfen Sie auch, ob Ihre Arbeitsunfallversicherung noch zu Ihrem Unternehmen passt. Haben Sie Fragen zur Meldung oder zu Ihrer Versicherung? D’hondt Insurance hilft Ihnen gerne weiter."
+        ]
+      },
       "sellers-interest-cargo-insurance": {
         "title": "Verkäuferinteresse: Sind Sie beim Gütertransport finanziell gut abgesichert?",
         "excerpt": "Das Verkäuferinteresse ist ein Begriff aus dem Transport- und Versicherungsrecht. Es handelt sich um eine Zusatzdeckung zur Gütertransportversicherung, die das finanzielle Risiko des Verkäufers schützt, wenn Waren während des Transports beschädigt werden oder verloren gehen.",

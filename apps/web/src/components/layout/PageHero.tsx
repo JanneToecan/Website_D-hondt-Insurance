@@ -39,6 +39,7 @@ export function PageHero({
   continuation,
   /** Crop nudge on the photo, e.g. `object-[50%_35%]`. */
   imgClassName = "object-[50%_35%]",
+  quality,
   /**
    * Widen the photo box past the viewport so the subject re-centres in the
    * strip beside the card (see 2 above). Turn it **off** for photos whose
@@ -70,6 +71,7 @@ export function PageHero({
   intro: string;
   continuation?: string[];
   imgClassName?: string;
+  quality?: 75 | 90;
   offsetForCard?: boolean;
   heightClassName?: string;
 }) {
@@ -85,6 +87,7 @@ export function PageHero({
             ? "(min-width: 640px) calc(100vw + 33rem), 100vw"
             : "100vw"
         }
+        quality={quality}
         imgClassName={imgClassName}
         className={`w-full ${heightClassName} ${
           offsetForCard ? "sm:w-[calc(100%_+_33rem)]" : ""
